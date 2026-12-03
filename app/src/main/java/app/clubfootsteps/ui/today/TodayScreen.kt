@@ -1,6 +1,7 @@
 package app.clubfootsteps.ui.today
 
 import android.text.format.DateFormat
+import androidx.annotation.StringRes
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.BoxWithConstraints
 import androidx.compose.foundation.layout.Column
@@ -220,13 +221,13 @@ private fun RingWithCountdown(status: LiveStatus, modifier: Modifier) {
         status.state == BraceState.OFF && status.isOverLimit -> {
             label = stringResource(R.string.today_over_limit)
             value = "+" + Format.hms(status.now - (deadline ?: status.now))
-            caption = stringResource(R.string.today_were_due, Format.momentAhead(context, deadline ?: status.now, status.now))
+            caption = momentCaption(deadline ?: status.now, status.now, R.string.today_were_due, R.string.today_were_due_yesterday, -1)
             valueColor = colors.over
         }
         status.state == BraceState.OFF -> {
             label = stringResource(R.string.today_can_stay_off)
             value = Format.hms(status.offRemainingMs, roundUp = true)
-            caption = stringResource(R.string.today_put_on_by, Format.momentAhead(context, deadline ?: status.now, status.now))
+            caption = momentCaption(deadline ?: status.now, status.now, R.string.today_put_on_by, R.string.today_put_on_by_tomorrow, 1)
             valueColor = scheme.secondary
         }
         status.goalReached -> {
@@ -238,7 +239,7 @@ private fun RingWithCountdown(status: LiveStatus, modifier: Modifier) {
         else -> {
             label = stringResource(R.string.today_until_goal)
             value = Format.hms(status.wearRemainingMs, roundUp = true)
-            caption = status.goalEta?.let { stringResource(R.string.today_goal_at, Format.momentAhead(context, it, status.now)) } ?: ""
+            caption = status.goalEta?.let { momentCaption(it, status.now, R.string.today_goal_at, R.string.today_goal_at_tomorrow, 1) } ?: ""
             valueColor = scheme.primary
         }
     }
@@ -495,5 +496,20 @@ private fun ForgotDialog(
                 }
             },
         )
+    }
+}
+
+/**
+ * [today] with the clock time of a moment today, [nearDay] with the time of one [nearDayOffset] days
+ * away (tomorrow or yesterday), so each language can say "tomorrow at 6:00" its own way. A moment
+ * further away is rare and gets [today] with the date.
+ */
+@Composable
+private fun momentCaption(at: Long, now: Long, @StringRes today: Int, @StringRes nearDay: Int, nearDayOffset: Long): String {
+    val context = LocalContext.current
+    return when (Format.daysBetween(now, at)) {
+        0L -> stringResource(today, Format.clock(context, at))
+        nearDayOffset -> stringResource(nearDay, Format.clock(context, at))
+        else -> stringResource(today, Format.momentAhead(context, at, now))
     }
 }

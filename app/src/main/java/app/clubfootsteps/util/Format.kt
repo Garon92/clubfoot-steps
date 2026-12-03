@@ -9,6 +9,7 @@ import java.time.LocalDate
 import java.time.ZoneId
 import java.time.format.DateTimeFormatter
 import java.time.format.FormatStyle
+import java.time.temporal.ChronoUnit
 import java.util.Date
 import java.util.Locale
 import kotlin.math.abs
@@ -68,6 +69,15 @@ object Format {
             today.minusDays(1) -> context.getString(R.string.yesterday_at, time)
             else -> "${shortDate(context, date)} $time"
         }
+    }
+
+    /** Calendar days from [from] to [to] in the phone's time zone: 1 is tomorrow, -1 yesterday. */
+    fun daysBetween(from: Long, to: Long): Long {
+        val zone = ZoneId.systemDefault()
+        return ChronoUnit.DAYS.between(
+            Instant.ofEpochMilli(from).atZone(zone).toLocalDate(),
+            Instant.ofEpochMilli(to).atZone(zone).toLocalDate(),
+        )
     }
 
     /** "3 Dec" / "3. 12." */

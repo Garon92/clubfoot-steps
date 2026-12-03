@@ -47,10 +47,13 @@
     <!-- Today -->
     <string name="today_can_stay_off">Ještě může být bez dlah</string>
     <string name="today_put_on_by">Nasadit nejpozději v %1$s</string>
+    <string name="today_put_on_by_tomorrow">Nasadit nejpozději zítra v %1$s</string>
     <string name="today_over_limit">Přes plánovaný čas</string>
     <string name="today_were_due">Dlahy měly být zpět v %1$s</string>
+    <string name="today_were_due_yesterday">Dlahy měly být zpět včera v %1$s</string>
     <string name="today_until_goal">Do splnění cíle zbývá</string>
     <string name="today_goal_at">Cíl bude splněn v %1$s</string>
+    <string name="today_goal_at_tomorrow">Cíl bude splněn zítra v %1$s</string>
     <string name="today_goal_done">Dnešní cíl splněn</string>
     <string name="today_paused_title">Sledování je pozastavené</string>
     <string name="today_paused_hint">Pro pokračování klepněte na tlačítko níže.</string>

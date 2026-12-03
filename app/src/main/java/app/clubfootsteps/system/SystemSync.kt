@@ -2,7 +2,6 @@ package app.clubfootsteps.system
 
 import android.content.Context
 import app.clubfootsteps.app
-import app.clubfootsteps.domain.BraceState
 import app.clubfootsteps.tile.BraceTileService
 import app.clubfootsteps.widget.BraceWidget
 
@@ -14,7 +13,7 @@ object SystemSync {
         val settings = app.settings.value
         Alarms.reschedule(context, status, settings)
         Notifications.updateStatus(context, status, settings)
-        if (status.state != BraceState.OFF) Notifications.cancelAlert(context)
+        Notifications.cancelStaleAlert(context, status)
         BraceWidget.updateAll(context)
         BraceTileService.requestUpdate(context)
     }

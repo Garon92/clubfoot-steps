@@ -33,6 +33,13 @@ if $have_key && $have_password; then
   echo "Klíč i heslo už existují, jen znovu nastavím GitHub secrets."
   PASSWORD="$(security find-generic-password -s "$SERVICE" -w)"
 elif ! $have_key && ! $have_password; then
+  # Klíč na GitHubu je druhá kopie a podepisuje každé vydání: nový by vydal APK, které nejde
+  # nainstalovat přes ta stávající. Na novém Macu proto nejdřív obnovte klíč a heslo ze zálohy.
+  if [[ "${CFS_REPLACE_GITHUB_KEY:-}" != 1 ]] \
+      && gh secret list -R "$REPO" --json name -q '.[].name' | grep -qx CFS_RELEASE_KEYSTORE_BASE64; then
+    fail "GitHub už podpisový klíč má a nový by nešel nainstalovat přes vydané verze. Nic neměním.
+Obnovte ze zálohy soubor $KEYSTORE a heslo do Klíčenky (položka $SERVICE) a spusťte skript znovu."
+  fi
   # 40 náhodných písmen a číslic (PKCS12 v Javě přijímá jen ASCII hesla).
   PASSWORD="$(openssl rand -base64 60 | LC_ALL=C tr -dc 'A-Za-z0-9' | cut -c1-40)"
   (( ${#PASSWORD} == 40 )) || fail "Nepodařilo se vygenerovat heslo."
@@ -63,6 +70,12 @@ fi
 FINGERPRINT="$(CFS_SIGNING_PASSWORD="$PASSWORD" keytool -list -v -keystore "$KEYSTORE" -alias "$ALIAS" \
   -storepass:env CFS_SIGNING_PASSWORD | awk '/SHA256:/ {print $2; exit}')"
 [[ -n "$FINGERPRINT" ]] || fail "Heslo z Klíčenky ke klíči nesedí."
+
+# release.yml vydá jen APK podepsané certifikátem, který má zapsaný; jiný klíč na GitHub nepouštíme.
+PINNED="$(sed -n 's/^ *CERT_SHA256: *\([0-9a-f]*\).*/\1/p' "$(dirname "$0")/../.github/workflows/release.yml" 2>/dev/null || true)"
+if [[ -n "$PINNED" && "$(printf '%s' "$FINGERPRINT" | tr -d ':' | tr 'A-F' 'a-f')" != "$PINNED" ]]; then
+  fail "Klíč $KEYSTORE nemá certifikát zapsaný v .github/workflows/release.yml (CERT_SHA256). Nic neměním."
+fi
 
 # Tajné proměnné GitHub Actions; hodnoty jdou přes standardní vstup.
 base64 -i "$KEYSTORE" | gh secret set CFS_RELEASE_KEYSTORE_BASE64 -R "$REPO" >/dev/null

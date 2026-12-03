@@ -48,10 +48,13 @@
     <!-- Today -->
     <string name="today_can_stay_off">Can stay off for</string>
     <string name="today_put_on_by">Put them on by %1$s</string>
+    <string name="today_put_on_by_tomorrow">Put them on by %1$s tomorrow</string>
     <string name="today_over_limit">Over the planned time</string>
     <string name="today_were_due">Braces were due at %1$s</string>
+    <string name="today_were_due_yesterday">Braces were due at %1$s yesterday</string>
     <string name="today_until_goal">Until today’s goal</string>
     <string name="today_goal_at">Goal reached at %1$s</string>
+    <string name="today_goal_at_tomorrow">Goal reached at %1$s tomorrow</string>
     <string name="today_goal_done">Today’s goal reached</string>
     <string name="today_paused_title">Tracking is paused</string>
     <string name="today_paused_hint">Press a button below to continue.</string>

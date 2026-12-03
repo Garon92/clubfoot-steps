@@ -112,8 +112,9 @@ jako nejnovější verzi `v<versionName>-<versionCode>`. Odkaz ke stažení naho
   proto nepřepisujte (squash, force push), počet by klesl. `versionName` měňte ručně v `app/build.gradle.kts`.
 - Podpisový klíč jednou připravil `scripts/setup-release-signing.sh`: `~/.android-keys/clubfoot-steps-release.jks`,
   heslo v Klíčence macOS (položka `clubfoot-steps-release-key`), obojí i v GitHub secrets
-  `CFS_RELEASE_KEYSTORE_BASE64` a `CFS_RELEASE_KEYSTORE_PASSWORD`. **Klíč i heslo zálohujte** – bez nich
-  nepůjde vydat verzi, která se nainstaluje přes tu stávající.
+  `CFS_RELEASE_KEYSTORE_BASE64` a `CFS_RELEASE_KEYSTORE_PASSWORD`. Kopie na GitHubu podepisuje každé vydání,
+  takže vydávání nezávisí na jednom počítači. Skript nikdy nepřepíše klíč, který GitHub už má, a `release.yml`
+  vydá jen APK s certifikátem zapsaným v `CERT_SHA256` – jiný klíč by nešel nainstalovat přes vydané verze.
 - Podepsané APK na vlastním Macu: `scripts/build-release.sh` → `app/build/outputs/apk/release/app-release.apk`.
 
 ### Vydání na Google Play

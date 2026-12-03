@@ -10,6 +10,7 @@ import app.clubfootsteps.data.AppSettings
 import app.clubfootsteps.domain.BraceState
 import app.clubfootsteps.domain.LiveStatus
 import app.clubfootsteps.domain.MINUTE_MS
+import app.clubfootsteps.domain.SAME_DEADLINE_MS
 import app.clubfootsteps.domain.SECOND_MS
 import app.clubfootsteps.domain.alertMoment
 import kotlin.math.abs
@@ -33,7 +34,6 @@ object Alarms {
     private const val ACTION = "app.clubfootsteps.ALARM_"
     private const val BACKUP = 100
     private const val WINDOW_MS = 10 * MINUTE_MS
-    private const val SAME_DEADLINE_MS = 2 * MINUTE_MS
 
     fun canScheduleExact(context: Context): Boolean =
         Build.VERSION.SDK_INT < Build.VERSION_CODES.S ||

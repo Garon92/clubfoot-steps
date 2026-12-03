@@ -1,7 +1,9 @@
 package app.clubfootsteps.domain
 
 import org.junit.Assert.assertEquals
+import org.junit.Assert.assertFalse
 import org.junit.Assert.assertNull
+import org.junit.Assert.assertTrue
 import org.junit.Test
 
 class AlertsTest {
@@ -23,5 +25,33 @@ class AlertsTest {
     fun `a moment that passed before the break began is skipped`() {
         assertNull(alertMoment(90 * MINUTE_MS, now, breakStart))
         assertNull(alertMoment(breakStart, now, breakStart))
+    }
+
+    private val deadline = 300 * MINUTE_MS
+
+    @Test
+    fun `an alert holds while the braces stay off and the break end stays`() {
+        assertTrue(alertStillHolds(BraceState.OFF, deadline, deadline))
+        assertTrue(alertStillHolds(BraceState.OFF, deadline + MINUTE_MS, deadline))
+    }
+
+    @Test
+    fun `an alert goes once the braces are on or tracking is paused`() {
+        assertFalse(alertStillHolds(BraceState.ON, deadline, deadline))
+        assertFalse(alertStillHolds(BraceState.PAUSED, null, deadline))
+    }
+
+    @Test
+    fun `an alert goes when a correction moves the end of the break`() {
+        // e.g. the braces actually came off later than recorded: the break now ends later
+        assertFalse(alertStillHolds(BraceState.OFF, deadline + 45 * MINUTE_MS, deadline))
+        assertFalse(alertStillHolds(BraceState.OFF, deadline - SAME_DEADLINE_MS, deadline))
+        assertFalse(alertStillHolds(BraceState.OFF, null, deadline))
+    }
+
+    @Test
+    fun `an alert without a known break end goes`() {
+        // posted by an older version of the app
+        assertFalse(alertStillHolds(BraceState.OFF, deadline, 0L))
     }
 }

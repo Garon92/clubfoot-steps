@@ -7,6 +7,7 @@ import android.content.Intent
 import app.clubfootsteps.app
 import app.clubfootsteps.domain.BraceState
 import app.clubfootsteps.domain.MINUTE_MS
+import app.clubfootsteps.domain.SAME_DEADLINE_MS
 import app.clubfootsteps.domain.SECOND_MS
 import kotlin.math.abs
 
@@ -49,7 +50,7 @@ class AlarmReceiver : BroadcastReceiver() {
         val settings = app.settings.value
         val deadline = status.offDeadline
         // Only alert if the braces are still off and the deadline hasn't moved since scheduling.
-        if (status.state == BraceState.OFF && deadline != null && abs(deadline - target) < 2 * MINUTE_MS) {
+        if (status.state == BraceState.OFF && deadline != null && abs(deadline - target) < SAME_DEADLINE_MS) {
             val fresh = !Alarms.wasAlerted(context, kind, deadline)
             when (kind) {
                 Alarms.KIND_REMINDER -> if (fresh && settings.reminderMinutes > 0 && deadline > status.now) {
@@ -60,7 +61,7 @@ class AlarmReceiver : BroadcastReceiver() {
                 Alarms.KIND_LIMIT -> if (fresh && settings.notifyAtLimit) {
                     // Without exact alarms this may come a few minutes early: then say when the break ends.
                     val early = deadline - status.now > 30 * SECOND_MS
-                    Notifications.showLimit(context, endsAt = deadline.takeIf { early })
+                    Notifications.showLimit(context, deadline, early)
                     Alarms.markAlerted(context, kind, deadline)
                 }
             }

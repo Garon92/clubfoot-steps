@@ -9,6 +9,7 @@ import android.content.Context
 import android.content.Intent
 import android.content.pm.PackageManager
 import android.os.Build
+import android.os.Bundle
 import androidx.core.app.NotificationCompat
 import androidx.core.app.NotificationManagerCompat
 import androidx.core.content.ContextCompat
@@ -17,6 +18,7 @@ import app.clubfootsteps.R
 import app.clubfootsteps.data.AppSettings
 import app.clubfootsteps.domain.BraceState
 import app.clubfootsteps.domain.LiveStatus
+import app.clubfootsteps.domain.alertStillHolds
 import app.clubfootsteps.util.Format
 
 object Notifications {
@@ -24,6 +26,7 @@ object Notifications {
     private const val CHANNEL_STATUS = "status"
     private const val ID_STATUS = 1
     private const val ID_ALERT = 2
+    private const val EXTRA_DEADLINE = "app.clubfootsteps.DEADLINE"
 
     fun createChannels(context: Context) {
         val manager = context.getSystemService(NotificationManager::class.java)
@@ -54,36 +57,48 @@ object Notifications {
     }
 
     fun showReminder(context: Context, deadline: Long, minutesLeft: Int) {
-        val builder = base(context, CHANNEL_REMINDERS)
+        val builder = alert(context, deadline)
             .setContentTitle(context.getString(R.string.notif_reminder_title, minutesLeft))
             .setContentText(context.getString(R.string.notif_reminder_text, Format.clock(context, deadline)))
-            .setPriority(NotificationCompat.PRIORITY_HIGH)
-            .setCategory(NotificationCompat.CATEGORY_REMINDER)
-            .setAutoCancel(true)
-            .addAction(0, context.getString(R.string.notif_action_put_on), Actions.putOnIntent(context))
         post(context, ID_ALERT, builder)
     }
 
-    /** [endsAt] is set when the alert comes before the break actually ends. */
-    fun showLimit(context: Context, endsAt: Long? = null) {
-        val text = if (endsAt != null) {
-            context.getString(R.string.notif_limit_text_soon, Format.clock(context, endsAt))
+    /** [early]: the alert comes before the break actually ends (no exact alarms), so it says when. */
+    fun showLimit(context: Context, deadline: Long, early: Boolean) {
+        val text = if (early) {
+            context.getString(R.string.notif_limit_text_soon, Format.clock(context, deadline))
         } else {
             context.getString(R.string.notif_limit_text)
         }
-        val builder = base(context, CHANNEL_REMINDERS)
+        val builder = alert(context, deadline)
             .setContentTitle(context.getString(R.string.notif_limit_title))
             .setContentText(text)
-            .setPriority(NotificationCompat.PRIORITY_HIGH)
-            .setCategory(NotificationCompat.CATEGORY_REMINDER)
-            .setAutoCancel(true)
-            .addAction(0, context.getString(R.string.notif_action_put_on), Actions.putOnIntent(context))
         post(context, ID_ALERT, builder)
     }
 
     fun cancelAlert(context: Context) {
         NotificationManagerCompat.from(context).cancel(ID_ALERT)
     }
+
+    /**
+     * Removes the reminder or "time's up" alert once it no longer holds (see [alertStillHolds]),
+     * e.g. after the time the braces came off was corrected and the break now ends later.
+     */
+    fun cancelStaleAlert(context: Context, status: LiveStatus) {
+        val manager = context.getSystemService(NotificationManager::class.java)
+        val shown = runCatching { manager.activeNotifications }.getOrNull()
+            ?.firstOrNull { it.id == ID_ALERT } ?: return
+        val alertedFor = shown.notification.extras.getLong(EXTRA_DEADLINE, 0L)
+        if (!alertStillHolds(status.state, status.offDeadline, alertedFor)) cancelAlert(context)
+    }
+
+    /** An alert remembers the end of the break it was shown for. */
+    private fun alert(context: Context, deadline: Long) = base(context, CHANNEL_REMINDERS)
+        .setPriority(NotificationCompat.PRIORITY_HIGH)
+        .setCategory(NotificationCompat.CATEGORY_REMINDER)
+        .setAutoCancel(true)
+        .addAction(0, context.getString(R.string.notif_action_put_on), Actions.putOnIntent(context))
+        .addExtras(Bundle().apply { putLong(EXTRA_DEADLINE, deadline) })
 
     /** Ongoing countdown while the braces are off; removed otherwise. */
     fun updateStatus(context: Context, status: LiveStatus, settings: AppSettings) {
