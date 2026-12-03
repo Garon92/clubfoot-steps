@@ -45,8 +45,10 @@ import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.platform.LocalResources
 import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.res.stringResource
+import androidx.compose.ui.text.rememberTextMeasurer
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
+import androidx.compose.ui.unit.sp
 import app.clubfootsteps.R
 import app.clubfootsteps.domain.BraceState
 import app.clubfootsteps.domain.DayClock
@@ -56,7 +58,8 @@ import app.clubfootsteps.domain.MINUTE_MS
 import app.clubfootsteps.ui.components.DayTimelineBar
 import app.clubfootsteps.ui.components.Legend
 import app.clubfootsteps.ui.components.ProgressRing
-import app.clubfootsteps.ui.components.StatTile
+import app.clubfootsteps.ui.components.Stat
+import app.clubfootsteps.ui.components.StatTileRow
 import app.clubfootsteps.ui.components.StatusDot
 import app.clubfootsteps.ui.components.TimePickerDialog
 import app.clubfootsteps.ui.components.durationText
@@ -220,25 +223,25 @@ private fun RingWithCountdown(status: LiveStatus, modifier: Modifier) {
         }
         status.state == BraceState.OFF && status.isOverLimit -> {
             label = stringResource(R.string.today_over_limit)
-            value = "+" + Format.hms(status.now - (deadline ?: status.now))
+            value = "+" + Format.hms(context, status.now - (deadline ?: status.now))
             caption = momentCaption(deadline ?: status.now, status.now, R.string.today_were_due, R.string.today_were_due_yesterday, -1)
             valueColor = colors.over
         }
         status.state == BraceState.OFF -> {
             label = stringResource(R.string.today_can_stay_off)
-            value = Format.hms(status.offRemainingMs, roundUp = true)
+            value = Format.hms(context, status.offRemainingMs, roundUp = true)
             caption = momentCaption(deadline ?: status.now, status.now, R.string.today_put_on_by, R.string.today_put_on_by_tomorrow, 1)
             valueColor = scheme.secondary
         }
         status.goalReached -> {
             label = stringResource(R.string.today_goal_done)
-            value = Format.hms(status.today.wornMs)
+            value = Format.hms(context, status.today.wornMs)
             caption = stringResource(R.string.today_tile_worn)
             valueColor = scheme.primary
         }
         else -> {
             label = stringResource(R.string.today_until_goal)
-            value = Format.hms(status.wearRemainingMs, roundUp = true)
+            value = Format.hms(context, status.wearRemainingMs, roundUp = true)
             caption = status.goalEta?.let { momentCaption(it, status.now, R.string.today_goal_at, R.string.today_goal_at_tomorrow, 1) } ?: ""
             valueColor = scheme.primary
         }
@@ -263,7 +266,7 @@ private fun RingWithCountdown(status: LiveStatus, modifier: Modifier) {
                 textAlign = TextAlign.Center,
             )
             Spacer(Modifier.height(4.dp))
-            Text(value, style = MaterialTheme.typography.displayLarge, color = valueColor, maxLines = 1)
+            CountdownText(value, valueColor)
             Spacer(Modifier.height(4.dp))
             Text(
                 caption,
@@ -275,31 +278,56 @@ private fun RingWithCountdown(status: LiveStatus, modifier: Modifier) {
     }
 }
 
+/**
+ * The big countdown. Its size comes from the value's shape ("0:00:00") written with the widest digit of
+ * the app's language, so Persian or Bengali digits fit the ring as well, and the size does not change
+ * with every second.
+ */
+@Composable
+private fun CountdownText(value: String, color: Color) {
+    // With the tightened letter spacing, Persian digits come out wider than measured and the last
+    // one wraps to a hidden second line; digits other than 0–9 keep the font's own spacing.
+    val style = MaterialTheme.typography.displayLarge.let { base ->
+        if (value.any { it.isDigit() && it !in '0'..'9' }) base.copy(letterSpacing = 0.sp) else base
+    }
+    val locale = Format.locale(LocalContext.current)
+    val measurer = rememberTextMeasurer()
+    val shape = value.map { if (it.isDigit()) '0' else it }.joinToString("")
+    BoxWithConstraints {
+        val width = constraints.maxWidth
+        val bounded = constraints.hasBoundedWidth
+        val fontSize = remember(shape, style, locale, width) {
+            val widest = (0..9).maxOf { digit ->
+                measurer.measure(shape.replace("0", String.format(locale, "%d", digit)), style).size.width
+            }
+            if (bounded && widest > width) style.fontSize * (width / widest.toFloat()) else style.fontSize
+        }
+        Text(value, style = style.copy(fontSize = fontSize), color = color, maxLines = 1, softWrap = false)
+    }
+}
+
 @Composable
 private fun TodayTiles(status: LiveStatus) {
     val colors = LocalStatusColors.current
     val today = status.today
-    Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.spacedBy(10.dp)) {
-        StatTile(stringResource(R.string.today_tile_worn), durationText(today.wornMs), colors.on, Modifier.weight(1f))
-        StatTile(stringResource(R.string.today_tile_off), durationText(today.offMs), colors.off, Modifier.weight(1f))
-        when {
-            status.state == BraceState.OFF && !status.goalReached ->
-                StatTile(stringResource(R.string.today_tile_to_goal), durationText(status.wearRemainingMs), colors.on, Modifier.weight(1f))
-            status.state == BraceState.ON && !status.goalReached ->
-                StatTile(
-                    stringResource(R.string.today_tile_off_left),
-                    durationText(status.offRemainingMs.coerceAtLeast(0)),
-                    colors.off,
-                    Modifier.weight(1f),
-                )
-            else -> StatTile(
-                stringResource(R.string.today_tile_goal),
-                durationText(today.adjustedGoalMs) + if (status.goalReached) " ✓" else "",
-                colors.on,
-                Modifier.weight(1f),
-            )
-        }
+    val third = when {
+        status.state == BraceState.OFF && !status.goalReached ->
+            Stat(stringResource(R.string.today_tile_to_goal), durationText(status.wearRemainingMs), colors.on)
+        status.state == BraceState.ON && !status.goalReached ->
+            Stat(stringResource(R.string.today_tile_off_left), durationText(status.offRemainingMs.coerceAtLeast(0)), colors.off)
+        else -> Stat(
+            stringResource(R.string.today_tile_goal),
+            durationText(today.adjustedGoalMs) + if (status.goalReached) " ✓" else "",
+            colors.on,
+        )
     }
+    StatTileRow(
+        listOf(
+            Stat(stringResource(R.string.today_tile_worn), durationText(today.wornMs), colors.on),
+            Stat(stringResource(R.string.today_tile_off), durationText(today.offMs), colors.off),
+            third,
+        ),
+    )
 }
 
 @Composable

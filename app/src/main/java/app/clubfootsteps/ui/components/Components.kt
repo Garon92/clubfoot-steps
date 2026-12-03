@@ -6,6 +6,7 @@ import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.BoxScope
+import androidx.compose.foundation.layout.BoxWithConstraints
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.Spacer
@@ -16,6 +17,7 @@ import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
+import androidx.compose.foundation.text.TextAutoSize
 import androidx.compose.material3.AlertDialog
 import androidx.compose.material3.ExperimentalMaterial3Api
 import androidx.compose.material3.MaterialTheme
@@ -39,11 +41,18 @@ import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.StrokeCap
 import androidx.compose.ui.graphics.drawscope.Stroke
 import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.platform.LocalDensity
 import androidx.compose.ui.res.stringResource
+import androidx.compose.ui.text.TextStyle
+import androidx.compose.ui.text.rememberTextMeasurer
+import androidx.compose.ui.text.style.LineBreak
 import androidx.compose.ui.text.style.TextAlign
-import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.text.style.TextOverflow
+import androidx.compose.ui.unit.Constraints
+import androidx.compose.ui.unit.Dp
+import androidx.compose.ui.unit.TextUnit
 import androidx.compose.ui.unit.dp
+import androidx.compose.ui.unit.sp
 import app.clubfootsteps.R
 import app.clubfootsteps.domain.BraceState
 import app.clubfootsteps.domain.DayStats
@@ -141,7 +150,7 @@ fun DayTimelineBar(
             ) {
                 for (k in 0..4) {
                     Text(
-                        text = Format.hourLabel(startHour + k * 6, isEnd = k == 4),
+                        text = Format.hourLabel(LocalContext.current, startHour + k * 6, isEnd = k == 4),
                         style = MaterialTheme.typography.labelSmall,
                         color = MaterialTheme.colorScheme.onSurfaceVariant,
                     )
@@ -174,34 +183,94 @@ private fun LegendItem(color: Color, label: String) {
     }
 }
 
+/** One tile of a [StatTileRow]. */
+data class Stat(val label: String, val value: String, val accent: Color)
+
+private val TileSpacing = 10.dp
+private val TilePadding = 12.dp
+
+/**
+ * Tiles side by side, all values in one size: the largest from 16 down to 12 sp at which every value
+ * fits its tile on one line. When one does not fit even then ("17 ساعت 56 دقیقه" on a narrow phone),
+ * the values take two lines instead of being cut off.
+ */
 @Composable
-fun StatTile(label: String, value: String, accent: Color, modifier: Modifier = Modifier) {
+fun StatTileRow(stats: List<Stat>, modifier: Modifier = Modifier) {
+    BoxWithConstraints(modifier.fillMaxWidth()) {
+        val count = stats.size.coerceAtLeast(1)
+        val valueWidth = with(LocalDensity.current) {
+            ((maxWidth - TileSpacing * (count - 1)) / count - TilePadding * 2).roundToPx().coerceAtLeast(1)
+        }
+        val valueStyle = rememberTileValueStyle(stats.map { it.value }, valueWidth)
+        Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.spacedBy(TileSpacing)) {
+            for (stat in stats) StatTile(stat, valueStyle, Modifier.weight(1f))
+        }
+    }
+}
+
+private class TileValueStyle(val textStyle: TextStyle, val lines: Int)
+
+@Composable
+private fun rememberTileValueStyle(values: List<String>, width: Int): TileValueStyle {
+    // Balanced breaks split "17 ساعت 56 دقیقه" between the hours and the minutes.
+    val base = MaterialTheme.typography.titleMedium.copy(lineBreak = LineBreak.Heading)
+    val measurer = rememberTextMeasurer()
+    return remember(values, width, base) {
+        fun style(size: Float): TextStyle {
+            val ratio = size / base.fontSize.value
+            return base.copy(fontSize = size.sp, lineHeight = if (base.lineHeight.isSp) base.lineHeight * ratio else base.lineHeight)
+        }
+        fun fits(size: Float, lines: Int) = values.all { value ->
+            !measurer.measure(value, style(size), maxLines = lines, constraints = Constraints(maxWidth = width)).hasVisualOverflow
+        }
+        val sizes = generateSequence(base.fontSize.value) { it - 0.5f }.takeWhile { it >= 12f }.toList()
+        val oneLine = sizes.firstOrNull { fits(it, 1) }
+        if (oneLine != null) {
+            TileValueStyle(style(oneLine), 1)
+        } else {
+            TileValueStyle(style(sizes.firstOrNull { fits(it, 2) } ?: sizes.last()), 2)
+        }
+    }
+}
+
+@Composable
+private fun StatTile(stat: Stat, valueStyle: TileValueStyle, modifier: Modifier = Modifier) {
     Surface(
         modifier = modifier,
         shape = MaterialTheme.shapes.medium,
         color = MaterialTheme.colorScheme.surfaceContainerLow,
     ) {
-        Column(Modifier.padding(horizontal = 12.dp, vertical = 12.dp)) {
+        Column(Modifier.padding(TilePadding)) {
             Row(verticalAlignment = Alignment.CenterVertically) {
                 Box(
                     Modifier
                         .size(8.dp)
-                        .background(accent, CircleShape),
+                        .background(stat.accent, CircleShape),
                 )
                 Spacer(Modifier.width(6.dp))
                 Text(
-                    label,
+                    stat.label,
                     style = MaterialTheme.typography.labelMedium,
                     color = MaterialTheme.colorScheme.onSurfaceVariant,
                     maxLines = 1,
                     overflow = TextOverflow.Ellipsis,
+                    autoSize = shrinkToFit(MaterialTheme.typography.labelMedium.fontSize, 10.sp),
                 )
             }
             Spacer(Modifier.height(4.dp))
-            Text(value, style = MaterialTheme.typography.titleMedium, maxLines = 1, overflow = TextOverflow.Ellipsis)
+            Text(
+                stat.value,
+                style = valueStyle.textStyle,
+                minLines = valueStyle.lines,
+                maxLines = valueStyle.lines,
+                overflow = TextOverflow.Ellipsis,
+            )
         }
     }
 }
+
+private fun shrinkToFit(max: TextUnit, min: TextUnit) =
+    TextAutoSize.StepBased(minFontSize = min, maxFontSize = max, stepSize = 0.5.sp)
 
 @Composable
 fun SectionTitle(text: String, modifier: Modifier = Modifier) {

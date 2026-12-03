@@ -20,14 +20,17 @@ object Format {
     /** "07:23" or "7:23 AM", following the phone's 24-hour setting. */
     fun clock(context: Context, epochMs: Long): String = DateFormat.getTimeFormat(context).format(Date(epochMs))
 
-    /** Countdown text "4:33:04". Countdowns round up so 0:00:00 shows only when time is really up. */
-    fun hms(ms: Long, roundUp: Boolean = false): String {
+    /**
+     * Countdown text "4:33:04", in the digits of the app's language (Persian and Bengali have their own).
+     * Countdowns round up so 0:00:00 shows only when time is really up.
+     */
+    fun hms(context: Context, ms: Long, roundUp: Boolean = false): String {
         val absMs = abs(ms)
         val totalSeconds = if (roundUp) (absMs + 999) / 1000 else absMs / 1000
         val h = totalSeconds / 3600
         val m = (totalSeconds % 3600) / 60
         val s = totalSeconds % 60
-        return String.format(Locale.ROOT, "%d:%02d:%02d", h, m, s)
+        return String.format(locale(context), "%d:%02d:%02d", h, m, s)
     }
 
     /** "13 h 26 min", "45 min", "18 h". */
@@ -104,9 +107,9 @@ object Format {
         DateTimeFormatter.ofPattern("EEEEE", locale(context)).format(date)
 
     /** Axis label for an hour; the end of a day that ends at midnight reads 24, not 0. */
-    fun hourLabel(hour: Int, isEnd: Boolean = false): String {
+    fun hourLabel(context: Context, hour: Int, isEnd: Boolean = false): String {
         val h = hour % 24
-        return if (isEnd && h == 0) "24" else h.toString()
+        return String.format(locale(context), "%d", if (isEnd && h == 0) 24 else h)
     }
 
     private fun pattern(context: Context, skeleton: String): DateTimeFormatter {
