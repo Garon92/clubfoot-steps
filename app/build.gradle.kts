@@ -5,14 +5,19 @@ plugins {
     alias(libs.plugins.kotlin.compose)
 }
 
-// Release signing: keystore.properties (git-ignored) or environment variables (CI).
+// Release signing comes from one source, never a mix of the two:
+// - environment variables CFS_KEYSTORE_* (release.yml, scripts/build-release.sh): the key of the APK on
+//   GitHub. They win, so a keystore.properties left on the computer can never sign that APK with another
+//   key, which could not be installed over the published versions;
+// - otherwise keystore.properties (git-ignored, scripts/create-upload-keystore.sh): the Play upload key.
+val signingFromEnv = System.getenv("CFS_KEYSTORE_FILE") != null
 val keystoreProps = Properties().apply {
     val file = rootProject.file("keystore.properties")
-    if (file.exists()) file.reader(Charsets.UTF_8).use { load(it) }
+    if (!signingFromEnv && file.exists()) file.reader(Charsets.UTF_8).use { load(it) }
 }
 
 fun signingValue(key: String, env: String): String? =
-    keystoreProps.getProperty(key) ?: System.getenv(env)
+    if (signingFromEnv) System.getenv(env) else keystoreProps.getProperty(key)
 
 // versionCode = number of commits, so every build of main installs over the previous one
 // (Google Play needs it to grow too). Never rewrite main's history: the count would drop.

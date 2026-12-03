@@ -55,13 +55,14 @@ jobs:
           fi
           printf '%s' "$KEYSTORE_BASE64" | base64 --decode > "$RUNNER_TEMP/release.jks"
 
-      - name: Unit tests and signed APK
+      - name: Unit tests, lint and signed APK
         env:
           CFS_KEYSTORE_FILE: ${{ runner.temp }}/release.jks
           CFS_KEY_ALIAS: release
           CFS_KEYSTORE_PASSWORD: ${{ secrets.CFS_RELEASE_KEYSTORE_PASSWORD }}
           CFS_KEY_PASSWORD: ${{ secrets.CFS_RELEASE_KEYSTORE_PASSWORD }}
-        run: ./gradlew --console=plain :app:testDebugUnitTest :app:assembleRelease
+        # Lint here too: the release must not depend on the separate Android CI workflow having passed.
+        run: ./gradlew --console=plain :app:testDebugUnitTest :app:lintRelease :app:assembleRelease
 
       - name: Remove signing key
         if: always()
