@@ -41,7 +41,6 @@
     <string name="action_edit_today">Uredi današnji dan</string>
     <string name="snack_put_on">Ortoza stavljena u %1$s</string>
     <string name="snack_taken_off">Ortoza skinuta u %1$s</string>
-    <string name="snack_reverted">Promjena uklonjena</string>
     <string name="snack_paused">Praćenje pauzirano</string>
 
     <!-- Today -->
@@ -247,7 +246,6 @@
     <string name="notif_reminder_text">Stavite je do %1$s da biste ostvarili današnji cilj.</string>
     <string name="notif_limit_title">Vrijeme je da stavite ortozu</string>
     <string name="notif_limit_text">Planirana pauza je završila.</string>
-    <string name="notif_limit_text_soon">Pauza završava u %1$s.</string>
     <string name="notif_status_title">Bez ortoze od %1$s</string>
     <string name="notif_status_text">Stavite je do %1$s</string>
     <string name="notif_status_over">Planirano vrijeme isteklo je u %1$s</string>

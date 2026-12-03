@@ -41,7 +41,6 @@
     <string name="action_edit_today">ویرایش امروز</string>
     <string name="snack_put_on">بریس ساعت %1$s بسته شد</string>
     <string name="snack_taken_off">بریس ساعت %1$s باز شد</string>
-    <string name="snack_reverted">تغییر حذف شد</string>
     <string name="snack_paused">ثبت موقتاً متوقف شد</string>
 
     <!-- Today -->
@@ -244,7 +243,6 @@
     <string name="notif_reminder_text">بریس را تا %1$s ببندید تا به هدف امروز برسید.</string>
     <string name="notif_limit_title">وقت بستن بریس است</string>
     <string name="notif_limit_text">زمان استراحت تعیین‌شده تمام شد.</string>
-    <string name="notif_limit_text_soon">استراحت ساعت %1$s تمام می‌شود.</string>
     <string name="notif_status_title">بدون بریس از %1$s</string>
     <string name="notif_status_text">بریس را تا %1$s ببندید</string>
     <string name="notif_status_over">زمان تعیین‌شده ساعت %1$s تمام شد</string>

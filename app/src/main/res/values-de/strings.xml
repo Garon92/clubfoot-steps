@@ -41,7 +41,6 @@
     <string name="action_edit_today">Heutigen Tag bearbeiten</string>
     <string name="snack_put_on">Schiene um %1$s angezogen</string>
     <string name="snack_taken_off">Schiene um %1$s ausgezogen</string>
-    <string name="snack_reverted">Eintrag entfernt</string>
     <string name="snack_paused">Erfassung pausiert</string>
 
     <!-- Today -->
@@ -244,7 +243,6 @@
     <string name="notif_reminder_text">Bis %1$s anziehen, um das Tagesziel zu erreichen.</string>
     <string name="notif_limit_title">Zeit für die Schiene</string>
     <string name="notif_limit_text">Die geplante Pause ist vorbei.</string>
-    <string name="notif_limit_text_soon">Die Pause endet um %1$s.</string>
     <string name="notif_status_title">Ohne Schiene seit %1$s</string>
     <string name="notif_status_text">Bis %1$s wieder anziehen</string>
     <string name="notif_status_over">Die geplante Zeit ist um %1$s abgelaufen</string>

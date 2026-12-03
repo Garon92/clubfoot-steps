@@ -41,7 +41,6 @@
     <string name="action_edit_today">Modifier la journée</string>
     <string name="snack_put_on">Attelles mises à %1$s</string>
     <string name="snack_taken_off">Attelles enlevées à %1$s</string>
-    <string name="snack_reverted">Changement supprimé</string>
     <string name="snack_paused">Suivi en pause</string>
 
     <!-- Today -->
@@ -247,7 +246,6 @@
     <string name="notif_reminder_text">Remettez-les avant %1$s pour atteindre l’objectif du jour.</string>
     <string name="notif_limit_title">C’est l’heure de remettre les attelles</string>
     <string name="notif_limit_text">La pause prévue est terminée.</string>
-    <string name="notif_limit_text_soon">La pause se termine à %1$s.</string>
     <string name="notif_status_title">Sans attelles depuis %1$s</string>
     <string name="notif_status_text">À remettre avant %1$s</string>
     <string name="notif_status_over">Le temps prévu s’est terminé à %1$s</string>

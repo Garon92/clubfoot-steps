@@ -41,7 +41,6 @@
     <string name="action_edit_today">Επεξεργασία σημερινής μέρας</string>
     <string name="snack_put_on">Ο κηδεμόνας μπήκε στις %1$s</string>
     <string name="snack_taken_off">Ο κηδεμόνας βγήκε στις %1$s</string>
-    <string name="snack_reverted">Η αλλαγή αφαιρέθηκε</string>
     <string name="snack_paused">Καταγραφή σε παύση</string>
 
     <!-- Today -->
@@ -244,7 +243,6 @@
     <string name="notif_reminder_text">Βάλτε τον έως τις %1$s για να πετύχετε τον σημερινό στόχο.</string>
     <string name="notif_limit_title">Ώρα να μπει ο κηδεμόνας</string>
     <string name="notif_limit_text">Το προγραμματισμένο διάλειμμα τελείωσε.</string>
-    <string name="notif_limit_text_soon">Το διάλειμμα τελειώνει στις %1$s.</string>
     <string name="notif_status_title">Χωρίς κηδεμόνα από %1$s</string>
     <string name="notif_status_text">Βάλτε τον έως τις %1$s</string>
     <string name="notif_status_over">Ο προγραμματισμένος χρόνος τελείωσε στις %1$s</string>

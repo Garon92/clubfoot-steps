@@ -137,14 +137,14 @@ private fun MainScreen(app: ClubfootApplication, settings: AppSettings) {
                     BraceState.OFF -> resources.getString(R.string.snack_taken_off, time)
                     BraceState.PAUSED -> resources.getString(R.string.snack_paused)
                 }
+                // Undo is the only quick way back from a mistaken tap, so it stays a little longer.
                 val answer = snackbar.showSnackbar(
                     text,
                     actionLabel = resources.getString(R.string.action_undo),
-                    duration = SnackbarDuration.Short,
+                    duration = SnackbarDuration.Long,
                 )
-                if (answer == SnackbarResult.ActionPerformed) app.repository.deleteEvent(result.event.id)
+                if (answer == SnackbarResult.ActionPerformed) app.repository.undoSwitch(result.event.id)
             }
-            SwitchResult.Reverted -> message(resources.getString(R.string.snack_reverted))
             SwitchResult.NoChange -> Unit
         }
     }

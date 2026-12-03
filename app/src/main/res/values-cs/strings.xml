@@ -41,7 +41,6 @@
     <string name="action_edit_today">Upravit dnešek</string>
     <string name="snack_put_on">Dlahy nasazeny v %1$s</string>
     <string name="snack_taken_off">Dlahy sundány v %1$s</string>
-    <string name="snack_reverted">Změna odstraněna</string>
     <string name="snack_paused">Sledování pozastaveno</string>
 
     <!-- Today -->
@@ -249,7 +248,6 @@
     <string name="notif_reminder_text">Nasaďte je nejpozději v %1$s, aby byl dnešní cíl splněn.</string>
     <string name="notif_limit_title">Čas nasadit dlahy</string>
     <string name="notif_limit_text">Plánovaná přestávka skončila.</string>
-    <string name="notif_limit_text_soon">Přestávka končí v %1$s.</string>
     <string name="notif_status_title">Bez dlah od %1$s</string>
     <string name="notif_status_text">Nasadit nejpozději v %1$s</string>
     <string name="notif_status_over">Plánovaný čas skončil v %1$s</string>

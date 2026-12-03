@@ -41,7 +41,6 @@
     <string name="action_edit_today">Sửa dữ liệu hôm nay</string>
     <string name="snack_put_on">Đã đeo nẹp lúc %1$s</string>
     <string name="snack_taken_off">Đã tháo nẹp lúc %1$s</string>
-    <string name="snack_reverted">Đã hủy thao tác vừa rồi</string>
     <string name="snack_paused">Đã tạm dừng theo dõi</string>
 
     <!-- Today -->
@@ -241,7 +240,6 @@
     <string name="notif_reminder_text">Đeo lại trước %1$s để đạt mục tiêu hôm nay.</string>
     <string name="notif_limit_title">Đã đến giờ đeo nẹp</string>
     <string name="notif_limit_text">Đã hết thời gian tháo nẹp dự kiến.</string>
-    <string name="notif_limit_text_soon">Thời gian tháo nẹp kết thúc lúc %1$s.</string>
     <string name="notif_status_title">Đã tháo nẹp từ %1$s</string>
     <string name="notif_status_text">Đeo lại trước %1$s</string>
     <string name="notif_status_over">Thời gian dự kiến đã kết thúc lúc %1$s</string>

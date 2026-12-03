@@ -41,7 +41,6 @@
     <string name="action_edit_today">แก้ไขบันทึกวันนี้</string>
     <string name="snack_put_on">ใส่รองเท้าดัดเวลา %1$s</string>
     <string name="snack_taken_off">ถอดรองเท้าดัดเวลา %1$s</string>
-    <string name="snack_reverted">ยกเลิกการเปลี่ยนเมื่อสักครู่แล้ว</string>
     <string name="snack_paused">หยุดบันทึกชั่วคราวแล้ว</string>
 
     <!-- Today -->
@@ -241,7 +240,6 @@
     <string name="notif_reminder_text">ใส่ภายใน %1$s เพื่อให้ถึงเป้าหมายวันนี้</string>
     <string name="notif_limit_title">ถึงเวลาใส่รองเท้าดัดแล้ว</string>
     <string name="notif_limit_text">หมดเวลาถอดตามที่วางแผนไว้แล้ว</string>
-    <string name="notif_limit_text_soon">เวลาถอดจะหมดตอน %1$s</string>
     <string name="notif_status_title">ถอดรองเท้าดัดตั้งแต่ %1$s</string>
     <string name="notif_status_text">ใส่กลับภายใน %1$s</string>
     <string name="notif_status_over">เวลาที่วางแผนไว้หมดไปตั้งแต่ %1$s</string>

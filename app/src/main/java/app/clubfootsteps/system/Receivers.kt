@@ -51,18 +51,20 @@ class AlarmReceiver : BroadcastReceiver() {
         val deadline = status.offDeadline
         // Only alert if the braces are still off and the deadline hasn't moved since scheduling.
         if (status.state == BraceState.OFF && deadline != null && abs(deadline - target) < SAME_DEADLINE_MS) {
-            val fresh = !Alarms.wasAlerted(context, kind, deadline)
+            val breakStart = status.since ?: status.now
+            val fresh = !Alarms.wasAlerted(context, kind, breakStart, deadline)
+            // An alert counts as given only once it was shown (notifications may be turned off).
             when (kind) {
                 Alarms.KIND_REMINDER -> if (fresh && settings.reminderMinutes > 0 && deadline > status.now) {
                     val minutesLeft = ((deadline - status.now + MINUTE_MS / 2) / MINUTE_MS).toInt().coerceAtLeast(1)
-                    Notifications.showReminder(context, deadline, minutesLeft)
-                    Alarms.markAlerted(context, kind, deadline)
+                    if (Notifications.showReminder(context, deadline, minutesLeft)) {
+                        Alarms.markAlerted(context, kind, breakStart, deadline)
+                    }
                 }
-                Alarms.KIND_LIMIT -> if (fresh && settings.notifyAtLimit) {
-                    // Without exact alarms this may come a few minutes early: then say when the break ends.
-                    val early = deadline - status.now > 30 * SECOND_MS
-                    Notifications.showLimit(context, deadline, early)
-                    Alarms.markAlerted(context, kind, deadline)
+                // "Time's up" only once the break is over. An alarm that came early (the clock was
+                // changed) is planned again by the refresh below.
+                Alarms.KIND_LIMIT -> if (fresh && settings.notifyAtLimit && deadline - status.now <= 30 * SECOND_MS) {
+                    if (Notifications.showLimit(context, deadline)) Alarms.markAlerted(context, kind, breakStart, deadline)
                 }
             }
         }
@@ -70,7 +72,7 @@ class AlarmReceiver : BroadcastReceiver() {
     }
 }
 
-/** Reboot, app update, clock or time-zone change, exact-alarm permission change. */
+/** Reboot, app update, clock or time-zone change, exact-alarm permission change, notifications turned on or off. */
 class SystemEventReceiver : BroadcastReceiver() {
     override fun onReceive(context: Context, intent: Intent) {
         when (intent.action) {
@@ -79,6 +81,8 @@ class SystemEventReceiver : BroadcastReceiver() {
             Intent.ACTION_TIME_CHANGED,
             Intent.ACTION_TIMEZONE_CHANGED,
             ACTION_EXACT_ALARM_PERMISSION_CHANGED,
+            ACTION_APP_BLOCK_STATE_CHANGED,
+            ACTION_CHANNEL_BLOCK_STATE_CHANGED,
             -> SystemSync.refresh(context)
         }
     }
@@ -86,5 +90,10 @@ class SystemEventReceiver : BroadcastReceiver() {
     private companion object {
         // AlarmManager.ACTION_SCHEDULE_EXACT_ALARM_PERMISSION_STATE_CHANGED (API 31)
         const val ACTION_EXACT_ALARM_PERMISSION_CHANGED = "android.app.action.SCHEDULE_EXACT_ALARM_PERMISSION_STATE_CHANGED"
+
+        // NotificationManager.ACTION_APP_BLOCK_STATE_CHANGED and ACTION_NOTIFICATION_CHANNEL_BLOCK_STATE_CHANGED
+        // (API 28): an alert that could not be shown is planned again once notifications are back on.
+        const val ACTION_APP_BLOCK_STATE_CHANGED = "android.app.action.APP_BLOCK_STATE_CHANGED"
+        const val ACTION_CHANNEL_BLOCK_STATE_CHANGED = "android.app.action.NOTIFICATION_CHANNEL_BLOCK_STATE_CHANGED"
     }
 }

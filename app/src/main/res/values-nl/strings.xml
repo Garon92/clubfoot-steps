@@ -41,7 +41,6 @@
     <string name="action_edit_today">Vandaag bewerken</string>
     <string name="snack_put_on">Spalk aangedaan om %1$s</string>
     <string name="snack_taken_off">Spalk afgedaan om %1$s</string>
-    <string name="snack_reverted">Wijziging verwijderd</string>
     <string name="snack_paused">Bijhouden gepauzeerd</string>
 
     <!-- Today -->
@@ -244,7 +243,6 @@
     <string name="notif_reminder_text">Doe hem uiterlijk om %1$s aan om het dagdoel te halen.</string>
     <string name="notif_limit_title">Tijd om de spalk aan te doen</string>
     <string name="notif_limit_text">De geplande pauze is voorbij.</string>
-    <string name="notif_limit_text_soon">De pauze eindigt om %1$s.</string>
     <string name="notif_status_title">Zonder spalk sinds %1$s</string>
     <string name="notif_status_text">Uiterlijk om %1$s weer aandoen</string>
     <string name="notif_status_over">De geplande tijd eindigde om %1$s</string>

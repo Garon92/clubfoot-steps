@@ -41,7 +41,6 @@
     <string name="action_edit_today">Editar el día de hoy</string>
     <string name="snack_put_on">Férula puesta a las %1$s</string>
     <string name="snack_taken_off">Férula quitada a las %1$s</string>
-    <string name="snack_reverted">Cambio eliminado</string>
     <string name="snack_paused">Seguimiento en pausa</string>
 
     <!-- Today -->
@@ -247,7 +246,6 @@
     <string name="notif_reminder_text">Pónsela antes de las %1$s para cumplir la meta de hoy.</string>
     <string name="notif_limit_title">Es hora de ponerle la férula</string>
     <string name="notif_limit_text">La pausa prevista ha terminado.</string>
-    <string name="notif_limit_text_soon">La pausa termina a las %1$s.</string>
     <string name="notif_status_title">Sin férula desde %1$s</string>
     <string name="notif_status_text">Pónsela antes de las %1$s</string>
     <string name="notif_status_over">El tiempo previsto terminó a las %1$s</string>

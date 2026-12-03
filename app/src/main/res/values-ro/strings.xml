@@ -41,7 +41,6 @@
     <string name="action_edit_today">Editați ziua de azi</string>
     <string name="snack_put_on">Orteza a fost pusă la %1$s</string>
     <string name="snack_taken_off">Orteza a fost scoasă la %1$s</string>
-    <string name="snack_reverted">Modificare anulată</string>
     <string name="snack_paused">Monitorizare în pauză</string>
 
     <!-- Today -->
@@ -247,7 +246,6 @@
     <string name="notif_reminder_text">Puneți-o până la %1$s ca să atingeți obiectivul de azi.</string>
     <string name="notif_limit_title">Este timpul să puneți orteza</string>
     <string name="notif_limit_text">Pauza planificată s-a încheiat.</string>
-    <string name="notif_limit_text_soon">Pauza se încheie la %1$s.</string>
     <string name="notif_status_title">Fără orteză de la %1$s</string>
     <string name="notif_status_text">Puneți-o până la %1$s</string>
     <string name="notif_status_over">Timpul planificat s-a încheiat la %1$s</string>

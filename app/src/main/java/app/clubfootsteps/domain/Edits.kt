@@ -1,12 +1,7 @@
 package app.clubfootsteps.domain
 
-/** Tapping the opposite button within this time removes the accidental change instead of adding a new one. */
-const val QUICK_UNDO_MS = MINUTE_MS
-
 sealed interface SwitchResult {
     data class Added(val event: BraceEvent) : SwitchResult
-    /** The previous change was less than a minute old and got removed. */
-    data object Reverted : SwitchResult
     data object NoChange : SwitchResult
 }
 
@@ -39,8 +34,8 @@ object Edits {
     }
 
     /**
-     * Puts the braces into [state] at [now]. A change made by mistake and reverted within
-     * [QUICK_UNDO_MS] disappears instead of leaving a tiny segment.
+     * Puts the braces into [state] at [now]. Every switch is kept, even one right after another:
+     * taking the braces off for a moment is real. A mistaken tap is removed with [undo].
      */
     fun switchTo(
         events: List<BraceEvent>,
@@ -50,14 +45,19 @@ object Edits {
     ): Pair<List<BraceEvent>, SwitchResult> {
         val timeline = Timeline(events)
         if (timeline.stateAt(now) == state) return timeline.events to SwitchResult.NoChange
-        val last = timeline.events.lastOrNull()
-        if (last != null && last.at <= now && now - last.at < QUICK_UNDO_MS &&
-            timeline.stateAt(last.at - 1) == state
-        ) {
-            return normalize(timeline.events - last) to SwitchResult.Reverted
-        }
         val event = BraceEvent(newId(), now, state)
         return normalize(timeline.events + event) to SwitchResult.Added(event)
+    }
+
+    /**
+     * "Undo" for the switch [id]: removes it only while it is still the latest change. Once the
+     * braces were switched again (here, in the widget or from a notification), an old Undo
+     * button must not remove a change from the middle of the records, so it does nothing (null).
+     */
+    fun undo(events: List<BraceEvent>, id: String): List<BraceEvent>? {
+        val sorted = Timeline(events).events
+        if (sorted.lastOrNull()?.id != id) return null
+        return normalize(sorted.dropLast(1))
     }
 
     /**

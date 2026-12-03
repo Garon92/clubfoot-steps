@@ -41,7 +41,6 @@
     <string name="action_edit_today">Muokkaa tätä päivää</string>
     <string name="snack_put_on">Tankokengät jalkaan klo %1$s</string>
     <string name="snack_taken_off">Tankokengät pois klo %1$s</string>
-    <string name="snack_reverted">Muutos poistettu</string>
     <string name="snack_paused">Seuranta keskeytetty</string>
 
     <!-- Today -->
@@ -244,7 +243,6 @@
     <string name="notif_reminder_text">Laita ne jalkaan viimeistään klo %1$s, niin päivän tavoite täyttyy.</string>
     <string name="notif_limit_title">Aika laittaa tankokengät jalkaan</string>
     <string name="notif_limit_text">Suunniteltu tauko on päättynyt.</string>
-    <string name="notif_limit_text_soon">Tauko päättyy klo %1$s.</string>
     <string name="notif_status_title">Ilman tankokenkiä %1$s alkaen</string>
     <string name="notif_status_text">Laita jalkaan viimeistään klo %1$s</string>
     <string name="notif_status_over">Suunniteltu aika päättyi klo %1$s</string>

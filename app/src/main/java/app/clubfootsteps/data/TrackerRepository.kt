@@ -69,6 +69,14 @@ class TrackerRepository(private val db: TrackerDb, private val settings: Setting
             is Edits.Result.Failure -> result.error
         }
 
+    /** Undo of the switch [id]; false (nothing changed) once a later switch was made. */
+    @Synchronized
+    fun undoSwitch(id: String): Boolean {
+        val events = Edits.undo(state.value.events, id) ?: return false
+        commitEvents(events)
+        return true
+    }
+
     @Synchronized
     fun deleteEvent(id: String) {
         commitEvents(Edits.delete(state.value.events, id))

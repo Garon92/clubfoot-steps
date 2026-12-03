@@ -1,6 +1,7 @@
 package app.clubfootsteps.domain
 
 import org.junit.Assert.assertEquals
+import org.junit.Assert.assertNull
 import org.junit.Assert.assertTrue
 import org.junit.Test
 
@@ -18,11 +19,27 @@ class EditsTest {
     }
 
     @Test
-    fun `switching back within a minute removes the accidental change`() {
+    fun `switching back within a minute keeps both changes`() {
         val start = listOf(ev(0, BraceState.ON), BraceEvent("x", 100 * MINUTE_MS, BraceState.OFF))
         val (events, result) = Edits.switchTo(start, BraceState.ON, 100 * MINUTE_MS + 20 * SECOND_MS, ::id)
-        assertEquals(SwitchResult.Reverted, result)
-        assertEquals(listOf(0L to BraceState.ON), states(events))
+        assertTrue(result is SwitchResult.Added)
+        assertEquals(listOf(BraceState.ON, BraceState.OFF, BraceState.ON), events.map { it.state })
+        assertEquals(20 * SECOND_MS, events[2].at - events[1].at)
+    }
+
+    @Test
+    fun `undo removes the latest switch`() {
+        val off = ev(100, BraceState.OFF)
+        val events = Edits.undo(listOf(ev(0, BraceState.ON), off), off.id)
+        assertEquals(listOf(0L to BraceState.ON), states(events!!))
+    }
+
+    @Test
+    fun `undo does nothing after a later switch`() {
+        val off = ev(100, BraceState.OFF)
+        val start = listOf(ev(0, BraceState.ON), off, ev(101, BraceState.ON))
+        assertNull(Edits.undo(start, off.id))
+        assertNull(Edits.undo(start, "missing"))
     }
 
     @Test

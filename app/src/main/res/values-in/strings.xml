@@ -41,7 +41,6 @@
     <string name="action_edit_today">Edit catatan hari ini</string>
     <string name="snack_put_on">Brace dipasang pukul %1$s</string>
     <string name="snack_taken_off">Brace dilepas pukul %1$s</string>
-    <string name="snack_reverted">Perubahan tadi dibatalkan</string>
     <string name="snack_paused">Pencatatan dijeda</string>
 
     <!-- Today -->
@@ -241,7 +240,6 @@
     <string name="notif_reminder_text">Pasang paling lambat pukul %1$s agar target hari ini tercapai.</string>
     <string name="notif_limit_title">Waktunya memasang brace</string>
     <string name="notif_limit_text">Waktu lepas yang direncanakan sudah habis.</string>
-    <string name="notif_limit_text_soon">Waktu lepas berakhir pukul %1$s.</string>
     <string name="notif_status_title">Brace dilepas sejak %1$s</string>
     <string name="notif_status_text">Pasang paling lambat pukul %1$s</string>
     <string name="notif_status_over">Waktu yang direncanakan berakhir pukul %1$s</string>

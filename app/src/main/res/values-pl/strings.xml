@@ -41,7 +41,6 @@
     <string name="action_edit_today">Edytuj dzisiejszy dzień</string>
     <string name="snack_put_on">Szyna założona o %1$s</string>
     <string name="snack_taken_off">Szyna zdjęta o %1$s</string>
-    <string name="snack_reverted">Zmiana cofnięta</string>
     <string name="snack_paused">Śledzenie wstrzymane</string>
 
     <!-- Today -->
@@ -250,7 +249,6 @@
     <string name="notif_reminder_text">Załóż ją do %1$s, aby osiągnąć dzisiejszy cel.</string>
     <string name="notif_limit_title">Czas założyć szynę</string>
     <string name="notif_limit_text">Zaplanowana przerwa się skończyła.</string>
-    <string name="notif_limit_text_soon">Przerwa kończy się o %1$s.</string>
     <string name="notif_status_title">Bez szyny od %1$s</string>
     <string name="notif_status_text">Załóż ją do %1$s</string>
     <string name="notif_status_over">Zaplanowany czas minął o %1$s</string>

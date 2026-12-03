@@ -41,7 +41,6 @@
     <string name="action_edit_today">Редагувати сьогоднішній день</string>
     <string name="snack_put_on">У брейсах з %1$s</string>
     <string name="snack_taken_off">Без брейсів з %1$s</string>
-    <string name="snack_reverted">Зміну скасовано</string>
     <string name="snack_paused">Відстеження призупинено</string>
 
     <!-- Today -->
@@ -250,7 +249,6 @@
     <string name="notif_reminder_text">Надіньте їх до %1$s, щоб досягти сьогоднішньої цілі.</string>
     <string name="notif_limit_title">Час надіти брейси</string>
     <string name="notif_limit_text">Запланована перерва закінчилася.</string>
-    <string name="notif_limit_text_soon">Перерва триває до %1$s.</string>
     <string name="notif_status_title">Без брейсів з %1$s</string>
     <string name="notif_status_text">Надіти до %1$s</string>
     <string name="notif_status_over">Брейси мали бути надіті до %1$s</string>

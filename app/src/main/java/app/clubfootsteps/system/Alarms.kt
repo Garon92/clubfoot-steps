@@ -7,13 +7,13 @@ import android.content.Intent
 import android.os.Build
 import androidx.core.content.edit
 import app.clubfootsteps.data.AppSettings
+import app.clubfootsteps.domain.AlertMark
 import app.clubfootsteps.domain.BraceState
 import app.clubfootsteps.domain.LiveStatus
 import app.clubfootsteps.domain.MINUTE_MS
-import app.clubfootsteps.domain.SAME_DEADLINE_MS
 import app.clubfootsteps.domain.SECOND_MS
 import app.clubfootsteps.domain.alertMoment
-import kotlin.math.abs
+import app.clubfootsteps.domain.inexactWindowStart
 
 /**
  * Three alarms at most: a reminder before the break ends, one when it ends, and a silent
@@ -21,9 +21,14 @@ import kotlin.math.abs
  *
  * With the "Alarms & reminders" permission the alerts are exact. Without it, Android would
  * deliver a plain inexact alarm up to 75 % of its lead time late, so each alert gets a
- * ten-minute window around its moment instead, plus a backup that may also fire in Doze.
- * Whichever comes first alerts; [wasAlerted] keeps the other one quiet. An early limit alert
- * says when the break ends instead of claiming it is over.
+ * ten-minute window instead, plus a backup that may also fire in Doze. Whichever comes first
+ * alerts; [wasAlerted] keeps the other one quiet. A reminder's window opens a few minutes early
+ * (it says how many minutes are left); the limit alert's opens when the break ends, so "time's
+ * up" never comes early.
+ *
+ * Alerts are planned only while Android lets the app show them ([Notifications.canAlert]), and
+ * one counts as given only once it was shown: an alert that could not be shown comes as soon as
+ * notifications are allowed again, if the break still needs it.
  */
 object Alarms {
     const val KIND_REMINDER = 1
@@ -48,14 +53,16 @@ object Alarms {
 
         val now = status.now
         val deadline = status.offDeadline
-        if (status.state == BraceState.OFF && deadline != null) {
+        if (status.state == BraceState.OFF && deadline != null && Notifications.canAlert(context)) {
             // A moment missed while the phone was off is delivered now (see alertMoment).
             val breakStart = status.since ?: now
-            if (settings.reminderMinutes > 0 && deadline > now && !wasAlerted(context, KIND_REMINDER, deadline)) {
+            if (settings.reminderMinutes > 0 && deadline > now &&
+                !wasAlerted(context, KIND_REMINDER, breakStart, deadline)
+            ) {
                 alertMoment(deadline - settings.reminderMinutes * MINUTE_MS, now, breakStart)
                     ?.let { set(context, manager, KIND_REMINDER, it, deadline) }
             }
-            if (settings.notifyAtLimit && !wasAlerted(context, KIND_LIMIT, deadline)) {
+            if (settings.notifyAtLimit && !wasAlerted(context, KIND_LIMIT, breakStart, deadline)) {
                 alertMoment(deadline, now, breakStart)?.let { set(context, manager, KIND_LIMIT, it, deadline) }
             }
         }
@@ -64,17 +71,24 @@ object Alarms {
         if (refreshAt != null) set(context, manager, KIND_REFRESH, refreshAt + SECOND_MS, 0L)
     }
 
-    /** True once the alert of [kind] has been shown for (about) this [deadline]. */
-    fun wasAlerted(context: Context, kind: Int, deadline: Long): Boolean {
-        val alerted = prefs(context).getLong(KEY_ALERTED + kind, 0L)
-        return alerted != 0L && abs(alerted - deadline) < SAME_DEADLINE_MS
+    /** True once the alert of [kind] has been shown for this break and (about) this [deadline]. */
+    fun wasAlerted(context: Context, kind: Int, breakStart: Long, deadline: Long): Boolean {
+        val prefs = prefs(context)
+        val alertedFor = prefs.getLong(KEY_DEADLINE + kind, 0L)
+        if (alertedFor == 0L) return false
+        return AlertMark(prefs.getLong(KEY_BREAK + kind, 0L), alertedFor).covers(breakStart, deadline)
     }
 
-    fun markAlerted(context: Context, kind: Int, deadline: Long) {
-        prefs(context).edit { putLong(KEY_ALERTED + kind, deadline) }
+    /** Call only after the alert was shown. */
+    fun markAlerted(context: Context, kind: Int, breakStart: Long, deadline: Long) {
+        prefs(context).edit {
+            putLong(KEY_BREAK + kind, breakStart)
+            putLong(KEY_DEADLINE + kind, deadline)
+        }
     }
 
-    private const val KEY_ALERTED = "alerted_"
+    private const val KEY_DEADLINE = "alerted_"
+    private const val KEY_BREAK = "alerted_break_"
 
     private fun prefs(context: Context) = context.getSharedPreferences("alarms", Context.MODE_PRIVATE)
 
@@ -99,13 +113,11 @@ object Alarms {
                 // Permission revoked in the meantime: fall through to the inexact path.
             }
         }
-        if (kind == KIND_REFRESH) {
-            // Being a few minutes late is harmless here, being early would only repeat it.
-            manager.setWindow(AlarmManager.RTC_WAKEUP, at, WINDOW_MS, pending)
-            return
-        }
-        val start = maxOf(at - WINDOW_MS / 2, System.currentTimeMillis())
+        // A refresh a few minutes late is harmless, an early one would only have to come again.
+        val start = inexactWindowStart(at, System.currentTimeMillis(), WINDOW_MS, mayComeEarly = kind == KIND_REMINDER)
         manager.setWindow(AlarmManager.RTC_WAKEUP, start, WINDOW_MS, pending)
+        if (kind == KIND_REFRESH) return
+        // Not before [at] either: Android delivers inexact alarms at their time or later.
         intent(context, kind + BACKUP, kind, target, PendingIntent.FLAG_UPDATE_CURRENT)?.let {
             manager.setAndAllowWhileIdle(AlarmManager.RTC_WAKEUP, at, it)
         }

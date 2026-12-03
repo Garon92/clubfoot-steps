@@ -41,7 +41,6 @@
     <string name="action_edit_today">Ret dagen i dag</string>
     <string name="snack_put_on">Skinnen kom på kl. %1$s</string>
     <string name="snack_taken_off">Skinnen kom af kl. %1$s</string>
-    <string name="snack_reverted">Ændringen er fjernet</string>
     <string name="snack_paused">Registrering sat på pause</string>
 
     <!-- Today -->
@@ -244,7 +243,6 @@
     <string name="notif_reminder_text">Tag den på senest kl. %1$s for at nå dagens mål.</string>
     <string name="notif_limit_title">Tid til at tage skinnen på</string>
     <string name="notif_limit_text">Den planlagte pause er slut.</string>
-    <string name="notif_limit_text_soon">Pausen slutter kl. %1$s.</string>
     <string name="notif_status_title">Uden skinne siden %1$s</string>
     <string name="notif_status_text">Tag den på senest kl. %1$s</string>
     <string name="notif_status_over">Den planlagte tid sluttede kl. %1$s</string>

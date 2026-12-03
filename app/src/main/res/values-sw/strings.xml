@@ -41,7 +41,6 @@
     <string name="action_edit_today">Hariri siku ya leo</string>
     <string name="snack_put_on">Amevalishwa viatu saa %1$s</string>
     <string name="snack_taken_off">Amevuliwa viatu saa %1$s</string>
-    <string name="snack_reverted">Badiliko limeondolewa</string>
     <string name="snack_paused">Ufuatiliaji umesitishwa</string>
 
     <!-- Today -->
@@ -244,7 +243,6 @@
     <string name="notif_reminder_text">Mvalishe kufikia saa %1$s ili lengo la leo litimie.</string>
     <string name="notif_limit_title">Ni wakati wa kumvalisha viatu</string>
     <string name="notif_limit_text">Mapumziko yaliyopangwa yamekwisha.</string>
-    <string name="notif_limit_text_soon">Mapumziko yanaisha saa %1$s.</string>
     <string name="notif_status_title">Amevua viatu tangu %1$s</string>
     <string name="notif_status_text">Mvalishe kufikia saa %1$s</string>
     <string name="notif_status_over">Muda uliopangwa uliisha saa %1$s</string>

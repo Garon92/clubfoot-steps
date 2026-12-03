@@ -41,7 +41,6 @@
     <string name="action_edit_today">Modifica la giornata</string>
     <string name="snack_put_on">Tutore messo alle %1$s</string>
     <string name="snack_taken_off">Tutore tolto alle %1$s</string>
-    <string name="snack_reverted">Cambio rimosso</string>
     <string name="snack_paused">Monitoraggio in pausa</string>
 
     <!-- Today -->
@@ -247,7 +246,6 @@
     <string name="notif_reminder_text">Rimettilo entro le %1$s per raggiungere l’obiettivo di oggi.</string>
     <string name="notif_limit_title">È ora di mettere il tutore</string>
     <string name="notif_limit_text">La pausa prevista è finita.</string>
-    <string name="notif_limit_text_soon">La pausa finisce alle %1$s.</string>
     <string name="notif_status_title">Tutore tolto: %1$s</string>
     <string name="notif_status_text">Rimettilo entro le %1$s</string>
     <string name="notif_status_over">Il tempo previsto è finito alle %1$s</string>

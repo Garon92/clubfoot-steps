@@ -41,7 +41,6 @@
     <string name="action_edit_today">আজকের রেকর্ড বদলান</string>
     <string name="snack_put_on">%1$s থেকে ব্রেস পরা</string>
     <string name="snack_taken_off">%1$s থেকে ব্রেস খোলা</string>
-    <string name="snack_reverted">পরিবর্তন মুছে ফেলা হয়েছে</string>
     <string name="snack_paused">ট্র্যাকিং থামানো হয়েছে</string>
 
     <!-- Today -->
@@ -244,7 +243,6 @@
     <string name="notif_reminder_text">আজকের লক্ষ্য পূরণ করতে %1$s-এর মধ্যে ব্রেস পরান।</string>
     <string name="notif_limit_title">ব্রেস পরানোর সময় হয়েছে</string>
     <string name="notif_limit_text">নির্ধারিত বিরতি শেষ হয়েছে।</string>
-    <string name="notif_limit_text_soon">বিরতি শেষ হবে %1$s-এ।</string>
     <string name="notif_status_title">%1$s থেকে ব্রেস খোলা</string>
     <string name="notif_status_text">%1$s-এর মধ্যে ব্রেস পরান</string>
     <string name="notif_status_over">নির্ধারিত সময় শেষ হয়েছে %1$s-এ</string>

@@ -41,7 +41,6 @@
     <string name="action_edit_today">Upraviť dnešok</string>
     <string name="snack_put_on">S ortézou od %1$s</string>
     <string name="snack_taken_off">Bez ortézy od %1$s</string>
-    <string name="snack_reverted">Zmena zrušená</string>
     <string name="snack_paused">Sledovanie pozastavené</string>
 
     <!-- Today -->
@@ -250,7 +249,6 @@
     <string name="notif_reminder_text">Nasaďte ju najneskôr o %1$s, aby ste splnili dnešný cieľ.</string>
     <string name="notif_limit_title">Čas nasadiť ortézu</string>
     <string name="notif_limit_text">Plánovaná prestávka skončila.</string>
-    <string name="notif_limit_text_soon">Prestávka končí o %1$s.</string>
     <string name="notif_status_title">Bez ortézy od %1$s</string>
     <string name="notif_status_text">Nasadiť najneskôr o %1$s</string>
     <string name="notif_status_over">Plánovaný čas skončil o %1$s</string>

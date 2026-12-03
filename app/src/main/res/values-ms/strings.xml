@@ -41,7 +41,6 @@
     <string name="action_edit_today">Edit rekod hari ini</string>
     <string name="snack_put_on">Pendakap dipakai pada %1$s</string>
     <string name="snack_taken_off">Pendakap dibuka pada %1$s</string>
-    <string name="snack_reverted">Perubahan tadi dibatalkan</string>
     <string name="snack_paused">Penjejakan dijeda</string>
 
     <!-- Today -->
@@ -241,7 +240,6 @@
     <string name="notif_reminder_text">Pakai selewat-lewatnya pukul %1$s untuk mencapai sasaran hari ini.</string>
     <string name="notif_limit_title">Masa untuk memakai pendakap</string>
     <string name="notif_limit_text">Waktu rehat yang dirancang sudah tamat.</string>
-    <string name="notif_limit_text_soon">Waktu rehat tamat pada pukul %1$s.</string>
     <string name="notif_status_title">Pendakap dibuka sejak %1$s</string>
     <string name="notif_status_text">Pakai selewat-lewatnya pukul %1$s</string>
     <string name="notif_status_over">Masa yang dirancang tamat pada pukul %1$s</string>

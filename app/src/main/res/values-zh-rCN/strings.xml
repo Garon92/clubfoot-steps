@@ -41,7 +41,6 @@
     <string name="action_edit_today">修改今天的记录</string>
     <string name="snack_put_on">已于 %1$s 穿上支具</string>
     <string name="snack_taken_off">已于 %1$s 脱下支具</string>
-    <string name="snack_reverted">已撤销刚才的操作</string>
     <string name="snack_paused">记录已暂停</string>
 
     <!-- Today -->
@@ -241,7 +240,6 @@
     <string name="notif_reminder_text">最晚 %1$s 穿上，才能达成今日目标。</string>
     <string name="notif_limit_title">该穿支具了</string>
     <string name="notif_limit_text">计划中不穿支具的时间已经结束。</string>
-    <string name="notif_limit_text_soon">不穿支具的时间将于 %1$s 结束。</string>
     <string name="notif_status_title">%1$s 起未穿支具</string>
     <string name="notif_status_text">最晚 %1$s 穿上</string>
     <string name="notif_status_over">计划时间已于 %1$s 结束</string>

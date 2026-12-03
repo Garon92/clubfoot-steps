@@ -41,7 +41,6 @@
     <string name="action_edit_today">आज का रिकॉर्ड बदलें</string>
     <string name="snack_put_on">%1$s बजे से ब्रेस के साथ</string>
     <string name="snack_taken_off">%1$s बजे से ब्रेस के बिना</string>
-    <string name="snack_reverted">बदलाव हटाया गया</string>
     <string name="snack_paused">ट्रैकिंग रोक दी गई</string>
 
     <!-- Today -->
@@ -244,7 +243,6 @@
     <string name="notif_reminder_text">आज का लक्ष्य पूरा करने के लिए %1$s तक ब्रेस पहनाएँ।</string>
     <string name="notif_limit_title">ब्रेस पहनाने का समय हो गया</string>
     <string name="notif_limit_text">तय ब्रेक खत्म हो गया।</string>
-    <string name="notif_limit_text_soon">ब्रेक %1$s बजे खत्म होगा।</string>
     <string name="notif_status_title">%1$s से ब्रेस के बिना</string>
     <string name="notif_status_text">%1$s तक ब्रेस पहनाएँ</string>
     <string name="notif_status_over">तय समय %1$s बजे खत्म हो गया</string>

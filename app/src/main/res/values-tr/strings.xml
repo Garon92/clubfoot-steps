@@ -41,7 +41,6 @@
     <string name="action_edit_today">Bugünü düzenle</string>
     <string name="snack_put_on">Ortez takıldı: %1$s</string>
     <string name="snack_taken_off">Ortez çıkarıldı: %1$s</string>
-    <string name="snack_reverted">Değişiklik kaldırıldı</string>
     <string name="snack_paused">Takip duraklatıldı</string>
 
     <!-- Today -->
@@ -244,7 +243,6 @@
     <string name="notif_reminder_text">Bugünkü hedefe ulaşmak için %1$s saatine kadar takın.</string>
     <string name="notif_limit_title">Ortezi takma zamanı</string>
     <string name="notif_limit_text">Planlanan ara bitti.</string>
-    <string name="notif_limit_text_soon">Ara %1$s saatinde bitiyor.</string>
     <string name="notif_status_title">%1$s saatinden beri ortezsiz</string>
     <string name="notif_status_text">%1$s saatine kadar takın</string>
     <string name="notif_status_over">Planlanan süre %1$s saatinde doldu</string>

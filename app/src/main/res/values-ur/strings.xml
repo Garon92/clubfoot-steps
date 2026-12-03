@@ -41,7 +41,6 @@
     <string name="action_edit_today">آج میں ترمیم کریں</string>
     <string name="snack_put_on">%1$s بجے سے بریس کے ساتھ</string>
     <string name="snack_taken_off">%1$s بجے سے بریس کے بغیر</string>
-    <string name="snack_reverted">تبدیلی ہٹا دی گئی</string>
     <string name="snack_paused">ٹریکنگ روک دی گئی</string>
 
     <!-- Today -->
@@ -244,7 +243,6 @@
     <string name="notif_reminder_text">آج کا ہدف پورا کرنے کے لیے %1$s تک بریس پہنائیں۔</string>
     <string name="notif_limit_title">بریس پہنانے کا وقت ہو گیا</string>
     <string name="notif_limit_text">طے شدہ وقفہ ختم ہو گیا۔</string>
-    <string name="notif_limit_text_soon">وقفہ %1$s بجے ختم ہوگا۔</string>
     <string name="notif_status_title">%1$s سے بریس کے بغیر</string>
     <string name="notif_status_text">%1$s تک بریس پہنائیں</string>
     <string name="notif_status_over">طے شدہ وقت %1$s بجے ختم ہو گیا</string>

@@ -41,7 +41,6 @@
     <string name="action_edit_today">Editar o dia de hoje</string>
     <string name="snack_put_on">Órtese colocada às %1$s</string>
     <string name="snack_taken_off">Órtese tirada às %1$s</string>
-    <string name="snack_reverted">Alteração removida</string>
     <string name="snack_paused">Registro pausado</string>
 
     <!-- Today -->
@@ -247,7 +246,6 @@
     <string name="notif_reminder_text">Coloque até as %1$s para cumprir a meta de hoje.</string>
     <string name="notif_limit_title">Hora de colocar a órtese</string>
     <string name="notif_limit_text">A pausa prevista terminou.</string>
-    <string name="notif_limit_text_soon">A pausa termina às %1$s.</string>
     <string name="notif_status_title">Sem órtese desde %1$s</string>
     <string name="notif_status_text">Coloque até as %1$s</string>
     <string name="notif_status_over">O tempo previsto terminou às %1$s</string>

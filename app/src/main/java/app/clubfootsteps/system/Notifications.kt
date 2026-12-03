@@ -56,24 +56,36 @@ object Notifications {
         return granted && NotificationManagerCompat.from(context).areNotificationsEnabled()
     }
 
-    fun showReminder(context: Context, deadline: Long, minutesLeft: Int) {
+    /**
+     * Whether alerts can be shown at all: notifications are allowed for the app and the reminders
+     * channel is not turned off. Until they can, no alert is planned (see [Alarms]).
+     */
+    fun canAlert(context: Context): Boolean {
+        if (!canPost(context)) return false
+        val channel = context.getSystemService(NotificationManager::class.java).getNotificationChannel(CHANNEL_REMINDERS)
+        return channel?.importance != NotificationManager.IMPORTANCE_NONE
+    }
+
+    /** False when Android would not show it ([canAlert]); the reminder then counts as not given. */
+    fun showReminder(context: Context, deadline: Long, minutesLeft: Int): Boolean {
         val builder = alert(context, deadline)
             .setContentTitle(context.getString(R.string.notif_reminder_title, minutesLeft))
             .setContentText(context.getString(R.string.notif_reminder_text, Format.clock(context, deadline)))
-        post(context, ID_ALERT, builder)
+        return postAlert(context, builder)
     }
 
-    /** [early]: the alert comes before the break actually ends (no exact alarms), so it says when. */
-    fun showLimit(context: Context, deadline: Long, early: Boolean) {
-        val text = if (early) {
-            context.getString(R.string.notif_limit_text_soon, Format.clock(context, deadline))
-        } else {
-            context.getString(R.string.notif_limit_text)
-        }
+    /** "Time's up", once the break is over. False when Android would not show it ([canAlert]). */
+    fun showLimit(context: Context, deadline: Long): Boolean {
         val builder = alert(context, deadline)
             .setContentTitle(context.getString(R.string.notif_limit_title))
-            .setContentText(text)
+            .setContentText(context.getString(R.string.notif_limit_text))
+        return postAlert(context, builder)
+    }
+
+    private fun postAlert(context: Context, builder: NotificationCompat.Builder): Boolean {
+        if (!canAlert(context)) return false
         post(context, ID_ALERT, builder)
+        return true
     }
 
     fun cancelAlert(context: Context) {

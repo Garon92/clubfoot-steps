@@ -41,7 +41,6 @@
     <string name="action_edit_today">تعديل اليوم</string>
     <string name="snack_put_on">تم ارتداء الحذاء الساعة %1$s</string>
     <string name="snack_taken_off">تم خلع الحذاء الساعة %1$s</string>
-    <string name="snack_reverted">تم حذف التغيير</string>
     <string name="snack_paused">تم إيقاف التتبع مؤقتًا</string>
 
     <!-- Today -->
@@ -256,7 +255,6 @@
     <string name="notif_reminder_text">أعِد الحذاء قبل %1$s لتحقيق هدف اليوم.</string>
     <string name="notif_limit_title">حان وقت ارتداء الحذاء</string>
     <string name="notif_limit_text">انتهت الاستراحة المخططة.</string>
-    <string name="notif_limit_text_soon">تنتهي الاستراحة الساعة %1$s.</string>
     <string name="notif_status_title">بدون الحذاء منذ %1$s</string>
     <string name="notif_status_text">أعِد الحذاء قبل %1$s</string>
     <string name="notif_status_over">انتهى الوقت المخطط الساعة %1$s</string>

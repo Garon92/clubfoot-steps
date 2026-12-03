@@ -41,7 +41,6 @@
     <string name="action_edit_today">Mai nap szerkesztése</string>
     <string name="snack_put_on">Sín felhelyezve %1$s-kor</string>
     <string name="snack_taken_off">Sín levéve %1$s-kor</string>
-    <string name="snack_reverted">Változás visszavonva</string>
     <string name="snack_paused">Követés szüneteltetve</string>
 
     <!-- Today -->
@@ -244,7 +243,6 @@
     <string name="notif_reminder_text">Tegye fel %1$s-ig, hogy meglegyen a mai cél.</string>
     <string name="notif_limit_title">Ideje feltenni a sínt</string>
     <string name="notif_limit_text">A tervezett szünet véget ért.</string>
-    <string name="notif_limit_text_soon">A szünet %1$s-kor ér véget.</string>
     <string name="notif_status_title">Sín nélkül %1$s óta</string>
     <string name="notif_status_text">Tegye fel %1$s-ig</string>
     <string name="notif_status_over">A tervezett idő %1$s-kor lejárt</string>

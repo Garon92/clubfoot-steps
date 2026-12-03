@@ -42,7 +42,6 @@
     <string name="action_edit_today">Edit today</string>
     <string name="snack_put_on">Braces on at %1$s</string>
     <string name="snack_taken_off">Braces off at %1$s</string>
-    <string name="snack_reverted">Change removed</string>
     <string name="snack_paused">Tracking paused</string>
 
     <!-- Today -->
@@ -245,7 +244,6 @@
     <string name="notif_reminder_text">Put them on by %1$s to reach today’s goal.</string>
     <string name="notif_limit_title">Time to put the braces on</string>
     <string name="notif_limit_text">The planned break is over.</string>
-    <string name="notif_limit_text_soon">The break ends at %1$s.</string>
     <string name="notif_status_title">Braces off since %1$s</string>
     <string name="notif_status_text">Put them on by %1$s</string>
     <string name="notif_status_over">The planned time ended at %1$s</string>

@@ -41,7 +41,6 @@
     <string name="action_edit_today">Redigera dagen</string>
     <string name="snack_put_on">Skenan på kl. %1$s</string>
     <string name="snack_taken_off">Skenan av kl. %1$s</string>
-    <string name="snack_reverted">Ändringen togs bort</string>
     <string name="snack_paused">Registrering pausad</string>
 
     <!-- Today -->
@@ -244,7 +243,6 @@
     <string name="notif_reminder_text">Sätt på den senast kl. %1$s för att nå dagens mål.</string>
     <string name="notif_limit_title">Dags att sätta på skenan</string>
     <string name="notif_limit_text">Den planerade pausen är slut.</string>
-    <string name="notif_limit_text_soon">Pausen tar slut kl. %1$s.</string>
     <string name="notif_status_title">Utan skena sedan %1$s</string>
     <string name="notif_status_text">Sätt på den senast kl. %1$s</string>
     <string name="notif_status_over">Den planerade tiden tog slut kl. %1$s</string>

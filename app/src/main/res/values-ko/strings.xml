@@ -41,7 +41,6 @@
     <string name="action_edit_today">오늘 기록 수정</string>
     <string name="snack_put_on">%1$s에 보조기를 착용했어요</string>
     <string name="snack_taken_off">%1$s에 보조기를 벗었어요</string>
-    <string name="snack_reverted">방금 한 변경을 취소했어요</string>
     <string name="snack_paused">기록을 일시중지했어요</string>
 
     <!-- Today -->
@@ -241,7 +240,6 @@
     <string name="notif_reminder_text">오늘 목표를 달성하려면 %1$s까지 착용하세요.</string>
     <string name="notif_limit_title">보조기를 착용할 시간이에요</string>
     <string name="notif_limit_text">벗고 있어도 되는 시간이 끝났어요.</string>
-    <string name="notif_limit_text_soon">벗고 있어도 되는 시간이 %1$s에 끝나요.</string>
     <string name="notif_status_title">%1$s부터 보조기 미착용</string>
     <string name="notif_status_text">%1$s까지 착용하세요</string>
     <string name="notif_status_over">예정 시간이 %1$s에 끝났어요</string>

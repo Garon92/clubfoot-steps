@@ -25,7 +25,7 @@ už jsou dlahy dole a kdy je potřeba je zase nasadit. Clubfoot Steps tohle poč
 
 ## Co aplikace umí
 
-- **Jedno tlačítko** – „Nasadit dlahy“ / „Sundat dlahy“. Omylem zmáčknuté přepnutí jde do minuty vrátit.
+- **Jedno tlačítko** – „Nasadit dlahy“ / „Sundat dlahy“. Omylem zmáčknuté přepnutí jde hned vrátit tlačítkem „Vrátit“.
 - **Kolik ještě může být bez dlah** – velký odpočet s časem, kdy je potřeba dlahy nasadit, aby byl splněn denní cíl.
 - **Odpočet do splnění cíle**, když jsou dlahy nasazené, a průběh celého dne na časové ose.
 - **Denní cíl** podle ortopeda (23, 22, 20, 18, 16, 14, 12 h nebo vlastní). Změna cíle platí od daného dne, starší dny si nechávají svůj cíl.
@@ -62,7 +62,8 @@ Všechny verze jsou podepsané stejným klíčem. Otisk certifikátu (SHA-256):
 
 Aplikace **nemá oprávnění k internetu**, takže nemůže nic odeslat. Nemá reklamy, analytiku, sledovací
 nástroje ani účty. Zadané údaje (nepovinné jméno dítěte, časy nasazení a sundání, nastavení) jsou uložené
-jen v telefonu. Podrobnosti: [zásady ochrany soukromí](https://garon92.github.io/clubfoot-steps/privacy.html).
+jen v telefonu. Automatické zálohování Androidu do účtu Google má aplikace vypnuté, při výměně telefonu
+data přenesete zálohou do souboru. Podrobnosti: [zásady ochrany soukromí](https://garon92.github.io/clubfoot-steps/privacy.html).
 
 ## Upozornění
 
@@ -106,7 +107,7 @@ adb shell am broadcast -a app.clubfootsteps.debug.SEED_DEMO -p app.clubfootsteps
 ### Vydání APK
 
 Každý push do `main`, který mění aplikaci, spustí workflow [`release.yml`](.github/workflows/release.yml):
-otestuje a sestaví podepsané APK a vydá ho v [Releases](https://github.com/Garon92/clubfoot-steps/releases)
+spustí testy a lint, sestaví podepsané APK a vydá ho v [Releases](https://github.com/Garon92/clubfoot-steps/releases)
 jako nejnovější verzi `v<versionName>-<versionCode>`. Odkaz ke stažení nahoře se tak sám aktualizuje.
 
 - `versionCode` je počet commitů, takže každá verze jde nainstalovat přes předchozí. Historii `main`
@@ -117,6 +118,9 @@ jako nejnovější verzi `v<versionName>-<versionCode>`. Odkaz ke stažení naho
   takže vydávání nezávisí na jednom počítači. Skript nikdy nepřepíše klíč, který GitHub už má, a `release.yml`
   vydá jen APK s certifikátem zapsaným v `CERT_SHA256` – jiný klíč by nešel nainstalovat přes vydané verze.
 - Podepsané APK na vlastním Macu: `scripts/build-release.sh` → `app/build/outputs/apk/release/app-release.apk`.
+  Skript stejně jako `release.yml` ověří certifikát a APK s jiným klíčem smaže.
+- Proměnné prostředí `CFS_KEYSTORE_*` (CI, `build-release.sh`) mají při podepisování přednost před
+  `keystore.properties` s klíčem pro nahrávání do Google Play a nikdy se s ním nemíchají.
 
 ### Vydání na Google Play
 
@@ -149,7 +153,7 @@ Ponseti method. No ads, no account, no internet permission. All data stays on th
   <img src="store/screenshots/en/04-day.png" width="200" alt="Day detail">
 </p>
 
-- One big button to record putting the braces on and taking them off, with a one-minute undo.
+- One big button to record putting the braces on and taking them off, with an Undo button right after.
 - A countdown of how long the braces can stay off today, and of the time left to reach the daily goal.
 - A daily goal set by your orthopedist (23 h to 12 h, or custom); goal changes apply from that day on.
 - "Forgot to switch?" for entering a change after the fact or correcting the last one.
@@ -168,7 +172,8 @@ To update, download the file again and install it over the app: your records and
 Every version is signed with the same key, certificate SHA-256 fingerprint
 `84:D7:CF:4C:EE:8A:AD:0B:6D:9E:E7:FA:C5:A6:25:AC:BA:AD:35:E4:15:F7:3C:1F:2F:E5:4D:CF:35:B7:B4:28`.
 
-**Privacy:** the app has no internet permission, no analytics, ads, trackers or accounts. See the
+**Privacy:** the app has no internet permission, no analytics, ads, trackers or accounts, and Android's
+cloud backup is turned off for it (move your data to a new phone with a backup file). See the
 [privacy policy](https://garon92.github.io/clubfoot-steps/privacy.html).
 
 **Not a medical device.** Always follow your orthopedist's instructions.

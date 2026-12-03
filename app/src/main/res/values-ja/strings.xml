@@ -41,7 +41,6 @@
     <string name="action_edit_today">今日の記録を編集</string>
     <string name="snack_put_on">%1$sに装具をつけました</string>
     <string name="snack_taken_off">%1$sに装具を外しました</string>
-    <string name="snack_reverted">直前の切り替えを取り消しました</string>
     <string name="snack_paused">記録を一時停止しました</string>
 
     <!-- Today -->
@@ -241,7 +240,6 @@
     <string name="notif_reminder_text">今日の目標を達成するには、%1$sまでにつけてください。</string>
     <string name="notif_limit_title">装具をつける時間です</string>
     <string name="notif_limit_text">外していられる時間が終わりました。</string>
-    <string name="notif_limit_text_soon">外していられるのは%1$sまでです。</string>
     <string name="notif_status_title">%1$sから装具なし</string>
     <string name="notif_status_text">%1$sまでにつけましょう</string>
     <string name="notif_status_over">予定の時間は%1$sに終わりました</string>

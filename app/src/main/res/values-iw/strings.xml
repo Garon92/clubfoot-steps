@@ -41,7 +41,6 @@
     <string name="action_edit_today">עריכת היום</string>
     <string name="snack_put_on">שמתם את הסד ב-%1$s</string>
     <string name="snack_taken_off">הורדתם את הסד ב-%1$s</string>
-    <string name="snack_reverted">השינוי בוטל</string>
     <string name="snack_paused">המעקב הושהה</string>
 
     <!-- Today -->
@@ -247,7 +246,6 @@
     <string name="notif_reminder_text">שימו את הסד עד %1$s כדי לעמוד ביעד היום.</string>
     <string name="notif_limit_title">הגיע הזמן לשים את הסד</string>
     <string name="notif_limit_text">ההפסקה המתוכננת הסתיימה.</string>
-    <string name="notif_limit_text_soon">ההפסקה מסתיימת ב-%1$s.</string>
     <string name="notif_status_title">בלי סד מאז %1$s</string>
     <string name="notif_status_text">שימו את הסד עד %1$s</string>
     <string name="notif_status_over">הזמן המתוכנן הסתיים ב-%1$s</string>
