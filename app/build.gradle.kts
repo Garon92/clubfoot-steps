@@ -14,6 +14,16 @@ val keystoreProps = Properties().apply {
 fun signingValue(key: String, env: String): String? =
     keystoreProps.getProperty(key) ?: System.getenv(env)
 
+// versionCode = number of commits, so every build of main installs over the previous one
+// (Google Play needs it to grow too). Never rewrite main's history: the count would drop.
+// Builds outside a git checkout, or from a shallow clone, get a low number.
+val commitCount: Int = runCatching {
+    providers.exec {
+        commandLine("git", "rev-list", "--count", "HEAD")
+        isIgnoreExitValue = true
+    }.standardOutput.asText.get().trim().toInt()
+}.getOrDefault(1)
+
 android {
     namespace = "app.clubfootsteps"
     compileSdk {
@@ -26,7 +36,7 @@ android {
         applicationId = "app.clubfootsteps"
         minSdk = 26
         targetSdk = 36
-        versionCode = 1
+        versionCode = commitCount
         versionName = "1.0.0"
     }
 

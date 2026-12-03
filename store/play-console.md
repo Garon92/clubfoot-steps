@@ -12,18 +12,46 @@ se občas mírně mění – když něco nesedí, hledejte podobně pojmenovanou
 - U nových osobních účtů Google chce ověřit přístup ke skutečnému telefonu s Androidem (aplikace Play Console).
 - **Název balíčku `app.clubfootsteps` už po prvním nahrání nejde změnit.**
 
-## 1. Klíč pro nahrávání (jen jednou)
+## 1. Klíče (jen jednou, před prvním nahráním)
+
+Google Play používá *Podepisování aplikací ve službě Google Play*: aplikaci pro telefony podepisuje
+**podpisový klíč aplikace**, který drží Google, a vy do Play Console nahráváte balíčky podepsané
+**klíčem pro nahrávání**.
+
+**Podpisový klíč aplikace = stejný klíč jako u APK na GitHubu.** APK z GitHubu podepisuje klíč
+`~/.android-keys/clubfoot-steps-release.jks` (vytvořil ho `scripts/setup-release-signing.sh`). Když ho Google
+dostane jako podpisový klíč aplikace, verze z Google Play se nainstaluje přes APK z GitHubu a rodičům zůstanou
+data. S klíčem vygenerovaným Googlem by museli APK odinstalovat a přišli by o záznamy (pokud si je předtím
+nezálohují v aplikaci). **Rozhodnutí jde udělat jen při prvním vydání**, později už ne.
+
+Postup (názvy v Play Console se mohou mírně lišit):
+
+1. U první verze (krok 6) v části **Podepisování aplikací** zvolte **Změnit podpisový klíč aplikace** →
+   **Exportovat a nahrát klíč z úložiště klíčů Java**.
+2. Stáhněte nástroj PEPK a šifrovací klíč, které stránka nabídne, a spusťte příkaz, který ukáže, s těmito údaji:
+   `--keystore=$HOME/.android-keys/clubfoot-steps-release.jks --alias=release`. Na heslo se zeptá; zkopírujete
+   ho z Klíčenky příkazem `security find-generic-password -s clubfoot-steps-release-key -w | pbcopy`.
+3. Nahrajte vzniklý soubor ZIP.
+
+**Klíč pro nahrávání** vytvořte zvlášť (je bezpečnější než nahrávat podpisovým klíčem):
 
 ```bash
 scripts/create-upload-keystore.sh
+keytool -export -rfc -keystore ~/.android-keys/clubfoot-steps-upload.jks -alias upload -file upload_certificate.pem
 ```
 
 Skript se zeptá na heslo a vytvoří `~/.android-keys/clubfoot-steps-upload.jks` a v projektu soubor
-`keystore.properties` (je v `.gitignore`, do gitu se nedostane).
+`keystore.properties` (je v `.gitignore`, do gitu se nedostane). Soubor `upload_certificate.pem` nahrajte
+v Play Console jako certifikát klíče pro nahrávání.
 
-- Soubor `.jks` i heslo si **zálohujte** (správce hesel, šifrovaný disk). Bez nich nepůjde nahrát aktualizaci.
-- Google Play používá *Podepisování aplikací ve službě Google Play*: vlastní podpisový klíč aplikace drží Google,
-  vy podepisujete jen klíčem pro nahrávání. Když ho ztratíte, jde přes podporu Play Console resetovat, ale trvá to.
+- Oba soubory `.jks` i hesla si **zálohujte** (správce hesel, šifrovaný disk). Ztracený klíč pro nahrávání jde
+  přes podporu Play Console resetovat, ztracený podpisový klíč APK z GitHubu nahradit nejde.
+- **Ověření vývojářů Androidu.** Od roku 2027 (přesné datum Google zatím neuvedl) budou certifikované telefony
+  instalovat jen aplikace zaregistrované ověřeným vývojářem, a to i mimo Google Play. Aplikace na Google Play
+  se většinou zaregistrují samy. APK z GitHubu zaregistrujte v Play Console jako aplikaci šířenou mimo Google Play:
+  název balíčku `app.clubfootsteps` a otisk certifikátu SHA-256 z README. Neregistrované APK půjde nainstalovat
+  jen zvláštním postupem s 24hodinovým čekáním nebo přes adb.
+  Podrobnosti: <https://developer.android.com/developer-verification/guides>
 
 ## 2. Sestavení balíčku
 
@@ -31,8 +59,9 @@ Skript se zeptá na heslo a vytvoří `~/.android-keys/clubfoot-steps-upload.jks
 ./gradlew :app:bundleRelease
 ```
 
-Výsledek: `app/build/outputs/bundle/release/app-release.aab`. Před každou další verzí zvyšte v
-`app/build.gradle.kts` hodnotu `versionCode` (o 1) a `versionName` (např. `1.0.1`).
+Výsledek: `app/build/outputs/bundle/release/app-release.aab`. `versionCode` se počítá sám (počet commitů),
+takže každý novější commit má vyšší číslo. Před větší změnou zvyšte v `app/build.gradle.kts` hodnotu
+`versionName` (např. `1.0.1`).
 
 ## 3. Vytvoření aplikace
 
@@ -77,7 +106,10 @@ Play Console → **Vytvořit aplikaci**:
 5. Hlídejte, ať je přihlášeno alespoň 12 lidí po celých 14 dní. Testerům řekněte, ať aplikaci opravdu používají
    a napíšou, co jim chybí – Google se při žádosti ptá, jak test probíhal.
 
-Opravy během testu: zvyšte `versionCode`, sestavte nový AAB a nahrajte ho do stejné stopy.
+Opravy během testu: commitněte opravu, sestavte nový AAB (`versionCode` se zvýší sám) a nahrajte ho do stejné stopy.
+
+Než se sejde 12 testerů, můžete použít **interní testování** (Testování → Interní testování): až 100 lidí
+podle e-mailu, bez 14denní lhůty a obvykle bez dlouhé kontroly. Do podmínky pro produkci se ale nepočítá.
 
 ## 7. Produkce
 

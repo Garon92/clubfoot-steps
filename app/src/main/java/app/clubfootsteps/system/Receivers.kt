@@ -7,6 +7,7 @@ import android.content.Intent
 import app.clubfootsteps.app
 import app.clubfootsteps.domain.BraceState
 import app.clubfootsteps.domain.MINUTE_MS
+import app.clubfootsteps.domain.SECOND_MS
 import kotlin.math.abs
 
 /** Buttons in notifications and the widget. */
@@ -57,7 +58,9 @@ class AlarmReceiver : BroadcastReceiver() {
                     Alarms.markAlerted(context, kind, deadline)
                 }
                 Alarms.KIND_LIMIT -> if (fresh && settings.notifyAtLimit) {
-                    Notifications.showLimit(context)
+                    // Without exact alarms this may come a few minutes early: then say when the break ends.
+                    val early = deadline - status.now > 30 * SECOND_MS
+                    Notifications.showLimit(context, endsAt = deadline.takeIf { early })
                     Alarms.markAlerted(context, kind, deadline)
                 }
             }

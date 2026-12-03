@@ -1,6 +1,11 @@
 # Clubfoot Steps
 
+### [⬇️ Stáhnout nejnovější verzi pro Android (APK)](https://github.com/Garon92/clubfoot-steps/releases/latest/download/clubfoot-steps.apk)
+
+[Jak nainstalovat](#instalace-z-apk) · [všechny verze](https://github.com/Garon92/clubfoot-steps/releases) · [Download for Android (English)](#english)
+
 [![Android CI](https://github.com/Garon92/clubfoot-steps/actions/workflows/android.yml/badge.svg)](https://github.com/Garon92/clubfoot-steps/actions/workflows/android.yml)
+[![Release APK](https://github.com/Garon92/clubfoot-steps/actions/workflows/release.yml/badge.svg)](https://github.com/Garon92/clubfoot-steps/actions/workflows/release.yml)
 
 **Jednoduchý časovač dlah pro rodiče dětí s PEC (pes equinovarus congenitus, anglicky clubfoot).**
 Zdarma, bez reklam, bez účtu a bez internetu. Všechna data zůstávají v telefonu.
@@ -32,6 +37,25 @@ už jsou dlahy dole a kdy je potřeba je zase nasadit. Clubfoot Steps tohle poč
 - **Záloha a obnova** do souboru (třeba při výměně telefonu).
 - Pozastavení sledování (nemoc, sádra, dny bez dlah), nastavitelný začátek dne, světlý i tmavý vzhled.
 - Čeština a angličtina (od Androidu 13 jde jazyk aplikace přepnout zvlášť v nastavení systému).
+
+## Instalace z APK
+
+Aplikace zatím není na Google Play, instaluje se ze souboru APK. Odkaz nahoře vede vždy na nejnovější verzi.
+
+1. V telefonu s Androidem (8.0 a novějším) otevřete odkaz **Stáhnout nejnovější verzi** a stáhněte soubor
+   `clubfoot-steps.apk`.
+2. Otevřete stažený soubor (z oznámení o stažení nebo v aplikaci Soubory → Stažené soubory).
+3. Telefon se zeptá, jestli povolit instalaci z tohoto zdroje. Povolte ji v nastavení, které se otevře,
+   a vraťte se zpět.
+4. Klepněte na **Instalovat**. Pokud se ukáže okno Google Play Protect, nechte aplikaci zkontrolovat,
+   případně zvolte *Další podrobnosti → Přesto nainstalovat*. Názvy tlačítek se podle telefonu trochu liší.
+
+**Aktualizace:** stáhněte soubor stejným odkazem a nainstalujte ho přes stávající aplikaci. Záznamy
+i nastavení zůstanou. Aplikace sama nové verze nehledá (nemá přístup k internetu). Číslo verze najdete
+v Nastavení → O aplikaci, seznam změn u [jednotlivých verzí](https://github.com/Garon92/clubfoot-steps/releases).
+
+Všechny verze jsou podepsané stejným klíčem. Otisk certifikátu (SHA-256):
+`84:D7:CF:4C:EE:8A:AD:0B:6D:9E:E7:FA:C5:A6:25:AC:BA:AD:35:E4:15:F7:3C:1F:2F:E5:4D:CF:35:B7:B4:28`
 
 ## Soukromí
 
@@ -78,11 +102,26 @@ adb shell am broadcast -a app.clubfootsteps.debug.SEED_DEMO -p app.clubfootsteps
   --es name Ema --ei days 21 --ei goalHours 18 --ei offAgoMinutes 35
 ```
 
+### Vydání APK
+
+Každý push do `main`, který mění aplikaci, spustí workflow [`release.yml`](.github/workflows/release.yml):
+otestuje a sestaví podepsané APK a vydá ho v [Releases](https://github.com/Garon92/clubfoot-steps/releases)
+jako nejnovější verzi `v<versionName>-<versionCode>`. Odkaz ke stažení nahoře se tak sám aktualizuje.
+
+- `versionCode` je počet commitů, takže každá verze jde nainstalovat přes předchozí. Historii `main`
+  proto nepřepisujte (squash, force push), počet by klesl. `versionName` měňte ručně v `app/build.gradle.kts`.
+- Podpisový klíč jednou připravil `scripts/setup-release-signing.sh`: `~/.android-keys/clubfoot-steps-release.jks`,
+  heslo v Klíčence macOS (položka `clubfoot-steps-release-key`), obojí i v GitHub secrets
+  `CFS_RELEASE_KEYSTORE_BASE64` a `CFS_RELEASE_KEYSTORE_PASSWORD`. **Klíč i heslo zálohujte** – bez nich
+  nepůjde vydat verzi, která se nainstaluje přes tu stávající.
+- Podepsané APK na vlastním Macu: `scripts/build-release.sh` → `app/build/outputs/apk/release/app-release.apk`.
+
 ### Vydání na Google Play
 
-1. Jednou vytvořte klíč pro nahrávání: `scripts/create-upload-keystore.sh`
+1. Při prvním vydání nahrajte do Play Console stejný podpisový klíč aplikace, aby šlo z APK přejít
+   na verzi z obchodu bez přeinstalace (postup v [`store/play-console.md`](store/play-console.md)).
+2. Klíč pro nahrávání: `scripts/create-upload-keystore.sh`
    (zeptá se na heslo a uloží `keystore.properties`, který se necommituje).
-2. Zvyšte `versionCode` a `versionName` v `app/build.gradle.kts`.
 3. `./gradlew :app:bundleRelease` → `app/build/outputs/bundle/release/app-release.aab`.
 
 Texty, grafika a postup v Play Console jsou ve složce [`store/`](store/README.md).
@@ -97,6 +136,9 @@ Překlad do dalšího jazyka je vítaný – viz [CONTRIBUTING.md](CONTRIBUTING.
 
 **Clubfoot Steps is a simple, free brace timer for parents of children with clubfoot** treated with the
 Ponseti method. No ads, no account, no internet permission. All data stays on the phone.
+
+**[⬇️ Download the latest version for Android (APK)](https://github.com/Garon92/clubfoot-steps/releases/latest/download/clubfoot-steps.apk)**
+· [all versions](https://github.com/Garon92/clubfoot-steps/releases)
 
 <p>
   <img src="store/screenshots/en/01-today-off.png" width="200" alt="How long the braces can stay off">
@@ -115,13 +157,23 @@ Ponseti method. No ads, no account, no internet permission. All data stays on th
 - A PDF report for the doctor, CSV export, backup and restore to a file.
 - Czech and English.
 
+### Installing the APK
+
+The app is not on Google Play yet. On an Android phone (8.0 or newer), download `clubfoot-steps.apk`
+with the link above and open it. Allow installing apps from that source when the phone asks, then tap
+**Install**. If Google Play Protect shows a dialog, let it scan the app or choose *More details → Install anyway*.
+To update, download the file again and install it over the app: your records and settings stay.
+Every version is signed with the same key, certificate SHA-256 fingerprint
+`84:D7:CF:4C:EE:8A:AD:0B:6D:9E:E7:FA:C5:A6:25:AC:BA:AD:35:E4:15:F7:3C:1F:2F:E5:4D:CF:35:B7:B4:28`.
+
 **Privacy:** the app has no internet permission, no analytics, ads, trackers or accounts. See the
 [privacy policy](https://garon92.github.io/clubfoot-steps/privacy.html).
 
 **Not a medical device.** Always follow your orthopedist's instructions.
 
-Build with JDK 21 and the Android SDK: `./gradlew :app:assembleDebug`. Release steps are described in the
-Czech section above and in [`store/`](store/README.md). Translations are welcome, see [CONTRIBUTING.md](CONTRIBUTING.md).
+Build with JDK 21 and the Android SDK: `./gradlew :app:assembleDebug`. Every push to `main` that changes
+the app publishes a signed APK through [`release.yml`](.github/workflows/release.yml); release steps are
+described in the Czech section above and in [`store/`](store/README.md). Translations are welcome, see [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## License
 

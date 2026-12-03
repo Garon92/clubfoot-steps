@@ -64,10 +64,16 @@ object Notifications {
         post(context, ID_ALERT, builder)
     }
 
-    fun showLimit(context: Context) {
+    /** [endsAt] is set when the alert comes before the break actually ends. */
+    fun showLimit(context: Context, endsAt: Long? = null) {
+        val text = if (endsAt != null) {
+            context.getString(R.string.notif_limit_text_soon, Format.clock(context, endsAt))
+        } else {
+            context.getString(R.string.notif_limit_text)
+        }
         val builder = base(context, CHANNEL_REMINDERS)
             .setContentTitle(context.getString(R.string.notif_limit_title))
-            .setContentText(context.getString(R.string.notif_limit_text))
+            .setContentText(text)
             .setPriority(NotificationCompat.PRIORITY_HIGH)
             .setCategory(NotificationCompat.CATEGORY_REMINDER)
             .setAutoCancel(true)

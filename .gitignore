@@ -18,3 +18,7 @@ keystore.properties
 # Store tooling scratch
 /store/.render/
 node_modules/
+
+# JVM crash logs
+hs_err_pid*.log
+replay_pid*.log

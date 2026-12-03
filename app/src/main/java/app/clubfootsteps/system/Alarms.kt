@@ -11,6 +11,7 @@ import app.clubfootsteps.domain.BraceState
 import app.clubfootsteps.domain.LiveStatus
 import app.clubfootsteps.domain.MINUTE_MS
 import app.clubfootsteps.domain.SECOND_MS
+import app.clubfootsteps.domain.alertMoment
 import kotlin.math.abs
 
 /**
@@ -20,7 +21,8 @@ import kotlin.math.abs
  * With the "Alarms & reminders" permission the alerts are exact. Without it, Android would
  * deliver a plain inexact alarm up to 75 % of its lead time late, so each alert gets a
  * ten-minute window around its moment instead, plus a backup that may also fire in Doze.
- * Whichever comes first alerts; [wasAlerted] keeps the other one quiet.
+ * Whichever comes first alerts; [wasAlerted] keeps the other one quiet. An early limit alert
+ * says when the break ends instead of claiming it is over.
  */
 object Alarms {
     const val KIND_REMINDER = 1
@@ -47,12 +49,14 @@ object Alarms {
         val now = status.now
         val deadline = status.offDeadline
         if (status.state == BraceState.OFF && deadline != null) {
-            if (settings.reminderMinutes > 0 && !wasAlerted(context, KIND_REMINDER, deadline)) {
-                val at = deadline - settings.reminderMinutes * MINUTE_MS
-                if (at > now) set(context, manager, KIND_REMINDER, at, deadline)
+            // A moment missed while the phone was off is delivered now (see alertMoment).
+            val breakStart = status.since ?: now
+            if (settings.reminderMinutes > 0 && deadline > now && !wasAlerted(context, KIND_REMINDER, deadline)) {
+                alertMoment(deadline - settings.reminderMinutes * MINUTE_MS, now, breakStart)
+                    ?.let { set(context, manager, KIND_REMINDER, it, deadline) }
             }
-            if (settings.notifyAtLimit && deadline > now && !wasAlerted(context, KIND_LIMIT, deadline)) {
-                set(context, manager, KIND_LIMIT, deadline, deadline)
+            if (settings.notifyAtLimit && !wasAlerted(context, KIND_LIMIT, deadline)) {
+                alertMoment(deadline, now, breakStart)?.let { set(context, manager, KIND_LIMIT, it, deadline) }
             }
         }
 

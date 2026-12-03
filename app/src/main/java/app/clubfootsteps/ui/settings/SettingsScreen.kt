@@ -272,7 +272,7 @@ fun SettingsScreen(
         item {
             SectionTitle(stringResource(R.string.settings_about))
             Group {
-                SettingRow(R.drawable.ic_heart, stringResource(R.string.app_name), stringResource(R.string.settings_about_free) + "\n" + stringResource(R.string.settings_version, BuildConfig.VERSION_NAME)) {}
+                SettingRow(R.drawable.ic_heart, stringResource(R.string.app_name), stringResource(R.string.settings_about_free) + "\n" + stringResource(R.string.settings_version, "${BuildConfig.VERSION_NAME} (${BuildConfig.VERSION_CODE})")) {}
                 SettingRow(R.drawable.ic_code, stringResource(R.string.settings_source), AppLinks.SOURCE.removePrefix("https://")) {
                     AppLinks.open(context, AppLinks.SOURCE)
                 }
