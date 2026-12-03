@@ -83,7 +83,7 @@ jobs:
           name=$(jq -r '.elements[0].versionName' "$meta")
           code=$(jq -r '.elements[0].versionCode' "$meta")
           tag="v$name-$code"
-          if gh release view "$tag" >/dev/null 2>&1; then
+          if [ "$(gh release view "$tag" --json isDraft -q .isDraft 2>/dev/null)" = "false" ]; then
             echo "Release $tag already exists."
             exit 0
           fi
@@ -111,5 +111,16 @@ jobs:
             echo "SHA-256 souboru: \`$sha\`  "
             echo "Otisk podpisového certifikátu (SHA-256): \`$cert\`"
           } > notes.md
-          gh release create "$tag" clubfoot-steps.apk --target "$GITHUB_SHA" \
-            --title "Clubfoot Steps $name ($code)" --notes-file notes.md --latest
+          # GitHub's API sometimes answers 5xx; a failed attempt may leave a (private) draft behind.
+          for attempt in 1 2 3; do
+            if [ "$(gh release view "$tag" --json isDraft -q .isDraft 2>/dev/null)" = "true" ]; then
+              gh release delete "$tag" --yes
+            fi
+            if gh release create "$tag" clubfoot-steps.apk --target "$GITHUB_SHA" \
+                --title "Clubfoot Steps $name ($code)" --notes-file notes.md --latest; then
+              exit 0
+            fi
+            echo "::warning::Publishing failed (attempt $attempt of 3)"
+            sleep 20
+          done
+          exit 1
