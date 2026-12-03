@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="window_bg">#FF15120F</color>
+    <color name="widget_text">#FFECE5DE</color>
+    <color name="widget_text_secondary">#FFCFC5BD</color>
+    <color name="widget_bg_on">#FF1F3A2B</color>
+    <color name="widget_bg_off">#FF45301B</color>
+    <color name="widget_bg_over">#FF4A231D</color>
+    <color name="widget_bg_paused">#FF2C2723</color>
+    <color name="widget_button_on">#FF3F8A63</color>
+    <color name="widget_button_off">#FFB4652A</color>
+</resources>

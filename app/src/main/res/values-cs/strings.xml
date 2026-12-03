@@ -1,0 +1,268 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Navigation -->
+    <string name="nav_today">Dnes</string>
+    <string name="nav_history">Historie</string>
+    <string name="nav_settings">Nastavení</string>
+
+    <!-- Common -->
+    <string name="today">Dnes</string>
+    <string name="yesterday">Včera</string>
+    <string name="yesterday_at">včera %1$s</string>
+    <string name="tomorrow_at">zítra %1$s</string>
+    <string name="duration_hm">%1$d h %2$d min</string>
+    <string name="duration_h">%1$d h</string>
+    <string name="duration_m">%1$d min</string>
+    <string name="action_save">Uložit</string>
+    <string name="action_cancel">Zrušit</string>
+    <string name="action_delete">Smazat</string>
+    <string name="action_done">Hotovo</string>
+    <string name="action_continue">Pokračovat</string>
+    <string name="action_back">Zpět</string>
+    <string name="action_undo">Vrátit</string>
+    <string name="action_more">Další možnosti</string>
+    <string name="action_ok">OK</string>
+
+    <!-- Brace states -->
+    <string name="brace_state_on">S dlahami</string>
+    <string name="brace_state_off">Bez dlah</string>
+    <string name="state_paused">Sledování pozastaveno</string>
+    <string name="state_on_since">S dlahami od %1$s</string>
+    <string name="state_off_since">Bez dlah od %1$s</string>
+    <string name="state_not_tracked">Nesledováno</string>
+
+    <!-- Main actions -->
+    <string name="action_put_on">Nasadit dlahy</string>
+    <string name="action_take_off">Sundat dlahy</string>
+    <string name="action_start_off">Teď je bez dlah</string>
+    <string name="action_forgot">Zapomněli jste přepnout?</string>
+    <string name="action_pause">Pozastavit sledování</string>
+    <string name="action_edit_today">Upravit dnešek</string>
+    <string name="snack_put_on">Dlahy nasazeny v %1$s</string>
+    <string name="snack_taken_off">Dlahy sundány v %1$s</string>
+    <string name="snack_reverted">Změna odstraněna</string>
+    <string name="snack_paused">Sledování pozastaveno</string>
+
+    <!-- Today -->
+    <string name="today_can_stay_off">Ještě může být bez dlah</string>
+    <string name="today_put_on_by">Nasadit nejpozději v %1$s</string>
+    <string name="today_over_limit">Přes plánovaný čas</string>
+    <string name="today_were_due">Dlahy měly být zpět v %1$s</string>
+    <string name="today_until_goal">Do splnění cíle zbývá</string>
+    <string name="today_goal_at">Cíl bude splněn v %1$s</string>
+    <string name="today_goal_done">Dnešní cíl splněn</string>
+    <string name="today_paused_title">Sledování je pozastavené</string>
+    <string name="today_paused_hint">Pro pokračování klepněte na tlačítko níže.</string>
+    <string name="today_tile_worn">S dlahami</string>
+    <string name="today_tile_off">Bez dlah</string>
+    <string name="today_tile_to_goal">Do cíle</string>
+    <string name="today_tile_off_left">Rezerva</string>
+    <string name="today_tile_goal">Cíl</string>
+    <string name="today_card_title">Průběh dneška</string>
+    <string name="today_partial_note">Část dneška nebyla zaznamenaná, dnešní cíl je proto poměrně snížen na %1$s.</string>
+    <string name="today_goal_chip">Cíl %1$s denně</string>
+    <string name="legend_on">S dlahami</string>
+    <string name="legend_off">Bez dlah</string>
+    <string name="legend_paused">Nesledováno</string>
+
+    <!-- Forgot to switch -->
+    <string name="forgot_title_put_on">Kdy jste dlahy nasadili?</string>
+    <string name="forgot_title_take_off">Kdy jste dlahy sundali?</string>
+    <string name="forgot_minutes_ago">před %1$d min</string>
+    <string name="forgot_hour_ago">před hodinou</string>
+    <string name="forgot_pick_time">Jiný čas…</string>
+    <string name="forgot_error_before">Musí to být po poslední změně (%1$s).</string>
+    <string name="forgot_error_future">Čas nemůže být v budoucnosti.</string>
+    <string name="forgot_current_on">Dlahy jsou nasazené od %1$s.</string>
+    <string name="forgot_current_off">Dlahy jsou sundané od %1$s.</string>
+    <string name="forgot_fix_put_on">Opravit čas nasazení</string>
+    <string name="forgot_fix_take_off">Opravit čas sundání</string>
+
+    <!-- Day detail -->
+    <string name="day_changes">Změny</string>
+    <string name="day_event_on">Nasazeno</string>
+    <string name="day_event_off">Sundáno</string>
+    <string name="day_event_paused">Sledování pozastaveno</string>
+    <string name="day_continues_on">S dlahami z předchozího dne</string>
+    <string name="day_continues_off">Bez dlah z předchozího dne</string>
+    <string name="day_no_changes">Tento den bez změn.</string>
+    <string name="day_add_period">Přidat úsek</string>
+    <string name="day_edit_change">Upravit změnu</string>
+    <string name="day_delete_change_q">Smazat tuto změnu?</string>
+    <string name="day_error_order">Čas musí být mezi %1$s a %2$s.</string>
+    <string name="day_goal_met">Cíl splněn</string>
+    <string name="day_goal_missed">Cíl nesplněn</string>
+    <string name="day_in_progress">Probíhá</string>
+    <string name="day_worn_of_goal">%1$s z %2$s</string>
+    <string name="day_edit_hint">Klepnutím na změnu opravíte její čas nebo ji smažete.</string>
+
+    <!-- Add period -->
+    <string name="period_title">Přidat úsek</string>
+    <string name="period_hint">Například koupání, které jste zapomněli zaznamenat.</string>
+    <string name="period_from">Od</string>
+    <string name="period_to">Do</string>
+    <string name="period_until_now">Až do teď</string>
+    <string name="period_error_range">Konec musí být po začátku.</string>
+    <string name="period_error_future">Úsek nemůže zasahovat do budoucnosti.</string>
+
+    <!-- History -->
+    <string name="history_title">Historie</string>
+    <string name="history_week">Posledních 7 dní</string>
+    <string name="history_average">Průměrně %1$s denně</string>
+    <plurals name="history_met">
+        <item quantity="one">Cíl splněn %1$d z %2$d dne</item>
+        <item quantity="few">Cíl splněn %1$d z %2$d dní</item>
+        <item quantity="many">Cíl splněn %1$d z %2$d dne</item>
+        <item quantity="other">Cíl splněn %1$d z %2$d dní</item>
+    </plurals>
+    <string name="history_not_enough">Zatím málo dat – souhrn se ukáže po prvním celém dni.</string>
+    <string name="history_two_weeks">Posledních 14 dní</string>
+    <string name="history_days">Dny</string>
+    <string name="history_empty">Zatím nic nezaznamenáno.</string>
+    <string name="history_report">Přehled pro lékaře</string>
+
+    <!-- Report -->
+    <string name="report_dialog_title">Přehled pro lékaře</string>
+    <string name="report_dialog_text">Vytvoří PDF s denními časy nošení, které můžete poslat nebo vytisknout.</string>
+    <plurals name="report_last_days">
+        <item quantity="one">Poslední %1$d den</item>
+        <item quantity="few">Poslední %1$d dny</item>
+        <item quantity="many">Posledních %1$d dne</item>
+        <item quantity="other">Posledních %1$d dní</item>
+    </plurals>
+    <string name="report_share">Sdílet přehled</string>
+    <string name="report_title">Přehled nošení dlah</string>
+    <string name="report_child">Dítě: %1$s</string>
+    <string name="report_period">Období: %1$s – %2$s</string>
+    <string name="report_generated">Vytvořeno %1$s</string>
+    <string name="report_col_date">Datum</string>
+    <string name="report_col_worn">S dlahami</string>
+    <string name="report_col_off">Bez dlah</string>
+    <string name="report_col_untracked">Nesledováno</string>
+    <string name="report_col_goal">Cíl</string>
+    <string name="report_col_met">Splněno</string>
+    <string name="report_average">Průměrné nošení: %1$s denně</string>
+    <plurals name="report_met">
+        <item quantity="one">Cíl splněn: %1$d z %2$d dne</item>
+        <item quantity="few">Cíl splněn: %1$d z %2$d dní</item>
+        <item quantity="many">Cíl splněn: %1$d z %2$d dne</item>
+        <item quantity="other">Cíl splněn: %1$d z %2$d dní</item>
+    </plurals>
+    <string name="report_footer">Vytvořeno v bezplatné aplikaci Clubfoot Steps pro rodiče. Nejde o zdravotnický prostředek.</string>
+    <string name="report_yes">ano</string>
+    <string name="report_no">ne</string>
+    <string name="report_empty">V tomto období zatím nejsou žádné sledované dny.</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Nastavení</string>
+    <string name="settings_child">Dítě</string>
+    <string name="settings_child_name">Jméno</string>
+    <string name="settings_child_name_hint">např. Ema</string>
+    <string name="settings_not_set">Nenastaveno</string>
+    <string name="settings_schedule">Režim nošení</string>
+    <string name="settings_goal">Denní cíl</string>
+    <string name="settings_goal_value">%1$s denně</string>
+    <string name="settings_day_start">Nový den začíná v</string>
+    <string name="settings_day_start_desc">Kdy se denní počítání začíná znovu. Většině rodin vyhovuje půlnoc.</string>
+    <string name="settings_reminders">Připomínky</string>
+    <string name="settings_remind_before">Připomenout před koncem přestávky</string>
+    <string name="settings_remind_off">Vypnuto</string>
+    <string name="settings_remind_minutes">%1$d min předem</string>
+    <string name="settings_notify_limit">Upozornit, když je čas nasadit dlahy</string>
+    <string name="settings_ongoing">Odpočet v liště oznámení</string>
+    <string name="settings_ongoing_desc">Ukazuje, jak dlouho ještě můžou být dlahy dole.</string>
+    <string name="settings_notifications_off">Oznámení jsou vypnutá</string>
+    <string name="settings_notifications_off_desc">Povolte oznámení, aby vám připomínky mohly přijít.</string>
+    <string name="settings_exact">Připomínky můžou chodit pozdě</string>
+    <string name="settings_exact_desc">Povolte „Budíky a připomínky“, aby chodily přesně.</string>
+    <string name="settings_allow">Povolit</string>
+    <string name="exact_prompt_title">Připomínky přesně na čas</string>
+    <string name="exact_prompt_text">Android může připomínky o pár minut zpozdit. Když povolíte „Budíky a připomínky“, aplikace vás upozorní přesně ve chvíli, kdy je čas dlahy nasadit.</string>
+    <string name="action_not_now">Teď ne</string>
+    <string name="settings_quick">Rychlý přístup</string>
+    <string name="settings_add_widget">Přidat widget na plochu</string>
+    <string name="settings_add_widget_desc">Odpočet a tlačítko přímo na ploše.</string>
+    <string name="settings_add_tile">Přidat dlaždici do rychlého nastavení</string>
+    <string name="settings_add_tile_desc">Přepínejte dlahy z lišty oznámení.</string>
+    <string name="settings_add_tile_manual">Stáhněte lištu dvakrát dolů, klepněte na tužku a přetáhněte dlaždici „Dlahy“.</string>
+    <string name="settings_appearance">Vzhled</string>
+    <string name="settings_theme">Motiv</string>
+    <string name="theme_system">Podle systému</string>
+    <string name="theme_light">Světlý</string>
+    <string name="theme_dark">Tmavý</string>
+    <string name="settings_language">Jazyk</string>
+    <string name="settings_language_desc">Jazyk aplikace vyberete v nastavení systému.</string>
+    <string name="settings_data">Vaše data</string>
+    <string name="settings_data_desc">Vše zůstává v tomto telefonu. Aplikace nemá přístup k internetu.</string>
+    <string name="settings_export_csv">Exportovat tabulku (CSV)</string>
+    <string name="settings_backup">Zálohovat data</string>
+    <string name="settings_backup_desc">Uloží soubor, ze kterého data obnovíte i v novém telefonu.</string>
+    <string name="settings_backup_done">Záloha uložena</string>
+    <string name="settings_restore">Obnovit ze zálohy</string>
+    <string name="settings_restore_q">Nahradit všechny současné záznamy a nastavení zálohou?</string>
+    <string name="settings_restore_done">Data obnovena</string>
+    <string name="settings_restore_error">Tento soubor není záloha Clubfoot Steps.</string>
+    <string name="settings_delete_all">Smazat všechna data</string>
+    <string name="settings_delete_all_q">Smazat všechny záznamy a nastavení? Tuto akci nelze vrátit.</string>
+    <string name="settings_about">O aplikaci</string>
+    <string name="settings_about_free">Zdarma, bez reklam, bez účtu, open source.</string>
+    <string name="settings_version">Verze %1$s</string>
+    <string name="settings_source">Zdrojový kód a zpětná vazba</string>
+    <string name="settings_privacy">Zásady ochrany soukromí</string>
+    <string name="settings_disclaimer">Clubfoot Steps pomáhá hlídat čas nošení dlah. Není to zdravotnický prostředek – vždy se řiďte pokyny svého ortopeda.</string>
+
+    <!-- Goal picker -->
+    <string name="goal_title">Denní cíl</string>
+    <string name="goal_desc">Kolik hodin denně se mají dlahy nosit? Řiďte se doporučením lékaře.</string>
+    <string name="goal_custom">Vlastní</string>
+    <string name="goal_applies_from_today">Nový cíl platí od dneška. Dřívější dny se hodnotí podle tehdejšího cíle.</string>
+
+    <!-- Onboarding -->
+    <string name="onb_subtitle">Jednoduchý časovač dlah pro děti s PEC</string>
+    <string name="onb_point_1">Nasazení i sundání dlah zaznamenáte jedním dotykem.</string>
+    <string name="onb_point_2">Vždy uvidíte, jak dlouho ještě může být dnes bez dlah.</string>
+    <string name="onb_point_3">Zdarma, bez reklam a bez účtu. Data zůstávají ve vašem telefonu.</string>
+    <string name="onb_start">Začít</string>
+    <string name="onb_name_title">Jak se jmenuje vaše dítě?</string>
+    <string name="onb_name_desc">Nepovinné – zobrazí se jen v aplikaci.</string>
+    <string name="onb_goal_title">Kolik hodin denně?</string>
+    <string name="onb_goal_desc">Režim určuje ortoped – zpravidla nejdřív 23 hodin denně, později přes noc a na spaní přes den (12–14 hodin).</string>
+    <string name="onb_now_title">Má teď dlahy nasazené?</string>
+    <string name="onb_yes_on">Ano, má</string>
+    <string name="onb_no_off">Ne, nemá</string>
+    <string name="onb_since">Od kdy</string>
+    <string name="onb_since_now">Právě teď</string>
+    <string name="onb_since_hint">Když víte od kdy, odpočet bude správně hned od začátku.</string>
+    <string name="onb_finish">Začít sledovat</string>
+    <string name="onb_step">Krok %1$d z %2$d</string>
+
+    <!-- Notifications -->
+    <string name="notif_channel_reminders">Připomínky</string>
+    <string name="notif_channel_reminders_desc">Kdy znovu nasadit dlahy</string>
+    <string name="notif_channel_status">Odpočet</string>
+    <string name="notif_channel_status_desc">Průběžný odpočet, když jsou dlahy dole</string>
+    <string name="notif_reminder_title">Za %1$d min nasadit dlahy</string>
+    <string name="notif_reminder_text">Nasaďte je nejpozději v %1$s, aby byl dnešní cíl splněn.</string>
+    <string name="notif_limit_title">Čas nasadit dlahy</string>
+    <string name="notif_limit_text">Plánovaná přestávka skončila.</string>
+    <string name="notif_status_title">Bez dlah od %1$s</string>
+    <string name="notif_status_text">Nasadit nejpozději v %1$s</string>
+    <string name="notif_status_over">Plánovaný čas skončil v %1$s</string>
+    <string name="notif_action_put_on">Nasadit</string>
+
+    <!-- Widget and tile -->
+    <string name="widget_description">Stav dlah s odpočtem a rychlým tlačítkem</string>
+    <string name="widget_put_on">Nasadit</string>
+    <string name="widget_take_off">Sundat</string>
+    <string name="widget_goal_done">Cíl splněn ✓</string>
+    <string name="widget_until_goal">do dnešního cíle</string>
+    <string name="widget_by">nasadit do %1$s</string>
+    <string name="widget_over">přes plánovaný čas</string>
+    <string name="widget_paused">Pozastaveno</string>
+    <string name="widget_preview_caption">ještě může být bez dlah</string>
+    <string name="tile_label">Dlahy</string>
+    <string name="tile_on">Nasazené</string>
+    <string name="tile_off_until">Dole · do %1$s</string>
+    <string name="tile_paused">Pozastaveno</string>
+</resources>

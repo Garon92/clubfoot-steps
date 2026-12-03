@@ -1,0 +1,264 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name" translatable="false">Clubfoot Steps</string>
+
+    <!-- Navigation -->
+    <string name="nav_today">Today</string>
+    <string name="nav_history">History</string>
+    <string name="nav_settings">Settings</string>
+
+    <!-- Common -->
+    <string name="today">Today</string>
+    <string name="yesterday">Yesterday</string>
+    <string name="yesterday_at">yesterday %1$s</string>
+    <string name="tomorrow_at">tomorrow %1$s</string>
+    <string name="duration_hm">%1$d h %2$d min</string>
+    <string name="duration_h">%1$d h</string>
+    <string name="duration_m">%1$d min</string>
+    <string name="action_save">Save</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_delete">Delete</string>
+    <string name="action_done">Done</string>
+    <string name="action_continue">Continue</string>
+    <string name="action_back">Back</string>
+    <string name="action_undo">Undo</string>
+    <string name="action_more">More options</string>
+    <string name="action_ok">OK</string>
+
+    <!-- Brace states -->
+    <string name="brace_state_on">Braces on</string>
+    <string name="brace_state_off">Braces off</string>
+    <string name="state_paused">Tracking paused</string>
+    <string name="state_on_since">Braces on since %1$s</string>
+    <string name="state_off_since">Braces off since %1$s</string>
+    <string name="state_not_tracked">Not tracked</string>
+
+    <!-- Main actions -->
+    <string name="action_put_on">Put braces on</string>
+    <string name="action_take_off">Take braces off</string>
+    <string name="action_start_off">They’re off right now</string>
+    <string name="action_forgot">Forgot to switch?</string>
+    <string name="action_pause">Pause tracking</string>
+    <string name="action_edit_today">Edit today</string>
+    <string name="snack_put_on">Braces on at %1$s</string>
+    <string name="snack_taken_off">Braces off at %1$s</string>
+    <string name="snack_reverted">Change removed</string>
+    <string name="snack_paused">Tracking paused</string>
+
+    <!-- Today -->
+    <string name="today_can_stay_off">Can stay off for</string>
+    <string name="today_put_on_by">Put them on by %1$s</string>
+    <string name="today_over_limit">Over the planned time</string>
+    <string name="today_were_due">Braces were due at %1$s</string>
+    <string name="today_until_goal">Until today’s goal</string>
+    <string name="today_goal_at">Goal reached at %1$s</string>
+    <string name="today_goal_done">Today’s goal reached</string>
+    <string name="today_paused_title">Tracking is paused</string>
+    <string name="today_paused_hint">Press a button below to continue.</string>
+    <!-- The four tile labels below share a narrow tile: keep them under about 10 characters. -->
+    <string name="today_tile_worn">With braces</string>
+    <string name="today_tile_off">Without</string>
+    <string name="today_tile_to_goal">To goal</string>
+    <string name="today_tile_off_left">Off left</string>
+    <string name="today_tile_goal">Goal</string>
+    <string name="today_card_title">Today’s timeline</string>
+    <string name="today_partial_note">Part of today wasn’t tracked, so today’s goal is reduced to %1$s.</string>
+    <string name="today_goal_chip">Goal %1$s a day</string>
+    <string name="legend_on">With braces</string>
+    <string name="legend_off">Without</string>
+    <string name="legend_paused">Not tracked</string>
+
+    <!-- Forgot to switch -->
+    <string name="forgot_title_put_on">When did you put the braces on?</string>
+    <string name="forgot_title_take_off">When did you take the braces off?</string>
+    <string name="forgot_minutes_ago">%1$d min ago</string>
+    <string name="forgot_hour_ago">1 h ago</string>
+    <string name="forgot_pick_time">Other time…</string>
+    <string name="forgot_error_before">It has to be after the last change (%1$s).</string>
+    <string name="forgot_error_future">It can’t be in the future.</string>
+    <string name="forgot_current_on">Braces on since %1$s.</string>
+    <string name="forgot_current_off">Braces off since %1$s.</string>
+    <string name="forgot_fix_put_on">Correct when they went on</string>
+    <string name="forgot_fix_take_off">Correct when they came off</string>
+
+    <!-- Day detail -->
+    <string name="day_changes">Changes</string>
+    <string name="day_event_on">Put on</string>
+    <string name="day_event_off">Taken off</string>
+    <string name="day_event_paused">Tracking paused</string>
+    <string name="day_continues_on">Braces on from the previous day</string>
+    <string name="day_continues_off">Braces off from the previous day</string>
+    <string name="day_no_changes">No changes this day.</string>
+    <string name="day_add_period">Add a period</string>
+    <string name="day_edit_change">Edit change</string>
+    <string name="day_delete_change_q">Delete this change?</string>
+    <string name="day_error_order">The time has to be between %1$s and %2$s.</string>
+    <string name="day_goal_met">Goal met</string>
+    <string name="day_goal_missed">Goal not met</string>
+    <string name="day_in_progress">In progress</string>
+    <string name="day_worn_of_goal">%1$s of %2$s</string>
+    <string name="day_edit_hint">Tap a change to correct its time or delete it.</string>
+
+    <!-- Add period -->
+    <string name="period_title">Add a period</string>
+    <string name="period_hint">For example a bath you forgot to record.</string>
+    <string name="period_from">From</string>
+    <string name="period_to">To</string>
+    <string name="period_until_now">Until now</string>
+    <string name="period_error_range">The end has to be after the start.</string>
+    <string name="period_error_future">The period can’t reach into the future.</string>
+
+    <!-- History -->
+    <string name="history_title">History</string>
+    <string name="history_week">Last 7 days</string>
+    <string name="history_average">Average %1$s a day</string>
+    <plurals name="history_met">
+        <item quantity="one">Goal met on %1$d of %2$d day</item>
+        <item quantity="other">Goal met on %1$d of %2$d days</item>
+    </plurals>
+    <string name="history_not_enough">Not enough data yet – the summary appears after the first full day.</string>
+    <string name="history_two_weeks">Last 14 days</string>
+    <string name="history_days">Days</string>
+    <string name="history_empty">Nothing recorded yet.</string>
+    <string name="history_report">Report for the doctor</string>
+
+    <!-- Report -->
+    <string name="report_dialog_title">Report for the doctor</string>
+    <string name="report_dialog_text">Creates a PDF with daily wear times that you can send or print.</string>
+    <plurals name="report_last_days">
+        <item quantity="one">Last %1$d day</item>
+        <item quantity="other">Last %1$d days</item>
+    </plurals>
+    <string name="report_share">Share report</string>
+    <string name="report_title">Brace wear report</string>
+    <string name="report_child">Child: %1$s</string>
+    <string name="report_period">Period: %1$s – %2$s</string>
+    <string name="report_generated">Created on %1$s</string>
+    <string name="report_col_date">Date</string>
+    <string name="report_col_worn">With braces</string>
+    <string name="report_col_off">Without</string>
+    <string name="report_col_untracked">Not tracked</string>
+    <string name="report_col_goal">Goal</string>
+    <string name="report_col_met">Met</string>
+    <string name="report_average">Average wear: %1$s a day</string>
+    <plurals name="report_met">
+        <item quantity="one">Goal met: %1$d of %2$d day</item>
+        <item quantity="other">Goal met: %1$d of %2$d days</item>
+    </plurals>
+    <string name="report_footer">Created with Clubfoot Steps, a free app for parents. It is not a medical device.</string>
+    <string name="report_yes">yes</string>
+    <string name="report_no">no</string>
+    <string name="report_empty">There are no tracked days in this period yet.</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Settings</string>
+    <string name="settings_child">Child</string>
+    <string name="settings_child_name">Name</string>
+    <string name="settings_child_name_hint">e.g. Emma</string>
+    <string name="settings_not_set">Not set</string>
+    <string name="settings_schedule">Wearing schedule</string>
+    <string name="settings_goal">Daily goal</string>
+    <string name="settings_goal_value">%1$s a day</string>
+    <string name="settings_day_start">New day starts at</string>
+    <string name="settings_day_start_desc">When the daily count starts again. Midnight suits most families.</string>
+    <string name="settings_reminders">Reminders</string>
+    <string name="settings_remind_before">Remind before the break ends</string>
+    <string name="settings_remind_off">Off</string>
+    <string name="settings_remind_minutes">%1$d min before</string>
+    <string name="settings_notify_limit">Notify when it’s time to put braces on</string>
+    <string name="settings_ongoing">Countdown in the notification bar</string>
+    <string name="settings_ongoing_desc">Shows how long the braces can stay off.</string>
+    <string name="settings_notifications_off">Notifications are off</string>
+    <string name="settings_notifications_off_desc">Allow notifications so reminders can reach you.</string>
+    <string name="settings_exact">Reminders may come late</string>
+    <string name="settings_exact_desc">Allow “Alarms &amp; reminders” so they arrive on time.</string>
+    <string name="settings_allow">Allow</string>
+    <string name="exact_prompt_title">Reminders right on time</string>
+    <string name="exact_prompt_text">Android may delay reminders by a few minutes. Allow “Alarms &amp; reminders” and the app will alert you exactly when it is time to put the braces back on.</string>
+    <string name="action_not_now">Not now</string>
+    <string name="settings_quick">Quick access</string>
+    <string name="settings_add_widget">Add home screen widget</string>
+    <string name="settings_add_widget_desc">Countdown and a button right on your home screen.</string>
+    <string name="settings_add_tile">Add Quick Settings tile</string>
+    <string name="settings_add_tile_desc">Switch braces from the notification shade.</string>
+    <string name="settings_add_tile_manual">Swipe down twice, tap the pencil and drag the “Braces” tile in.</string>
+    <string name="settings_appearance">Appearance</string>
+    <string name="settings_theme">Theme</string>
+    <string name="theme_system">System default</string>
+    <string name="theme_light">Light</string>
+    <string name="theme_dark">Dark</string>
+    <string name="settings_language">Language</string>
+    <string name="settings_language_desc">Choose the app language in system settings.</string>
+    <string name="settings_data">Your data</string>
+    <string name="settings_data_desc">Everything stays on this phone. The app has no internet access.</string>
+    <string name="settings_export_csv">Export table (CSV)</string>
+    <string name="settings_backup">Back up data</string>
+    <string name="settings_backup_desc">Save a file you can restore on a new phone.</string>
+    <string name="settings_backup_done">Backup saved</string>
+    <string name="settings_restore">Restore from backup</string>
+    <string name="settings_restore_q">Replace all current records and settings with the backup?</string>
+    <string name="settings_restore_done">Data restored</string>
+    <string name="settings_restore_error">This file isn’t a Clubfoot Steps backup.</string>
+    <string name="settings_delete_all">Delete all data</string>
+    <string name="settings_delete_all_q">Delete all records and settings? This can’t be undone.</string>
+    <string name="settings_about">About</string>
+    <string name="settings_about_free">Free, no ads, no account, open source.</string>
+    <string name="settings_version">Version %1$s</string>
+    <string name="settings_source">Source code and feedback</string>
+    <string name="settings_privacy">Privacy policy</string>
+    <string name="settings_disclaimer">Clubfoot Steps helps you keep track of brace time. It is not a medical device – always follow your orthopedist’s instructions.</string>
+
+    <!-- Goal picker -->
+    <string name="goal_title">Daily goal</string>
+    <string name="goal_desc">How many hours a day should the braces be worn? Follow your doctor’s advice.</string>
+    <string name="goal_custom">Custom</string>
+    <string name="goal_applies_from_today">The new goal applies from today. Earlier days keep the goal they had.</string>
+
+    <!-- Onboarding -->
+    <string name="onb_subtitle">A simple brace timer for children with clubfoot</string>
+    <string name="onb_point_1">Record putting braces on and taking them off with one tap.</string>
+    <string name="onb_point_2">Always see how long they can stay off today.</string>
+    <string name="onb_point_3">Free, no ads, no account. Your data stays on your phone.</string>
+    <string name="onb_start">Get started</string>
+    <string name="onb_name_title">What’s your child’s name?</string>
+    <string name="onb_name_desc">Optional – it’s only shown in the app.</string>
+    <string name="onb_goal_title">How many hours a day?</string>
+    <string name="onb_goal_desc">Your orthopedist sets the schedule – usually 23 hours a day at first, later nights and naps (12–14 hours).</string>
+    <string name="onb_now_title">Are the braces on right now?</string>
+    <string name="onb_yes_on">Yes, braces on</string>
+    <string name="onb_no_off">No, braces off</string>
+    <string name="onb_since">Since</string>
+    <string name="onb_since_now">Just now</string>
+    <string name="onb_since_hint">If you know when, the countdown is right from the start.</string>
+    <string name="onb_finish">Start tracking</string>
+    <string name="onb_step">Step %1$d of %2$d</string>
+
+    <!-- Notifications -->
+    <string name="notif_channel_reminders">Reminders</string>
+    <string name="notif_channel_reminders_desc">When to put the braces back on</string>
+    <string name="notif_channel_status">Countdown</string>
+    <string name="notif_channel_status_desc">Ongoing countdown while the braces are off</string>
+    <string name="notif_reminder_title">Braces back on in %1$d min</string>
+    <string name="notif_reminder_text">Put them on by %1$s to reach today’s goal.</string>
+    <string name="notif_limit_title">Time to put the braces on</string>
+    <string name="notif_limit_text">The planned break is over.</string>
+    <string name="notif_status_title">Braces off since %1$s</string>
+    <string name="notif_status_text">Put them on by %1$s</string>
+    <string name="notif_status_over">The planned time ended at %1$s</string>
+    <string name="notif_action_put_on">Put on</string>
+
+    <!-- Widget and tile -->
+    <string name="widget_description">Brace status with a countdown and a quick button</string>
+    <string name="widget_put_on">Put on</string>
+    <string name="widget_take_off">Take off</string>
+    <string name="widget_goal_done">Goal reached ✓</string>
+    <string name="widget_until_goal">until today’s goal</string>
+    <string name="widget_by">put on by %1$s</string>
+    <string name="widget_over">over the planned time</string>
+    <string name="widget_paused">Tracking paused</string>
+    <string name="widget_preview_caption">can stay off</string>
+    <string name="tile_label">Braces</string>
+    <string name="tile_on">On</string>
+    <string name="tile_off_until">Off · until %1$s</string>
+    <string name="tile_paused">Paused</string>
+</resources>

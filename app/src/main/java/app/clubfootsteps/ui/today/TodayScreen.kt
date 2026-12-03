@@ -1,0 +1,499 @@
+package app.clubfootsteps.ui.today
+
+import android.text.format.DateFormat
+import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.BoxWithConstraints
+import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.PaddingValues
+import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.Spacer
+import androidx.compose.foundation.layout.fillMaxSize
+import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.height
+import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.layout.size
+import androidx.compose.foundation.layout.statusBarsPadding
+import androidx.compose.foundation.layout.width
+import androidx.compose.foundation.layout.widthIn
+import androidx.compose.foundation.rememberScrollState
+import androidx.compose.foundation.shape.RoundedCornerShape
+import androidx.compose.foundation.verticalScroll
+import androidx.compose.material3.AlertDialog
+import androidx.compose.material3.Button
+import androidx.compose.material3.ButtonDefaults
+import androidx.compose.material3.DropdownMenu
+import androidx.compose.material3.DropdownMenuItem
+import androidx.compose.material3.HorizontalDivider
+import androidx.compose.material3.Icon
+import androidx.compose.material3.IconButton
+import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.OutlinedButton
+import androidx.compose.material3.Surface
+import androidx.compose.material3.Text
+import androidx.compose.material3.TextButton
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.remember
+import androidx.compose.runtime.saveable.rememberSaveable
+import androidx.compose.runtime.setValue
+import androidx.compose.ui.Alignment
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.platform.LocalResources
+import androidx.compose.ui.res.painterResource
+import androidx.compose.ui.res.stringResource
+import androidx.compose.ui.text.style.TextAlign
+import androidx.compose.ui.unit.dp
+import app.clubfootsteps.R
+import app.clubfootsteps.domain.BraceState
+import app.clubfootsteps.domain.DayClock
+import app.clubfootsteps.domain.EditError
+import app.clubfootsteps.domain.LiveStatus
+import app.clubfootsteps.domain.MINUTE_MS
+import app.clubfootsteps.ui.components.DayTimelineBar
+import app.clubfootsteps.ui.components.Legend
+import app.clubfootsteps.ui.components.ProgressRing
+import app.clubfootsteps.ui.components.StatTile
+import app.clubfootsteps.ui.components.StatusDot
+import app.clubfootsteps.ui.components.TimePickerDialog
+import app.clubfootsteps.ui.components.durationText
+import app.clubfootsteps.ui.theme.LocalStatusColors
+import app.clubfootsteps.util.Format
+import java.time.Instant
+import java.time.LocalTime
+
+@Composable
+fun TodayScreen(
+    status: LiveStatus,
+    childName: String,
+    goalMinutes: Int,
+    clock: DayClock,
+    onSwitch: (BraceState) -> Unit,
+    onSwitchSince: (BraceState, Long) -> Unit,
+    onMoveSince: (Long) -> EditError?,
+    onPause: () -> Unit,
+    onOpenToday: () -> Unit,
+    modifier: Modifier = Modifier,
+) {
+    var showForgot by rememberSaveable { mutableStateOf(false) }
+
+    Column(
+        modifier
+            .fillMaxSize()
+            .statusBarsPadding()
+            .verticalScroll(rememberScrollState())
+            .padding(horizontal = 20.dp),
+        horizontalAlignment = Alignment.CenterHorizontally,
+    ) {
+        Header(childName, goalMinutes, status.state, onOpenToday, onPause)
+        Spacer(Modifier.height(12.dp))
+        StatusPill(status)
+        Spacer(Modifier.height(20.dp))
+        BoxWithConstraints(Modifier.fillMaxWidth(), contentAlignment = Alignment.Center) {
+            val ringSize = (maxWidth * 0.8f).coerceAtMost(300.dp)
+            RingWithCountdown(status, Modifier.size(ringSize))
+        }
+        Spacer(Modifier.height(20.dp))
+        TodayTiles(status)
+        Spacer(Modifier.height(20.dp))
+        MainButtons(status, onSwitch)
+        if (status.state != BraceState.PAUSED && status.since != null) {
+            TextButton(onClick = { showForgot = true }) {
+                Text(stringResource(R.string.action_forgot))
+            }
+        }
+        Spacer(Modifier.height(12.dp))
+        TodayCard(status, clock.startHour, onOpenToday)
+        Spacer(Modifier.height(24.dp))
+    }
+
+    if (showForgot) {
+        ForgotDialog(
+            status = status,
+            clock = clock,
+            onDismiss = { showForgot = false },
+            onConfirm = { target, at ->
+                showForgot = false
+                onSwitchSince(target, at)
+            },
+            onMoveSince = onMoveSince,
+        )
+    }
+}
+
+@Composable
+private fun Header(
+    childName: String,
+    goalMinutes: Int,
+    state: BraceState,
+    onEditToday: () -> Unit,
+    onPause: () -> Unit,
+) {
+    var menu by remember { mutableStateOf(false) }
+    Row(
+        Modifier
+            .fillMaxWidth()
+            .padding(top = 12.dp),
+        verticalAlignment = Alignment.CenterVertically,
+    ) {
+        Column(Modifier.weight(1f)) {
+            Text(
+                text = childName.ifBlank { stringResource(R.string.app_name) },
+                style = MaterialTheme.typography.headlineSmall,
+                maxLines = 1,
+            )
+            Text(
+                text = stringResource(R.string.today_goal_chip, durationText(goalMinutes * MINUTE_MS)),
+                style = MaterialTheme.typography.bodyMedium,
+                color = MaterialTheme.colorScheme.onSurfaceVariant,
+            )
+        }
+        IconButton(onClick = { menu = true }) {
+            Icon(painterResource(R.drawable.ic_more), contentDescription = stringResource(R.string.action_more))
+            DropdownMenu(expanded = menu, onDismissRequest = { menu = false }) {
+                DropdownMenuItem(
+                    text = { Text(stringResource(R.string.action_edit_today)) },
+                    leadingIcon = { Icon(painterResource(R.drawable.ic_edit), null) },
+                    onClick = {
+                        menu = false
+                        onEditToday()
+                    },
+                )
+                if (state != BraceState.PAUSED) {
+                    DropdownMenuItem(
+                        text = { Text(stringResource(R.string.action_pause)) },
+                        leadingIcon = { Icon(painterResource(R.drawable.ic_pause), null) },
+                        onClick = {
+                            menu = false
+                            onPause()
+                        },
+                    )
+                }
+            }
+        }
+    }
+}
+
+@Composable
+private fun StatusPill(status: LiveStatus) {
+    val colors = LocalStatusColors.current
+    val context = LocalContext.current
+    val since = status.since?.let { Format.moment(context, it, status.now) }
+    val (container, text) = when (status.state) {
+        BraceState.ON -> colors.onContainer to (since?.let { stringResource(R.string.state_on_since, it) } ?: stringResource(R.string.brace_state_on))
+        BraceState.OFF -> (if (status.isOverLimit) colors.overContainer else colors.offContainer) to
+            (since?.let { stringResource(R.string.state_off_since, it) } ?: stringResource(R.string.brace_state_off))
+        BraceState.PAUSED -> colors.pausedContainer to stringResource(R.string.state_paused)
+    }
+    Surface(shape = RoundedCornerShape(50), color = container) {
+        Row(
+            Modifier.padding(horizontal = 16.dp, vertical = 8.dp),
+            verticalAlignment = Alignment.CenterVertically,
+        ) {
+            StatusDot(status.state, status.isOverLimit)
+            Spacer(Modifier.width(8.dp))
+            Text(text, style = MaterialTheme.typography.titleSmall)
+        }
+    }
+}
+
+@Composable
+private fun RingWithCountdown(status: LiveStatus, modifier: Modifier) {
+    val colors = LocalStatusColors.current
+    val context = LocalContext.current
+    val scheme = MaterialTheme.colorScheme
+    val deadline = status.offDeadline
+
+    val label: String
+    val value: String
+    val caption: String
+    val valueColor: Color
+    when {
+        status.state == BraceState.PAUSED -> {
+            label = stringResource(R.string.today_paused_title)
+            value = "–"
+            caption = stringResource(R.string.today_paused_hint)
+            valueColor = scheme.onSurfaceVariant
+        }
+        status.state == BraceState.OFF && status.isOverLimit -> {
+            label = stringResource(R.string.today_over_limit)
+            value = "+" + Format.hms(status.now - (deadline ?: status.now))
+            caption = stringResource(R.string.today_were_due, Format.momentAhead(context, deadline ?: status.now, status.now))
+            valueColor = colors.over
+        }
+        status.state == BraceState.OFF -> {
+            label = stringResource(R.string.today_can_stay_off)
+            value = Format.hms(status.offRemainingMs, roundUp = true)
+            caption = stringResource(R.string.today_put_on_by, Format.momentAhead(context, deadline ?: status.now, status.now))
+            valueColor = scheme.secondary
+        }
+        status.goalReached -> {
+            label = stringResource(R.string.today_goal_done)
+            value = Format.hms(status.today.wornMs)
+            caption = stringResource(R.string.today_tile_worn)
+            valueColor = scheme.primary
+        }
+        else -> {
+            label = stringResource(R.string.today_until_goal)
+            value = Format.hms(status.wearRemainingMs, roundUp = true)
+            caption = status.goalEta?.let { stringResource(R.string.today_goal_at, Format.momentAhead(context, it, status.now)) } ?: ""
+            valueColor = scheme.primary
+        }
+    }
+
+    ProgressRing(
+        progress = status.today.progress,
+        color = colors.on,
+        trackColor = colors.track,
+        modifier = modifier,
+    ) {
+        Column(
+            horizontalAlignment = Alignment.CenterHorizontally,
+            modifier = Modifier
+                .widthIn(max = 240.dp)
+                .padding(horizontal = 24.dp),
+        ) {
+            Text(
+                label,
+                style = MaterialTheme.typography.titleSmall,
+                color = scheme.onSurfaceVariant,
+                textAlign = TextAlign.Center,
+            )
+            Spacer(Modifier.height(4.dp))
+            Text(value, style = MaterialTheme.typography.displayLarge, color = valueColor, maxLines = 1)
+            Spacer(Modifier.height(4.dp))
+            Text(
+                caption,
+                style = MaterialTheme.typography.bodyMedium,
+                color = scheme.onSurfaceVariant,
+                textAlign = TextAlign.Center,
+            )
+        }
+    }
+}
+
+@Composable
+private fun TodayTiles(status: LiveStatus) {
+    val colors = LocalStatusColors.current
+    val today = status.today
+    Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.spacedBy(10.dp)) {
+        StatTile(stringResource(R.string.today_tile_worn), durationText(today.wornMs), colors.on, Modifier.weight(1f))
+        StatTile(stringResource(R.string.today_tile_off), durationText(today.offMs), colors.off, Modifier.weight(1f))
+        when {
+            status.state == BraceState.OFF && !status.goalReached ->
+                StatTile(stringResource(R.string.today_tile_to_goal), durationText(status.wearRemainingMs), colors.on, Modifier.weight(1f))
+            status.state == BraceState.ON && !status.goalReached ->
+                StatTile(
+                    stringResource(R.string.today_tile_off_left),
+                    durationText(status.offRemainingMs.coerceAtLeast(0)),
+                    colors.off,
+                    Modifier.weight(1f),
+                )
+            else -> StatTile(
+                stringResource(R.string.today_tile_goal),
+                durationText(today.adjustedGoalMs) + if (status.goalReached) " ✓" else "",
+                colors.on,
+                Modifier.weight(1f),
+            )
+        }
+    }
+}
+
+@Composable
+private fun MainButtons(status: LiveStatus, onSwitch: (BraceState) -> Unit) {
+    val colors = LocalStatusColors.current
+    val shape = RoundedCornerShape(32.dp)
+    val modifier = Modifier
+        .fillMaxWidth()
+        .height(64.dp)
+    when (status.state) {
+        BraceState.ON -> Button(
+            onClick = { onSwitch(BraceState.OFF) },
+            modifier = modifier,
+            shape = shape,
+            colors = ButtonDefaults.buttonColors(containerColor = colors.offContainer, contentColor = colors.offContent),
+        ) {
+            Text(stringResource(R.string.action_take_off), style = MaterialTheme.typography.labelLarge)
+        }
+        BraceState.OFF, BraceState.PAUSED -> {
+            Button(
+                onClick = { onSwitch(BraceState.ON) },
+                modifier = modifier,
+                shape = shape,
+            ) {
+                Text(stringResource(R.string.action_put_on), style = MaterialTheme.typography.labelLarge)
+            }
+            if (status.state == BraceState.PAUSED) {
+                Spacer(Modifier.height(10.dp))
+                OutlinedButton(
+                    onClick = { onSwitch(BraceState.OFF) },
+                    modifier = modifier,
+                    shape = shape,
+                ) {
+                    Text(stringResource(R.string.action_start_off), style = MaterialTheme.typography.labelLarge)
+                }
+            }
+        }
+    }
+}
+
+@Composable
+private fun TodayCard(status: LiveStatus, startHour: Int, onOpen: () -> Unit) {
+    Surface(
+        onClick = onOpen,
+        modifier = Modifier.fillMaxWidth(),
+        shape = MaterialTheme.shapes.large,
+        color = MaterialTheme.colorScheme.surfaceContainerLow,
+    ) {
+        Column(Modifier.padding(16.dp)) {
+            Row(verticalAlignment = Alignment.CenterVertically) {
+                Text(
+                    stringResource(R.string.today_card_title),
+                    style = MaterialTheme.typography.titleMedium,
+                    modifier = Modifier.weight(1f),
+                )
+                Icon(painterResource(R.drawable.ic_chevron_right), contentDescription = null)
+            }
+            Spacer(Modifier.height(12.dp))
+            DayTimelineBar(status.today, startHour, showNow = true)
+            Spacer(Modifier.height(10.dp))
+            Legend()
+            if (status.today.isPartial) {
+                Spacer(Modifier.height(10.dp))
+                Text(
+                    stringResource(R.string.today_partial_note, durationText(status.today.adjustedGoalMs)),
+                    style = MaterialTheme.typography.bodySmall,
+                    color = MaterialTheme.colorScheme.onSurfaceVariant,
+                )
+            }
+        }
+    }
+}
+
+/** "Forgot to switch?": pick when the real change happened. */
+@Composable
+private fun ForgotDialog(
+    status: LiveStatus,
+    clock: DayClock,
+    onDismiss: () -> Unit,
+    onConfirm: (BraceState, Long) -> Unit,
+    onMoveSince: (Long) -> EditError?,
+) {
+    val context = LocalContext.current
+    val resources = LocalResources.current
+    val since = status.since ?: return
+    val current = status.state
+    val target = if (current == BraceState.ON) BraceState.OFF else BraceState.ON
+    val title = stringResource(
+        if (target == BraceState.ON) R.string.forgot_title_put_on else R.string.forgot_title_take_off,
+    )
+    // "When did the current state start?" - used to correct a switch tapped too late.
+    val fixTitle = stringResource(
+        if (current == BraceState.ON) R.string.forgot_title_put_on else R.string.forgot_title_take_off,
+    )
+    var picking by rememberSaveable { mutableStateOf(false) }
+    var fixing by rememberSaveable { mutableStateOf(false) }
+    var error by remember { mutableStateOf<String?>(null) }
+    val now = status.now
+    // Only moments after the current state began make sense for a forgotten switch.
+    val options = listOf(5, 15, 30, 60).filter { now - it * MINUTE_MS > since }
+
+    AlertDialog(
+        onDismissRequest = onDismiss,
+        title = { Text(title) },
+        text = {
+            Column(
+                Modifier.verticalScroll(rememberScrollState()),
+                verticalArrangement = Arrangement.spacedBy(8.dp),
+            ) {
+                for (minutes in options) {
+                    val at = now - minutes * MINUTE_MS
+                    val label = if (minutes == 60) {
+                        stringResource(R.string.forgot_hour_ago)
+                    } else {
+                        stringResource(R.string.forgot_minutes_ago, minutes)
+                    }
+                    OutlinedButton(onClick = { onConfirm(target, at) }, modifier = Modifier.fillMaxWidth()) {
+                        Text("$label · ${Format.clock(context, at)}")
+                    }
+                }
+                OutlinedButton(
+                    onClick = {
+                        error = null
+                        picking = true
+                    },
+                    modifier = Modifier.fillMaxWidth(),
+                ) {
+                    Text(stringResource(R.string.forgot_pick_time))
+                }
+                error?.let {
+                    Text(it, color = MaterialTheme.colorScheme.error, style = MaterialTheme.typography.bodySmall)
+                }
+                HorizontalDivider(Modifier.padding(vertical = 8.dp))
+                Text(
+                    stringResource(
+                        if (current == BraceState.ON) R.string.forgot_current_on else R.string.forgot_current_off,
+                        Format.moment(context, since, now),
+                    ),
+                    style = MaterialTheme.typography.bodyMedium,
+                    color = MaterialTheme.colorScheme.onSurfaceVariant,
+                )
+                TextButton(
+                    onClick = {
+                        error = null
+                        fixing = true
+                    },
+                    contentPadding = PaddingValues(horizontal = 0.dp, vertical = 4.dp),
+                ) {
+                    Text(stringResource(if (current == BraceState.ON) R.string.forgot_fix_put_on else R.string.forgot_fix_take_off))
+                }
+            }
+        },
+        confirmButton = {},
+        dismissButton = { TextButton(onClick = onDismiss) { Text(stringResource(R.string.action_cancel)) } },
+    )
+
+    if (picking) {
+        val initial = Instant.ofEpochMilli(now - 10 * MINUTE_MS).atZone(clock.zone).toLocalTime()
+        TimePickerDialog(
+            title = title,
+            initial = LocalTime.of(initial.hour, initial.minute),
+            is24Hour = DateFormat.is24HourFormat(context),
+            onDismiss = { picking = false },
+            onConfirm = { time ->
+                picking = false
+                val at = clock.lastOccurrence(System.currentTimeMillis(), time)
+                if (at <= since) {
+                    error = resources.getString(R.string.forgot_error_before, Format.moment(context, since))
+                } else {
+                    onConfirm(target, at)
+                }
+            },
+        )
+    }
+    if (fixing) {
+        val initial = Instant.ofEpochMilli(since).atZone(clock.zone).toLocalTime()
+        TimePickerDialog(
+            title = fixTitle,
+            initial = LocalTime.of(initial.hour, initial.minute),
+            is24Hour = DateFormat.is24HourFormat(context),
+            onDismiss = { fixing = false },
+            onConfirm = { time ->
+                fixing = false
+                val at = clock.lastOccurrence(System.currentTimeMillis(), time)
+                when (val e = onMoveSince(at)) {
+                    null -> onDismiss()
+                    EditError.InFuture -> error = resources.getString(R.string.forgot_error_future)
+                    is EditError.OutOfOrder -> error = resources.getString(
+                        R.string.day_error_order,
+                        e.after?.let { Format.moment(context, it) } ?: "–",
+                        e.before?.let { Format.moment(context, it) } ?: "–",
+                    )
+                    else -> Unit
+                }
+            },
+        )
+    }
+}

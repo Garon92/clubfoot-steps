@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Clubfoot Steps – časovač dlah pro děti s PEC</title>
+<meta name="description" content="Jednoduchý a bezplatný časovač dlah pro rodiče dětí s PEC (clubfoot). Bez reklam, bez účtu, bez internetu.">
+<link rel="icon" href="img/favicon-32.png" type="image/png">
+<style>
+  :root { --bg: #F9F6F1; --card: #F3ECE4; --text: #2A2420; --muted: #6B615A; --primary: #3D7A5A; --on-primary: #FFFFFF; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #1C1815; --card: #2A2420; --text: #F1E9E1; --muted: #B9ADA3; --primary: #8FD1AA; --on-primary: #10301F; }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--text); font: 17px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  main { max-width: 960px; margin: 0 auto; padding: 32px 20px 64px; }
+  a { color: var(--primary); }
+  .hero { display: grid; grid-template-columns: 1fr 300px; gap: 40px; align-items: center; }
+  .brand { display: flex; align-items: center; gap: 16px; }
+  .brand img { width: 72px; height: 72px; border-radius: 20px; }
+  h1 { font-size: 40px; line-height: 1.15; margin: 0; }
+  .lead { font-size: 21px; margin: 20px 0; }
+  .shot { width: 100%; border-radius: 28px; box-shadow: 0 12px 40px rgba(0,0,0,.18); }
+  ul { padding-left: 22px; }
+  .badge { display: inline-block; background: var(--primary); color: var(--on-primary); padding: 12px 22px; border-radius: 28px; font-weight: 600; text-decoration: none; margin: 8px 8px 0 0; }
+  .badge.secondary { background: var(--card); color: var(--text); }
+  .note { background: var(--card); border-radius: 20px; padding: 16px 20px; margin: 28px 0; }
+  hr { border: 0; border-top: 1px solid var(--card); margin: 48px 0; }
+  footer { color: var(--muted); font-size: 15px; }
+  @media (max-width: 720px) { .hero { grid-template-columns: 1fr; } .hero figure { max-width: 300px; margin: 0 auto; } h1 { font-size: 32px; } }
+  figure { margin: 0; }
+</style>
+</head>
+<body>
+<main>
+  <section class="hero" lang="cs">
+    <div>
+      <div class="brand"><img src="img/icon-192.png" alt=""><h1>Clubfoot Steps</h1></div>
+      <p class="lead">Jednoduchý časovač dlah pro rodiče dětí s PEC. Zdarma, bez reklam, bez účtu a bez internetu.</p>
+      <ul>
+        <li>Nasazení a sundání dlah jedním dotykem.</li>
+        <li>Vždy vidíte, jak dlouho ještě může být bez dlah a kdy je nasadit.</li>
+        <li>Denní cíl podle ortopeda, historie dní a PDF přehled pro lékaře.</li>
+        <li>Připomínky, widget na plochu a dlaždice v rychlém nastavení.</li>
+        <li>Data zůstávají jen ve vašem telefonu.</li>
+      </ul>
+      <a class="badge" href="https://github.com/Garon92/clubfoot-steps">Zdrojový kód</a>
+      <a class="badge secondary" href="privacy.html">Ochrana soukromí</a>
+    </div>
+    <figure><img class="shot" src="img/today-cs.png" alt="Obrazovka Dnes s odpočtem, jak dlouho ještě může být dítě bez dlah"></figure>
+  </section>
+
+  <div class="note" lang="cs">Aplikace pomáhá hlídat čas nošení dlah. Není to zdravotnický prostředek –
+    režim nošení vždy určuje ošetřující ortoped.</div>
+
+  <hr>
+
+  <section class="hero" lang="en">
+    <div>
+      <h1>A simple brace timer for clubfoot</h1>
+      <p class="lead">For parents of children treated with the Ponseti method. Free, no ads, no account, no internet.</p>
+      <ul>
+        <li>Record putting the braces on and taking them off with one tap.</li>
+        <li>Always see how long they can stay off today.</li>
+        <li>A daily goal from your orthopedist, day history and a PDF report for the doctor.</li>
+        <li>Reminders, a home screen widget and a Quick Settings tile.</li>
+        <li>Your data stays on your phone.</li>
+      </ul>
+      <a class="badge" href="https://github.com/Garon92/clubfoot-steps">Source code</a>
+      <a class="badge secondary" href="privacy.html#en">Privacy policy</a>
+    </div>
+    <figure><img class="shot" src="img/today-en.png" alt="Today screen with a countdown of how long the braces can stay off"></figure>
+  </section>
+
+  <div class="note" lang="en">Clubfoot Steps helps you keep track of brace time. It is not a medical device –
+    always follow your orthopedist's instructions.</div>
+
+  <footer>© 2026 Garon92 · <a href="https://github.com/Garon92/clubfoot-steps/blob/main/LICENSE">MIT License</a></footer>
+</main>
+</body>
+</html>

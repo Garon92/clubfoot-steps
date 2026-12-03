@@ -1,0 +1,128 @@
+# Clubfoot Steps
+
+[![Android CI](https://github.com/Garon92/clubfoot-steps/actions/workflows/android.yml/badge.svg)](https://github.com/Garon92/clubfoot-steps/actions/workflows/android.yml)
+
+**Jednoduchý časovač dlah pro rodiče dětí s PEC (pes equinovarus congenitus, anglicky clubfoot).**
+Zdarma, bez reklam, bez účtu a bez internetu. Všechna data zůstávají v telefonu.
+
+*[English below](#english)*
+
+<p>
+  <img src="store/screenshots/cs/01-today-off.png" width="200" alt="Kolik ještě může být bez dlah">
+  <img src="store/screenshots/cs/02-today-on.png" width="200" alt="Odpočet do splnění cíle">
+  <img src="store/screenshots/cs/03-history.png" width="200" alt="Historie">
+  <img src="store/screenshots/cs/04-day.png" width="200" alt="Detail dne">
+</p>
+
+Po sádrování podle Ponsetiho nosí děti dlahy (abdukční ortézu) zpočátku 23 hodin denně
+a později přes noc a na spaní, často až do čtyř let. Rodiče si celé roky hlídají, jak dlouho
+už jsou dlahy dole a kdy je potřeba je zase nasadit. Clubfoot Steps tohle počítání dělá za ně.
+
+## Co aplikace umí
+
+- **Jedno tlačítko** – „Nasadit dlahy“ / „Sundat dlahy“. Omylem zmáčknuté přepnutí jde do minuty vrátit.
+- **Kolik ještě může být bez dlah** – velký odpočet s časem, kdy je potřeba dlahy nasadit, aby byl splněn denní cíl.
+- **Odpočet do splnění cíle**, když jsou dlahy nasazené, a průběh celého dne na časové ose.
+- **Denní cíl** podle ortopeda (23, 22, 20, 18, 16, 14, 12 h nebo vlastní). Změna cíle platí od daného dne, starší dny si nechávají svůj cíl.
+- **„Zapomněli jste přepnout?“** – zpětné zadání času (před 5–60 min nebo libovolný čas) a oprava času posledního přepnutí.
+- **Historie** – průměr za 7 dní, graf 14 dní, seznam dní. U každého dne lze opravit nebo smazat změny a doplnit zapomenutý úsek (třeba koupání).
+- **Připomínky** – upozornění pár minut předem a ve chvíli, kdy je čas dlahy nasadit. Během pauzy odpočet v oznamovací liště s tlačítkem „Nasadit“.
+- **Widget na plochu** a **dlaždice v rychlém nastavení** – odpočet a přepnutí bez otevírání aplikace.
+- **Přehled pro lékaře** – PDF s denními časy nošení za 7–90 dní, které jde poslat nebo vytisknout. Export do tabulky CSV.
+- **Záloha a obnova** do souboru (třeba při výměně telefonu).
+- Pozastavení sledování (nemoc, sádra, dny bez dlah), nastavitelný začátek dne, světlý i tmavý vzhled.
+- Čeština a angličtina (od Androidu 13 jde jazyk aplikace přepnout zvlášť v nastavení systému).
+
+## Soukromí
+
+Aplikace **nemá oprávnění k internetu**, takže nemůže nic odeslat. Nemá reklamy, analytiku, sledovací
+nástroje ani účty. Zadané údaje (nepovinné jméno dítěte, časy nasazení a sundání, nastavení) jsou uložené
+jen v telefonu. Podrobnosti: [zásady ochrany soukromí](https://garon92.github.io/clubfoot-steps/privacy.html).
+
+## Upozornění
+
+Clubfoot Steps pomáhá hlídat čas nošení dlah. **Není to zdravotnický prostředek** a nenahrazuje rady lékaře.
+Režim nošení vždy určuje ošetřující ortoped.
+
+## Pro vývojáře
+
+Nativní Android aplikace v Kotlinu a Jetpack Compose (Material 3), bez dalších knihoven kromě AndroidX.
+Minimální verze Android 8.0 (API 26), target API 36.
+
+```
+app/src/main/java/app/clubfootsteps/
+  domain/   výpočty: stav, denní statistiky, cíl, úpravy záznamů (bez Androidu, pokryté testy)
+  data/     SQLite databáze, nastavení, záloha JSON/CSV
+  system/   připomínky (AlarmManager), oznámení, přijímače událostí
+  ui/       obrazovky v Compose (Dnes, Historie, Detail dne, Nastavení, Úvod)
+  widget/   widget na plochu
+  tile/     dlaždice rychlého nastavení
+  report/   PDF přehled a sdílení souborů
+```
+
+### Sestavení
+
+Potřebujete JDK 21 a Android SDK (cestu k SDK v `local.properties` nebo v `ANDROID_HOME`).
+
+```bash
+./gradlew :app:testDebugUnitTest     # testy
+./gradlew :app:lintRelease           # lint
+./gradlew :app:assembleDebug         # ladicí APK (app.clubfootsteps.debug)
+./gradlew :app:bundleRelease         # AAB pro Google Play
+```
+
+Ladicí verze se instaluje vedle vydané (má příponu `.debug`) a obsahuje generátor ukázkových dat:
+
+```bash
+adb shell am broadcast -a app.clubfootsteps.debug.SEED_DEMO -p app.clubfootsteps.debug \
+  --es name Ema --ei days 21 --ei goalHours 18 --ei offAgoMinutes 35
+```
+
+### Vydání na Google Play
+
+1. Jednou vytvořte klíč pro nahrávání: `scripts/create-upload-keystore.sh`
+   (zeptá se na heslo a uloží `keystore.properties`, který se necommituje).
+2. Zvyšte `versionCode` a `versionName` v `app/build.gradle.kts`.
+3. `./gradlew :app:bundleRelease` → `app/build/outputs/bundle/release/app-release.aab`.
+
+Texty, grafika a postup v Play Console jsou ve složce [`store/`](store/README.md).
+
+### Překlady
+
+Překlad do dalšího jazyka je vítaný – viz [CONTRIBUTING.md](CONTRIBUTING.md).
+
+---
+
+## English
+
+**Clubfoot Steps is a simple, free brace timer for parents of children with clubfoot** treated with the
+Ponseti method. No ads, no account, no internet permission. All data stays on the phone.
+
+<p>
+  <img src="store/screenshots/en/01-today-off.png" width="200" alt="How long the braces can stay off">
+  <img src="store/screenshots/en/02-today-on.png" width="200" alt="Countdown to the daily goal">
+  <img src="store/screenshots/en/03-history.png" width="200" alt="History">
+  <img src="store/screenshots/en/04-day.png" width="200" alt="Day detail">
+</p>
+
+- One big button to record putting the braces on and taking them off, with a one-minute undo.
+- A countdown of how long the braces can stay off today, and of the time left to reach the daily goal.
+- A daily goal set by your orthopedist (23 h to 12 h, or custom); goal changes apply from that day on.
+- "Forgot to switch?" for entering a change after the fact or correcting the last one.
+- History: 7-day average, 14-day chart, every day editable (fix or delete changes, add a forgotten period).
+- Reminders before and when it is time to put the braces back on, an ongoing countdown notification,
+  a home screen widget and a Quick Settings tile.
+- A PDF report for the doctor, CSV export, backup and restore to a file.
+- Czech and English.
+
+**Privacy:** the app has no internet permission, no analytics, ads, trackers or accounts. See the
+[privacy policy](https://garon92.github.io/clubfoot-steps/privacy.html).
+
+**Not a medical device.** Always follow your orthopedist's instructions.
+
+Build with JDK 21 and the Android SDK: `./gradlew :app:assembleDebug`. Release steps are described in the
+Czech section above and in [`store/`](store/README.md). Translations are welcome, see [CONTRIBUTING.md](CONTRIBUTING.md).
+
+## License
+
+[MIT](LICENSE)
