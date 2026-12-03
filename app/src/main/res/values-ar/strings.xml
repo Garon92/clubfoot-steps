@@ -1,0 +1,279 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Navigation -->
+    <string name="nav_today">اليوم</string>
+    <string name="nav_history">السجل</string>
+    <string name="nav_settings">الإعدادات</string>
+
+    <!-- Common -->
+    <string name="today">اليوم</string>
+    <string name="yesterday">أمس</string>
+    <string name="yesterday_at">أمس الساعة %1$s</string>
+    <string name="tomorrow_at">غدًا الساعة %1$s</string>
+    <string name="duration_hm">%1$d س %2$d د</string>
+    <string name="duration_h">%1$d س</string>
+    <string name="duration_m">%1$d د</string>
+    <string name="action_save">حفظ</string>
+    <string name="action_cancel">إلغاء</string>
+    <string name="action_delete">حذف</string>
+    <string name="action_done">تم</string>
+    <string name="action_continue">متابعة</string>
+    <string name="action_back">رجوع</string>
+    <string name="action_undo">تراجع</string>
+    <string name="action_more">خيارات إضافية</string>
+    <string name="action_ok">حسنًا</string>
+
+    <!-- Brace states -->
+    <string name="brace_state_on">بالحذاء</string>
+    <string name="brace_state_off">بدون الحذاء</string>
+    <string name="state_paused">التتبع متوقف مؤقتًا</string>
+    <string name="state_on_since">بالحذاء منذ %1$s</string>
+    <string name="state_off_since">بدون الحذاء منذ %1$s</string>
+    <string name="state_not_tracked">بدون تتبع</string>
+
+    <!-- Main actions -->
+    <string name="action_put_on">ارتداء الحذاء</string>
+    <string name="action_take_off">خلع الحذاء</string>
+    <string name="action_start_off">بدون الحذاء الآن</string>
+    <string name="action_forgot">نسيت تسجيل التغيير؟</string>
+    <string name="action_pause">إيقاف التتبع مؤقتًا</string>
+    <string name="action_edit_today">تعديل اليوم</string>
+    <string name="snack_put_on">تم ارتداء الحذاء الساعة %1$s</string>
+    <string name="snack_taken_off">تم خلع الحذاء الساعة %1$s</string>
+    <string name="snack_reverted">تم حذف التغيير</string>
+    <string name="snack_paused">تم إيقاف التتبع مؤقتًا</string>
+
+    <!-- Today -->
+    <string name="today_can_stay_off">يمكن البقاء بدون الحذاء</string>
+    <string name="today_put_on_by">أعِد الحذاء قبل %1$s</string>
+    <string name="today_put_on_by_tomorrow">أعِد الحذاء قبل الساعة %1$s غدًا</string>
+    <string name="today_over_limit">تجاوز الوقت المخطط</string>
+    <string name="today_were_due">كان موعد إعادة الحذاء %1$s</string>
+    <string name="today_were_due_yesterday">كان موعد إعادة الحذاء أمس الساعة %1$s</string>
+    <string name="today_until_goal">المتبقي لهدف اليوم</string>
+    <string name="today_goal_at">سيتحقق الهدف في %1$s</string>
+    <string name="today_goal_at_tomorrow">سيتحقق الهدف غدًا الساعة %1$s</string>
+    <string name="today_goal_done">تحقق هدف اليوم</string>
+    <string name="today_paused_title">التتبع متوقف مؤقتًا</string>
+    <string name="today_paused_hint">اضغط على أحد الأزرار بالأسفل للمتابعة.</string>
+    <!-- The four tile labels below share a narrow tile: keep them under about 10 characters. -->
+    <string name="today_tile_worn">بالحذاء</string>
+    <string name="today_tile_off">بدون الحذاء</string>
+    <string name="today_tile_to_goal">حتى الهدف</string>
+    <string name="today_tile_off_left">متاح بدونه</string>
+    <string name="today_tile_goal">الهدف</string>
+    <string name="today_card_title">مجريات اليوم</string>
+    <string name="today_partial_note">جزء من اليوم كان بدون تتبع، لذلك خُفِّض هدف اليوم إلى %1$s.</string>
+    <string name="today_goal_chip">الهدف %1$s يوميًا</string>
+    <string name="legend_on">بالحذاء</string>
+    <string name="legend_off">بدون الحذاء</string>
+    <string name="legend_paused">بدون تتبع</string>
+
+    <!-- Forgot to switch -->
+    <string name="forgot_title_put_on">متى تم ارتداء الحذاء؟</string>
+    <string name="forgot_title_take_off">متى تم خلع الحذاء؟</string>
+    <string name="forgot_minutes_ago">قبل %1$d د</string>
+    <string name="forgot_hour_ago">قبل ساعة</string>
+    <string name="forgot_pick_time">وقت آخر…</string>
+    <string name="forgot_error_before">يجب أن يكون الوقت بعد آخر تغيير (%1$s).</string>
+    <string name="forgot_error_future">لا يمكن أن يكون الوقت في المستقبل.</string>
+    <string name="forgot_current_on">بالحذاء منذ %1$s.</string>
+    <string name="forgot_current_off">بدون الحذاء منذ %1$s.</string>
+    <string name="forgot_fix_put_on">تصحيح وقت ارتداء الحذاء</string>
+    <string name="forgot_fix_take_off">تصحيح وقت خلع الحذاء</string>
+
+    <!-- Day detail -->
+    <string name="day_changes">التغييرات</string>
+    <string name="day_event_on">ارتداء الحذاء</string>
+    <string name="day_event_off">خلع الحذاء</string>
+    <string name="day_event_paused">إيقاف التتبع مؤقتًا</string>
+    <string name="day_continues_on">بالحذاء منذ اليوم السابق</string>
+    <string name="day_continues_off">بدون الحذاء منذ اليوم السابق</string>
+    <string name="day_no_changes">لا توجد تغييرات في هذا اليوم.</string>
+    <string name="day_add_period">إضافة فترة</string>
+    <string name="day_edit_change">تعديل التغيير</string>
+    <string name="day_delete_change_q">حذف هذا التغيير؟</string>
+    <string name="day_error_order">يجب أن يكون الوقت بين %1$s و%2$s.</string>
+    <string name="day_goal_met">تحقق الهدف</string>
+    <string name="day_goal_missed">لم يتحقق الهدف</string>
+    <string name="day_in_progress">لم ينتهِ بعد</string>
+    <string name="day_worn_of_goal">%1$s من %2$s</string>
+    <string name="day_edit_hint">اضغط على أي تغيير لتصحيح وقته أو حذفه.</string>
+
+    <!-- Add period -->
+    <string name="period_title">إضافة فترة</string>
+    <string name="period_hint">مثلًا وقت الاستحمام الذي نسيت تسجيله.</string>
+    <string name="period_from">من</string>
+    <string name="period_to">إلى</string>
+    <string name="period_until_now">حتى الآن</string>
+    <string name="period_error_range">يجب أن تكون النهاية بعد البداية.</string>
+    <string name="period_error_future">لا يمكن أن تمتد الفترة إلى المستقبل.</string>
+
+    <!-- History -->
+    <string name="history_title">السجل</string>
+    <string name="history_week">آخر 7 أيام</string>
+    <string name="history_average">المتوسط %1$s يوميًا</string>
+    <plurals name="history_met">
+        <item quantity="zero">تحقق الهدف في %1$d من أصل %2$d يوم</item>
+        <item quantity="one">تحقق الهدف في %1$d من أصل يوم واحد</item>
+        <item quantity="two">تحقق الهدف في %1$d من أصل يومين</item>
+        <item quantity="few">تحقق الهدف في %1$d من أصل %2$d أيام</item>
+        <item quantity="many">تحقق الهدف في %1$d من أصل %2$d يومًا</item>
+        <item quantity="other">تحقق الهدف في %1$d من أصل %2$d يوم</item>
+    </plurals>
+    <string name="history_not_enough">لا توجد بيانات كافية بعد – سيظهر الملخص بعد أول يوم كامل.</string>
+    <string name="history_two_weeks">آخر 14 يومًا</string>
+    <string name="history_days">الأيام</string>
+    <string name="history_empty">لم يُسجَّل شيء بعد.</string>
+    <string name="history_report">تقرير للطبيب</string>
+
+    <!-- Report -->
+    <string name="report_dialog_title">تقرير للطبيب</string>
+    <string name="report_dialog_text">يُنشئ ملف PDF بأوقات ارتداء الحذاء اليومية، يمكنك إرساله أو طباعته.</string>
+    <plurals name="report_last_days">
+        <item quantity="zero">آخر %1$d يوم</item>
+        <item quantity="one">آخر يوم</item>
+        <item quantity="two">آخر يومين</item>
+        <item quantity="few">آخر %1$d أيام</item>
+        <item quantity="many">آخر %1$d يومًا</item>
+        <item quantity="other">آخر %1$d يوم</item>
+    </plurals>
+    <string name="report_share">مشاركة التقرير</string>
+    <string name="report_title">تقرير ارتداء الحذاء الطبي</string>
+    <string name="report_child">الطفل: %1$s</string>
+    <string name="report_period">الفترة: %1$s – %2$s</string>
+    <string name="report_generated">تاريخ الإنشاء: %1$s</string>
+    <string name="report_col_date">التاريخ</string>
+    <string name="report_col_worn">بالحذاء</string>
+    <string name="report_col_off">بدون الحذاء</string>
+    <string name="report_col_untracked">بدون تتبع</string>
+    <string name="report_col_goal">الهدف</string>
+    <string name="report_col_met">تحقق</string>
+    <string name="report_average">متوسط الارتداء: %1$s يوميًا</string>
+    <plurals name="report_met">
+        <item quantity="zero">تحقق الهدف: %1$d من أصل %2$d يوم</item>
+        <item quantity="one">تحقق الهدف: %1$d من أصل يوم واحد</item>
+        <item quantity="two">تحقق الهدف: %1$d من أصل يومين</item>
+        <item quantity="few">تحقق الهدف: %1$d من أصل %2$d أيام</item>
+        <item quantity="many">تحقق الهدف: %1$d من أصل %2$d يومًا</item>
+        <item quantity="other">تحقق الهدف: %1$d من أصل %2$d يوم</item>
+    </plurals>
+    <string name="report_footer">أُنشئ باستخدام Clubfoot Steps، وهو تطبيق مجاني للأهل وليس جهازًا طبيًا.</string>
+    <string name="report_yes">نعم</string>
+    <string name="report_no">لا</string>
+    <string name="report_empty">لا توجد أيام مُسجَّلة في هذه الفترة بعد.</string>
+
+    <!-- Settings -->
+    <string name="settings_title">الإعدادات</string>
+    <string name="settings_child">الطفل</string>
+    <string name="settings_child_name">الاسم</string>
+    <string name="settings_child_name_hint">مثلًا: ليلى</string>
+    <string name="settings_not_set">غير محدد</string>
+    <string name="settings_schedule">جدول الارتداء</string>
+    <string name="settings_goal">الهدف اليومي</string>
+    <string name="settings_goal_value">%1$s يوميًا</string>
+    <string name="settings_day_start">بداية اليوم الجديد</string>
+    <string name="settings_day_start_desc">الوقت الذي يبدأ فيه العدّ اليومي من جديد. منتصف الليل يناسب معظم العائلات.</string>
+    <string name="settings_reminders">التذكيرات</string>
+    <string name="settings_remind_before">التذكير قبل انتهاء الاستراحة</string>
+    <string name="settings_remind_off">إيقاف</string>
+    <string name="settings_remind_minutes">قبلها بـ%1$d د</string>
+    <string name="settings_notify_limit">التنبيه عند حلول موعد ارتداء الحذاء</string>
+    <string name="settings_ongoing">العد التنازلي في شريط الإشعارات</string>
+    <string name="settings_ongoing_desc">يُظهر كم من الوقت يمكن البقاء بدون الحذاء.</string>
+    <string name="settings_notifications_off">الإشعارات متوقفة</string>
+    <string name="settings_notifications_off_desc">اسمح بالإشعارات لتصلك التذكيرات.</string>
+    <string name="settings_exact">قد تتأخر التذكيرات</string>
+    <string name="settings_exact_desc">اسمح بـ«المنبّهات والتذكيرات» لتصل التذكيرات في وقتها.</string>
+    <string name="settings_allow">السماح</string>
+    <string name="exact_prompt_title">تذكيرات في موعدها تمامًا</string>
+    <string name="exact_prompt_text">قد يؤخر نظام Android التذكيرات بضع دقائق. اسمح بـ«المنبّهات والتذكيرات» وسينبّهك التطبيق في اللحظة التي يحين فيها موعد إعادة الحذاء.</string>
+    <string name="action_not_now">ليس الآن</string>
+    <string name="settings_quick">الوصول السريع</string>
+    <string name="settings_add_widget">إضافة أداة إلى الشاشة الرئيسية</string>
+    <string name="settings_add_widget_desc">العد التنازلي وزر التسجيل مباشرةً على شاشتك الرئيسية.</string>
+    <string name="settings_add_tile">إضافة مربع إلى الإعدادات السريعة</string>
+    <string name="settings_add_tile_desc">سجّل ارتداء الحذاء وخلعه من لوحة الإشعارات.</string>
+    <string name="settings_add_tile_manual">اسحب للأسفل مرتين، واضغط على رمز القلم، ثم اسحب مربع «الحذاء الطبي» إلى الداخل.</string>
+    <string name="settings_appearance">المظهر</string>
+    <string name="settings_theme">السمة</string>
+    <string name="theme_system">حسب النظام</string>
+    <string name="theme_light">فاتح</string>
+    <string name="theme_dark">داكن</string>
+    <string name="settings_language">اللغة</string>
+    <string name="settings_language_desc">اختر لغة التطبيق من إعدادات النظام.</string>
+    <string name="settings_data">بياناتك</string>
+    <string name="settings_data_desc">تبقى كل البيانات على هذا الهاتف. التطبيق لا يتصل بالإنترنت.</string>
+    <string name="settings_export_csv">تصدير جدول (CSV)</string>
+    <string name="settings_backup">نسخ البيانات احتياطيًا</string>
+    <string name="settings_backup_desc">احفظ ملفًا يمكنك منه استعادة البيانات على هاتف جديد.</string>
+    <string name="settings_backup_done">تم حفظ النسخة الاحتياطية</string>
+    <string name="settings_restore">الاستعادة من نسخة احتياطية</string>
+    <string name="settings_restore_q">استبدال كل السجلات والإعدادات الحالية بالنسخة الاحتياطية؟</string>
+    <string name="settings_restore_done">تمت استعادة البيانات</string>
+    <string name="settings_restore_error">هذا الملف ليس نسخة احتياطية من Clubfoot Steps.</string>
+    <string name="settings_delete_all">حذف كل البيانات</string>
+    <string name="settings_delete_all_q">حذف كل السجلات والإعدادات؟ لا يمكن التراجع عن ذلك.</string>
+    <string name="settings_about">حول التطبيق</string>
+    <string name="settings_about_free">مجاني، بلا إعلانات، بلا حساب، مفتوح المصدر.</string>
+    <string name="settings_version">الإصدار %1$s</string>
+    <string name="settings_source">الشيفرة المصدرية والملاحظات</string>
+    <string name="settings_privacy">سياسة الخصوصية</string>
+    <string name="settings_disclaimer">يساعدك تطبيق Clubfoot Steps على متابعة وقت ارتداء الحذاء الطبي، لكنه ليس جهازًا طبيًا – اتبع دائمًا تعليمات طبيب العظام المعالج لطفلك.</string>
+
+    <!-- Goal picker -->
+    <string name="goal_title">الهدف اليومي</string>
+    <string name="goal_desc">كم ساعة يوميًا يجب ارتداء الحذاء الطبي؟ اتبع نصيحة الطبيب.</string>
+    <string name="goal_custom">مخصص</string>
+    <string name="goal_applies_from_today">يسري الهدف الجديد بدءًا من اليوم. أما الأيام السابقة فتبقى بهدفها السابق.</string>
+
+    <!-- Onboarding -->
+    <string name="onb_subtitle">مؤقت بسيط للحذاء الطبي للأطفال المصابين بالقدم الحنفاء</string>
+    <string name="onb_point_1">سجّل ارتداء الحذاء وخلعه بلمسة واحدة.</string>
+    <string name="onb_point_2">اعرف دائمًا كم من الوقت يمكن البقاء بدون الحذاء اليوم.</string>
+    <string name="onb_point_3">مجاني، بلا إعلانات وبلا حساب. تبقى بياناتك على هاتفك.</string>
+    <string name="onb_start">لنبدأ</string>
+    <string name="onb_name_title">ما اسم طفلك؟</string>
+    <string name="onb_name_desc">اختياري – يظهر داخل التطبيق فقط.</string>
+    <string name="onb_goal_title">كم ساعة يوميًا؟</string>
+    <string name="onb_goal_desc">يحدد طبيب العظام الجدول – عادةً 23 ساعة يوميًا في البداية، ثم أثناء نوم الليل والقيلولة (12–14 ساعة).</string>
+    <string name="onb_now_title">هل يرتدي طفلك الحذاء الطبي الآن؟</string>
+    <string name="onb_yes_on">نعم، يرتديه</string>
+    <string name="onb_no_off">لا، لا يرتديه</string>
+    <string name="onb_since">منذ متى</string>
+    <string name="onb_since_now">الآن</string>
+    <string name="onb_since_hint">إذا كنت تعرف الوقت، فسيكون العد التنازلي صحيحًا من البداية.</string>
+    <string name="onb_finish">بدء التتبع</string>
+    <string name="onb_step">الخطوة %1$d من %2$d</string>
+
+    <!-- Notifications -->
+    <string name="notif_channel_reminders">التذكيرات</string>
+    <string name="notif_channel_reminders_desc">موعد إعادة الحذاء الطبي</string>
+    <string name="notif_channel_status">العد التنازلي</string>
+    <string name="notif_channel_status_desc">عدّ تنازلي مستمر أثناء البقاء بدون الحذاء</string>
+    <string name="notif_reminder_title">موعد الحذاء بعد %1$d د</string>
+    <string name="notif_reminder_text">أعِد الحذاء قبل %1$s لتحقيق هدف اليوم.</string>
+    <string name="notif_limit_title">حان وقت ارتداء الحذاء</string>
+    <string name="notif_limit_text">انتهت الاستراحة المخططة.</string>
+    <string name="notif_limit_text_soon">تنتهي الاستراحة الساعة %1$s.</string>
+    <string name="notif_status_title">بدون الحذاء منذ %1$s</string>
+    <string name="notif_status_text">أعِد الحذاء قبل %1$s</string>
+    <string name="notif_status_over">انتهى الوقت المخطط الساعة %1$s</string>
+    <string name="notif_action_put_on">ارتداء الحذاء</string>
+
+    <!-- Widget and tile -->
+    <string name="widget_description">حالة الحذاء الطبي مع عد تنازلي وزر سريع</string>
+    <string name="widget_put_on">ارتداء</string>
+    <string name="widget_take_off">خلع</string>
+    <string name="widget_goal_done">تحقق الهدف ✓</string>
+    <string name="widget_until_goal">حتى هدف اليوم</string>
+    <string name="widget_by">أعِده قبل %1$s</string>
+    <string name="widget_over">تجاوز الوقت المخطط</string>
+    <string name="widget_paused">التتبع متوقف</string>
+    <string name="widget_preview_caption">يمكن البقاء بدونه</string>
+    <string name="tile_label">الحذاء الطبي</string>
+    <string name="tile_on">في القدمين</string>
+    <string name="tile_off_until">مخلوع · حتى %1$s</string>
+    <string name="tile_paused">متوقف مؤقتًا</string>
+</resources>

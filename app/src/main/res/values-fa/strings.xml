@@ -1,0 +1,267 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Navigation -->
+    <string name="nav_today">امروز</string>
+    <string name="nav_history">تاریخچه</string>
+    <string name="nav_settings">تنظیمات</string>
+
+    <!-- Common -->
+    <string name="today">امروز</string>
+    <string name="yesterday">دیروز</string>
+    <string name="yesterday_at">دیروز ساعت %1$s</string>
+    <string name="tomorrow_at">فردا ساعت %1$s</string>
+    <string name="duration_hm">%1$d ساعت %2$d دقیقه</string>
+    <string name="duration_h">%1$d ساعت</string>
+    <string name="duration_m">%1$d دقیقه</string>
+    <string name="action_save">ذخیره</string>
+    <string name="action_cancel">لغو</string>
+    <string name="action_delete">حذف</string>
+    <string name="action_done">تمام</string>
+    <string name="action_continue">ادامه</string>
+    <string name="action_back">بازگشت</string>
+    <string name="action_undo">واگرد</string>
+    <string name="action_more">گزینه‌های بیشتر</string>
+    <string name="action_ok">تأیید</string>
+
+    <!-- Brace states -->
+    <string name="brace_state_on">با بریس</string>
+    <string name="brace_state_off">بدون بریس</string>
+    <string name="state_paused">ثبت متوقف شده</string>
+    <string name="state_on_since">با بریس از %1$s</string>
+    <string name="state_off_since">بدون بریس از %1$s</string>
+    <string name="state_not_tracked">ثبت‌نشده</string>
+
+    <!-- Main actions -->
+    <string name="action_put_on">بستن بریس</string>
+    <string name="action_take_off">باز کردن بریس</string>
+    <string name="action_start_off">بریس الان باز است</string>
+    <string name="action_forgot">یادتان رفت ثبت کنید؟</string>
+    <string name="action_pause">توقف موقت ثبت</string>
+    <string name="action_edit_today">ویرایش امروز</string>
+    <string name="snack_put_on">بریس ساعت %1$s بسته شد</string>
+    <string name="snack_taken_off">بریس ساعت %1$s باز شد</string>
+    <string name="snack_reverted">تغییر حذف شد</string>
+    <string name="snack_paused">ثبت موقتاً متوقف شد</string>
+
+    <!-- Today -->
+    <string name="today_can_stay_off">هنوز می‌تواند بدون بریس باشد</string>
+    <string name="today_put_on_by">بریس را تا %1$s ببندید</string>
+    <string name="today_put_on_by_tomorrow">بریس را تا فردا ساعت %1$s ببندید</string>
+    <string name="today_over_limit">بیش از زمان تعیین‌شده</string>
+    <string name="today_were_due">بریس باید تا %1$s بسته می‌شد</string>
+    <string name="today_were_due_yesterday">بریس باید دیروز تا ساعت %1$s بسته می‌شد</string>
+    <string name="today_until_goal">مانده تا هدف امروز</string>
+    <string name="today_goal_at">هدف در %1$s کامل می‌شود</string>
+    <string name="today_goal_at_tomorrow">هدف فردا ساعت %1$s کامل می‌شود</string>
+    <string name="today_goal_done">به هدف امروز رسیدید</string>
+    <string name="today_paused_title">ثبت متوقف شده است</string>
+    <string name="today_paused_hint">برای ادامه، یکی از دکمه‌های پایین را بزنید.</string>
+    <!-- The four tile labels below share a narrow tile: keep them under about 10 characters. -->
+    <string name="today_tile_worn">با بریس</string>
+    <string name="today_tile_off">بدون بریس</string>
+    <string name="today_tile_to_goal">تا هدف</string>
+    <string name="today_tile_off_left">وقت آزاد</string>
+    <string name="today_tile_goal">هدف</string>
+    <string name="today_card_title">روند امروز</string>
+    <string name="today_partial_note">بخشی از امروز ثبت نشده، برای همین هدف امروز به %1$s کم شد.</string>
+    <string name="today_goal_chip">هدف: %1$s در روز</string>
+    <string name="legend_on">با بریس</string>
+    <string name="legend_off">بدون بریس</string>
+    <string name="legend_paused">ثبت‌نشده</string>
+
+    <!-- Forgot to switch -->
+    <string name="forgot_title_put_on">بریس را چه ساعتی بستید؟</string>
+    <string name="forgot_title_take_off">بریس را چه ساعتی باز کردید؟</string>
+    <string name="forgot_minutes_ago">%1$d دقیقه پیش</string>
+    <string name="forgot_hour_ago">یک ساعت پیش</string>
+    <string name="forgot_pick_time">زمان دیگر…</string>
+    <string name="forgot_error_before">زمان باید بعد از آخرین تغییر (%1$s) باشد.</string>
+    <string name="forgot_error_future">زمان نمی‌تواند در آینده باشد.</string>
+    <string name="forgot_current_on">با بریس از %1$s.</string>
+    <string name="forgot_current_off">بدون بریس از %1$s.</string>
+    <string name="forgot_fix_put_on">اصلاح زمان بستن بریس</string>
+    <string name="forgot_fix_take_off">اصلاح زمان باز کردن بریس</string>
+
+    <!-- Day detail -->
+    <string name="day_changes">تغییرات</string>
+    <string name="day_event_on">بستن بریس</string>
+    <string name="day_event_off">باز کردن بریس</string>
+    <string name="day_event_paused">توقف ثبت</string>
+    <string name="day_continues_on">با بریس از روز قبل</string>
+    <string name="day_continues_off">بدون بریس از روز قبل</string>
+    <string name="day_no_changes">این روز تغییری نداشت.</string>
+    <string name="day_add_period">افزودن بازه</string>
+    <string name="day_edit_change">ویرایش تغییر</string>
+    <string name="day_delete_change_q">این تغییر حذف شود؟</string>
+    <string name="day_error_order">زمان باید بین %1$s و %2$s باشد.</string>
+    <string name="day_goal_met">هدف محقق شد</string>
+    <string name="day_goal_missed">هدف محقق نشد</string>
+    <string name="day_in_progress">در جریان</string>
+    <string name="day_worn_of_goal">%1$s از %2$s</string>
+    <string name="day_edit_hint">برای اصلاح زمان یا حذف، روی تغییر ضربه بزنید.</string>
+
+    <!-- Add period -->
+    <string name="period_title">افزودن بازه</string>
+    <string name="period_hint">مثلاً حمامی که یادتان رفت ثبت کنید.</string>
+    <string name="period_from">از</string>
+    <string name="period_to">تا</string>
+    <string name="period_until_now">تا الان</string>
+    <string name="period_error_range">پایان باید بعد از شروع باشد.</string>
+    <string name="period_error_future">بازه نمی‌تواند به آینده برسد.</string>
+
+    <!-- History -->
+    <string name="history_title">تاریخچه</string>
+    <string name="history_week">۷ روز گذشته</string>
+    <string name="history_average">میانگین %1$s در روز</string>
+    <plurals name="history_met">
+        <item quantity="one">هدف در %1$d از %2$d روز محقق شد</item>
+        <item quantity="other">هدف در %1$d از %2$d روز محقق شد</item>
+    </plurals>
+    <string name="history_not_enough">هنوز داده کافی نیست – خلاصه بعد از اولین روز کامل نمایش داده می‌شود.</string>
+    <string name="history_two_weeks">۱۴ روز گذشته</string>
+    <string name="history_days">روزها</string>
+    <string name="history_empty">هنوز چیزی ثبت نشده است.</string>
+    <string name="history_report">گزارش برای پزشک</string>
+
+    <!-- Report -->
+    <string name="report_dialog_title">گزارش برای پزشک</string>
+    <string name="report_dialog_text">یک فایل PDF از ساعت‌های روزانهٔ استفاده از بریس می‌سازد که می‌توانید آن را بفرستید یا چاپ کنید.</string>
+    <plurals name="report_last_days">
+        <item quantity="one">%1$d روز گذشته</item>
+        <item quantity="other">%1$d روز گذشته</item>
+    </plurals>
+    <string name="report_share">اشتراک‌گذاری گزارش</string>
+    <string name="report_title">گزارش استفاده از بریس</string>
+    <string name="report_child">کودک: %1$s</string>
+    <string name="report_period">دوره: %1$s – %2$s</string>
+    <string name="report_generated">تاریخ تهیه: %1$s</string>
+    <string name="report_col_date">تاریخ</string>
+    <string name="report_col_worn">با بریس</string>
+    <string name="report_col_off">بدون بریس</string>
+    <string name="report_col_untracked">ثبت‌نشده</string>
+    <string name="report_col_goal">هدف</string>
+    <string name="report_col_met">محقق شد</string>
+    <string name="report_average">میانگین استفاده: %1$s در روز</string>
+    <plurals name="report_met">
+        <item quantity="one">هدف محقق شد: %1$d از %2$d روز</item>
+        <item quantity="other">هدف محقق شد: %1$d از %2$d روز</item>
+    </plurals>
+    <string name="report_footer">تهیه‌شده با Clubfoot Steps، برنامه‌ای رایگان برای والدین. این برنامه وسیلهٔ پزشکی نیست.</string>
+    <string name="report_yes">بله</string>
+    <string name="report_no">خیر</string>
+    <string name="report_empty">هنوز هیچ روز ثبت‌شده‌ای در این دوره نیست.</string>
+
+    <!-- Settings -->
+    <string name="settings_title">تنظیمات</string>
+    <string name="settings_child">کودک</string>
+    <string name="settings_child_name">نام</string>
+    <string name="settings_child_name_hint">مثلاً سارا</string>
+    <string name="settings_not_set">تنظیم نشده</string>
+    <string name="settings_schedule">برنامهٔ بریس</string>
+    <string name="settings_goal">هدف روزانه</string>
+    <string name="settings_goal_value">%1$s در روز</string>
+    <string name="settings_day_start">شروع روز جدید</string>
+    <string name="settings_day_start_desc">ساعتی که شمارش روزانه از نو شروع می‌شود. نیمه‌شب برای بیشتر خانواده‌ها مناسب است.</string>
+    <string name="settings_reminders">یادآوری‌ها</string>
+    <string name="settings_remind_before">یادآوری پیش از پایان استراحت</string>
+    <string name="settings_remind_off">خاموش</string>
+    <string name="settings_remind_minutes">%1$d دقیقه قبل</string>
+    <string name="settings_notify_limit">اعلان وقتی زمان بستن بریس رسید</string>
+    <string name="settings_ongoing">شمارش معکوس در نوار اعلان</string>
+    <string name="settings_ongoing_desc">نشان می‌دهد چقدر دیگر می‌توان بدون بریس بود.</string>
+    <string name="settings_notifications_off">اعلان‌ها خاموش است</string>
+    <string name="settings_notifications_off_desc">اجازهٔ اعلان بدهید تا یادآوری‌ها به شما برسد.</string>
+    <string name="settings_exact">یادآوری‌ها ممکن است دیر برسند</string>
+    <string name="settings_exact_desc">اجازهٔ «زنگ‌های هشدار و یادآوری‌ها» را بدهید تا یادآوری‌ها سر وقت برسند.</string>
+    <string name="settings_allow">اجازه دادن</string>
+    <string name="exact_prompt_title">یادآوری‌ها درست سر وقت</string>
+    <string name="exact_prompt_text">اندروید ممکن است یادآوری‌ها را چند دقیقه دیرتر نشان دهد. اگر اجازهٔ «زنگ‌های هشدار و یادآوری‌ها» را بدهید، برنامه درست همان لحظه‌ای که باید بریس را دوباره ببندید به شما خبر می‌دهد.</string>
+    <string name="action_not_now">الان نه</string>
+    <string name="settings_quick">دسترسی سریع</string>
+    <string name="settings_add_widget">افزودن ابزارک به صفحهٔ اصلی</string>
+    <string name="settings_add_widget_desc">شمارش معکوس و یک دکمه، مستقیم روی صفحهٔ اصلی.</string>
+    <string name="settings_add_tile">افزودن کاشی به تنظیمات سریع</string>
+    <string name="settings_add_tile_desc">بستن و باز کردن بریس را از کشوی اعلان‌ها ثبت کنید.</string>
+    <string name="settings_add_tile_manual">دو بار به پایین بکشید، روی مداد ضربه بزنید و کاشی «بریس» را به داخل بکشید.</string>
+    <string name="settings_appearance">ظاهر</string>
+    <string name="settings_theme">طرح زمینه</string>
+    <string name="theme_system">پیش‌فرض سیستم</string>
+    <string name="theme_light">روشن</string>
+    <string name="theme_dark">تیره</string>
+    <string name="settings_language">زبان</string>
+    <string name="settings_language_desc">زبان برنامه را در تنظیمات سیستم انتخاب کنید.</string>
+    <string name="settings_data">داده‌های شما</string>
+    <string name="settings_data_desc">همه‌چیز روی همین گوشی می‌ماند. برنامه به اینترنت دسترسی ندارد.</string>
+    <string name="settings_export_csv">خروجی جدول (CSV)</string>
+    <string name="settings_backup">پشتیبان‌گیری از داده‌ها</string>
+    <string name="settings_backup_desc">فایلی ذخیره کنید که بتوانید آن را در گوشی جدید بازیابی کنید.</string>
+    <string name="settings_backup_done">پشتیبان ذخیره شد</string>
+    <string name="settings_restore">بازیابی از پشتیبان</string>
+    <string name="settings_restore_q">همهٔ سوابق و تنظیمات فعلی با نسخهٔ پشتیبان جایگزین شود؟</string>
+    <string name="settings_restore_done">داده‌ها بازیابی شد</string>
+    <string name="settings_restore_error">این فایل پشتیبان Clubfoot Steps نیست.</string>
+    <string name="settings_delete_all">حذف همهٔ داده‌ها</string>
+    <string name="settings_delete_all_q">همهٔ سوابق و تنظیمات حذف شود؟ این کار قابل بازگشت نیست.</string>
+    <string name="settings_about">درباره</string>
+    <string name="settings_about_free">رایگان، بدون تبلیغات، بدون حساب کاربری، متن‌باز.</string>
+    <string name="settings_version">نسخهٔ %1$s</string>
+    <string name="settings_source">کد منبع و بازخورد</string>
+    <string name="settings_privacy">سیاست حفظ حریم خصوصی</string>
+    <string name="settings_disclaimer">برنامهٔ Clubfoot Steps به شما کمک می‌کند زمان استفاده از بریس را دنبال کنید. این برنامه وسیلهٔ پزشکی نیست – همیشه طبق دستور پزشک ارتوپد عمل کنید.</string>
+
+    <!-- Goal picker -->
+    <string name="goal_title">هدف روزانه</string>
+    <string name="goal_desc">بریس باید روزی چند ساعت بسته باشد؟ طبق توصیهٔ پزشک عمل کنید.</string>
+    <string name="goal_custom">دلخواه</string>
+    <string name="goal_applies_from_today">هدف جدید از امروز اعمال می‌شود. روزهای قبل با هدف خودشان می‌مانند.</string>
+
+    <!-- Onboarding -->
+    <string name="onb_subtitle">زمان‌سنج سادهٔ بریس برای کودکان مبتلا به پاچنبری</string>
+    <string name="onb_point_1">بستن و باز کردن بریس را با یک لمس ثبت کنید.</string>
+    <string name="onb_point_2">همیشه می‌بینید امروز چقدر دیگر می‌شود بدون بریس بود.</string>
+    <string name="onb_point_3">رایگان، بدون تبلیغات و بدون حساب کاربری. داده‌هایتان روی گوشی خودتان می‌ماند.</string>
+    <string name="onb_start">شروع کنیم</string>
+    <string name="onb_name_title">اسم فرزندتان چیست؟</string>
+    <string name="onb_name_desc">اختیاری – فقط داخل برنامه نشان داده می‌شود.</string>
+    <string name="onb_goal_title">روزی چند ساعت؟</string>
+    <string name="onb_goal_desc">برنامه را پزشک ارتوپد تعیین می‌کند – معمولاً اول ۲۳ ساعت در روز و بعد شب‌ها و موقع خواب روزانه (۱۲–۱۴ ساعت).</string>
+    <string name="onb_now_title">الان بریس بسته است؟</string>
+    <string name="onb_yes_on">بله، بسته است</string>
+    <string name="onb_no_off">نه، باز است</string>
+    <string name="onb_since">از چه ساعتی</string>
+    <string name="onb_since_now">همین الان</string>
+    <string name="onb_since_hint">اگر بدانید از چه ساعتی، شمارش معکوس از همان اول درست خواهد بود.</string>
+    <string name="onb_finish">شروع ثبت</string>
+    <string name="onb_step">مرحلهٔ %1$d از %2$d</string>
+
+    <!-- Notifications -->
+    <string name="notif_channel_reminders">یادآوری‌ها</string>
+    <string name="notif_channel_reminders_desc">زمان بستن دوبارهٔ بریس</string>
+    <string name="notif_channel_status">شمارش معکوس</string>
+    <string name="notif_channel_status_desc">شمارش معکوس دائمی تا وقتی بریس باز است</string>
+    <string name="notif_reminder_title">%1$d دقیقهٔ دیگر بریس را ببندید</string>
+    <string name="notif_reminder_text">بریس را تا %1$s ببندید تا به هدف امروز برسید.</string>
+    <string name="notif_limit_title">وقت بستن بریس است</string>
+    <string name="notif_limit_text">زمان استراحت تعیین‌شده تمام شد.</string>
+    <string name="notif_limit_text_soon">استراحت ساعت %1$s تمام می‌شود.</string>
+    <string name="notif_status_title">بدون بریس از %1$s</string>
+    <string name="notif_status_text">بریس را تا %1$s ببندید</string>
+    <string name="notif_status_over">زمان تعیین‌شده ساعت %1$s تمام شد</string>
+    <string name="notif_action_put_on">بستن بریس</string>
+
+    <!-- Widget and tile -->
+    <string name="widget_description">وضعیت بریس با شمارش معکوس و دکمهٔ سریع</string>
+    <string name="widget_put_on">بستن</string>
+    <string name="widget_take_off">باز کردن</string>
+    <string name="widget_goal_done">هدف محقق شد ✓</string>
+    <string name="widget_until_goal">تا هدف امروز</string>
+    <string name="widget_by">بستن تا %1$s</string>
+    <string name="widget_over">بیش از زمان تعیین‌شده</string>
+    <string name="widget_paused">ثبت متوقف شده</string>
+    <string name="widget_preview_caption">می‌تواند بدون بریس باشد</string>
+    <string name="tile_label">بریس</string>
+    <string name="tile_on">بسته</string>
+    <string name="tile_off_until">باز · تا %1$s</string>
+    <string name="tile_paused">متوقف</string>
+</resources>

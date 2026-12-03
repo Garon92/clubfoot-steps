@@ -1,0 +1,264 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Navigation -->
+    <string name="nav_today">今天</string>
+    <string name="nav_history">历史</string>
+    <string name="nav_settings">设置</string>
+
+    <!-- Common -->
+    <string name="today">今天</string>
+    <string name="yesterday">昨天</string>
+    <string name="yesterday_at">昨天 %1$s</string>
+    <string name="tomorrow_at">明天 %1$s</string>
+    <string name="duration_hm">%1$d小时%2$d分</string>
+    <string name="duration_h">%1$d小时</string>
+    <string name="duration_m">%1$d分钟</string>
+    <string name="action_save">保存</string>
+    <string name="action_cancel">取消</string>
+    <string name="action_delete">删除</string>
+    <string name="action_done">完成</string>
+    <string name="action_continue">继续</string>
+    <string name="action_back">返回</string>
+    <string name="action_undo">撤销</string>
+    <string name="action_more">更多选项</string>
+    <string name="action_ok">确定</string>
+
+    <!-- Brace states -->
+    <string name="brace_state_on">穿着支具</string>
+    <string name="brace_state_off">未穿支具</string>
+    <string name="state_paused">记录已暂停</string>
+    <string name="state_on_since">%1$s 起穿着支具</string>
+    <string name="state_off_since">%1$s 起未穿支具</string>
+    <string name="state_not_tracked">未记录</string>
+
+    <!-- Main actions -->
+    <string name="action_put_on">穿上支具</string>
+    <string name="action_take_off">脱下支具</string>
+    <string name="action_start_off">现在没穿支具</string>
+    <string name="action_forgot">忘记记录了？</string>
+    <string name="action_pause">暂停记录</string>
+    <string name="action_edit_today">修改今天的记录</string>
+    <string name="snack_put_on">已于 %1$s 穿上支具</string>
+    <string name="snack_taken_off">已于 %1$s 脱下支具</string>
+    <string name="snack_reverted">已撤销刚才的操作</string>
+    <string name="snack_paused">记录已暂停</string>
+
+    <!-- Today -->
+    <string name="today_can_stay_off">还可以不穿支具</string>
+    <string name="today_put_on_by">最晚 %1$s 穿上</string>
+    <string name="today_put_on_by_tomorrow">最晚明天 %1$s 穿上</string>
+    <string name="today_over_limit">已超出计划时间</string>
+    <string name="today_were_due">本应在 %1$s 穿上支具</string>
+    <string name="today_were_due_yesterday">本应在昨天 %1$s 穿上支具</string>
+    <string name="today_until_goal">距今日目标还差</string>
+    <string name="today_goal_at">预计 %1$s 达成目标</string>
+    <string name="today_goal_at_tomorrow">预计明天 %1$s 达成目标</string>
+    <string name="today_goal_done">今日目标已达成</string>
+    <string name="today_paused_title">记录已暂停</string>
+    <string name="today_paused_hint">点按下方按钮即可继续。</string>
+    <!-- The four tile labels below share a narrow tile: keep them under about 10 characters. -->
+    <string name="today_tile_worn">已穿时长</string>
+    <string name="today_tile_off">未穿时长</string>
+    <string name="today_tile_to_goal">距目标</string>
+    <string name="today_tile_off_left">还可不穿</string>
+    <string name="today_tile_goal">目标</string>
+    <string name="today_card_title">今日时间线</string>
+    <string name="today_partial_note">今天有部分时间未记录，因此今日目标按比例降为 %1$s。</string>
+    <string name="today_goal_chip">目标：每天 %1$s</string>
+    <string name="legend_on">穿着支具</string>
+    <string name="legend_off">未穿支具</string>
+    <string name="legend_paused">未记录</string>
+
+    <!-- Forgot to switch -->
+    <string name="forgot_title_put_on">支具是什么时候穿上的？</string>
+    <string name="forgot_title_take_off">支具是什么时候脱下的？</string>
+    <string name="forgot_minutes_ago">%1$d分钟前</string>
+    <string name="forgot_hour_ago">1小时前</string>
+    <string name="forgot_pick_time">其他时间…</string>
+    <string name="forgot_error_before">时间必须晚于上一条记录（%1$s）。</string>
+    <string name="forgot_error_future">不能选择将来的时间。</string>
+    <string name="forgot_current_on">%1$s 起穿着支具。</string>
+    <string name="forgot_current_off">%1$s 起未穿支具。</string>
+    <string name="forgot_fix_put_on">更正穿上的时间</string>
+    <string name="forgot_fix_take_off">更正脱下的时间</string>
+
+    <!-- Day detail -->
+    <string name="day_changes">穿脱记录</string>
+    <string name="day_event_on">穿上</string>
+    <string name="day_event_off">脱下</string>
+    <string name="day_event_paused">暂停记录</string>
+    <string name="day_continues_on">从前一天起一直穿着支具</string>
+    <string name="day_continues_off">从前一天起一直未穿支具</string>
+    <string name="day_no_changes">这一天没有穿脱记录。</string>
+    <string name="day_add_period">添加时段</string>
+    <string name="day_edit_change">修改记录</string>
+    <string name="day_delete_change_q">删除这条记录？</string>
+    <string name="day_error_order">时间必须在 %1$s 和 %2$s 之间。</string>
+    <string name="day_goal_met">已达标</string>
+    <string name="day_goal_missed">未达标</string>
+    <string name="day_in_progress">进行中</string>
+    <string name="day_worn_of_goal">%1$s / %2$s</string>
+    <string name="day_edit_hint">点按一条记录，可以更正时间或将其删除。</string>
+
+    <!-- Add period -->
+    <string name="period_title">添加时段</string>
+    <string name="period_hint">例如忘记记录的洗澡时间。</string>
+    <string name="period_from">开始</string>
+    <string name="period_to">结束</string>
+    <string name="period_until_now">一直到现在</string>
+    <string name="period_error_range">结束时间必须晚于开始时间。</string>
+    <string name="period_error_future">时段不能延续到将来。</string>
+
+    <!-- History -->
+    <string name="history_title">历史</string>
+    <string name="history_week">最近7天</string>
+    <string name="history_average">平均每天 %1$s</string>
+    <plurals name="history_met">
+        <item quantity="other">%2$d天中有%1$d天达标</item>
+    </plurals>
+    <string name="history_not_enough">数据还不够，满一整天后就会显示汇总。</string>
+    <string name="history_two_weeks">最近14天</string>
+    <string name="history_days">每日记录</string>
+    <string name="history_empty">还没有任何记录。</string>
+    <string name="history_report">给医生的报告</string>
+
+    <!-- Report -->
+    <string name="report_dialog_title">给医生的报告</string>
+    <string name="report_dialog_text">生成一份包含每日穿戴时长的 PDF，可以发送或打印。</string>
+    <plurals name="report_last_days">
+        <item quantity="other">最近%1$d天</item>
+    </plurals>
+    <string name="report_share">分享报告</string>
+    <string name="report_title">支具穿戴报告</string>
+    <string name="report_child">孩子：%1$s</string>
+    <string name="report_period">时间范围：%1$s 至 %2$s</string>
+    <string name="report_generated">生成日期：%1$s</string>
+    <string name="report_col_date">日期</string>
+    <string name="report_col_worn">已穿时长</string>
+    <string name="report_col_off">未穿时长</string>
+    <string name="report_col_untracked">未记录</string>
+    <string name="report_col_goal">目标</string>
+    <string name="report_col_met">达标</string>
+    <string name="report_average">平均穿戴：每天 %1$s</string>
+    <plurals name="report_met">
+        <item quantity="other">达标：%2$d天中有%1$d天</item>
+    </plurals>
+    <string name="report_footer">由 Clubfoot Steps 生成，这是一款为家长打造的免费应用。本应用不是医疗器械。</string>
+    <string name="report_yes">是</string>
+    <string name="report_no">否</string>
+    <string name="report_empty">这段时间内还没有已记录的日子。</string>
+
+    <!-- Settings -->
+    <string name="settings_title">设置</string>
+    <string name="settings_child">孩子</string>
+    <string name="settings_child_name">名字</string>
+    <string name="settings_child_name_hint">例如：乐乐</string>
+    <string name="settings_not_set">未设置</string>
+    <string name="settings_schedule">穿戴计划</string>
+    <string name="settings_goal">每日目标</string>
+    <string name="settings_goal_value">每天 %1$s</string>
+    <string name="settings_day_start">新一天开始时间</string>
+    <string name="settings_day_start_desc">每日统计从这个时间重新开始。大多数家庭选午夜就可以。</string>
+    <string name="settings_reminders">提醒</string>
+    <string name="settings_remind_before">穿回支具前提醒</string>
+    <string name="settings_remind_off">关闭</string>
+    <string name="settings_remind_minutes">提前%1$d分钟</string>
+    <string name="settings_notify_limit">该穿支具时通知我</string>
+    <string name="settings_ongoing">通知栏倒计时</string>
+    <string name="settings_ongoing_desc">显示还可以不穿支具多久。</string>
+    <string name="settings_notifications_off">通知已关闭</string>
+    <string name="settings_notifications_off_desc">请允许通知，这样才能及时收到提醒。</string>
+    <string name="settings_exact">提醒可能会延迟</string>
+    <string name="settings_exact_desc">请允许“闹钟和提醒”，让提醒准时到达。</string>
+    <string name="settings_allow">允许</string>
+    <string name="exact_prompt_title">准时提醒</string>
+    <string name="exact_prompt_text">Android 可能会把提醒推迟几分钟。允许“闹钟和提醒”后，应用会在该重新穿上支具时准时提醒您。</string>
+    <string name="action_not_now">暂不</string>
+    <string name="settings_quick">快捷入口</string>
+    <string name="settings_add_widget">添加桌面小组件</string>
+    <string name="settings_add_widget_desc">直接在桌面上显示倒计时和按钮。</string>
+    <string name="settings_add_tile">添加快捷设置图块</string>
+    <string name="settings_add_tile_desc">在通知栏里直接切换支具状态。</string>
+    <string name="settings_add_tile_manual">从屏幕顶部向下滑动两次，点按铅笔图标，然后把“支具”图块拖进去。</string>
+    <string name="settings_appearance">外观</string>
+    <string name="settings_theme">主题</string>
+    <string name="theme_system">跟随系统</string>
+    <string name="theme_light">浅色</string>
+    <string name="theme_dark">深色</string>
+    <string name="settings_language">语言</string>
+    <string name="settings_language_desc">请在系统设置中选择应用语言。</string>
+    <string name="settings_data">您的数据</string>
+    <string name="settings_data_desc">所有数据都只保存在这部手机上。本应用无法访问互联网。</string>
+    <string name="settings_export_csv">导出表格（CSV）</string>
+    <string name="settings_backup">备份数据</string>
+    <string name="settings_backup_desc">保存一个备份文件，换新手机后可以恢复。</string>
+    <string name="settings_backup_done">备份已保存</string>
+    <string name="settings_restore">从备份恢复</string>
+    <string name="settings_restore_q">用备份替换当前的所有记录和设置？</string>
+    <string name="settings_restore_done">数据已恢复</string>
+    <string name="settings_restore_error">此文件不是 Clubfoot Steps 的备份。</string>
+    <string name="settings_delete_all">删除所有数据</string>
+    <string name="settings_delete_all_q">删除所有记录和设置？此操作无法撤销。</string>
+    <string name="settings_about">关于</string>
+    <string name="settings_about_free">免费、无广告、无需账号、开源。</string>
+    <string name="settings_version">版本 %1$s</string>
+    <string name="settings_source">源代码与反馈</string>
+    <string name="settings_privacy">隐私政策</string>
+    <string name="settings_disclaimer">Clubfoot Steps 帮您记录支具穿戴时间。本应用不是医疗器械，请始终遵循骨科医生的医嘱。</string>
+
+    <!-- Goal picker -->
+    <string name="goal_title">每日目标</string>
+    <string name="goal_desc">支具每天要穿多少小时？请遵医嘱。</string>
+    <string name="goal_custom">自定义</string>
+    <string name="goal_applies_from_today">新目标从今天起生效，之前的日子仍按当时的目标计算。</string>
+
+    <!-- Onboarding -->
+    <string name="onb_subtitle">为马蹄内翻足宝宝设计的简单支具计时器</string>
+    <string name="onb_point_1">一键记录穿上和脱下支具。</string>
+    <string name="onb_point_2">随时查看今天还可以不穿支具多久。</string>
+    <string name="onb_point_3">免费、无广告、无需账号。数据只保存在您的手机上。</string>
+    <string name="onb_start">开始使用</string>
+    <string name="onb_name_title">宝宝叫什么名字？</string>
+    <string name="onb_name_desc">选填，名字只会显示在应用里。</string>
+    <string name="onb_goal_title">每天穿多少小时？</string>
+    <string name="onb_goal_desc">穿戴时间由骨科医生决定，通常一开始每天23小时，之后改为夜间和午睡时穿（12–14小时）。</string>
+    <string name="onb_now_title">现在穿着支具吗？</string>
+    <string name="onb_yes_on">是的，穿着支具</string>
+    <string name="onb_no_off">没有，没穿支具</string>
+    <string name="onb_since">从什么时候开始</string>
+    <string name="onb_since_now">刚刚</string>
+    <string name="onb_since_hint">如果知道具体时间，倒计时从一开始就是准确的。</string>
+    <string name="onb_finish">开始记录</string>
+    <string name="onb_step">第%1$d步，共%2$d步</string>
+
+    <!-- Notifications -->
+    <string name="notif_channel_reminders">提醒</string>
+    <string name="notif_channel_reminders_desc">何时该重新穿上支具</string>
+    <string name="notif_channel_status">倒计时</string>
+    <string name="notif_channel_status_desc">脱下支具期间持续显示倒计时</string>
+    <string name="notif_reminder_title">%1$d分钟后该穿支具了</string>
+    <string name="notif_reminder_text">最晚 %1$s 穿上，才能达成今日目标。</string>
+    <string name="notif_limit_title">该穿支具了</string>
+    <string name="notif_limit_text">计划中不穿支具的时间已经结束。</string>
+    <string name="notif_limit_text_soon">不穿支具的时间将于 %1$s 结束。</string>
+    <string name="notif_status_title">%1$s 起未穿支具</string>
+    <string name="notif_status_text">最晚 %1$s 穿上</string>
+    <string name="notif_status_over">计划时间已于 %1$s 结束</string>
+    <string name="notif_action_put_on">穿上</string>
+
+    <!-- Widget and tile -->
+    <string name="widget_description">显示支具状态、倒计时和快捷按钮</string>
+    <string name="widget_put_on">穿上</string>
+    <string name="widget_take_off">脱下</string>
+    <string name="widget_goal_done">目标已达成 ✓</string>
+    <string name="widget_until_goal">距今日目标</string>
+    <string name="widget_by">最晚 %1$s 穿上</string>
+    <string name="widget_over">已超出计划时间</string>
+    <string name="widget_paused">记录已暂停</string>
+    <string name="widget_preview_caption">还可以不穿</string>
+    <string name="tile_label">支具</string>
+    <string name="tile_on">穿着</string>
+    <string name="tile_off_until">未穿 · 最晚 %1$s</string>
+    <string name="tile_paused">已暂停</string>
+</resources>

@@ -1,0 +1,267 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Navigation -->
+    <string name="nav_today">Ma</string>
+    <string name="nav_history">Napló</string>
+    <string name="nav_settings">Beállítások</string>
+
+    <!-- Common -->
+    <string name="today">Ma</string>
+    <string name="yesterday">Tegnap</string>
+    <string name="yesterday_at">tegnap %1$s</string>
+    <string name="tomorrow_at">holnap %1$s</string>
+    <string name="duration_hm">%1$d ó %2$d p</string>
+    <string name="duration_h">%1$d ó</string>
+    <string name="duration_m">%1$d p</string>
+    <string name="action_save">Mentés</string>
+    <string name="action_cancel">Mégse</string>
+    <string name="action_delete">Törlés</string>
+    <string name="action_done">Kész</string>
+    <string name="action_continue">Tovább</string>
+    <string name="action_back">Vissza</string>
+    <string name="action_undo">Visszavonás</string>
+    <string name="action_more">További lehetőségek</string>
+    <string name="action_ok">OK</string>
+
+    <!-- Brace states -->
+    <string name="brace_state_on">Sínben</string>
+    <string name="brace_state_off">Sín nélkül</string>
+    <string name="state_paused">Követés szüneteltetve</string>
+    <string name="state_on_since">Sínben %1$s óta</string>
+    <string name="state_off_since">Sín nélkül %1$s óta</string>
+    <string name="state_not_tracked">Nem rögzített</string>
+
+    <!-- Main actions -->
+    <string name="action_put_on">Sín felhelyezése</string>
+    <string name="action_take_off">Sín levétele</string>
+    <string name="action_start_off">Most nincs rajta sín</string>
+    <string name="action_forgot">Elfelejtette rögzíteni?</string>
+    <string name="action_pause">Követés szüneteltetése</string>
+    <string name="action_edit_today">Mai nap szerkesztése</string>
+    <string name="snack_put_on">Sín felhelyezve %1$s-kor</string>
+    <string name="snack_taken_off">Sín levéve %1$s-kor</string>
+    <string name="snack_reverted">Változás visszavonva</string>
+    <string name="snack_paused">Követés szüneteltetve</string>
+
+    <!-- Today -->
+    <string name="today_can_stay_off">Még ennyit lehet sín nélkül</string>
+    <string name="today_put_on_by">Tegye fel %1$s-ig</string>
+    <string name="today_put_on_by_tomorrow">Tegye fel holnap %1$s-ig</string>
+    <string name="today_over_limit">Túl a tervezett időn</string>
+    <string name="today_were_due">A sínt %1$s-kor kellett volna feltenni</string>
+    <string name="today_were_due_yesterday">A sínt tegnap %1$s-kor kellett volna feltenni</string>
+    <string name="today_until_goal">Hátravan a mai célig</string>
+    <string name="today_goal_at">A cél %1$s-kor teljesül</string>
+    <string name="today_goal_at_tomorrow">A cél holnap %1$s-kor teljesül</string>
+    <string name="today_goal_done">A mai cél teljesült</string>
+    <string name="today_paused_title">A követés szünetel</string>
+    <string name="today_paused_hint">A folytatáshoz koppintson egy lenti gombra.</string>
+    <!-- The four tile labels below share a narrow tile: keep them under about 10 characters. -->
+    <string name="today_tile_worn">Sínben</string>
+    <string name="today_tile_off">Sín nélkül</string>
+    <string name="today_tile_to_goal">Célig</string>
+    <string name="today_tile_off_left">Tartalék</string>
+    <string name="today_tile_goal">Cél</string>
+    <string name="today_card_title">A mai nap menete</string>
+    <string name="today_partial_note">A mai nap egy része nem volt rögzítve, ezért a mai cél arányosan csökkent: %1$s.</string>
+    <string name="today_goal_chip">Cél: napi %1$s</string>
+    <string name="legend_on">Sínben</string>
+    <string name="legend_off">Sín nélkül</string>
+    <string name="legend_paused">Nem rögzített</string>
+
+    <!-- Forgot to switch -->
+    <string name="forgot_title_put_on">Mikor tette fel a sínt?</string>
+    <string name="forgot_title_take_off">Mikor vette le a sínt?</string>
+    <string name="forgot_minutes_ago">%1$d perce</string>
+    <string name="forgot_hour_ago">Egy órája</string>
+    <string name="forgot_pick_time">Másik időpont…</string>
+    <string name="forgot_error_before">Az utolsó változás (%1$s) utáni időpontnak kell lennie.</string>
+    <string name="forgot_error_future">Az időpont nem lehet a jövőben.</string>
+    <string name="forgot_current_on">Sínben %1$s óta.</string>
+    <string name="forgot_current_off">Sín nélkül %1$s óta.</string>
+    <string name="forgot_fix_put_on">Felhelyezés idejének javítása</string>
+    <string name="forgot_fix_take_off">Levétel idejének javítása</string>
+
+    <!-- Day detail -->
+    <string name="day_changes">Változások</string>
+    <string name="day_event_on">Felhelyezve</string>
+    <string name="day_event_off">Levéve</string>
+    <string name="day_event_paused">Követés szüneteltetve</string>
+    <string name="day_continues_on">Sínben az előző napról</string>
+    <string name="day_continues_off">Sín nélkül az előző napról</string>
+    <string name="day_no_changes">Ezen a napon nem volt változás.</string>
+    <string name="day_add_period">Időszak hozzáadása</string>
+    <string name="day_edit_change">Változás szerkesztése</string>
+    <string name="day_delete_change_q">Törli ezt a változást?</string>
+    <string name="day_error_order">Az időpontnak %1$s és %2$s között kell lennie.</string>
+    <string name="day_goal_met">Cél teljesítve</string>
+    <string name="day_goal_missed">Cél nem teljesült</string>
+    <string name="day_in_progress">Folyamatban</string>
+    <string name="day_worn_of_goal">%1$s / %2$s</string>
+    <string name="day_edit_hint">Koppintson egy változásra az időpont javításához vagy a törléshez.</string>
+
+    <!-- Add period -->
+    <string name="period_title">Időszak hozzáadása</string>
+    <string name="period_hint">Például egy fürdetés, amelyet elfelejtett rögzíteni.</string>
+    <string name="period_from">Mettől</string>
+    <string name="period_to">Meddig</string>
+    <string name="period_until_now">Mostanáig</string>
+    <string name="period_error_range">A végének a kezdete után kell lennie.</string>
+    <string name="period_error_future">Az időszak nem nyúlhat a jövőbe.</string>
+
+    <!-- History -->
+    <string name="history_title">Napló</string>
+    <string name="history_week">Az elmúlt 7 nap</string>
+    <string name="history_average">Átlagosan napi %1$s</string>
+    <plurals name="history_met">
+        <item quantity="one">A cél %2$d napból %1$d napon teljesült</item>
+        <item quantity="other">A cél %2$d napból %1$d napon teljesült</item>
+    </plurals>
+    <string name="history_not_enough">Még kevés az adat – az összesítés az első teljes nap után jelenik meg.</string>
+    <string name="history_two_weeks">Az elmúlt 14 nap</string>
+    <string name="history_days">Napok</string>
+    <string name="history_empty">Még nincs rögzítve semmi.</string>
+    <string name="history_report">Összesítő az orvosnak</string>
+
+    <!-- Report -->
+    <string name="report_dialog_title">Összesítő az orvosnak</string>
+    <string name="report_dialog_text">PDF-et készít a napi viselési időkkel, amelyet elküldhet vagy kinyomtathat.</string>
+    <plurals name="report_last_days">
+        <item quantity="one">Az elmúlt %1$d nap</item>
+        <item quantity="other">Az elmúlt %1$d nap</item>
+    </plurals>
+    <string name="report_share">Összesítő megosztása</string>
+    <string name="report_title">Sínviselési összesítő</string>
+    <string name="report_child">Gyermek: %1$s</string>
+    <string name="report_period">Időszak: %1$s – %2$s</string>
+    <string name="report_generated">Készült: %1$s</string>
+    <string name="report_col_date">Dátum</string>
+    <string name="report_col_worn">Sínben</string>
+    <string name="report_col_off">Sín nélkül</string>
+    <string name="report_col_untracked">Nem rögzített</string>
+    <string name="report_col_goal">Cél</string>
+    <string name="report_col_met">Teljesült</string>
+    <string name="report_average">Átlagos viselés: napi %1$s</string>
+    <plurals name="report_met">
+        <item quantity="one">Cél teljesítve: %2$d napból %1$d napon</item>
+        <item quantity="other">Cél teljesítve: %2$d napból %1$d napon</item>
+    </plurals>
+    <string name="report_footer">Készült a Clubfoot Steps ingyenes, szülőknek szóló alkalmazással. Nem orvostechnikai eszköz.</string>
+    <string name="report_yes">igen</string>
+    <string name="report_no">nem</string>
+    <string name="report_empty">Ebben az időszakban még nincs rögzített nap.</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Beállítások</string>
+    <string name="settings_child">Gyermek</string>
+    <string name="settings_child_name">Név</string>
+    <string name="settings_child_name_hint">pl. Hanna</string>
+    <string name="settings_not_set">Nincs megadva</string>
+    <string name="settings_schedule">Viselési rend</string>
+    <string name="settings_goal">Napi cél</string>
+    <string name="settings_goal_value">napi %1$s</string>
+    <string name="settings_day_start">Az új nap kezdete</string>
+    <string name="settings_day_start_desc">Ekkor indul újra a napi számolás. A legtöbb családnak az éjfél megfelelő.</string>
+    <string name="settings_reminders">Emlékeztetők</string>
+    <string name="settings_remind_before">Emlékeztetés a szünet vége előtt</string>
+    <string name="settings_remind_off">Kikapcsolva</string>
+    <string name="settings_remind_minutes">%1$d perccel előtte</string>
+    <string name="settings_notify_limit">Értesítés, amikor ideje feltenni a sínt</string>
+    <string name="settings_ongoing">Visszaszámlálás az értesítési sávon</string>
+    <string name="settings_ongoing_desc">Mutatja, meddig lehet még sín nélkül.</string>
+    <string name="settings_notifications_off">Az értesítések ki vannak kapcsolva</string>
+    <string name="settings_notifications_off_desc">Engedélyezze az értesítéseket, hogy megkapja az emlékeztetőket.</string>
+    <string name="settings_exact">Az emlékeztetők késhetnek</string>
+    <string name="settings_exact_desc">Engedélyezze az „Ébresztések és emlékeztetők” lehetőséget, hogy pontosan érkezzenek.</string>
+    <string name="settings_allow">Engedélyezés</string>
+    <string name="exact_prompt_title">Emlékeztetők pontosan időben</string>
+    <string name="exact_prompt_text">Az Android néhány perccel késleltetheti az emlékeztetőket. Engedélyezze az „Ébresztések és emlékeztetők” lehetőséget, és az alkalmazás pontosan akkor szól, amikor vissza kell tenni a sínt.</string>
+    <string name="action_not_now">Most nem</string>
+    <string name="settings_quick">Gyors elérés</string>
+    <string name="settings_add_widget">Modul hozzáadása a kezdőképernyőhöz</string>
+    <string name="settings_add_widget_desc">Visszaszámlálás és gomb közvetlenül a kezdőképernyőn.</string>
+    <string name="settings_add_tile">Gyorsbeállítás-csempe hozzáadása</string>
+    <string name="settings_add_tile_desc">A sín állapotának váltása az értesítési panelről.</string>
+    <string name="settings_add_tile_manual">Húzza le kétszer az értesítési sávot, koppintson a ceruzára, és húzza be a „Sín” csempét.</string>
+    <string name="settings_appearance">Megjelenés</string>
+    <string name="settings_theme">Téma</string>
+    <string name="theme_system">Rendszerbeállítás</string>
+    <string name="theme_light">Világos</string>
+    <string name="theme_dark">Sötét</string>
+    <string name="settings_language">Nyelv</string>
+    <string name="settings_language_desc">Az alkalmazás nyelvét a rendszerbeállításokban választhatja ki.</string>
+    <string name="settings_data">Az Ön adatai</string>
+    <string name="settings_data_desc">Minden ezen a telefonon marad. Az alkalmazás nem fér hozzá az internethez.</string>
+    <string name="settings_export_csv">Táblázat exportálása (CSV)</string>
+    <string name="settings_backup">Biztonsági mentés</string>
+    <string name="settings_backup_desc">Fájlt ment, amelyből az adatok új telefonon is visszaállíthatók.</string>
+    <string name="settings_backup_done">A biztonsági mentés elkészült</string>
+    <string name="settings_restore">Visszaállítás mentésből</string>
+    <string name="settings_restore_q">Lecseréli az összes jelenlegi bejegyzést és beállítást a biztonsági mentés tartalmára?</string>
+    <string name="settings_restore_done">Adatok visszaállítva</string>
+    <string name="settings_restore_error">Ez a fájl nem Clubfoot Steps biztonsági mentés.</string>
+    <string name="settings_delete_all">Összes adat törlése</string>
+    <string name="settings_delete_all_q">Törli az összes bejegyzést és beállítást? Ez nem vonható vissza.</string>
+    <string name="settings_about">Névjegy</string>
+    <string name="settings_about_free">Ingyenes, reklámok és fiók nélkül, nyílt forráskódú.</string>
+    <string name="settings_version">Verzió: %1$s</string>
+    <string name="settings_source">Forráskód és visszajelzés</string>
+    <string name="settings_privacy">Adatvédelmi irányelvek</string>
+    <string name="settings_disclaimer">A Clubfoot Steps segít nyomon követni a sínviselés idejét. Nem orvostechnikai eszköz – mindig kövesse az ortopéd orvos utasításait.</string>
+
+    <!-- Goal picker -->
+    <string name="goal_title">Napi cél</string>
+    <string name="goal_desc">Naponta hány órát kell viselni a sínt? Kövesse az orvos tanácsát.</string>
+    <string name="goal_custom">Egyéni</string>
+    <string name="goal_applies_from_today">Az új cél mától érvényes. A korábbi napok megtartják az akkori céljukat.</string>
+
+    <!-- Onboarding -->
+    <string name="onb_subtitle">Egyszerű időmérő a sínviseléshez dongalábas gyerekeknek</string>
+    <string name="onb_point_1">Egy koppintással rögzítheti a sín felhelyezését és levételét.</string>
+    <string name="onb_point_2">Mindig látja, meddig lehet még ma sín nélkül.</string>
+    <string name="onb_point_3">Ingyenes, reklámok és fiók nélkül. Az adatai a telefonján maradnak.</string>
+    <string name="onb_start">Kezdés</string>
+    <string name="onb_name_title">Hogy hívják a gyermekét?</string>
+    <string name="onb_name_desc">Nem kötelező – csak az alkalmazásban jelenik meg.</string>
+    <string name="onb_goal_title">Naponta hány óra?</string>
+    <string name="onb_goal_desc">A viselési rendet az ortopéd orvos határozza meg – általában eleinte napi 23 óra, később éjszaka és nappali alváskor (12–14 óra).</string>
+    <string name="onb_now_title">Most rajta van a sín?</string>
+    <string name="onb_yes_on">Igen, rajta van</string>
+    <string name="onb_no_off">Nem, nincs rajta</string>
+    <string name="onb_since">Mióta</string>
+    <string name="onb_since_now">Épp most</string>
+    <string name="onb_since_hint">Ha tudja, mióta, a visszaszámlálás már az elejétől pontos lesz.</string>
+    <string name="onb_finish">Követés indítása</string>
+    <string name="onb_step">%1$d/%2$d. lépés</string>
+
+    <!-- Notifications -->
+    <string name="notif_channel_reminders">Emlékeztetők</string>
+    <string name="notif_channel_reminders_desc">Mikor kell visszatenni a sínt</string>
+    <string name="notif_channel_status">Visszaszámlálás</string>
+    <string name="notif_channel_status_desc">Folyamatos visszaszámlálás, amíg nincs rajta a sín</string>
+    <string name="notif_reminder_title">%1$d perc múlva ideje feltenni a sínt</string>
+    <string name="notif_reminder_text">Tegye fel %1$s-ig, hogy meglegyen a mai cél.</string>
+    <string name="notif_limit_title">Ideje feltenni a sínt</string>
+    <string name="notif_limit_text">A tervezett szünet véget ért.</string>
+    <string name="notif_limit_text_soon">A szünet %1$s-kor ér véget.</string>
+    <string name="notif_status_title">Sín nélkül %1$s óta</string>
+    <string name="notif_status_text">Tegye fel %1$s-ig</string>
+    <string name="notif_status_over">A tervezett idő %1$s-kor lejárt</string>
+    <string name="notif_action_put_on">Felhelyezés</string>
+
+    <!-- Widget and tile -->
+    <string name="widget_description">Sínállapot visszaszámlálással és gyorsgombbal</string>
+    <string name="widget_put_on">Felhelyezés</string>
+    <string name="widget_take_off">Levétel</string>
+    <string name="widget_goal_done">Cél teljesítve ✓</string>
+    <string name="widget_until_goal">a mai célig</string>
+    <string name="widget_by">tegye fel %1$s-ig</string>
+    <string name="widget_over">túl a tervezett időn</string>
+    <string name="widget_paused">Szünetel</string>
+    <string name="widget_preview_caption">még lehet sín nélkül</string>
+    <string name="tile_label">Sín</string>
+    <string name="tile_on">Felhelyezve</string>
+    <string name="tile_off_until">Levéve · %1$s-ig</string>
+    <string name="tile_paused">Szünetel</string>
+</resources>

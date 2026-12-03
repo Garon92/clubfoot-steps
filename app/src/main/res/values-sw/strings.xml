@@ -1,0 +1,267 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Navigation -->
+    <string name="nav_today">Leo</string>
+    <string name="nav_history">Historia</string>
+    <string name="nav_settings">Mipangilio</string>
+
+    <!-- Common -->
+    <string name="today">Leo</string>
+    <string name="yesterday">Jana</string>
+    <string name="yesterday_at">jana %1$s</string>
+    <string name="tomorrow_at">kesho %1$s</string>
+    <string name="duration_hm">saa %1$d dak %2$d</string>
+    <string name="duration_h">saa %1$d</string>
+    <string name="duration_m">dak %1$d</string>
+    <string name="action_save">Hifadhi</string>
+    <string name="action_cancel">Ghairi</string>
+    <string name="action_delete">Futa</string>
+    <string name="action_done">Nimemaliza</string>
+    <string name="action_continue">Endelea</string>
+    <string name="action_back">Rudi</string>
+    <string name="action_undo">Tendua</string>
+    <string name="action_more">Chaguo zaidi</string>
+    <string name="action_ok">Sawa</string>
+
+    <!-- Brace states -->
+    <string name="brace_state_on">Amevaa viatu</string>
+    <string name="brace_state_off">Amevua viatu</string>
+    <string name="state_paused">Ufuatiliaji umesitishwa</string>
+    <string name="state_on_since">Amevaa viatu tangu %1$s</string>
+    <string name="state_off_since">Amevua viatu tangu %1$s</string>
+    <string name="state_not_tracked">Haikufuatiliwa</string>
+
+    <!-- Main actions -->
+    <string name="action_put_on">Mvalishe viatu</string>
+    <string name="action_take_off">Mvue viatu</string>
+    <string name="action_start_off">Sasa hana viatu</string>
+    <string name="action_forgot">Ulisahau kubonyeza?</string>
+    <string name="action_pause">Sitisha ufuatiliaji</string>
+    <string name="action_edit_today">Hariri siku ya leo</string>
+    <string name="snack_put_on">Amevalishwa viatu saa %1$s</string>
+    <string name="snack_taken_off">Amevuliwa viatu saa %1$s</string>
+    <string name="snack_reverted">Badiliko limeondolewa</string>
+    <string name="snack_paused">Ufuatiliaji umesitishwa</string>
+
+    <!-- Today -->
+    <string name="today_can_stay_off">Anaweza kukaa bila viatu</string>
+    <string name="today_put_on_by">Mvalishe viatu kufikia saa %1$s</string>
+    <string name="today_put_on_by_tomorrow">Mvalishe viatu kesho kufikia saa %1$s</string>
+    <string name="today_over_limit">Muda uliopangwa umepita</string>
+    <string name="today_were_due">Viatu vilipaswa kuvaliwa kufikia %1$s</string>
+    <string name="today_were_due_yesterday">Viatu vilipaswa kuvaliwa jana kufikia saa %1$s</string>
+    <string name="today_until_goal">Hadi lengo la leo</string>
+    <string name="today_goal_at">Lengo litafikiwa saa %1$s</string>
+    <string name="today_goal_at_tomorrow">Lengo litafikiwa kesho saa %1$s</string>
+    <string name="today_goal_done">Lengo la leo limefikiwa</string>
+    <string name="today_paused_title">Ufuatiliaji umesitishwa</string>
+    <string name="today_paused_hint">Bonyeza kitufe kilicho hapa chini ili kuendelea.</string>
+    <!-- The four tile labels below share a narrow tile: keep them under about 10 characters. -->
+    <string name="today_tile_worn">Na viatu</string>
+    <string name="today_tile_off">Bila viatu</string>
+    <string name="today_tile_to_goal">Hadi lengo</string>
+    <string name="today_tile_off_left">Akiba</string>
+    <string name="today_tile_goal">Lengo</string>
+    <string name="today_card_title">Mwenendo wa leo</string>
+    <string name="today_partial_note">Sehemu ya leo haikufuatiliwa, kwa hiyo lengo la leo limepunguzwa hadi %1$s.</string>
+    <string name="today_goal_chip">Lengo: %1$s kwa siku</string>
+    <string name="legend_on">Na viatu</string>
+    <string name="legend_off">Bila viatu</string>
+    <string name="legend_paused">Haikufuatiliwa</string>
+
+    <!-- Forgot to switch -->
+    <string name="forgot_title_put_on">Ulimvalisha viatu saa ngapi?</string>
+    <string name="forgot_title_take_off">Ulimvua viatu saa ngapi?</string>
+    <string name="forgot_minutes_ago">Dakika %1$d zilizopita</string>
+    <string name="forgot_hour_ago">Saa 1 iliyopita</string>
+    <string name="forgot_pick_time">Muda mwingine…</string>
+    <string name="forgot_error_before">Lazima iwe baada ya badiliko la mwisho (%1$s).</string>
+    <string name="forgot_error_future">Haiwezi kuwa wakati ujao.</string>
+    <string name="forgot_current_on">Amevaa viatu tangu %1$s.</string>
+    <string name="forgot_current_off">Amevua viatu tangu %1$s.</string>
+    <string name="forgot_fix_put_on">Rekebisha muda alipovalishwa</string>
+    <string name="forgot_fix_take_off">Rekebisha muda alipovuliwa</string>
+
+    <!-- Day detail -->
+    <string name="day_changes">Mabadiliko</string>
+    <string name="day_event_on">Amevalishwa viatu</string>
+    <string name="day_event_off">Amevuliwa viatu</string>
+    <string name="day_event_paused">Ufuatiliaji umesitishwa</string>
+    <string name="day_continues_on">Amevaa viatu tangu siku iliyopita</string>
+    <string name="day_continues_off">Amevua viatu tangu siku iliyopita</string>
+    <string name="day_no_changes">Hakuna mabadiliko siku hii.</string>
+    <string name="day_add_period">Ongeza kipindi</string>
+    <string name="day_edit_change">Hariri badiliko</string>
+    <string name="day_delete_change_q">Ungependa kufuta badiliko hili?</string>
+    <string name="day_error_order">Muda lazima uwe kati ya %1$s na %2$s.</string>
+    <string name="day_goal_met">Lengo limefikiwa</string>
+    <string name="day_goal_missed">Lengo halikufikiwa</string>
+    <string name="day_in_progress">Inaendelea</string>
+    <string name="day_worn_of_goal">%1$s kati ya %2$s</string>
+    <string name="day_edit_hint">Gusa badiliko ili urekebishe muda wake au ulifute.</string>
+
+    <!-- Add period -->
+    <string name="period_title">Ongeza kipindi</string>
+    <string name="period_hint">Kwa mfano, muda wa kuoga uliosahau kurekodi.</string>
+    <string name="period_from">Kuanzia</string>
+    <string name="period_to">Hadi</string>
+    <string name="period_until_now">Hadi sasa</string>
+    <string name="period_error_range">Mwisho lazima uwe baada ya mwanzo.</string>
+    <string name="period_error_future">Kipindi hakiwezi kuingia wakati ujao.</string>
+
+    <!-- History -->
+    <string name="history_title">Historia</string>
+    <string name="history_week">Siku 7 zilizopita</string>
+    <string name="history_average">Wastani wa %1$s kwa siku</string>
+    <plurals name="history_met">
+        <item quantity="one">Lengo limefikiwa siku %1$d kati ya %2$d</item>
+        <item quantity="other">Lengo limefikiwa siku %1$d kati ya %2$d</item>
+    </plurals>
+    <string name="history_not_enough">Bado hakuna data ya kutosha – muhtasari utaonekana baada ya siku ya kwanza kamili.</string>
+    <string name="history_two_weeks">Siku 14 zilizopita</string>
+    <string name="history_days">Siku</string>
+    <string name="history_empty">Bado hakuna kilichorekodiwa.</string>
+    <string name="history_report">Ripoti kwa daktari</string>
+
+    <!-- Report -->
+    <string name="report_dialog_title">Ripoti kwa daktari</string>
+    <string name="report_dialog_text">Inaunda PDF yenye muda wa kuvaa viatu kwa kila siku, unayoweza kutuma au kuchapisha.</string>
+    <plurals name="report_last_days">
+        <item quantity="one">Siku %1$d iliyopita</item>
+        <item quantity="other">Siku %1$d zilizopita</item>
+    </plurals>
+    <string name="report_share">Shiriki ripoti</string>
+    <string name="report_title">Ripoti ya kuvaa viatu maalumu</string>
+    <string name="report_child">Mtoto: %1$s</string>
+    <string name="report_period">Kipindi: %1$s – %2$s</string>
+    <string name="report_generated">Imeundwa: %1$s</string>
+    <string name="report_col_date">Tarehe</string>
+    <string name="report_col_worn">Na viatu</string>
+    <string name="report_col_off">Bila viatu</string>
+    <string name="report_col_untracked">Bila data</string>
+    <string name="report_col_goal">Lengo</string>
+    <string name="report_col_met">Limefikiwa</string>
+    <string name="report_average">Wastani wa kuvaa: %1$s kwa siku</string>
+    <plurals name="report_met">
+        <item quantity="one">Lengo limefikiwa: siku %1$d kati ya %2$d</item>
+        <item quantity="other">Lengo limefikiwa: siku %1$d kati ya %2$d</item>
+    </plurals>
+    <string name="report_footer">Imeundwa kwa Clubfoot Steps, programu ya bure kwa wazazi. Si kifaa cha matibabu.</string>
+    <string name="report_yes">ndiyo</string>
+    <string name="report_no">hapana</string>
+    <string name="report_empty">Bado hakuna siku zilizofuatiliwa katika kipindi hiki.</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Mipangilio</string>
+    <string name="settings_child">Mtoto</string>
+    <string name="settings_child_name">Jina</string>
+    <string name="settings_child_name_hint">mf. Neema</string>
+    <string name="settings_not_set">Haijawekwa</string>
+    <string name="settings_schedule">Ratiba ya kuvaa</string>
+    <string name="settings_goal">Lengo la kila siku</string>
+    <string name="settings_goal_value">%1$s kwa siku</string>
+    <string name="settings_day_start">Siku mpya inaanza saa</string>
+    <string name="settings_day_start_desc">Wakati hesabu ya kila siku inapoanza upya. Saa sita usiku inafaa familia nyingi.</string>
+    <string name="settings_reminders">Vikumbusho</string>
+    <string name="settings_remind_before">Kumbusha kabla mapumziko hayajaisha</string>
+    <string name="settings_remind_off">Imezimwa</string>
+    <string name="settings_remind_minutes">Dakika %1$d kabla</string>
+    <string name="settings_notify_limit">Arifu wakati wa kumvalisha viatu ukifika</string>
+    <string name="settings_ongoing">Muda uliobaki kwenye upau wa arifa</string>
+    <string name="settings_ongoing_desc">Huonyesha muda ambao anaweza kukaa bila viatu.</string>
+    <string name="settings_notifications_off">Arifa zimezimwa</string>
+    <string name="settings_notifications_off_desc">Ruhusu arifa ili vikumbusho vikufikie.</string>
+    <string name="settings_exact">Vikumbusho vinaweza kuchelewa</string>
+    <string name="settings_exact_desc">Ruhusu “Kengele na vikumbusho” ili vifike kwa wakati.</string>
+    <string name="settings_allow">Ruhusu</string>
+    <string name="exact_prompt_title">Vikumbusho kwa wakati kamili</string>
+    <string name="exact_prompt_text">Android inaweza kuchelewesha vikumbusho kwa dakika chache. Ruhusu “Kengele na vikumbusho” na programu itakuarifu wakati kamili wa kumvalisha viatu tena.</string>
+    <string name="action_not_now">Si sasa</string>
+    <string name="settings_quick">Ufikiaji wa haraka</string>
+    <string name="settings_add_widget">Ongeza wijeti kwenye skrini ya kwanza</string>
+    <string name="settings_add_widget_desc">Muda uliobaki na kitufe moja kwa moja kwenye skrini yako ya kwanza.</string>
+    <string name="settings_add_tile">Ongeza kigae kwenye Mipangilio ya Haraka</string>
+    <string name="settings_add_tile_desc">Badilisha hali ya viatu kutoka kwenye kidirisha cha arifa.</string>
+    <string name="settings_add_tile_manual">Telezesha chini mara mbili, gusa penseli kisha buruta kigae cha “Viatu maalumu” ndani.</string>
+    <string name="settings_appearance">Mwonekano</string>
+    <string name="settings_theme">Mandhari</string>
+    <string name="theme_system">Chaguomsingi la mfumo</string>
+    <string name="theme_light">Meupe</string>
+    <string name="theme_dark">Meusi</string>
+    <string name="settings_language">Lugha</string>
+    <string name="settings_language_desc">Chagua lugha ya programu kwenye mipangilio ya mfumo.</string>
+    <string name="settings_data">Data yako</string>
+    <string name="settings_data_desc">Kila kitu kinabaki kwenye simu hii. Programu haina ufikiaji wa intaneti.</string>
+    <string name="settings_export_csv">Hamisha jedwali (CSV)</string>
+    <string name="settings_backup">Hifadhi nakala ya data</string>
+    <string name="settings_backup_desc">Hifadhi faili unayoweza kurejesha kwenye simu mpya.</string>
+    <string name="settings_backup_done">Nakala imehifadhiwa</string>
+    <string name="settings_restore">Rejesha kutoka kwenye nakala</string>
+    <string name="settings_restore_q">Ungependa kubadilisha rekodi na mipangilio yote ya sasa kwa nakala hii?</string>
+    <string name="settings_restore_done">Data imerejeshwa</string>
+    <string name="settings_restore_error">Faili hii si nakala ya Clubfoot Steps.</string>
+    <string name="settings_delete_all">Futa data yote</string>
+    <string name="settings_delete_all_q">Ungependa kufuta rekodi na mipangilio yote? Hatua hii haiwezi kutenduliwa.</string>
+    <string name="settings_about">Kuhusu</string>
+    <string name="settings_about_free">Bure, bila matangazo, bila akaunti, programu huria.</string>
+    <string name="settings_version">Toleo %1$s</string>
+    <string name="settings_source">Msimbo chanzo na maoni</string>
+    <string name="settings_privacy">Sera ya faragha</string>
+    <string name="settings_disclaimer">Clubfoot Steps hukusaidia kufuatilia muda wa kuvaa viatu maalumu. Si kifaa cha matibabu – fuata maelekezo ya daktari wa mifupa wa mtoto wako kila wakati.</string>
+
+    <!-- Goal picker -->
+    <string name="goal_title">Lengo la kila siku</string>
+    <string name="goal_desc">Viatu vivaliwe saa ngapi kwa siku? Fuata ushauri wa daktari wako.</string>
+    <string name="goal_custom">Nyingine</string>
+    <string name="goal_applies_from_today">Lengo jipya linaanza kutumika leo. Siku za awali zinabaki na lengo lililokuwepo.</string>
+
+    <!-- Onboarding -->
+    <string name="onb_subtitle">Kipima muda rahisi cha viatu maalumu kwa watoto wenye miguu iliyopinda</string>
+    <string name="onb_point_1">Rekodi kumvalisha na kumvua viatu kwa mguso mmoja.</string>
+    <string name="onb_point_2">Ona kila wakati muda ambao anaweza kukaa bila viatu leo.</string>
+    <string name="onb_point_3">Bure, bila matangazo, bila akaunti. Data yako inabaki kwenye simu yako.</string>
+    <string name="onb_start">Anza</string>
+    <string name="onb_name_title">Mtoto wako anaitwa nani?</string>
+    <string name="onb_name_desc">Si lazima – jina linaonekana ndani ya programu tu.</string>
+    <string name="onb_goal_title">Saa ngapi kwa siku?</string>
+    <string name="onb_goal_desc">Daktari wa mifupa ndiye anayepanga ratiba – kwa kawaida mwanzoni saa 23 kwa siku, baadaye usiku na wakati wa kulala mchana (saa 12–14).</string>
+    <string name="onb_now_title">Je, amevaa viatu sasa hivi?</string>
+    <string name="onb_yes_on">Ndiyo, amevaa</string>
+    <string name="onb_no_off">Hapana, hajavaa</string>
+    <string name="onb_since">Tangu lini?</string>
+    <string name="onb_since_now">Sasa hivi</string>
+    <string name="onb_since_hint">Ukijua ni tangu lini, muda utakuwa sahihi tangu mwanzo.</string>
+    <string name="onb_finish">Anza kufuatilia</string>
+    <string name="onb_step">Hatua %1$d kati ya %2$d</string>
+
+    <!-- Notifications -->
+    <string name="notif_channel_reminders">Vikumbusho</string>
+    <string name="notif_channel_reminders_desc">Wakati wa kumvalisha viatu tena</string>
+    <string name="notif_channel_status">Muda uliobaki</string>
+    <string name="notif_channel_status_desc">Muda uliobaki unaoendelea wakati hana viatu</string>
+    <string name="notif_reminder_title">Mvalishe viatu baada ya dakika %1$d</string>
+    <string name="notif_reminder_text">Mvalishe kufikia saa %1$s ili lengo la leo litimie.</string>
+    <string name="notif_limit_title">Ni wakati wa kumvalisha viatu</string>
+    <string name="notif_limit_text">Mapumziko yaliyopangwa yamekwisha.</string>
+    <string name="notif_limit_text_soon">Mapumziko yanaisha saa %1$s.</string>
+    <string name="notif_status_title">Amevua viatu tangu %1$s</string>
+    <string name="notif_status_text">Mvalishe kufikia saa %1$s</string>
+    <string name="notif_status_over">Muda uliopangwa uliisha saa %1$s</string>
+    <string name="notif_action_put_on">Mvalishe</string>
+
+    <!-- Widget and tile -->
+    <string name="widget_description">Hali ya viatu maalumu, muda uliobaki na kitufe cha haraka</string>
+    <string name="widget_put_on">Mvalishe</string>
+    <string name="widget_take_off">Mvue</string>
+    <string name="widget_goal_done">Lengo ✓</string>
+    <string name="widget_until_goal">hadi lengo la leo</string>
+    <string name="widget_by">kufikia saa %1$s</string>
+    <string name="widget_over">muda umepita</string>
+    <string name="widget_paused">Imesitishwa</string>
+    <string name="widget_preview_caption">anaweza kukaa hivyo</string>
+    <string name="tile_label">Viatu maalumu</string>
+    <string name="tile_on">Amevaa</string>
+    <string name="tile_off_until">Amevua · hadi %1$s</string>
+    <string name="tile_paused">Imesitishwa</string>
+</resources>

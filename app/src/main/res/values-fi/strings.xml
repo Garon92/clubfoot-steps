@@ -1,0 +1,267 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Navigation -->
+    <string name="nav_today">Tänään</string>
+    <string name="nav_history">Historia</string>
+    <string name="nav_settings">Asetukset</string>
+
+    <!-- Common -->
+    <string name="today">Tänään</string>
+    <string name="yesterday">Eilen</string>
+    <string name="yesterday_at">eilen klo %1$s</string>
+    <string name="tomorrow_at">huomenna klo %1$s</string>
+    <string name="duration_hm">%1$d t %2$d min</string>
+    <string name="duration_h">%1$d t</string>
+    <string name="duration_m">%1$d min</string>
+    <string name="action_save">Tallenna</string>
+    <string name="action_cancel">Peruuta</string>
+    <string name="action_delete">Poista</string>
+    <string name="action_done">Valmis</string>
+    <string name="action_continue">Jatka</string>
+    <string name="action_back">Takaisin</string>
+    <string name="action_undo">Kumoa</string>
+    <string name="action_more">Lisää vaihtoehtoja</string>
+    <string name="action_ok">OK</string>
+
+    <!-- Brace states -->
+    <string name="brace_state_on">Jalassa</string>
+    <string name="brace_state_off">Pois jalasta</string>
+    <string name="state_paused">Seuranta keskeytetty</string>
+    <string name="state_on_since">Tankokengät jalassa %1$s alkaen</string>
+    <string name="state_off_since">Ilman tankokenkiä %1$s alkaen</string>
+    <string name="state_not_tracked">Ei seurattu</string>
+
+    <!-- Main actions -->
+    <string name="action_put_on">Laita tankokengät jalkaan</string>
+    <string name="action_take_off">Ota tankokengät pois</string>
+    <string name="action_start_off">Nyt ilman tankokenkiä</string>
+    <string name="action_forgot">Unohtuiko merkitä?</string>
+    <string name="action_pause">Keskeytä seuranta</string>
+    <string name="action_edit_today">Muokkaa tätä päivää</string>
+    <string name="snack_put_on">Tankokengät jalkaan klo %1$s</string>
+    <string name="snack_taken_off">Tankokengät pois klo %1$s</string>
+    <string name="snack_reverted">Muutos poistettu</string>
+    <string name="snack_paused">Seuranta keskeytetty</string>
+
+    <!-- Today -->
+    <string name="today_can_stay_off">Saa olla vielä ilman</string>
+    <string name="today_put_on_by">Laita jalkaan viimeistään klo %1$s</string>
+    <string name="today_put_on_by_tomorrow">Laita jalkaan huomenna viimeistään klo %1$s</string>
+    <string name="today_over_limit">Suunniteltu aika ylittyi</string>
+    <string name="today_were_due">Olisi pitänyt laittaa jalkaan viimeistään %1$s</string>
+    <string name="today_were_due_yesterday">Olisi pitänyt laittaa jalkaan eilen viimeistään klo %1$s</string>
+    <string name="today_until_goal">Päivän tavoitteeseen vielä</string>
+    <string name="today_goal_at">Tavoite täyttyy klo %1$s</string>
+    <string name="today_goal_at_tomorrow">Tavoite täyttyy huomenna klo %1$s</string>
+    <string name="today_goal_done">Päivän tavoite täyttyi</string>
+    <string name="today_paused_title">Seuranta on keskeytetty</string>
+    <string name="today_paused_hint">Jatka painamalla alla olevaa painiketta.</string>
+    <!-- The four tile labels below share a narrow tile: keep them under about 10 characters. -->
+    <string name="today_tile_worn">Jalassa</string>
+    <string name="today_tile_off">Ilman</string>
+    <string name="today_tile_to_goal">Puuttuu</string>
+    <string name="today_tile_off_left">Varaa</string>
+    <string name="today_tile_goal">Tavoite</string>
+    <string name="today_card_title">Päivän kulku</string>
+    <string name="today_partial_note">Osaa päivästä ei seurattu, joten tämän päivän tavoite on pienennetty. Uusi tavoite: %1$s.</string>
+    <string name="today_goal_chip">Tavoite %1$s päivässä</string>
+    <string name="legend_on">Jalassa</string>
+    <string name="legend_off">Ilman</string>
+    <string name="legend_paused">Ei seurattu</string>
+
+    <!-- Forgot to switch -->
+    <string name="forgot_title_put_on">Milloin laitoit tankokengät jalkaan?</string>
+    <string name="forgot_title_take_off">Milloin otit tankokengät pois?</string>
+    <string name="forgot_minutes_ago">%1$d min sitten</string>
+    <string name="forgot_hour_ago">Tunti sitten</string>
+    <string name="forgot_pick_time">Muu aika…</string>
+    <string name="forgot_error_before">Ajan pitää olla viimeisimmän muutoksen jälkeen (%1$s).</string>
+    <string name="forgot_error_future">Aika ei voi olla tulevaisuudessa.</string>
+    <string name="forgot_current_on">Tankokengät jalassa %1$s alkaen.</string>
+    <string name="forgot_current_off">Ilman tankokenkiä %1$s alkaen.</string>
+    <string name="forgot_fix_put_on">Korjaa, milloin ne laitettiin jalkaan</string>
+    <string name="forgot_fix_take_off">Korjaa, milloin ne otettiin pois</string>
+
+    <!-- Day detail -->
+    <string name="day_changes">Muutokset</string>
+    <string name="day_event_on">Laitettu jalkaan</string>
+    <string name="day_event_off">Otettu pois</string>
+    <string name="day_event_paused">Seuranta keskeytetty</string>
+    <string name="day_continues_on">Tankokengät jalassa edellisestä päivästä</string>
+    <string name="day_continues_off">Ilman tankokenkiä edellisestä päivästä</string>
+    <string name="day_no_changes">Ei muutoksia tänä päivänä.</string>
+    <string name="day_add_period">Lisää jakso</string>
+    <string name="day_edit_change">Muokkaa muutosta</string>
+    <string name="day_delete_change_q">Poistetaanko tämä muutos?</string>
+    <string name="day_error_order">Ajan pitää olla %1$s ja %2$s välillä.</string>
+    <string name="day_goal_met">Tavoite täyttyi</string>
+    <string name="day_goal_missed">Tavoite ei täyttynyt</string>
+    <string name="day_in_progress">Kesken</string>
+    <string name="day_worn_of_goal">%1$s / %2$s</string>
+    <string name="day_edit_hint">Napauta muutosta, niin voit korjata sen ajan tai poistaa sen.</string>
+
+    <!-- Add period -->
+    <string name="period_title">Lisää jakso</string>
+    <string name="period_hint">Esimerkiksi kylpy, jonka unohdit merkitä.</string>
+    <string name="period_from">Alku</string>
+    <string name="period_to">Loppu</string>
+    <string name="period_until_now">Tähän asti</string>
+    <string name="period_error_range">Lopun pitää olla alun jälkeen.</string>
+    <string name="period_error_future">Jakso ei voi ulottua tulevaisuuteen.</string>
+
+    <!-- History -->
+    <string name="history_title">Historia</string>
+    <string name="history_week">Viimeiset 7 päivää</string>
+    <string name="history_average">Keskimäärin %1$s päivässä</string>
+    <plurals name="history_met">
+        <item quantity="one">Tavoite täyttyi %1$d/%2$d päivänä</item>
+        <item quantity="other">Tavoite täyttyi %1$d/%2$d päivänä</item>
+    </plurals>
+    <string name="history_not_enough">Tietoja ei ole vielä tarpeeksi – yhteenveto näkyy ensimmäisen kokonaisen päivän jälkeen.</string>
+    <string name="history_two_weeks">Viimeiset 14 päivää</string>
+    <string name="history_days">Päivät</string>
+    <string name="history_empty">Mitään ei ole vielä merkitty.</string>
+    <string name="history_report">Raportti lääkärille</string>
+
+    <!-- Report -->
+    <string name="report_dialog_title">Raportti lääkärille</string>
+    <string name="report_dialog_text">Luo PDF-tiedoston päivittäisistä käyttöajoista. Voit lähettää tai tulostaa sen.</string>
+    <plurals name="report_last_days">
+        <item quantity="one">Viimeinen %1$d päivä</item>
+        <item quantity="other">Viimeiset %1$d päivää</item>
+    </plurals>
+    <string name="report_share">Jaa raportti</string>
+    <string name="report_title">Tankokenkien käyttöraportti</string>
+    <string name="report_child">Lapsi: %1$s</string>
+    <string name="report_period">Ajanjakso: %1$s – %2$s</string>
+    <string name="report_generated">Luotu: %1$s</string>
+    <string name="report_col_date">Päivä</string>
+    <string name="report_col_worn">Jalassa</string>
+    <string name="report_col_off">Ilman</string>
+    <string name="report_col_untracked">Ei seurattu</string>
+    <string name="report_col_goal">Tavoite</string>
+    <string name="report_col_met">Täyttyi</string>
+    <string name="report_average">Keskimääräinen käyttö: %1$s päivässä</string>
+    <plurals name="report_met">
+        <item quantity="one">Tavoite täyttyi: %1$d/%2$d päivänä</item>
+        <item quantity="other">Tavoite täyttyi: %1$d/%2$d päivänä</item>
+    </plurals>
+    <string name="report_footer">Luotu Clubfoot Steps -sovelluksella, joka on ilmainen sovellus vanhemmille. Se ei ole lääkinnällinen laite.</string>
+    <string name="report_yes">kyllä</string>
+    <string name="report_no">ei</string>
+    <string name="report_empty">Tältä ajanjaksolta ei ole vielä seurattuja päiviä.</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Asetukset</string>
+    <string name="settings_child">Lapsi</string>
+    <string name="settings_child_name">Nimi</string>
+    <string name="settings_child_name_hint">esim. Aino</string>
+    <string name="settings_not_set">Ei asetettu</string>
+    <string name="settings_schedule">Käyttöaika</string>
+    <string name="settings_goal">Päivätavoite</string>
+    <string name="settings_goal_value">%1$s päivässä</string>
+    <string name="settings_day_start">Uusi päivä alkaa klo</string>
+    <string name="settings_day_start_desc">Milloin päivän laskenta alkaa alusta. Keskiyö sopii useimmille perheille.</string>
+    <string name="settings_reminders">Muistutukset</string>
+    <string name="settings_remind_before">Muistuta ennen tauon loppua</string>
+    <string name="settings_remind_off">Ei käytössä</string>
+    <string name="settings_remind_minutes">%1$d min ennen</string>
+    <string name="settings_notify_limit">Ilmoita, kun on aika laittaa tankokengät jalkaan</string>
+    <string name="settings_ongoing">Lähtölaskenta ilmoituksissa</string>
+    <string name="settings_ongoing_desc">Näyttää, kuinka kauan tankokengät voivat vielä olla pois.</string>
+    <string name="settings_notifications_off">Ilmoitukset ovat pois päältä</string>
+    <string name="settings_notifications_off_desc">Salli ilmoitukset, jotta muistutukset tavoittavat sinut.</string>
+    <string name="settings_exact">Muistutukset voivat myöhästyä</string>
+    <string name="settings_exact_desc">Salli ”Herätykset ja muistutukset”, jotta ne tulevat ajallaan.</string>
+    <string name="settings_allow">Salli</string>
+    <string name="exact_prompt_title">Muistutukset täsmälleen ajallaan</string>
+    <string name="exact_prompt_text">Android voi viivästää muistutuksia muutamalla minuutilla. Salli ”Herätykset ja muistutukset”, niin sovellus muistuttaa sinua juuri silloin, kun tankokengät pitää laittaa takaisin jalkaan.</string>
+    <string name="action_not_now">Ei nyt</string>
+    <string name="settings_quick">Pikakäyttö</string>
+    <string name="settings_add_widget">Lisää widget aloitusnäytölle</string>
+    <string name="settings_add_widget_desc">Lähtölaskenta ja painike suoraan aloitusnäytöllä.</string>
+    <string name="settings_add_tile">Lisää pika-asetusruutu</string>
+    <string name="settings_add_tile_desc">Merkitse tankokengät ilmoituspaneelista.</string>
+    <string name="settings_add_tile_manual">Pyyhkäise alas kahdesti, napauta kynää ja vedä ”Tankokengät”-ruutu paikalleen.</string>
+    <string name="settings_appearance">Ulkoasu</string>
+    <string name="settings_theme">Teema</string>
+    <string name="theme_system">Järjestelmän oletus</string>
+    <string name="theme_light">Vaalea</string>
+    <string name="theme_dark">Tumma</string>
+    <string name="settings_language">Kieli</string>
+    <string name="settings_language_desc">Valitse sovelluksen kieli järjestelmän asetuksista.</string>
+    <string name="settings_data">Tietosi</string>
+    <string name="settings_data_desc">Kaikki pysyy tässä puhelimessa. Sovelluksella ei ole internetyhteyttä.</string>
+    <string name="settings_export_csv">Vie taulukko (CSV)</string>
+    <string name="settings_backup">Varmuuskopioi tiedot</string>
+    <string name="settings_backup_desc">Tallenna tiedosto, jonka voit palauttaa uuteen puhelimeen.</string>
+    <string name="settings_backup_done">Varmuuskopio tallennettu</string>
+    <string name="settings_restore">Palauta varmuuskopiosta</string>
+    <string name="settings_restore_q">Korvataanko kaikki nykyiset merkinnät ja asetukset varmuuskopiolla?</string>
+    <string name="settings_restore_done">Tiedot palautettu</string>
+    <string name="settings_restore_error">Tämä tiedosto ei ole Clubfoot Steps -varmuuskopio.</string>
+    <string name="settings_delete_all">Poista kaikki tiedot</string>
+    <string name="settings_delete_all_q">Poistetaanko kaikki merkinnät ja asetukset? Tätä ei voi kumota.</string>
+    <string name="settings_about">Tietoja</string>
+    <string name="settings_about_free">Ilmainen, ei mainoksia, ei tiliä, avoin lähdekoodi.</string>
+    <string name="settings_version">Versio %1$s</string>
+    <string name="settings_source">Lähdekoodi ja palaute</string>
+    <string name="settings_privacy">Tietosuojakäytäntö</string>
+    <string name="settings_disclaimer">Clubfoot Steps auttaa pitämään kirjaa tankokenkien käyttöajasta. Se ei ole lääkinnällinen laite – noudata aina ortopedin ohjeita.</string>
+
+    <!-- Goal picker -->
+    <string name="goal_title">Päivätavoite</string>
+    <string name="goal_desc">Kuinka monta tuntia päivässä tankokenkiä pitää käyttää? Noudata lääkärin ohjeita.</string>
+    <string name="goal_custom">Muu</string>
+    <string name="goal_applies_from_today">Uusi tavoite on voimassa tästä päivästä alkaen. Aiemmilla päivillä pysyy niiden oma tavoite.</string>
+
+    <!-- Onboarding -->
+    <string name="onb_subtitle">Helppo tankokenkäajastin lapsille, joilla on kampurajalka</string>
+    <string name="onb_point_1">Merkitse yhdellä napautuksella, kun tankokengät laitetaan jalkaan tai otetaan pois.</string>
+    <string name="onb_point_2">Näet aina, kuinka kauan ne voivat tänään vielä olla pois.</string>
+    <string name="onb_point_3">Ilmainen, ei mainoksia, ei tiliä. Tietosi pysyvät puhelimessasi.</string>
+    <string name="onb_start">Aloita</string>
+    <string name="onb_name_title">Mikä lapsesi nimi on?</string>
+    <string name="onb_name_desc">Vapaaehtoinen – näkyy vain sovelluksessa.</string>
+    <string name="onb_goal_title">Montako tuntia päivässä?</string>
+    <string name="onb_goal_desc">Ortopedi määrää käyttöajan – yleensä aluksi 23 tuntia vuorokaudessa, myöhemmin öisin ja päiväunien aikana (12–14 tuntia).</string>
+    <string name="onb_now_title">Ovatko tankokengät nyt jalassa?</string>
+    <string name="onb_yes_on">Kyllä, jalassa</string>
+    <string name="onb_no_off">Ei, pois jalasta</string>
+    <string name="onb_since">Mistä lähtien?</string>
+    <string name="onb_since_now">Juuri nyt</string>
+    <string name="onb_since_hint">Jos tiedät milloin, lähtölaskenta on oikein heti alusta.</string>
+    <string name="onb_finish">Aloita seuranta</string>
+    <string name="onb_step">Vaihe %1$d/%2$d</string>
+
+    <!-- Notifications -->
+    <string name="notif_channel_reminders">Muistutukset</string>
+    <string name="notif_channel_reminders_desc">Milloin tankokengät laitetaan takaisin jalkaan</string>
+    <string name="notif_channel_status">Lähtölaskenta</string>
+    <string name="notif_channel_status_desc">Jatkuva lähtölaskenta, kun tankokengät ovat pois jalasta</string>
+    <string name="notif_reminder_title">Tankokengät jalkaan %1$d min päästä</string>
+    <string name="notif_reminder_text">Laita ne jalkaan viimeistään klo %1$s, niin päivän tavoite täyttyy.</string>
+    <string name="notif_limit_title">Aika laittaa tankokengät jalkaan</string>
+    <string name="notif_limit_text">Suunniteltu tauko on päättynyt.</string>
+    <string name="notif_limit_text_soon">Tauko päättyy klo %1$s.</string>
+    <string name="notif_status_title">Ilman tankokenkiä %1$s alkaen</string>
+    <string name="notif_status_text">Laita jalkaan viimeistään klo %1$s</string>
+    <string name="notif_status_over">Suunniteltu aika päättyi klo %1$s</string>
+    <string name="notif_action_put_on">Laita jalkaan</string>
+
+    <!-- Widget and tile -->
+    <string name="widget_description">Tankokenkien tila, lähtölaskenta ja pikapainike</string>
+    <string name="widget_put_on">Laita jalkaan</string>
+    <string name="widget_take_off">Ota pois</string>
+    <string name="widget_goal_done">Tavoite ✓</string>
+    <string name="widget_until_goal">päivän tavoitteeseen</string>
+    <string name="widget_by">viimeistään klo %1$s</string>
+    <string name="widget_over">aika ylittyi</string>
+    <string name="widget_paused">Keskeytetty</string>
+    <string name="widget_preview_caption">saa olla vielä ilman</string>
+    <string name="tile_label">Tankokengät</string>
+    <string name="tile_on">Jalassa</string>
+    <string name="tile_off_until">Pois · klo %1$s asti</string>
+    <string name="tile_paused">Keskeytetty</string>
+</resources>

@@ -1,0 +1,264 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Navigation -->
+    <string name="nav_today">今天</string>
+    <string name="nav_history">紀錄</string>
+    <string name="nav_settings">設定</string>
+
+    <!-- Common -->
+    <string name="today">今天</string>
+    <string name="yesterday">昨天</string>
+    <string name="yesterday_at">昨天 %1$s</string>
+    <string name="tomorrow_at">明天 %1$s</string>
+    <string name="duration_hm">%1$d小時%2$d分</string>
+    <string name="duration_h">%1$d小時</string>
+    <string name="duration_m">%1$d分鐘</string>
+    <string name="action_save">儲存</string>
+    <string name="action_cancel">取消</string>
+    <string name="action_delete">刪除</string>
+    <string name="action_done">完成</string>
+    <string name="action_continue">繼續</string>
+    <string name="action_back">返回</string>
+    <string name="action_undo">復原</string>
+    <string name="action_more">更多選項</string>
+    <string name="action_ok">確定</string>
+
+    <!-- Brace states -->
+    <string name="brace_state_on">穿著矯正鞋</string>
+    <string name="brace_state_off">未穿矯正鞋</string>
+    <string name="state_paused">記錄已暫停</string>
+    <string name="state_on_since">%1$s 起穿著矯正鞋</string>
+    <string name="state_off_since">%1$s 起未穿矯正鞋</string>
+    <string name="state_not_tracked">未記錄</string>
+
+    <!-- Main actions -->
+    <string name="action_put_on">穿上矯正鞋</string>
+    <string name="action_take_off">脫下矯正鞋</string>
+    <string name="action_start_off">現在沒穿矯正鞋</string>
+    <string name="action_forgot">忘記記錄了嗎？</string>
+    <string name="action_pause">暫停記錄</string>
+    <string name="action_edit_today">修改今天的紀錄</string>
+    <string name="snack_put_on">已於 %1$s 穿上矯正鞋</string>
+    <string name="snack_taken_off">已於 %1$s 脫下矯正鞋</string>
+    <string name="snack_reverted">已復原剛才的操作</string>
+    <string name="snack_paused">記錄已暫停</string>
+
+    <!-- Today -->
+    <string name="today_can_stay_off">還可以不穿矯正鞋</string>
+    <string name="today_put_on_by">最晚 %1$s 穿上</string>
+    <string name="today_put_on_by_tomorrow">最晚明天 %1$s 穿上</string>
+    <string name="today_over_limit">已超過預定時間</string>
+    <string name="today_were_due">原本應在 %1$s 穿上矯正鞋</string>
+    <string name="today_were_due_yesterday">原本應在昨天 %1$s 穿上矯正鞋</string>
+    <string name="today_until_goal">距離今日目標還差</string>
+    <string name="today_goal_at">預計 %1$s 達成目標</string>
+    <string name="today_goal_at_tomorrow">預計明天 %1$s 達成目標</string>
+    <string name="today_goal_done">今日目標已達成</string>
+    <string name="today_paused_title">記錄已暫停</string>
+    <string name="today_paused_hint">輕觸下方按鈕即可繼續。</string>
+    <!-- The four tile labels below share a narrow tile: keep them under about 10 characters. -->
+    <string name="today_tile_worn">已穿時間</string>
+    <string name="today_tile_off">未穿時間</string>
+    <string name="today_tile_to_goal">距目標</string>
+    <string name="today_tile_off_left">還可不穿</string>
+    <string name="today_tile_goal">目標</string>
+    <string name="today_card_title">今日時間軸</string>
+    <string name="today_partial_note">今天有部分時間未記錄，因此今日目標按比例調降為 %1$s。</string>
+    <string name="today_goal_chip">目標：每天 %1$s</string>
+    <string name="legend_on">穿著矯正鞋</string>
+    <string name="legend_off">未穿矯正鞋</string>
+    <string name="legend_paused">未記錄</string>
+
+    <!-- Forgot to switch -->
+    <string name="forgot_title_put_on">矯正鞋是什麼時候穿上的？</string>
+    <string name="forgot_title_take_off">矯正鞋是什麼時候脫下的？</string>
+    <string name="forgot_minutes_ago">%1$d分鐘前</string>
+    <string name="forgot_hour_ago">1小時前</string>
+    <string name="forgot_pick_time">其他時間…</string>
+    <string name="forgot_error_before">時間必須晚於上一筆紀錄（%1$s）。</string>
+    <string name="forgot_error_future">不能選擇未來的時間。</string>
+    <string name="forgot_current_on">%1$s 起穿著矯正鞋。</string>
+    <string name="forgot_current_off">%1$s 起未穿矯正鞋。</string>
+    <string name="forgot_fix_put_on">更正穿上的時間</string>
+    <string name="forgot_fix_take_off">更正脫下的時間</string>
+
+    <!-- Day detail -->
+    <string name="day_changes">穿脫紀錄</string>
+    <string name="day_event_on">穿上</string>
+    <string name="day_event_off">脫下</string>
+    <string name="day_event_paused">暫停記錄</string>
+    <string name="day_continues_on">從前一天起一直穿著矯正鞋</string>
+    <string name="day_continues_off">從前一天起一直未穿矯正鞋</string>
+    <string name="day_no_changes">這一天沒有穿脫紀錄。</string>
+    <string name="day_add_period">新增時段</string>
+    <string name="day_edit_change">修改紀錄</string>
+    <string name="day_delete_change_q">要刪除這筆紀錄嗎？</string>
+    <string name="day_error_order">時間必須介於 %1$s 和 %2$s 之間。</string>
+    <string name="day_goal_met">已達標</string>
+    <string name="day_goal_missed">未達標</string>
+    <string name="day_in_progress">進行中</string>
+    <string name="day_worn_of_goal">%1$s / %2$s</string>
+    <string name="day_edit_hint">輕觸一筆紀錄，即可更正時間或將它刪除。</string>
+
+    <!-- Add period -->
+    <string name="period_title">新增時段</string>
+    <string name="period_hint">例如忘了記錄的洗澡時間。</string>
+    <string name="period_from">開始</string>
+    <string name="period_to">結束</string>
+    <string name="period_until_now">一直到現在</string>
+    <string name="period_error_range">結束時間必須晚於開始時間。</string>
+    <string name="period_error_future">時段不能延伸到未來。</string>
+
+    <!-- History -->
+    <string name="history_title">紀錄</string>
+    <string name="history_week">最近7天</string>
+    <string name="history_average">平均每天 %1$s</string>
+    <plurals name="history_met">
+        <item quantity="other">%2$d天中有%1$d天達標</item>
+    </plurals>
+    <string name="history_not_enough">資料還不夠，滿一整天後就會顯示摘要。</string>
+    <string name="history_two_weeks">最近14天</string>
+    <string name="history_days">每日紀錄</string>
+    <string name="history_empty">目前還沒有任何紀錄。</string>
+    <string name="history_report">給醫師的報告</string>
+
+    <!-- Report -->
+    <string name="report_dialog_title">給醫師的報告</string>
+    <string name="report_dialog_text">產生一份包含每日穿著時間的 PDF，可以傳送或列印。</string>
+    <plurals name="report_last_days">
+        <item quantity="other">最近%1$d天</item>
+    </plurals>
+    <string name="report_share">分享報告</string>
+    <string name="report_title">矯正鞋穿戴報告</string>
+    <string name="report_child">孩子：%1$s</string>
+    <string name="report_period">期間：%1$s 至 %2$s</string>
+    <string name="report_generated">產生日期：%1$s</string>
+    <string name="report_col_date">日期</string>
+    <string name="report_col_worn">已穿時間</string>
+    <string name="report_col_off">未穿時間</string>
+    <string name="report_col_untracked">未記錄</string>
+    <string name="report_col_goal">目標</string>
+    <string name="report_col_met">達標</string>
+    <string name="report_average">平均穿戴：每天 %1$s</string>
+    <plurals name="report_met">
+        <item quantity="other">達標：%2$d天中有%1$d天</item>
+    </plurals>
+    <string name="report_footer">由 Clubfoot Steps 產生，這是一款為家長設計的免費應用程式。本程式並非醫療器材。</string>
+    <string name="report_yes">是</string>
+    <string name="report_no">否</string>
+    <string name="report_empty">這段期間內還沒有已記錄的日子。</string>
+
+    <!-- Settings -->
+    <string name="settings_title">設定</string>
+    <string name="settings_child">孩子</string>
+    <string name="settings_child_name">名字</string>
+    <string name="settings_child_name_hint">例如：安安</string>
+    <string name="settings_not_set">未設定</string>
+    <string name="settings_schedule">穿戴計畫</string>
+    <string name="settings_goal">每日目標</string>
+    <string name="settings_goal_value">每天 %1$s</string>
+    <string name="settings_day_start">新的一天開始時間</string>
+    <string name="settings_day_start_desc">每日計算從這個時間重新開始。大多數家庭選午夜就可以了。</string>
+    <string name="settings_reminders">提醒</string>
+    <string name="settings_remind_before">穿回矯正鞋前提醒</string>
+    <string name="settings_remind_off">關閉</string>
+    <string name="settings_remind_minutes">提前%1$d分鐘</string>
+    <string name="settings_notify_limit">該穿矯正鞋時通知我</string>
+    <string name="settings_ongoing">通知欄倒數計時</string>
+    <string name="settings_ongoing_desc">顯示還可以不穿矯正鞋多久。</string>
+    <string name="settings_notifications_off">通知已關閉</string>
+    <string name="settings_notifications_off_desc">請允許通知，才能及時收到提醒。</string>
+    <string name="settings_exact">提醒可能會延遲</string>
+    <string name="settings_exact_desc">請允許「鬧鐘和提醒」，讓提醒準時送達。</string>
+    <string name="settings_allow">允許</string>
+    <string name="exact_prompt_title">準時提醒</string>
+    <string name="exact_prompt_text">Android 可能會將提醒延後幾分鐘。允許「鬧鐘和提醒」後，應用程式會在該重新穿上矯正鞋時準時提醒您。</string>
+    <string name="action_not_now">稍後再說</string>
+    <string name="settings_quick">快速存取</string>
+    <string name="settings_add_widget">新增主畫面小工具</string>
+    <string name="settings_add_widget_desc">直接在主畫面上顯示倒數計時和按鈕。</string>
+    <string name="settings_add_tile">新增快速設定圖塊</string>
+    <string name="settings_add_tile_desc">在通知欄就能切換矯正鞋狀態。</string>
+    <string name="settings_add_tile_manual">從螢幕頂端向下滑動兩次，輕觸鉛筆圖示，然後將「矯正鞋」圖塊拖曳進去。</string>
+    <string name="settings_appearance">外觀</string>
+    <string name="settings_theme">主題</string>
+    <string name="theme_system">系統預設</string>
+    <string name="theme_light">淺色</string>
+    <string name="theme_dark">深色</string>
+    <string name="settings_language">語言</string>
+    <string name="settings_language_desc">請在系統設定中選擇應用程式語言。</string>
+    <string name="settings_data">您的資料</string>
+    <string name="settings_data_desc">所有資料都只保存在這支手機上。本程式無法連上網路。</string>
+    <string name="settings_export_csv">匯出表格（CSV）</string>
+    <string name="settings_backup">備份資料</string>
+    <string name="settings_backup_desc">儲存一個備份檔，換新手機時可以還原。</string>
+    <string name="settings_backup_done">備份已儲存</string>
+    <string name="settings_restore">從備份還原</string>
+    <string name="settings_restore_q">要用備份取代目前所有的紀錄和設定嗎？</string>
+    <string name="settings_restore_done">資料已還原</string>
+    <string name="settings_restore_error">這個檔案不是 Clubfoot Steps 的備份。</string>
+    <string name="settings_delete_all">刪除所有資料</string>
+    <string name="settings_delete_all_q">要刪除所有紀錄和設定嗎？此動作無法復原。</string>
+    <string name="settings_about">關於</string>
+    <string name="settings_about_free">免費、無廣告、免帳號、開放原始碼。</string>
+    <string name="settings_version">版本 %1$s</string>
+    <string name="settings_source">原始碼與意見回饋</string>
+    <string name="settings_privacy">隱私權政策</string>
+    <string name="settings_disclaimer">Clubfoot Steps 協助您記錄矯正鞋的穿著時間。本程式並非醫療器材，請務必遵照骨科醫師的指示。</string>
+
+    <!-- Goal picker -->
+    <string name="goal_title">每日目標</string>
+    <string name="goal_desc">矯正鞋每天要穿幾個小時？請遵照醫師的建議。</string>
+    <string name="goal_custom">自訂</string>
+    <string name="goal_applies_from_today">新目標從今天開始生效，之前的日子仍依照當時的目標計算。</string>
+
+    <!-- Onboarding -->
+    <string name="onb_subtitle">為馬蹄內翻足寶寶設計的簡單矯正鞋計時器</string>
+    <string name="onb_point_1">輕觸一下，就能記錄穿上或脫下矯正鞋。</string>
+    <string name="onb_point_2">隨時查看今天還可以不穿多久。</string>
+    <string name="onb_point_3">免費、無廣告、免帳號。資料只保存在您的手機上。</string>
+    <string name="onb_start">開始使用</string>
+    <string name="onb_name_title">寶寶叫什麼名字？</string>
+    <string name="onb_name_desc">選填，名字只會顯示在應用程式中。</string>
+    <string name="onb_goal_title">每天要穿幾個小時？</string>
+    <string name="onb_goal_desc">穿著時間由骨科醫師決定，通常一開始每天23小時，之後改為晚上睡覺和午睡時穿（12–14小時）。</string>
+    <string name="onb_now_title">現在有穿矯正鞋嗎？</string>
+    <string name="onb_yes_on">有，正穿著</string>
+    <string name="onb_no_off">沒有，現在沒穿</string>
+    <string name="onb_since">從什麼時候開始</string>
+    <string name="onb_since_now">剛剛</string>
+    <string name="onb_since_hint">如果知道確切時間，倒數計時從一開始就會是準確的。</string>
+    <string name="onb_finish">開始記錄</string>
+    <string name="onb_step">第%1$d步，共%2$d步</string>
+
+    <!-- Notifications -->
+    <string name="notif_channel_reminders">提醒</string>
+    <string name="notif_channel_reminders_desc">何時該重新穿上矯正鞋</string>
+    <string name="notif_channel_status">倒數計時</string>
+    <string name="notif_channel_status_desc">脫下矯正鞋期間持續顯示倒數計時</string>
+    <string name="notif_reminder_title">%1$d分鐘後該穿矯正鞋了</string>
+    <string name="notif_reminder_text">最晚 %1$s 穿上，才能達成今日目標。</string>
+    <string name="notif_limit_title">該穿矯正鞋了</string>
+    <string name="notif_limit_text">預定不穿矯正鞋的時間已經結束。</string>
+    <string name="notif_limit_text_soon">不穿矯正鞋的時間將在 %1$s 結束。</string>
+    <string name="notif_status_title">%1$s 起未穿矯正鞋</string>
+    <string name="notif_status_text">最晚 %1$s 穿上</string>
+    <string name="notif_status_over">預定時間已在 %1$s 結束</string>
+    <string name="notif_action_put_on">穿上</string>
+
+    <!-- Widget and tile -->
+    <string name="widget_description">顯示矯正鞋狀態、倒數計時和快速按鈕</string>
+    <string name="widget_put_on">穿上</string>
+    <string name="widget_take_off">脫下</string>
+    <string name="widget_goal_done">目標已達成 ✓</string>
+    <string name="widget_until_goal">距離今日目標</string>
+    <string name="widget_by">最晚 %1$s 穿上</string>
+    <string name="widget_over">已超過預定時間</string>
+    <string name="widget_paused">記錄已暫停</string>
+    <string name="widget_preview_caption">還可以不穿</string>
+    <string name="tile_label">矯正鞋</string>
+    <string name="tile_on">穿著</string>
+    <string name="tile_off_until">未穿 · 最晚 %1$s</string>
+    <string name="tile_paused">已暫停</string>
+</resources>

@@ -1,0 +1,267 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Navigation -->
+    <string name="nav_today">Vandaag</string>
+    <string name="nav_history">Geschiedenis</string>
+    <string name="nav_settings">Instellingen</string>
+
+    <!-- Common -->
+    <string name="today">Vandaag</string>
+    <string name="yesterday">Gisteren</string>
+    <string name="yesterday_at">gisteren %1$s</string>
+    <string name="tomorrow_at">morgen %1$s</string>
+    <string name="duration_hm">%1$d u %2$d min</string>
+    <string name="duration_h">%1$d u</string>
+    <string name="duration_m">%1$d min</string>
+    <string name="action_save">Opslaan</string>
+    <string name="action_cancel">Annuleren</string>
+    <string name="action_delete">Verwijderen</string>
+    <string name="action_done">Klaar</string>
+    <string name="action_continue">Doorgaan</string>
+    <string name="action_back">Terug</string>
+    <string name="action_undo">Ongedaan maken</string>
+    <string name="action_more">Meer opties</string>
+    <string name="action_ok">OK</string>
+
+    <!-- Brace states -->
+    <string name="brace_state_on">Met spalk</string>
+    <string name="brace_state_off">Zonder spalk</string>
+    <string name="state_paused">Bijhouden gepauzeerd</string>
+    <string name="state_on_since">Met spalk sinds %1$s</string>
+    <string name="state_off_since">Zonder spalk sinds %1$s</string>
+    <string name="state_not_tracked">Niet bijgehouden</string>
+
+    <!-- Main actions -->
+    <string name="action_put_on">Spalk aandoen</string>
+    <string name="action_take_off">Spalk afdoen</string>
+    <string name="action_start_off">Nu zonder spalk</string>
+    <string name="action_forgot">Vergeten te tikken?</string>
+    <string name="action_pause">Bijhouden pauzeren</string>
+    <string name="action_edit_today">Vandaag bewerken</string>
+    <string name="snack_put_on">Spalk aangedaan om %1$s</string>
+    <string name="snack_taken_off">Spalk afgedaan om %1$s</string>
+    <string name="snack_reverted">Wijziging verwijderd</string>
+    <string name="snack_paused">Bijhouden gepauzeerd</string>
+
+    <!-- Today -->
+    <string name="today_can_stay_off">Mag nog zonder spalk</string>
+    <string name="today_put_on_by">Uiterlijk om %1$s weer aandoen</string>
+    <string name="today_put_on_by_tomorrow">Uiterlijk morgen om %1$s weer aandoen</string>
+    <string name="today_over_limit">Langer dan gepland</string>
+    <string name="today_were_due">De spalk moest om %1$s weer aan</string>
+    <string name="today_were_due_yesterday">De spalk moest gisteren om %1$s weer aan</string>
+    <string name="today_until_goal">Tot het dagdoel</string>
+    <string name="today_goal_at">Om %1$s is het doel gehaald</string>
+    <string name="today_goal_at_tomorrow">Morgen om %1$s is het doel gehaald</string>
+    <string name="today_goal_done">Dagdoel gehaald</string>
+    <string name="today_paused_title">Bijhouden is gepauzeerd</string>
+    <string name="today_paused_hint">Tik op een knop hieronder om verder te gaan.</string>
+    <!-- The four tile labels below share a narrow tile: keep them under about 10 characters. -->
+    <string name="today_tile_worn">Met spalk</string>
+    <string name="today_tile_off">Zonder</string>
+    <string name="today_tile_to_goal">Nog dragen</string>
+    <string name="today_tile_off_left">Speling</string>
+    <string name="today_tile_goal">Doel</string>
+    <string name="today_card_title">Tijdlijn van vandaag</string>
+    <string name="today_partial_note">Een deel van vandaag is niet bijgehouden, daarom is het doel van vandaag naar verhouding verlaagd tot %1$s.</string>
+    <string name="today_goal_chip">Doel: %1$s per dag</string>
+    <string name="legend_on">Met spalk</string>
+    <string name="legend_off">Zonder</string>
+    <string name="legend_paused">Niet bijgehouden</string>
+
+    <!-- Forgot to switch -->
+    <string name="forgot_title_put_on">Wanneer heb je de spalk aangedaan?</string>
+    <string name="forgot_title_take_off">Wanneer heb je de spalk afgedaan?</string>
+    <string name="forgot_minutes_ago">%1$d min geleden</string>
+    <string name="forgot_hour_ago">1 uur geleden</string>
+    <string name="forgot_pick_time">Andere tijd…</string>
+    <string name="forgot_error_before">Het moet na de laatste wijziging zijn (%1$s).</string>
+    <string name="forgot_error_future">Het kan niet in de toekomst liggen.</string>
+    <string name="forgot_current_on">De spalk is aan sinds %1$s.</string>
+    <string name="forgot_current_off">De spalk is af sinds %1$s.</string>
+    <string name="forgot_fix_put_on">Tijd van aandoen corrigeren</string>
+    <string name="forgot_fix_take_off">Tijd van afdoen corrigeren</string>
+
+    <!-- Day detail -->
+    <string name="day_changes">Wijzigingen</string>
+    <string name="day_event_on">Aangedaan</string>
+    <string name="day_event_off">Afgedaan</string>
+    <string name="day_event_paused">Bijhouden gepauzeerd</string>
+    <string name="day_continues_on">Met spalk vanaf de vorige dag</string>
+    <string name="day_continues_off">Zonder spalk vanaf de vorige dag</string>
+    <string name="day_no_changes">Geen wijzigingen op deze dag.</string>
+    <string name="day_add_period">Periode toevoegen</string>
+    <string name="day_edit_change">Wijziging bewerken</string>
+    <string name="day_delete_change_q">Deze wijziging verwijderen?</string>
+    <string name="day_error_order">De tijd moet tussen %1$s en %2$s liggen.</string>
+    <string name="day_goal_met">Doel gehaald</string>
+    <string name="day_goal_missed">Doel niet gehaald</string>
+    <string name="day_in_progress">Loopt nog</string>
+    <string name="day_worn_of_goal">%1$s van %2$s</string>
+    <string name="day_edit_hint">Tik op een wijziging om de tijd te corrigeren of deze te verwijderen.</string>
+
+    <!-- Add period -->
+    <string name="period_title">Periode toevoegen</string>
+    <string name="period_hint">Bijvoorbeeld een badje dat je bent vergeten te noteren.</string>
+    <string name="period_from">Van</string>
+    <string name="period_to">Tot</string>
+    <string name="period_until_now">Tot nu</string>
+    <string name="period_error_range">Het einde moet na het begin liggen.</string>
+    <string name="period_error_future">De periode kan niet tot in de toekomst lopen.</string>
+
+    <!-- History -->
+    <string name="history_title">Geschiedenis</string>
+    <string name="history_week">Afgelopen 7 dagen</string>
+    <string name="history_average">Gemiddeld %1$s per dag</string>
+    <plurals name="history_met">
+        <item quantity="one">Doel gehaald op %1$d van %2$d dag</item>
+        <item quantity="other">Doel gehaald op %1$d van de %2$d dagen</item>
+    </plurals>
+    <string name="history_not_enough">Nog te weinig gegevens – het overzicht verschijnt na de eerste volledige dag.</string>
+    <string name="history_two_weeks">Afgelopen 14 dagen</string>
+    <string name="history_days">Dagen</string>
+    <string name="history_empty">Nog niets bijgehouden.</string>
+    <string name="history_report">Verslag voor de arts</string>
+
+    <!-- Report -->
+    <string name="report_dialog_title">Verslag voor de arts</string>
+    <string name="report_dialog_text">Maakt een pdf met de draagtijd per dag, die je kunt versturen of afdrukken.</string>
+    <plurals name="report_last_days">
+        <item quantity="one">Afgelopen dag</item>
+        <item quantity="other">Afgelopen %1$d dagen</item>
+    </plurals>
+    <string name="report_share">Verslag delen</string>
+    <string name="report_title">Draagtijden van de spalk</string>
+    <string name="report_child">Kind: %1$s</string>
+    <string name="report_period">Periode: %1$s – %2$s</string>
+    <string name="report_generated">Gemaakt op %1$s</string>
+    <string name="report_col_date">Datum</string>
+    <string name="report_col_worn">Met spalk</string>
+    <string name="report_col_off">Zonder</string>
+    <string name="report_col_untracked">Niet gemeten</string>
+    <string name="report_col_goal">Doel</string>
+    <string name="report_col_met">Gehaald</string>
+    <string name="report_average">Gemiddelde draagtijd: %1$s per dag</string>
+    <plurals name="report_met">
+        <item quantity="one">Doel gehaald: %1$d van %2$d dag</item>
+        <item quantity="other">Doel gehaald: %1$d van %2$d dagen</item>
+    </plurals>
+    <string name="report_footer">Gemaakt met Clubfoot Steps, een gratis app voor ouders. Dit is geen medisch hulpmiddel.</string>
+    <string name="report_yes">ja</string>
+    <string name="report_no">nee</string>
+    <string name="report_empty">Er zijn in deze periode nog geen bijgehouden dagen.</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Instellingen</string>
+    <string name="settings_child">Kind</string>
+    <string name="settings_child_name">Naam</string>
+    <string name="settings_child_name_hint">bijv. Emma</string>
+    <string name="settings_not_set">Niet ingesteld</string>
+    <string name="settings_schedule">Draagschema</string>
+    <string name="settings_goal">Dagdoel</string>
+    <string name="settings_goal_value">%1$s per dag</string>
+    <string name="settings_day_start">Nieuwe dag begint om</string>
+    <string name="settings_day_start_desc">Wanneer de dagtelling opnieuw begint. Middernacht past bij de meeste gezinnen.</string>
+    <string name="settings_reminders">Herinneringen</string>
+    <string name="settings_remind_before">Herinneren voordat de pauze eindigt</string>
+    <string name="settings_remind_off">Uit</string>
+    <string name="settings_remind_minutes">%1$d min van tevoren</string>
+    <string name="settings_notify_limit">Melden wanneer de spalk weer aan moet</string>
+    <string name="settings_ongoing">Aftellen in de meldingenbalk</string>
+    <string name="settings_ongoing_desc">Laat zien hoelang de spalk nog af mag blijven.</string>
+    <string name="settings_notifications_off">Meldingen staan uit</string>
+    <string name="settings_notifications_off_desc">Sta meldingen toe zodat herinneringen je bereiken.</string>
+    <string name="settings_exact">Herinneringen kunnen te laat komen</string>
+    <string name="settings_exact_desc">Sta ‘Wekkers en herinneringen’ toe zodat ze op tijd komen.</string>
+    <string name="settings_allow">Toestaan</string>
+    <string name="exact_prompt_title">Herinneringen precies op tijd</string>
+    <string name="exact_prompt_text">Android kan herinneringen een paar minuten uitstellen. Sta ‘Wekkers en herinneringen’ toe, dan waarschuwt de app je precies wanneer de spalk weer aan moet.</string>
+    <string name="action_not_now">Niet nu</string>
+    <string name="settings_quick">Snelle toegang</string>
+    <string name="settings_add_widget">Widget aan startscherm toevoegen</string>
+    <string name="settings_add_widget_desc">Aftellen en een knop direct op je startscherm.</string>
+    <string name="settings_add_tile">Tegel toevoegen aan Snelle instellingen</string>
+    <string name="settings_add_tile_desc">Leg aan- en afdoen van de spalk vast vanuit het meldingenpaneel.</string>
+    <string name="settings_add_tile_manual">Swipe twee keer omlaag, tik op het potlood en sleep de tegel ‘Spalk’ erbij.</string>
+    <string name="settings_appearance">Weergave</string>
+    <string name="settings_theme">Thema</string>
+    <string name="theme_system">Systeemstandaard</string>
+    <string name="theme_light">Licht</string>
+    <string name="theme_dark">Donker</string>
+    <string name="settings_language">Taal</string>
+    <string name="settings_language_desc">Kies de taal van de app in de systeeminstellingen.</string>
+    <string name="settings_data">Je gegevens</string>
+    <string name="settings_data_desc">Alles blijft op deze telefoon. De app heeft geen internettoegang.</string>
+    <string name="settings_export_csv">Tabel exporteren (CSV)</string>
+    <string name="settings_backup">Back-up maken</string>
+    <string name="settings_backup_desc">Slaat een bestand op dat je op een nieuwe telefoon kunt terugzetten.</string>
+    <string name="settings_backup_done">Back-up opgeslagen</string>
+    <string name="settings_restore">Back-up terugzetten</string>
+    <string name="settings_restore_q">Alle huidige gegevens en instellingen vervangen door de back-up?</string>
+    <string name="settings_restore_done">Gegevens teruggezet</string>
+    <string name="settings_restore_error">Dit bestand is geen back-up van Clubfoot Steps.</string>
+    <string name="settings_delete_all">Alle gegevens verwijderen</string>
+    <string name="settings_delete_all_q">Alle gegevens en instellingen verwijderen? Dit kan niet ongedaan worden gemaakt.</string>
+    <string name="settings_about">Over de app</string>
+    <string name="settings_about_free">Gratis, zonder advertenties, zonder account, open source.</string>
+    <string name="settings_version">Versie %1$s</string>
+    <string name="settings_source">Broncode en feedback</string>
+    <string name="settings_privacy">Privacybeleid</string>
+    <string name="settings_disclaimer">Clubfoot Steps helpt je de draagtijd van de spalk bij te houden. Het is geen medisch hulpmiddel – volg altijd de instructies van de orthopeed van je kind.</string>
+
+    <!-- Goal picker -->
+    <string name="goal_title">Dagdoel</string>
+    <string name="goal_desc">Hoeveel uur per dag moet de spalk worden gedragen? Volg het advies van je arts.</string>
+    <string name="goal_custom">Eigen waarde</string>
+    <string name="goal_applies_from_today">Het nieuwe doel geldt vanaf vandaag. Eerdere dagen houden het doel dat ze hadden.</string>
+
+    <!-- Onboarding -->
+    <string name="onb_subtitle">Een eenvoudige spalktimer voor kinderen met een klompvoet</string>
+    <string name="onb_point_1">Leg het aan- en afdoen van de spalk vast met één tik.</string>
+    <string name="onb_point_2">Zie altijd hoelang de spalk vandaag nog af mag.</string>
+    <string name="onb_point_3">Gratis, zonder advertenties, zonder account. Je gegevens blijven op je telefoon.</string>
+    <string name="onb_start">Aan de slag</string>
+    <string name="onb_name_title">Hoe heet je kind?</string>
+    <string name="onb_name_desc">Optioneel – de naam wordt alleen in de app getoond.</string>
+    <string name="onb_goal_title">Hoeveel uur per dag?</string>
+    <string name="onb_goal_desc">De orthopeed bepaalt het schema – meestal eerst 23 uur per dag, later ’s nachts en tijdens dutjes (12–14 uur).</string>
+    <string name="onb_now_title">Draagt je kind nu de spalk?</string>
+    <string name="onb_yes_on">Ja, met spalk</string>
+    <string name="onb_no_off">Nee, zonder spalk</string>
+    <string name="onb_since">Sinds wanneer?</string>
+    <string name="onb_since_now">Zojuist</string>
+    <string name="onb_since_hint">Als je weet sinds wanneer, klopt het aftellen meteen vanaf het begin.</string>
+    <string name="onb_finish">Beginnen met bijhouden</string>
+    <string name="onb_step">Stap %1$d van %2$d</string>
+
+    <!-- Notifications -->
+    <string name="notif_channel_reminders">Herinneringen</string>
+    <string name="notif_channel_reminders_desc">Wanneer de spalk weer aan moet</string>
+    <string name="notif_channel_status">Aftellen</string>
+    <string name="notif_channel_status_desc">Doorlopend aftellen zolang de spalk af is</string>
+    <string name="notif_reminder_title">Spalk over %1$d min weer aan</string>
+    <string name="notif_reminder_text">Doe hem uiterlijk om %1$s aan om het dagdoel te halen.</string>
+    <string name="notif_limit_title">Tijd om de spalk aan te doen</string>
+    <string name="notif_limit_text">De geplande pauze is voorbij.</string>
+    <string name="notif_limit_text_soon">De pauze eindigt om %1$s.</string>
+    <string name="notif_status_title">Zonder spalk sinds %1$s</string>
+    <string name="notif_status_text">Uiterlijk om %1$s weer aandoen</string>
+    <string name="notif_status_over">De geplande tijd eindigde om %1$s</string>
+    <string name="notif_action_put_on">Aandoen</string>
+
+    <!-- Widget and tile -->
+    <string name="widget_description">Spalkstatus met aftellen en een snelknop</string>
+    <string name="widget_put_on">Aandoen</string>
+    <string name="widget_take_off">Afdoen</string>
+    <string name="widget_goal_done">Doel gehaald ✓</string>
+    <string name="widget_until_goal">tot het dagdoel</string>
+    <string name="widget_by">weer aan om %1$s</string>
+    <string name="widget_over">langer dan gepland</string>
+    <string name="widget_paused">Gepauzeerd</string>
+    <string name="widget_preview_caption">mag nog af blijven</string>
+    <string name="tile_label">Spalk</string>
+    <string name="tile_on">Aan</string>
+    <string name="tile_off_until">Af · tot %1$s</string>
+    <string name="tile_paused">Gepauzeerd</string>
+</resources>

@@ -1,0 +1,267 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Navigation -->
+    <string name="nav_today">Heute</string>
+    <string name="nav_history">Verlauf</string>
+    <string name="nav_settings">Einstellungen</string>
+
+    <!-- Common -->
+    <string name="today">Heute</string>
+    <string name="yesterday">Gestern</string>
+    <string name="yesterday_at">gestern %1$s</string>
+    <string name="tomorrow_at">morgen %1$s</string>
+    <string name="duration_hm">%1$d h %2$d min</string>
+    <string name="duration_h">%1$d h</string>
+    <string name="duration_m">%1$d min</string>
+    <string name="action_save">Speichern</string>
+    <string name="action_cancel">Abbrechen</string>
+    <string name="action_delete">Löschen</string>
+    <string name="action_done">Fertig</string>
+    <string name="action_continue">Weiter</string>
+    <string name="action_back">Zurück</string>
+    <string name="action_undo">Rückgängig</string>
+    <string name="action_more">Weitere Optionen</string>
+    <string name="action_ok">OK</string>
+
+    <!-- Brace states -->
+    <string name="brace_state_on">Mit Schiene</string>
+    <string name="brace_state_off">Ohne Schiene</string>
+    <string name="state_paused">Erfassung pausiert</string>
+    <string name="state_on_since">Mit Schiene seit %1$s</string>
+    <string name="state_off_since">Ohne Schiene seit %1$s</string>
+    <string name="state_not_tracked">Nicht erfasst</string>
+
+    <!-- Main actions -->
+    <string name="action_put_on">Schiene anziehen</string>
+    <string name="action_take_off">Schiene ausziehen</string>
+    <string name="action_start_off">Gerade ohne Schiene</string>
+    <string name="action_forgot">Umschalten vergessen?</string>
+    <string name="action_pause">Erfassung pausieren</string>
+    <string name="action_edit_today">Heutigen Tag bearbeiten</string>
+    <string name="snack_put_on">Schiene um %1$s angezogen</string>
+    <string name="snack_taken_off">Schiene um %1$s ausgezogen</string>
+    <string name="snack_reverted">Eintrag entfernt</string>
+    <string name="snack_paused">Erfassung pausiert</string>
+
+    <!-- Today -->
+    <string name="today_can_stay_off">Darf noch ohne Schiene sein</string>
+    <string name="today_put_on_by">Bis %1$s wieder anziehen</string>
+    <string name="today_put_on_by_tomorrow">Bis morgen um %1$s wieder anziehen</string>
+    <string name="today_over_limit">Geplante Zeit überschritten</string>
+    <string name="today_were_due">Schiene sollte seit %1$s wieder an sein</string>
+    <string name="today_were_due_yesterday">Schiene sollte seit gestern um %1$s wieder an sein</string>
+    <string name="today_until_goal">Bis zum Tagesziel</string>
+    <string name="today_goal_at">Um %1$s ist das Ziel erreicht</string>
+    <string name="today_goal_at_tomorrow">Morgen um %1$s ist das Ziel erreicht</string>
+    <string name="today_goal_done">Tagesziel erreicht</string>
+    <string name="today_paused_title">Erfassung ist pausiert</string>
+    <string name="today_paused_hint">Tippen Sie zum Fortfahren unten auf eine Schaltfläche.</string>
+    <!-- The four tile labels below share a narrow tile: keep them under about 10 characters. -->
+    <string name="today_tile_worn">Mit Schiene</string>
+    <string name="today_tile_off">Ohne</string>
+    <string name="today_tile_to_goal">Zum Ziel</string>
+    <string name="today_tile_off_left">Puffer</string>
+    <string name="today_tile_goal">Ziel</string>
+    <string name="today_card_title">Tagesverlauf</string>
+    <string name="today_partial_note">Ein Teil des heutigen Tages wurde nicht erfasst, daher ist das Tagesziel anteilig auf %1$s reduziert.</string>
+    <string name="today_goal_chip">Ziel: %1$s pro Tag</string>
+    <string name="legend_on">Mit Schiene</string>
+    <string name="legend_off">Ohne</string>
+    <string name="legend_paused">Nicht erfasst</string>
+
+    <!-- Forgot to switch -->
+    <string name="forgot_title_put_on">Wann haben Sie die Schiene angezogen?</string>
+    <string name="forgot_title_take_off">Wann haben Sie die Schiene ausgezogen?</string>
+    <string name="forgot_minutes_ago">Vor %1$d min</string>
+    <string name="forgot_hour_ago">Vor einer Stunde</string>
+    <string name="forgot_pick_time">Andere Uhrzeit…</string>
+    <string name="forgot_error_before">Die Uhrzeit muss nach dem letzten Eintrag liegen (%1$s).</string>
+    <string name="forgot_error_future">Die Uhrzeit darf nicht in der Zukunft liegen.</string>
+    <string name="forgot_current_on">Die Schiene ist seit %1$s angezogen.</string>
+    <string name="forgot_current_off">Die Schiene ist seit %1$s ausgezogen.</string>
+    <string name="forgot_fix_put_on">Uhrzeit des Anziehens korrigieren</string>
+    <string name="forgot_fix_take_off">Uhrzeit des Ausziehens korrigieren</string>
+
+    <!-- Day detail -->
+    <string name="day_changes">Einträge</string>
+    <string name="day_event_on">Angezogen</string>
+    <string name="day_event_off">Ausgezogen</string>
+    <string name="day_event_paused">Erfassung pausiert</string>
+    <string name="day_continues_on">Mit Schiene vom Vortag</string>
+    <string name="day_continues_off">Ohne Schiene vom Vortag</string>
+    <string name="day_no_changes">An diesem Tag keine Einträge.</string>
+    <string name="day_add_period">Zeitraum hinzufügen</string>
+    <string name="day_edit_change">Eintrag bearbeiten</string>
+    <string name="day_delete_change_q">Diesen Eintrag löschen?</string>
+    <string name="day_error_order">Die Uhrzeit muss zwischen %1$s und %2$s liegen.</string>
+    <string name="day_goal_met">Ziel erreicht</string>
+    <string name="day_goal_missed">Ziel nicht erreicht</string>
+    <string name="day_in_progress">Läuft noch</string>
+    <string name="day_worn_of_goal">%1$s von %2$s</string>
+    <string name="day_edit_hint">Tippen Sie auf einen Eintrag, um die Uhrzeit zu korrigieren oder ihn zu löschen.</string>
+
+    <!-- Add period -->
+    <string name="period_title">Zeitraum hinzufügen</string>
+    <string name="period_hint">Zum Beispiel ein Bad, das Sie vergessen haben einzutragen.</string>
+    <string name="period_from">Von</string>
+    <string name="period_to">Bis</string>
+    <string name="period_until_now">Bis jetzt</string>
+    <string name="period_error_range">Das Ende muss nach dem Beginn liegen.</string>
+    <string name="period_error_future">Der Zeitraum darf nicht in die Zukunft reichen.</string>
+
+    <!-- History -->
+    <string name="history_title">Verlauf</string>
+    <string name="history_week">Letzte 7 Tage</string>
+    <string name="history_average">Durchschnittlich %1$s pro Tag</string>
+    <plurals name="history_met">
+        <item quantity="one">Ziel an %1$d von %2$d Tag erreicht</item>
+        <item quantity="other">Ziel an %1$d von %2$d Tagen erreicht</item>
+    </plurals>
+    <string name="history_not_enough">Noch zu wenig Daten – die Übersicht erscheint nach dem ersten vollständigen Tag.</string>
+    <string name="history_two_weeks">Letzte 14 Tage</string>
+    <string name="history_days">Tage</string>
+    <string name="history_empty">Noch nichts erfasst.</string>
+    <string name="history_report">Bericht für den Arztbesuch</string>
+
+    <!-- Report -->
+    <string name="report_dialog_title">Bericht für den Arztbesuch</string>
+    <string name="report_dialog_text">Erstellt ein PDF mit den täglichen Tragezeiten, das Sie versenden oder ausdrucken können.</string>
+    <plurals name="report_last_days">
+        <item quantity="one">Letzter Tag</item>
+        <item quantity="other">Letzte %1$d Tage</item>
+    </plurals>
+    <string name="report_share">Bericht teilen</string>
+    <string name="report_title">Tragezeiten der Schiene</string>
+    <string name="report_child">Kind: %1$s</string>
+    <string name="report_period">Zeitraum: %1$s – %2$s</string>
+    <string name="report_generated">Erstellt am %1$s</string>
+    <string name="report_col_date">Datum</string>
+    <string name="report_col_worn">Mit Schiene</string>
+    <string name="report_col_off">Ohne</string>
+    <string name="report_col_untracked">Nicht erfasst</string>
+    <string name="report_col_goal">Ziel</string>
+    <string name="report_col_met">Erreicht</string>
+    <string name="report_average">Durchschnittliche Tragezeit: %1$s pro Tag</string>
+    <plurals name="report_met">
+        <item quantity="one">Ziel erreicht: an %1$d von %2$d Tag</item>
+        <item quantity="other">Ziel erreicht: an %1$d von %2$d Tagen</item>
+    </plurals>
+    <string name="report_footer">Erstellt mit Clubfoot Steps, einer kostenlosen App für Eltern. Kein Medizinprodukt.</string>
+    <string name="report_yes">ja</string>
+    <string name="report_no">nein</string>
+    <string name="report_empty">In diesem Zeitraum gibt es noch keine erfassten Tage.</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Einstellungen</string>
+    <string name="settings_child">Kind</string>
+    <string name="settings_child_name">Name</string>
+    <string name="settings_child_name_hint">z. B. Emma</string>
+    <string name="settings_not_set">Nicht festgelegt</string>
+    <string name="settings_schedule">Trageplan</string>
+    <string name="settings_goal">Tagesziel</string>
+    <string name="settings_goal_value">%1$s pro Tag</string>
+    <string name="settings_day_start">Neuer Tag beginnt um</string>
+    <string name="settings_day_start_desc">Ab wann die Tageszählung neu beginnt. Für die meisten Familien passt Mitternacht.</string>
+    <string name="settings_reminders">Erinnerungen</string>
+    <string name="settings_remind_before">Vor Ende der Pause erinnern</string>
+    <string name="settings_remind_off">Aus</string>
+    <string name="settings_remind_minutes">%1$d min vorher</string>
+    <string name="settings_notify_limit">Benachrichtigen, wenn es Zeit für die Schiene ist</string>
+    <string name="settings_ongoing">Countdown in der Benachrichtigungsleiste</string>
+    <string name="settings_ongoing_desc">Zeigt, wie lange Ihr Kind noch ohne Schiene sein darf.</string>
+    <string name="settings_notifications_off">Benachrichtigungen sind deaktiviert</string>
+    <string name="settings_notifications_off_desc">Erlauben Sie Benachrichtigungen, damit Erinnerungen Sie erreichen.</string>
+    <string name="settings_exact">Erinnerungen können sich verspäten</string>
+    <string name="settings_exact_desc">Erlauben Sie „Wecker und Erinnerungen“, damit sie pünktlich kommen.</string>
+    <string name="settings_allow">Zulassen</string>
+    <string name="exact_prompt_title">Pünktliche Erinnerungen</string>
+    <string name="exact_prompt_text">Android kann Erinnerungen um einige Minuten verzögern. Wenn Sie „Wecker und Erinnerungen“ erlauben, meldet sich die App genau dann, wenn die Schiene wieder angezogen werden muss.</string>
+    <string name="action_not_now">Nicht jetzt</string>
+    <string name="settings_quick">Schnellzugriff</string>
+    <string name="settings_add_widget">Widget zum Startbildschirm hinzufügen</string>
+    <string name="settings_add_widget_desc">Countdown und Schaltfläche direkt auf dem Startbildschirm.</string>
+    <string name="settings_add_tile">Kachel zu den Schnelleinstellungen hinzufügen</string>
+    <string name="settings_add_tile_desc">An- und Ausziehen direkt in der Benachrichtigungsleiste erfassen.</string>
+    <string name="settings_add_tile_manual">Wischen Sie zweimal nach unten, tippen Sie auf den Stift und ziehen Sie die Kachel „Schiene“ hinein.</string>
+    <string name="settings_appearance">Darstellung</string>
+    <string name="settings_theme">Design</string>
+    <string name="theme_system">Systemstandard</string>
+    <string name="theme_light">Hell</string>
+    <string name="theme_dark">Dunkel</string>
+    <string name="settings_language">Sprache</string>
+    <string name="settings_language_desc">Die App-Sprache wählen Sie in den Systemeinstellungen.</string>
+    <string name="settings_data">Ihre Daten</string>
+    <string name="settings_data_desc">Alles bleibt auf diesem Smartphone. Die App hat keinen Internetzugriff.</string>
+    <string name="settings_export_csv">Tabelle exportieren (CSV)</string>
+    <string name="settings_backup">Daten sichern</string>
+    <string name="settings_backup_desc">Speichert eine Datei, die Sie auf einem neuen Smartphone wiederherstellen können.</string>
+    <string name="settings_backup_done">Sicherung gespeichert</string>
+    <string name="settings_restore">Aus Sicherung wiederherstellen</string>
+    <string name="settings_restore_q">Alle aktuellen Einträge und Einstellungen durch die Sicherung ersetzen?</string>
+    <string name="settings_restore_done">Daten wiederhergestellt</string>
+    <string name="settings_restore_error">Diese Datei ist keine Sicherung von Clubfoot Steps.</string>
+    <string name="settings_delete_all">Alle Daten löschen</string>
+    <string name="settings_delete_all_q">Alle Einträge und Einstellungen löschen? Das lässt sich nicht rückgängig machen.</string>
+    <string name="settings_about">Über die App</string>
+    <string name="settings_about_free">Kostenlos, ohne Werbung, ohne Konto, Open Source.</string>
+    <string name="settings_version">Version %1$s</string>
+    <string name="settings_source">Quellcode und Feedback</string>
+    <string name="settings_privacy">Datenschutzerklärung</string>
+    <string name="settings_disclaimer">Clubfoot Steps hilft Ihnen, die Tragezeit der Schiene im Blick zu behalten. Die App ist kein Medizinprodukt – halten Sie sich immer an die Vorgaben des behandelnden Orthopäden.</string>
+
+    <!-- Goal picker -->
+    <string name="goal_title">Tagesziel</string>
+    <string name="goal_desc">Wie viele Stunden am Tag soll die Schiene getragen werden? Richten Sie sich nach der ärztlichen Empfehlung.</string>
+    <string name="goal_custom">Eigener Wert</string>
+    <string name="goal_applies_from_today">Das neue Ziel gilt ab heute. Frühere Tage behalten ihr damaliges Ziel.</string>
+
+    <!-- Onboarding -->
+    <string name="onb_subtitle">Ein einfacher Schienen-Timer für Kinder mit Klumpfuß</string>
+    <string name="onb_point_1">Erfassen Sie das An- und Ausziehen der Schiene mit einem Tippen.</string>
+    <string name="onb_point_2">Sehen Sie jederzeit, wie lange Ihr Kind heute noch ohne Schiene sein darf.</string>
+    <string name="onb_point_3">Kostenlos, ohne Werbung, ohne Konto. Ihre Daten bleiben auf Ihrem Smartphone.</string>
+    <string name="onb_start">Los geht’s</string>
+    <string name="onb_name_title">Wie heißt Ihr Kind?</string>
+    <string name="onb_name_desc">Optional – der Name wird nur in der App angezeigt.</string>
+    <string name="onb_goal_title">Wie viele Stunden am Tag?</string>
+    <string name="onb_goal_desc">Den Trageplan legt der Orthopäde fest – meist anfangs 23 Stunden am Tag, später nachts und beim Mittagsschlaf (12–14 Stunden).</string>
+    <string name="onb_now_title">Trägt Ihr Kind gerade die Schiene?</string>
+    <string name="onb_yes_on">Ja, mit Schiene</string>
+    <string name="onb_no_off">Nein, ohne Schiene</string>
+    <string name="onb_since">Seit wann?</string>
+    <string name="onb_since_now">Gerade eben</string>
+    <string name="onb_since_hint">Wenn Sie den Zeitpunkt kennen, stimmt der Countdown von Anfang an.</string>
+    <string name="onb_finish">Erfassung starten</string>
+    <string name="onb_step">Schritt %1$d von %2$d</string>
+
+    <!-- Notifications -->
+    <string name="notif_channel_reminders">Erinnerungen</string>
+    <string name="notif_channel_reminders_desc">Wann die Schiene wieder angezogen werden soll</string>
+    <string name="notif_channel_status">Countdown</string>
+    <string name="notif_channel_status_desc">Laufender Countdown, solange Ihr Kind ohne Schiene ist</string>
+    <string name="notif_reminder_title">Schiene in %1$d min wieder anziehen</string>
+    <string name="notif_reminder_text">Bis %1$s anziehen, um das Tagesziel zu erreichen.</string>
+    <string name="notif_limit_title">Zeit für die Schiene</string>
+    <string name="notif_limit_text">Die geplante Pause ist vorbei.</string>
+    <string name="notif_limit_text_soon">Die Pause endet um %1$s.</string>
+    <string name="notif_status_title">Ohne Schiene seit %1$s</string>
+    <string name="notif_status_text">Bis %1$s wieder anziehen</string>
+    <string name="notif_status_over">Die geplante Zeit ist um %1$s abgelaufen</string>
+    <string name="notif_action_put_on">Anziehen</string>
+
+    <!-- Widget and tile -->
+    <string name="widget_description">Schienenstatus mit Countdown und Schnelltaste</string>
+    <string name="widget_put_on">Anziehen</string>
+    <string name="widget_take_off">Ausziehen</string>
+    <string name="widget_goal_done">Ziel erreicht ✓</string>
+    <string name="widget_until_goal">bis zum Tagesziel</string>
+    <string name="widget_by">bis %1$s anziehen</string>
+    <string name="widget_over">Zeit überschritten</string>
+    <string name="widget_paused">Pausiert</string>
+    <string name="widget_preview_caption">noch ohne Schiene</string>
+    <string name="tile_label">Schiene</string>
+    <string name="tile_on">An</string>
+    <string name="tile_off_until">Aus · bis %1$s</string>
+    <string name="tile_paused">Pausiert</string>
+</resources>

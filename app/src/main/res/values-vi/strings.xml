@@ -1,0 +1,264 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Navigation -->
+    <string name="nav_today">Hôm nay</string>
+    <string name="nav_history">Lịch sử</string>
+    <string name="nav_settings">Cài đặt</string>
+
+    <!-- Common -->
+    <string name="today">Hôm nay</string>
+    <string name="yesterday">Hôm qua</string>
+    <string name="yesterday_at">%1$s hôm qua</string>
+    <string name="tomorrow_at">%1$s ngày mai</string>
+    <string name="duration_hm">%1$d giờ %2$d phút</string>
+    <string name="duration_h">%1$d giờ</string>
+    <string name="duration_m">%1$d phút</string>
+    <string name="action_save">Lưu</string>
+    <string name="action_cancel">Hủy</string>
+    <string name="action_delete">Xóa</string>
+    <string name="action_done">Xong</string>
+    <string name="action_continue">Tiếp tục</string>
+    <string name="action_back">Quay lại</string>
+    <string name="action_undo">Hoàn tác</string>
+    <string name="action_more">Tùy chọn khác</string>
+    <string name="action_ok">OK</string>
+
+    <!-- Brace states -->
+    <string name="brace_state_on">Đang đeo nẹp</string>
+    <string name="brace_state_off">Đã tháo nẹp</string>
+    <string name="state_paused">Đã tạm dừng theo dõi</string>
+    <string name="state_on_since">Đang đeo nẹp từ %1$s</string>
+    <string name="state_off_since">Đã tháo nẹp từ %1$s</string>
+    <string name="state_not_tracked">Không theo dõi</string>
+
+    <!-- Main actions -->
+    <string name="action_put_on">Đeo nẹp</string>
+    <string name="action_take_off">Tháo nẹp</string>
+    <string name="action_start_off">Hiện đang tháo nẹp</string>
+    <string name="action_forgot">Quên ghi lại?</string>
+    <string name="action_pause">Tạm dừng theo dõi</string>
+    <string name="action_edit_today">Sửa dữ liệu hôm nay</string>
+    <string name="snack_put_on">Đã đeo nẹp lúc %1$s</string>
+    <string name="snack_taken_off">Đã tháo nẹp lúc %1$s</string>
+    <string name="snack_reverted">Đã hủy thao tác vừa rồi</string>
+    <string name="snack_paused">Đã tạm dừng theo dõi</string>
+
+    <!-- Today -->
+    <string name="today_can_stay_off">Còn được tháo nẹp</string>
+    <string name="today_put_on_by">Đeo lại trước %1$s</string>
+    <string name="today_put_on_by_tomorrow">Đeo lại trước %1$s ngày mai</string>
+    <string name="today_over_limit">Đã quá thời gian dự kiến</string>
+    <string name="today_were_due">Lẽ ra phải đeo lại lúc %1$s</string>
+    <string name="today_were_due_yesterday">Lẽ ra phải đeo lại lúc %1$s hôm qua</string>
+    <string name="today_until_goal">Còn lại đến mục tiêu hôm nay</string>
+    <string name="today_goal_at">Sẽ đạt mục tiêu lúc %1$s</string>
+    <string name="today_goal_at_tomorrow">Sẽ đạt mục tiêu lúc %1$s ngày mai</string>
+    <string name="today_goal_done">Đã đạt mục tiêu hôm nay</string>
+    <string name="today_paused_title">Đang tạm dừng theo dõi</string>
+    <string name="today_paused_hint">Nhấn một nút bên dưới để tiếp tục.</string>
+    <!-- The four tile labels below share a narrow tile: keep them under about 10 characters. -->
+    <string name="today_tile_worn">Đeo nẹp</string>
+    <string name="today_tile_off">Tháo nẹp</string>
+    <string name="today_tile_to_goal">Còn thiếu</string>
+    <string name="today_tile_off_left">Còn dư</string>
+    <string name="today_tile_goal">Mục tiêu</string>
+    <string name="today_card_title">Dòng thời gian hôm nay</string>
+    <string name="today_partial_note">Một phần hôm nay không được theo dõi nên mục tiêu hôm nay được giảm còn %1$s.</string>
+    <string name="today_goal_chip">Mục tiêu %1$s mỗi ngày</string>
+    <string name="legend_on">Đeo nẹp</string>
+    <string name="legend_off">Tháo nẹp</string>
+    <string name="legend_paused">Không theo dõi</string>
+
+    <!-- Forgot to switch -->
+    <string name="forgot_title_put_on">Bạn đã đeo nẹp cho bé lúc nào?</string>
+    <string name="forgot_title_take_off">Bạn đã tháo nẹp cho bé lúc nào?</string>
+    <string name="forgot_minutes_ago">%1$d phút trước</string>
+    <string name="forgot_hour_ago">1 giờ trước</string>
+    <string name="forgot_pick_time">Thời gian khác…</string>
+    <string name="forgot_error_before">Thời gian phải sau lần thay đổi gần nhất (%1$s).</string>
+    <string name="forgot_error_future">Không thể chọn thời gian trong tương lai.</string>
+    <string name="forgot_current_on">Đang đeo nẹp từ %1$s.</string>
+    <string name="forgot_current_off">Đã tháo nẹp từ %1$s.</string>
+    <string name="forgot_fix_put_on">Sửa giờ đeo nẹp</string>
+    <string name="forgot_fix_take_off">Sửa giờ tháo nẹp</string>
+
+    <!-- Day detail -->
+    <string name="day_changes">Các lần thay đổi</string>
+    <string name="day_event_on">Đeo nẹp</string>
+    <string name="day_event_off">Tháo nẹp</string>
+    <string name="day_event_paused">Tạm dừng theo dõi</string>
+    <string name="day_continues_on">Đang đeo nẹp từ hôm trước</string>
+    <string name="day_continues_off">Đã tháo nẹp từ hôm trước</string>
+    <string name="day_no_changes">Không có thay đổi nào trong ngày này.</string>
+    <string name="day_add_period">Thêm khoảng thời gian</string>
+    <string name="day_edit_change">Sửa thay đổi</string>
+    <string name="day_delete_change_q">Xóa thay đổi này?</string>
+    <string name="day_error_order">Thời gian phải nằm trong khoảng từ %1$s đến %2$s.</string>
+    <string name="day_goal_met">Đạt mục tiêu</string>
+    <string name="day_goal_missed">Chưa đạt mục tiêu</string>
+    <string name="day_in_progress">Đang diễn ra</string>
+    <string name="day_worn_of_goal">%1$s / %2$s</string>
+    <string name="day_edit_hint">Nhấn vào một thay đổi để sửa giờ hoặc xóa.</string>
+
+    <!-- Add period -->
+    <string name="period_title">Thêm khoảng thời gian</string>
+    <string name="period_hint">Ví dụ: giờ tắm mà bạn quên ghi lại.</string>
+    <string name="period_from">Từ</string>
+    <string name="period_to">Đến</string>
+    <string name="period_until_now">Đến bây giờ</string>
+    <string name="period_error_range">Thời điểm kết thúc phải sau thời điểm bắt đầu.</string>
+    <string name="period_error_future">Khoảng thời gian không thể kéo dài đến tương lai.</string>
+
+    <!-- History -->
+    <string name="history_title">Lịch sử</string>
+    <string name="history_week">7 ngày qua</string>
+    <string name="history_average">Trung bình %1$s mỗi ngày</string>
+    <plurals name="history_met">
+        <item quantity="other">Đạt mục tiêu %1$d/%2$d ngày</item>
+    </plurals>
+    <string name="history_not_enough">Chưa đủ dữ liệu – bản tóm tắt sẽ hiện sau ngày trọn vẹn đầu tiên.</string>
+    <string name="history_two_weeks">14 ngày qua</string>
+    <string name="history_days">Theo ngày</string>
+    <string name="history_empty">Chưa có dữ liệu nào.</string>
+    <string name="history_report">Báo cáo cho bác sĩ</string>
+
+    <!-- Report -->
+    <string name="report_dialog_title">Báo cáo cho bác sĩ</string>
+    <string name="report_dialog_text">Tạo tệp PDF ghi thời gian đeo nẹp mỗi ngày để bạn gửi hoặc in.</string>
+    <plurals name="report_last_days">
+        <item quantity="other">%1$d ngày qua</item>
+    </plurals>
+    <string name="report_share">Chia sẻ báo cáo</string>
+    <string name="report_title">Báo cáo thời gian đeo nẹp</string>
+    <string name="report_child">Tên bé: %1$s</string>
+    <string name="report_period">Thời gian: %1$s – %2$s</string>
+    <string name="report_generated">Ngày tạo: %1$s</string>
+    <string name="report_col_date">Ngày</string>
+    <string name="report_col_worn">Đeo nẹp</string>
+    <string name="report_col_off">Tháo nẹp</string>
+    <string name="report_col_untracked">Không ghi</string>
+    <string name="report_col_goal">Mục tiêu</string>
+    <string name="report_col_met">Đạt</string>
+    <string name="report_average">Thời gian đeo trung bình: %1$s mỗi ngày</string>
+    <plurals name="report_met">
+        <item quantity="other">Đạt mục tiêu: %1$d/%2$d ngày</item>
+    </plurals>
+    <string name="report_footer">Tạo bằng Clubfoot Steps, ứng dụng miễn phí cho cha mẹ. Không phải thiết bị y tế.</string>
+    <string name="report_yes">có</string>
+    <string name="report_no">không</string>
+    <string name="report_empty">Chưa có ngày nào được theo dõi trong khoảng thời gian này.</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Cài đặt</string>
+    <string name="settings_child">Bé</string>
+    <string name="settings_child_name">Tên</string>
+    <string name="settings_child_name_hint">Ví dụ: Bống</string>
+    <string name="settings_not_set">Chưa đặt</string>
+    <string name="settings_schedule">Lịch đeo nẹp</string>
+    <string name="settings_goal">Mục tiêu mỗi ngày</string>
+    <string name="settings_goal_value">%1$s mỗi ngày</string>
+    <string name="settings_day_start">Ngày mới bắt đầu lúc</string>
+    <string name="settings_day_start_desc">Thời điểm bắt đầu đếm lại cho ngày mới. Nửa đêm phù hợp với hầu hết các gia đình.</string>
+    <string name="settings_reminders">Lời nhắc</string>
+    <string name="settings_remind_before">Nhắc trước khi hết giờ tháo nẹp</string>
+    <string name="settings_remind_off">Tắt</string>
+    <string name="settings_remind_minutes">Trước %1$d phút</string>
+    <string name="settings_notify_limit">Thông báo khi đến giờ đeo nẹp</string>
+    <string name="settings_ongoing">Đếm ngược trên thanh thông báo</string>
+    <string name="settings_ongoing_desc">Hiển thị còn được tháo nẹp bao lâu nữa.</string>
+    <string name="settings_notifications_off">Thông báo đang tắt</string>
+    <string name="settings_notifications_off_desc">Hãy cho phép thông báo để bạn nhận được lời nhắc.</string>
+    <string name="settings_exact">Lời nhắc có thể đến muộn</string>
+    <string name="settings_exact_desc">Hãy cho phép “Chuông báo và lời nhắc” để lời nhắc đến đúng giờ.</string>
+    <string name="settings_allow">Cho phép</string>
+    <string name="exact_prompt_title">Nhắc đúng giờ</string>
+    <string name="exact_prompt_text">Android có thể làm lời nhắc đến trễ vài phút. Hãy cho phép “Chuông báo và lời nhắc”, ứng dụng sẽ báo cho bạn đúng lúc cần đeo lại nẹp.</string>
+    <string name="action_not_now">Để sau</string>
+    <string name="settings_quick">Truy cập nhanh</string>
+    <string name="settings_add_widget">Thêm tiện ích vào màn hình chính</string>
+    <string name="settings_add_widget_desc">Đếm ngược và nút bấm ngay trên màn hình chính.</string>
+    <string name="settings_add_tile">Thêm ô Cài đặt nhanh</string>
+    <string name="settings_add_tile_desc">Chuyển trạng thái nẹp ngay từ ngăn thông báo.</string>
+    <string name="settings_add_tile_manual">Vuốt xuống từ đầu màn hình hai lần, nhấn vào biểu tượng bút chì rồi kéo ô “Nẹp” vào.</string>
+    <string name="settings_appearance">Giao diện</string>
+    <string name="settings_theme">Chủ đề</string>
+    <string name="theme_system">Mặc định của hệ thống</string>
+    <string name="theme_light">Sáng</string>
+    <string name="theme_dark">Tối</string>
+    <string name="settings_language">Ngôn ngữ</string>
+    <string name="settings_language_desc">Chọn ngôn ngữ của ứng dụng trong phần cài đặt hệ thống.</string>
+    <string name="settings_data">Dữ liệu của bạn</string>
+    <string name="settings_data_desc">Mọi dữ liệu chỉ lưu trên điện thoại này. Ứng dụng không truy cập Internet.</string>
+    <string name="settings_export_csv">Xuất bảng (CSV)</string>
+    <string name="settings_backup">Sao lưu dữ liệu</string>
+    <string name="settings_backup_desc">Lưu một tệp để khôi phục trên điện thoại mới.</string>
+    <string name="settings_backup_done">Đã lưu bản sao lưu</string>
+    <string name="settings_restore">Khôi phục từ bản sao lưu</string>
+    <string name="settings_restore_q">Thay toàn bộ dữ liệu và cài đặt hiện tại bằng bản sao lưu?</string>
+    <string name="settings_restore_done">Đã khôi phục dữ liệu</string>
+    <string name="settings_restore_error">Tệp này không phải bản sao lưu của Clubfoot Steps.</string>
+    <string name="settings_delete_all">Xóa toàn bộ dữ liệu</string>
+    <string name="settings_delete_all_q">Xóa toàn bộ dữ liệu và cài đặt? Bạn sẽ không thể hoàn tác.</string>
+    <string name="settings_about">Giới thiệu</string>
+    <string name="settings_about_free">Miễn phí, không quảng cáo, không cần tài khoản, mã nguồn mở.</string>
+    <string name="settings_version">Phiên bản %1$s</string>
+    <string name="settings_source">Mã nguồn và góp ý</string>
+    <string name="settings_privacy">Chính sách quyền riêng tư</string>
+    <string name="settings_disclaimer">Clubfoot Steps giúp bạn theo dõi thời gian đeo nẹp. Đây không phải là thiết bị y tế – hãy luôn làm theo hướng dẫn của bác sĩ chỉnh hình.</string>
+
+    <!-- Goal picker -->
+    <string name="goal_title">Mục tiêu mỗi ngày</string>
+    <string name="goal_desc">Mỗi ngày cần đeo nẹp bao nhiêu giờ? Hãy làm theo lời dặn của bác sĩ.</string>
+    <string name="goal_custom">Tùy chỉnh</string>
+    <string name="goal_applies_from_today">Mục tiêu mới áp dụng từ hôm nay. Những ngày trước vẫn giữ mục tiêu cũ.</string>
+
+    <!-- Onboarding -->
+    <string name="onb_subtitle">Hẹn giờ đeo nẹp đơn giản cho trẻ bị bàn chân khoèo</string>
+    <string name="onb_point_1">Ghi lại lúc đeo và tháo nẹp chỉ với một lần chạm.</string>
+    <string name="onb_point_2">Luôn biết hôm nay bé còn được tháo nẹp bao lâu.</string>
+    <string name="onb_point_3">Miễn phí, không quảng cáo, không cần tài khoản. Dữ liệu chỉ lưu trên điện thoại của bạn.</string>
+    <string name="onb_start">Bắt đầu</string>
+    <string name="onb_name_title">Bé nhà bạn tên gì?</string>
+    <string name="onb_name_desc">Không bắt buộc – tên chỉ hiển thị trong ứng dụng.</string>
+    <string name="onb_goal_title">Mỗi ngày đeo bao nhiêu giờ?</string>
+    <string name="onb_goal_desc">Bác sĩ chỉnh hình sẽ quyết định lịch đeo – thường lúc đầu là 23 giờ mỗi ngày, sau đó chỉ đeo khi ngủ đêm và ngủ trưa (12–14 giờ).</string>
+    <string name="onb_now_title">Bé có đang đeo nẹp không?</string>
+    <string name="onb_yes_on">Có, đang đeo</string>
+    <string name="onb_no_off">Không, đã tháo</string>
+    <string name="onb_since">Từ lúc nào</string>
+    <string name="onb_since_now">Vừa xong</string>
+    <string name="onb_since_hint">Nếu bạn biết từ lúc nào, đồng hồ đếm ngược sẽ chính xác ngay từ đầu.</string>
+    <string name="onb_finish">Bắt đầu theo dõi</string>
+    <string name="onb_step">Bước %1$d/%2$d</string>
+
+    <!-- Notifications -->
+    <string name="notif_channel_reminders">Lời nhắc</string>
+    <string name="notif_channel_reminders_desc">Khi nào cần đeo lại nẹp</string>
+    <string name="notif_channel_status">Đếm ngược</string>
+    <string name="notif_channel_status_desc">Đếm ngược liên tục khi đang tháo nẹp</string>
+    <string name="notif_reminder_title">Còn %1$d phút nữa là đeo lại nẹp</string>
+    <string name="notif_reminder_text">Đeo lại trước %1$s để đạt mục tiêu hôm nay.</string>
+    <string name="notif_limit_title">Đã đến giờ đeo nẹp</string>
+    <string name="notif_limit_text">Đã hết thời gian tháo nẹp dự kiến.</string>
+    <string name="notif_limit_text_soon">Thời gian tháo nẹp kết thúc lúc %1$s.</string>
+    <string name="notif_status_title">Đã tháo nẹp từ %1$s</string>
+    <string name="notif_status_text">Đeo lại trước %1$s</string>
+    <string name="notif_status_over">Thời gian dự kiến đã kết thúc lúc %1$s</string>
+    <string name="notif_action_put_on">Đeo nẹp</string>
+
+    <!-- Widget and tile -->
+    <string name="widget_description">Trạng thái nẹp với đồng hồ đếm ngược và nút bấm nhanh</string>
+    <string name="widget_put_on">Đeo nẹp</string>
+    <string name="widget_take_off">Tháo nẹp</string>
+    <string name="widget_goal_done">Đạt mục tiêu ✓</string>
+    <string name="widget_until_goal">đến mục tiêu hôm nay</string>
+    <string name="widget_by">đeo lại trước %1$s</string>
+    <string name="widget_over">quá thời gian dự kiến</string>
+    <string name="widget_paused">Đã tạm dừng</string>
+    <string name="widget_preview_caption">còn được tháo</string>
+    <string name="tile_label">Nẹp</string>
+    <string name="tile_on">Đang đeo</string>
+    <string name="tile_off_until">Đã tháo · đến %1$s</string>
+    <string name="tile_paused">Tạm dừng</string>
+</resources>

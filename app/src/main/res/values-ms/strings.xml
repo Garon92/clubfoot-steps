@@ -1,0 +1,264 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Navigation -->
+    <string name="nav_today">Hari ini</string>
+    <string name="nav_history">Sejarah</string>
+    <string name="nav_settings">Tetapan</string>
+
+    <!-- Common -->
+    <string name="today">Hari ini</string>
+    <string name="yesterday">Semalam</string>
+    <string name="yesterday_at">semalam %1$s</string>
+    <string name="tomorrow_at">esok %1$s</string>
+    <string name="duration_hm">%1$d j %2$d min</string>
+    <string name="duration_h">%1$d j</string>
+    <string name="duration_m">%1$d min</string>
+    <string name="action_save">Simpan</string>
+    <string name="action_cancel">Batal</string>
+    <string name="action_delete">Padam</string>
+    <string name="action_done">Selesai</string>
+    <string name="action_continue">Teruskan</string>
+    <string name="action_back">Kembali</string>
+    <string name="action_undo">Buat asal</string>
+    <string name="action_more">Lagi pilihan</string>
+    <string name="action_ok">OK</string>
+
+    <!-- Brace states -->
+    <string name="brace_state_on">Pendakap dipakai</string>
+    <string name="brace_state_off">Pendakap dibuka</string>
+    <string name="state_paused">Penjejakan dijeda</string>
+    <string name="state_on_since">Pendakap dipakai sejak %1$s</string>
+    <string name="state_off_since">Pendakap dibuka sejak %1$s</string>
+    <string name="state_not_tracked">Tiada rekod</string>
+
+    <!-- Main actions -->
+    <string name="action_put_on">Pakai pendakap</string>
+    <string name="action_take_off">Buka pendakap</string>
+    <string name="action_start_off">Sekarang tidak dipakai</string>
+    <string name="action_forgot">Terlupa merekod?</string>
+    <string name="action_pause">Jeda penjejakan</string>
+    <string name="action_edit_today">Edit rekod hari ini</string>
+    <string name="snack_put_on">Pendakap dipakai pada %1$s</string>
+    <string name="snack_taken_off">Pendakap dibuka pada %1$s</string>
+    <string name="snack_reverted">Perubahan tadi dibatalkan</string>
+    <string name="snack_paused">Penjejakan dijeda</string>
+
+    <!-- Today -->
+    <string name="today_can_stay_off">Boleh dibuka selama</string>
+    <string name="today_put_on_by">Pakai semula selewat-lewatnya %1$s</string>
+    <string name="today_put_on_by_tomorrow">Pakai semula selewat-lewatnya esok pukul %1$s</string>
+    <string name="today_over_limit">Melebihi masa yang dirancang</string>
+    <string name="today_were_due">Sepatutnya dipakai semula pada %1$s</string>
+    <string name="today_were_due_yesterday">Sepatutnya dipakai semula semalam pukul %1$s</string>
+    <string name="today_until_goal">Menuju sasaran hari ini</string>
+    <string name="today_goal_at">Sasaran dicapai pada %1$s</string>
+    <string name="today_goal_at_tomorrow">Sasaran dicapai esok pukul %1$s</string>
+    <string name="today_goal_done">Sasaran hari ini dicapai</string>
+    <string name="today_paused_title">Penjejakan sedang dijeda</string>
+    <string name="today_paused_hint">Tekan butang di bawah untuk meneruskan.</string>
+    <!-- The four tile labels below share a narrow tile: keep them under about 10 characters. -->
+    <string name="today_tile_worn">Dipakai</string>
+    <string name="today_tile_off">Dibuka</string>
+    <string name="today_tile_to_goal">Ke sasaran</string>
+    <string name="today_tile_off_left">Baki rehat</string>
+    <string name="today_tile_goal">Sasaran</string>
+    <string name="today_card_title">Garis masa hari ini</string>
+    <string name="today_partial_note">Sebahagian hari ini tidak direkodkan, jadi sasaran hari ini dikurangkan kepada %1$s.</string>
+    <string name="today_goal_chip">Sasaran %1$s sehari</string>
+    <string name="legend_on">Dipakai</string>
+    <string name="legend_off">Dibuka</string>
+    <string name="legend_paused">Tiada rekod</string>
+
+    <!-- Forgot to switch -->
+    <string name="forgot_title_put_on">Bilakah pendakap dipakai?</string>
+    <string name="forgot_title_take_off">Bilakah pendakap dibuka?</string>
+    <string name="forgot_minutes_ago">%1$d min yang lalu</string>
+    <string name="forgot_hour_ago">1 jam yang lalu</string>
+    <string name="forgot_pick_time">Masa lain…</string>
+    <string name="forgot_error_before">Masa mestilah selepas perubahan terakhir (%1$s).</string>
+    <string name="forgot_error_future">Masa tidak boleh pada masa hadapan.</string>
+    <string name="forgot_current_on">Pendakap dipakai sejak %1$s.</string>
+    <string name="forgot_current_off">Pendakap dibuka sejak %1$s.</string>
+    <string name="forgot_fix_put_on">Betulkan masa dipakai</string>
+    <string name="forgot_fix_take_off">Betulkan masa dibuka</string>
+
+    <!-- Day detail -->
+    <string name="day_changes">Perubahan</string>
+    <string name="day_event_on">Dipakai</string>
+    <string name="day_event_off">Dibuka</string>
+    <string name="day_event_paused">Penjejakan dijeda</string>
+    <string name="day_continues_on">Dipakai sejak hari sebelumnya</string>
+    <string name="day_continues_off">Dibuka sejak hari sebelumnya</string>
+    <string name="day_no_changes">Tiada perubahan pada hari tersebut.</string>
+    <string name="day_add_period">Tambah tempoh</string>
+    <string name="day_edit_change">Edit perubahan</string>
+    <string name="day_delete_change_q">Padamkan perubahan ini?</string>
+    <string name="day_error_order">Masa mestilah antara %1$s dan %2$s.</string>
+    <string name="day_goal_met">Sasaran dicapai</string>
+    <string name="day_goal_missed">Sasaran tidak dicapai</string>
+    <string name="day_in_progress">Sedang berjalan</string>
+    <string name="day_worn_of_goal">%1$s daripada %2$s</string>
+    <string name="day_edit_hint">Ketik perubahan untuk membetulkan masanya atau memadamkannya.</string>
+
+    <!-- Add period -->
+    <string name="period_title">Tambah tempoh</string>
+    <string name="period_hint">Contohnya, waktu mandi yang terlupa direkodkan.</string>
+    <string name="period_from">Dari</string>
+    <string name="period_to">Hingga</string>
+    <string name="period_until_now">Hingga sekarang</string>
+    <string name="period_error_range">Masa tamat mestilah selepas masa mula.</string>
+    <string name="period_error_future">Tempoh tidak boleh melangkaui masa sekarang.</string>
+
+    <!-- History -->
+    <string name="history_title">Sejarah</string>
+    <string name="history_week">7 hari lepas</string>
+    <string name="history_average">Purata %1$s sehari</string>
+    <plurals name="history_met">
+        <item quantity="other">Sasaran dicapai pada %1$d daripada %2$d hari</item>
+    </plurals>
+    <string name="history_not_enough">Data belum mencukupi – ringkasan dipaparkan selepas hari penuh yang pertama.</string>
+    <string name="history_two_weeks">14 hari lepas</string>
+    <string name="history_days">Harian</string>
+    <string name="history_empty">Belum ada rekod.</string>
+    <string name="history_report">Laporan untuk doktor</string>
+
+    <!-- Report -->
+    <string name="report_dialog_title">Laporan untuk doktor</string>
+    <string name="report_dialog_text">Menghasilkan PDF dengan masa pemakaian harian yang boleh anda hantar atau cetak.</string>
+    <plurals name="report_last_days">
+        <item quantity="other">%1$d hari lepas</item>
+    </plurals>
+    <string name="report_share">Kongsi laporan</string>
+    <string name="report_title">Laporan pemakaian pendakap</string>
+    <string name="report_child">Anak: %1$s</string>
+    <string name="report_period">Tempoh: %1$s – %2$s</string>
+    <string name="report_generated">Dihasilkan pada %1$s</string>
+    <string name="report_col_date">Tarikh</string>
+    <string name="report_col_worn">Dipakai</string>
+    <string name="report_col_off">Dibuka</string>
+    <string name="report_col_untracked">Tiada rekod</string>
+    <string name="report_col_goal">Sasaran</string>
+    <string name="report_col_met">Dicapai</string>
+    <string name="report_average">Purata pemakaian: %1$s sehari</string>
+    <plurals name="report_met">
+        <item quantity="other">Sasaran dicapai: %1$d daripada %2$d hari</item>
+    </plurals>
+    <string name="report_footer">Dibuat dengan Clubfoot Steps, aplikasi percuma untuk ibu bapa. Bukan peranti perubatan.</string>
+    <string name="report_yes">ya</string>
+    <string name="report_no">tidak</string>
+    <string name="report_empty">Belum ada hari yang direkodkan dalam tempoh ini.</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Tetapan</string>
+    <string name="settings_child">Anak</string>
+    <string name="settings_child_name">Nama</string>
+    <string name="settings_child_name_hint">cth. Aisyah</string>
+    <string name="settings_not_set">Belum ditetapkan</string>
+    <string name="settings_schedule">Jadual pemakaian</string>
+    <string name="settings_goal">Sasaran harian</string>
+    <string name="settings_goal_value">%1$s sehari</string>
+    <string name="settings_day_start">Hari baharu bermula pada</string>
+    <string name="settings_day_start_desc">Masa kiraan harian bermula semula. Tengah malam sesuai untuk kebanyakan keluarga.</string>
+    <string name="settings_reminders">Peringatan</string>
+    <string name="settings_remind_before">Ingatkan sebelum waktu rehat tamat</string>
+    <string name="settings_remind_off">Mati</string>
+    <string name="settings_remind_minutes">%1$d min sebelumnya</string>
+    <string name="settings_notify_limit">Maklumkan apabila tiba masa memakai pendakap</string>
+    <string name="settings_ongoing">Kira detik dalam bar pemberitahuan</string>
+    <string name="settings_ongoing_desc">Menunjukkan berapa lama lagi pendakap boleh dibuka.</string>
+    <string name="settings_notifications_off">Pemberitahuan dimatikan</string>
+    <string name="settings_notifications_off_desc">Benarkan pemberitahuan supaya peringatan dapat sampai kepada anda.</string>
+    <string name="settings_exact">Peringatan mungkin lewat</string>
+    <string name="settings_exact_desc">Benarkan “Penggera &amp; peringatan” supaya peringatan tiba tepat pada masanya.</string>
+    <string name="settings_allow">Benarkan</string>
+    <string name="exact_prompt_title">Peringatan tepat pada masanya</string>
+    <string name="exact_prompt_text">Android mungkin melewatkan peringatan beberapa minit. Benarkan “Penggera &amp; peringatan” dan apl akan memaklumkan anda tepat apabila tiba masa untuk memakai semula pendakap.</string>
+    <string name="action_not_now">Bukan sekarang</string>
+    <string name="settings_quick">Akses pantas</string>
+    <string name="settings_add_widget">Tambah widget skrin utama</string>
+    <string name="settings_add_widget_desc">Kira detik dan butang terus pada skrin utama anda.</string>
+    <string name="settings_add_tile">Tambah jubin Tetapan Pantas</string>
+    <string name="settings_add_tile_desc">Tukar status pendakap dari bidai pemberitahuan.</string>
+    <string name="settings_add_tile_manual">Leret ke bawah dua kali dari bahagian atas skrin, ketik ikon pensel dan seret jubin “Pendakap” ke dalam.</string>
+    <string name="settings_appearance">Penampilan</string>
+    <string name="settings_theme">Tema</string>
+    <string name="theme_system">Lalai sistem</string>
+    <string name="theme_light">Cerah</string>
+    <string name="theme_dark">Gelap</string>
+    <string name="settings_language">Bahasa</string>
+    <string name="settings_language_desc">Pilih bahasa apl dalam tetapan sistem.</string>
+    <string name="settings_data">Data anda</string>
+    <string name="settings_data_desc">Semua data kekal dalam telefon ini. Apl ini tiada akses Internet.</string>
+    <string name="settings_export_csv">Eksport jadual (CSV)</string>
+    <string name="settings_backup">Sandarkan data</string>
+    <string name="settings_backup_desc">Simpan fail yang boleh dipulihkan pada telefon baharu.</string>
+    <string name="settings_backup_done">Sandaran disimpan</string>
+    <string name="settings_restore">Pulihkan daripada sandaran</string>
+    <string name="settings_restore_q">Gantikan semua rekod dan tetapan semasa dengan sandaran?</string>
+    <string name="settings_restore_done">Data dipulihkan</string>
+    <string name="settings_restore_error">Fail ini bukan sandaran Clubfoot Steps.</string>
+    <string name="settings_delete_all">Padam semua data</string>
+    <string name="settings_delete_all_q">Padam semua rekod dan tetapan? Tindakan ini tidak boleh dibuat asal.</string>
+    <string name="settings_about">Perihal</string>
+    <string name="settings_about_free">Percuma, tanpa iklan, tanpa akaun, sumber terbuka.</string>
+    <string name="settings_version">Versi %1$s</string>
+    <string name="settings_source">Kod sumber dan maklum balas</string>
+    <string name="settings_privacy">Dasar privasi</string>
+    <string name="settings_disclaimer">Clubfoot Steps membantu anda menjejaki masa pemakaian pendakap. Ini bukan peranti perubatan – sentiasa ikut arahan doktor ortopedik anda.</string>
+
+    <!-- Goal picker -->
+    <string name="goal_title">Sasaran harian</string>
+    <string name="goal_desc">Berapa jam sehari pendakap perlu dipakai? Ikut nasihat doktor anda.</string>
+    <string name="goal_custom">Tersuai</string>
+    <string name="goal_applies_from_today">Sasaran baharu berkuat kuasa mulai hari ini. Hari-hari sebelumnya kekal dengan sasaran asal.</string>
+
+    <!-- Onboarding -->
+    <string name="onb_subtitle">Pemasa pendakap yang ringkas untuk kanak-kanak dengan kaki bengkok (clubfoot)</string>
+    <string name="onb_point_1">Rekod bila pendakap dipakai dan dibuka dengan satu ketikan.</string>
+    <string name="onb_point_2">Sentiasa tahu berapa lama lagi pendakap boleh dibuka hari ini.</string>
+    <string name="onb_point_3">Percuma, tanpa iklan, tanpa akaun. Data anda kekal dalam telefon anda.</string>
+    <string name="onb_start">Mulakan</string>
+    <string name="onb_name_title">Siapakah nama anak anda?</string>
+    <string name="onb_name_desc">Pilihan – hanya dipaparkan dalam apl.</string>
+    <string name="onb_goal_title">Berapa jam sehari?</string>
+    <string name="onb_goal_desc">Jadual ditetapkan oleh doktor ortopedik anda – biasanya 23 jam sehari pada mulanya, kemudian semasa tidur malam dan tidur siang (12–14 jam).</string>
+    <string name="onb_now_title">Adakah pendakap sedang dipakai sekarang?</string>
+    <string name="onb_yes_on">Ya, sedang dipakai</string>
+    <string name="onb_no_off">Tidak, sudah dibuka</string>
+    <string name="onb_since">Sejak bila</string>
+    <string name="onb_since_now">Baru sahaja</string>
+    <string name="onb_since_hint">Jika anda tahu masanya, kira detik tepat dari awal lagi.</string>
+    <string name="onb_finish">Mula menjejak</string>
+    <string name="onb_step">Langkah %1$d daripada %2$d</string>
+
+    <!-- Notifications -->
+    <string name="notif_channel_reminders">Peringatan</string>
+    <string name="notif_channel_reminders_desc">Bila perlu memakai semula pendakap</string>
+    <string name="notif_channel_status">Kira detik</string>
+    <string name="notif_channel_status_desc">Kira detik berterusan semasa pendakap dibuka</string>
+    <string name="notif_reminder_title">Pakai semula pendakap dalam %1$d minit</string>
+    <string name="notif_reminder_text">Pakai selewat-lewatnya pukul %1$s untuk mencapai sasaran hari ini.</string>
+    <string name="notif_limit_title">Masa untuk memakai pendakap</string>
+    <string name="notif_limit_text">Waktu rehat yang dirancang sudah tamat.</string>
+    <string name="notif_limit_text_soon">Waktu rehat tamat pada pukul %1$s.</string>
+    <string name="notif_status_title">Pendakap dibuka sejak %1$s</string>
+    <string name="notif_status_text">Pakai selewat-lewatnya pukul %1$s</string>
+    <string name="notif_status_over">Masa yang dirancang tamat pada pukul %1$s</string>
+    <string name="notif_action_put_on">Pakai</string>
+
+    <!-- Widget and tile -->
+    <string name="widget_description">Status pendakap dengan kira detik dan butang pantas</string>
+    <string name="widget_put_on">Pakai</string>
+    <string name="widget_take_off">Buka</string>
+    <string name="widget_goal_done">Sasaran dicapai ✓</string>
+    <string name="widget_until_goal">menuju sasaran hari ini</string>
+    <string name="widget_by">pakai sebelum %1$s</string>
+    <string name="widget_over">melebihi masa dirancang</string>
+    <string name="widget_paused">Dijeda</string>
+    <string name="widget_preview_caption">boleh dibuka</string>
+    <string name="tile_label">Pendakap</string>
+    <string name="tile_on">Dipakai</string>
+    <string name="tile_off_until">Dibuka hingga %1$s</string>
+    <string name="tile_paused">Dijeda</string>
+</resources>

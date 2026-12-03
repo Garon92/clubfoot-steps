@@ -1,0 +1,270 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Navigation -->
+    <string name="nav_today">Azi</string>
+    <string name="nav_history">Istoric</string>
+    <string name="nav_settings">Setări</string>
+
+    <!-- Common -->
+    <string name="today">Azi</string>
+    <string name="yesterday">Ieri</string>
+    <string name="yesterday_at">%1$s ieri</string>
+    <string name="tomorrow_at">%1$s mâine</string>
+    <string name="duration_hm">%1$d h %2$d min</string>
+    <string name="duration_h">%1$d h</string>
+    <string name="duration_m">%1$d min</string>
+    <string name="action_save">Salvați</string>
+    <string name="action_cancel">Anulați</string>
+    <string name="action_delete">Ștergeți</string>
+    <string name="action_done">Gata</string>
+    <string name="action_continue">Continuați</string>
+    <string name="action_back">Înapoi</string>
+    <string name="action_undo">Anulați</string>
+    <string name="action_more">Mai multe opțiuni</string>
+    <string name="action_ok">OK</string>
+
+    <!-- Brace states -->
+    <string name="brace_state_on">Cu orteza</string>
+    <string name="brace_state_off">Fără orteză</string>
+    <string name="state_paused">Monitorizare în pauză</string>
+    <string name="state_on_since">Cu orteza de la %1$s</string>
+    <string name="state_off_since">Fără orteză de la %1$s</string>
+    <string name="state_not_tracked">Nemonitorizat</string>
+
+    <!-- Main actions -->
+    <string name="action_put_on">Puneți orteza</string>
+    <string name="action_take_off">Scoateți orteza</string>
+    <string name="action_start_off">Acum e fără orteză</string>
+    <string name="action_forgot">Ați uitat să notați?</string>
+    <string name="action_pause">Puneți monitorizarea pe pauză</string>
+    <string name="action_edit_today">Editați ziua de azi</string>
+    <string name="snack_put_on">Orteza a fost pusă la %1$s</string>
+    <string name="snack_taken_off">Orteza a fost scoasă la %1$s</string>
+    <string name="snack_reverted">Modificare anulată</string>
+    <string name="snack_paused">Monitorizare în pauză</string>
+
+    <!-- Today -->
+    <string name="today_can_stay_off">Mai poate sta fără orteză</string>
+    <string name="today_put_on_by">Puneți-o până la %1$s</string>
+    <string name="today_put_on_by_tomorrow">Puneți-o mâine până la %1$s</string>
+    <string name="today_over_limit">Peste timpul planificat</string>
+    <string name="today_were_due">Orteza trebuia pusă la %1$s</string>
+    <string name="today_were_due_yesterday">Orteza trebuia pusă ieri la %1$s</string>
+    <string name="today_until_goal">Până la obiectivul de azi</string>
+    <string name="today_goal_at">Obiectivul va fi atins la %1$s</string>
+    <string name="today_goal_at_tomorrow">Obiectivul va fi atins mâine la %1$s</string>
+    <string name="today_goal_done">Obiectivul de azi a fost atins</string>
+    <string name="today_paused_title">Monitorizarea este în pauză</string>
+    <string name="today_paused_hint">Apăsați un buton de mai jos pentru a continua.</string>
+    <!-- The four tile labels below share a narrow tile: keep them under about 10 characters. -->
+    <string name="today_tile_worn">Cu orteza</string>
+    <string name="today_tile_off">Fără orteză</string>
+    <string name="today_tile_to_goal">De purtat</string>
+    <string name="today_tile_off_left">Rezervă</string>
+    <string name="today_tile_goal">Obiectiv</string>
+    <string name="today_card_title">Desfășurarea zilei</string>
+    <string name="today_partial_note">O parte din ziua de azi nu a fost monitorizată, așa că obiectivul de azi a fost redus la %1$s.</string>
+    <string name="today_goal_chip">Obiectiv: %1$s pe zi</string>
+    <string name="legend_on">Cu orteza</string>
+    <string name="legend_off">Fără orteză</string>
+    <string name="legend_paused">Nemonitorizat</string>
+
+    <!-- Forgot to switch -->
+    <string name="forgot_title_put_on">Când ați pus orteza?</string>
+    <string name="forgot_title_take_off">Când ați scos orteza?</string>
+    <string name="forgot_minutes_ago">Acum %1$d min</string>
+    <string name="forgot_hour_ago">Acum o oră</string>
+    <string name="forgot_pick_time">Altă oră…</string>
+    <string name="forgot_error_before">Trebuie să fie după ultima modificare (%1$s).</string>
+    <string name="forgot_error_future">Nu poate fi în viitor.</string>
+    <string name="forgot_current_on">Cu orteza de la %1$s.</string>
+    <string name="forgot_current_off">Fără orteză de la %1$s.</string>
+    <string name="forgot_fix_put_on">Corectați ora la care a fost pusă</string>
+    <string name="forgot_fix_take_off">Corectați ora la care a fost scoasă</string>
+
+    <!-- Day detail -->
+    <string name="day_changes">Modificări</string>
+    <string name="day_event_on">Orteză pusă</string>
+    <string name="day_event_off">Orteză scoasă</string>
+    <string name="day_event_paused">Monitorizare în pauză</string>
+    <string name="day_continues_on">Cu orteza din ziua precedentă</string>
+    <string name="day_continues_off">Fără orteză din ziua precedentă</string>
+    <string name="day_no_changes">Nicio modificare în această zi.</string>
+    <string name="day_add_period">Adăugați un interval</string>
+    <string name="day_edit_change">Editați modificarea</string>
+    <string name="day_delete_change_q">Ștergeți această modificare?</string>
+    <string name="day_error_order">Ora trebuie să fie între %1$s și %2$s.</string>
+    <string name="day_goal_met">Obiectiv atins</string>
+    <string name="day_goal_missed">Obiectiv neatins</string>
+    <string name="day_in_progress">În desfășurare</string>
+    <string name="day_worn_of_goal">%1$s din %2$s</string>
+    <string name="day_edit_hint">Atingeți o modificare ca să-i corectați ora sau s-o ștergeți.</string>
+
+    <!-- Add period -->
+    <string name="period_title">Adăugați un interval</string>
+    <string name="period_hint">De exemplu, o baie pe care ați uitat să o notați.</string>
+    <string name="period_from">De la</string>
+    <string name="period_to">Până la</string>
+    <string name="period_until_now">Până acum</string>
+    <string name="period_error_range">Sfârșitul trebuie să fie după început.</string>
+    <string name="period_error_future">Intervalul nu se poate întinde în viitor.</string>
+
+    <!-- History -->
+    <string name="history_title">Istoric</string>
+    <string name="history_week">Ultimele 7 zile</string>
+    <string name="history_average">În medie %1$s pe zi</string>
+    <plurals name="history_met">
+        <item quantity="one">Obiectiv atins în %1$d din %2$d zi</item>
+        <item quantity="few">Obiectiv atins în %1$d din %2$d zile</item>
+        <item quantity="other">Obiectiv atins în %1$d din %2$d de zile</item>
+    </plurals>
+    <string name="history_not_enough">Încă sunt prea puține date – rezumatul apare după prima zi completă.</string>
+    <string name="history_two_weeks">Ultimele 14 zile</string>
+    <string name="history_days">Zile</string>
+    <string name="history_empty">Nimic înregistrat încă.</string>
+    <string name="history_report">Raport pentru medic</string>
+
+    <!-- Report -->
+    <string name="report_dialog_title">Raport pentru medic</string>
+    <string name="report_dialog_text">Creează un PDF cu timpul zilnic de purtare, pe care îl puteți trimite sau tipări.</string>
+    <plurals name="report_last_days">
+        <item quantity="one">Ultima %1$d zi</item>
+        <item quantity="few">Ultimele %1$d zile</item>
+        <item quantity="other">Ultimele %1$d de zile</item>
+    </plurals>
+    <string name="report_share">Distribuiți raportul</string>
+    <string name="report_title">Raport privind purtarea ortezei</string>
+    <string name="report_child">Copil: %1$s</string>
+    <string name="report_period">Perioada: %1$s – %2$s</string>
+    <string name="report_generated">Creat: %1$s</string>
+    <string name="report_col_date">Data</string>
+    <string name="report_col_worn">Cu orteza</string>
+    <string name="report_col_off">Fără orteză</string>
+    <string name="report_col_untracked">Nemonitorizat</string>
+    <string name="report_col_goal">Obiectiv</string>
+    <string name="report_col_met">Atins</string>
+    <string name="report_average">Purtare medie: %1$s pe zi</string>
+    <plurals name="report_met">
+        <item quantity="one">Obiectiv atins: %1$d din %2$d zi</item>
+        <item quantity="few">Obiectiv atins: %1$d din %2$d zile</item>
+        <item quantity="other">Obiectiv atins: %1$d din %2$d de zile</item>
+    </plurals>
+    <string name="report_footer">Creat cu Clubfoot Steps, o aplicație gratuită pentru părinți. Nu este un dispozitiv medical.</string>
+    <string name="report_yes">da</string>
+    <string name="report_no">nu</string>
+    <string name="report_empty">În această perioadă nu există încă zile monitorizate.</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Setări</string>
+    <string name="settings_child">Copil</string>
+    <string name="settings_child_name">Nume</string>
+    <string name="settings_child_name_hint">de ex. Ana</string>
+    <string name="settings_not_set">Nesetat</string>
+    <string name="settings_schedule">Programul de purtare</string>
+    <string name="settings_goal">Obiectiv zilnic</string>
+    <string name="settings_goal_value">%1$s pe zi</string>
+    <string name="settings_day_start">Ziua nouă începe la</string>
+    <string name="settings_day_start_desc">Momentul în care numărătoarea zilnică o ia de la capăt. Miezul nopții convine majorității familiilor.</string>
+    <string name="settings_reminders">Mementouri</string>
+    <string name="settings_remind_before">Memento înainte de finalul pauzei</string>
+    <string name="settings_remind_off">Dezactivat</string>
+    <string name="settings_remind_minutes">Cu %1$d min înainte</string>
+    <string name="settings_notify_limit">Notificare când e timpul să puneți orteza</string>
+    <string name="settings_ongoing">Numărătoare inversă în bara de notificări</string>
+    <string name="settings_ongoing_desc">Arată cât timp mai poate sta fără orteză.</string>
+    <string name="settings_notifications_off">Notificările sunt dezactivate</string>
+    <string name="settings_notifications_off_desc">Permiteți notificările ca să primiți mementourile.</string>
+    <string name="settings_exact">Mementourile pot întârzia</string>
+    <string name="settings_exact_desc">Permiteți „Alarme și mementouri” ca să sosească la timp.</string>
+    <string name="settings_allow">Permiteți</string>
+    <string name="exact_prompt_title">Mementouri exact la timp</string>
+    <string name="exact_prompt_text">Android poate întârzia mementourile cu câteva minute. Permiteți „Alarme și mementouri” și aplicația vă va anunța exact când este timpul să puneți orteza la loc.</string>
+    <string name="action_not_now">Nu acum</string>
+    <string name="settings_quick">Acces rapid</string>
+    <string name="settings_add_widget">Adăugați widgetul pe ecranul de pornire</string>
+    <string name="settings_add_widget_desc">Numărătoarea inversă și un buton direct pe ecranul de pornire.</string>
+    <string name="settings_add_tile">Adăugați cardul în Setări rapide</string>
+    <string name="settings_add_tile_desc">Schimbați starea ortezei din panoul de notificări.</string>
+    <string name="settings_add_tile_manual">Glisați în jos de două ori, atingeți creionul și trageți cardul „Orteză”.</string>
+    <string name="settings_appearance">Aspect</string>
+    <string name="settings_theme">Temă</string>
+    <string name="theme_system">Prestabilită de sistem</string>
+    <string name="theme_light">Luminoasă</string>
+    <string name="theme_dark">Întunecată</string>
+    <string name="settings_language">Limbă</string>
+    <string name="settings_language_desc">Alegeți limba aplicației din setările sistemului.</string>
+    <string name="settings_data">Datele dvs.</string>
+    <string name="settings_data_desc">Totul rămâne pe acest telefon. Aplicația nu are acces la internet.</string>
+    <string name="settings_export_csv">Exportați tabelul (CSV)</string>
+    <string name="settings_backup">Salvați o copie de rezervă</string>
+    <string name="settings_backup_desc">Salvează un fișier din care puteți restaura datele pe un telefon nou.</string>
+    <string name="settings_backup_done">Copia de rezervă a fost salvată</string>
+    <string name="settings_restore">Restaurați din copia de rezervă</string>
+    <string name="settings_restore_q">Înlocuiți toate înregistrările și setările actuale cu cele din copia de rezervă?</string>
+    <string name="settings_restore_done">Datele au fost restaurate</string>
+    <string name="settings_restore_error">Acest fișier nu este o copie de rezervă Clubfoot Steps.</string>
+    <string name="settings_delete_all">Ștergeți toate datele</string>
+    <string name="settings_delete_all_q">Ștergeți toate înregistrările și setările? Acțiunea nu poate fi anulată.</string>
+    <string name="settings_about">Despre aplicație</string>
+    <string name="settings_about_free">Gratuită, fără reclame, fără cont, open source.</string>
+    <string name="settings_version">Versiunea %1$s</string>
+    <string name="settings_source">Cod sursă și feedback</string>
+    <string name="settings_privacy">Politica de confidențialitate</string>
+    <string name="settings_disclaimer">Clubfoot Steps vă ajută să țineți evidența timpului de purtare a ortezei. Nu este un dispozitiv medical – urmați întotdeauna instrucțiunile medicului ortoped.</string>
+
+    <!-- Goal picker -->
+    <string name="goal_title">Obiectiv zilnic</string>
+    <string name="goal_desc">Câte ore pe zi trebuie purtată orteza? Urmați sfatul medicului.</string>
+    <string name="goal_custom">Personalizat</string>
+    <string name="goal_applies_from_today">Noul obiectiv se aplică de azi. Zilele anterioare își păstrează obiectivul de atunci.</string>
+
+    <!-- Onboarding -->
+    <string name="onb_subtitle">Un cronometru simplu pentru orteza copiilor cu picior strâmb congenital</string>
+    <string name="onb_point_1">Notați cu o singură atingere când puneți și când scoateți orteza.</string>
+    <string name="onb_point_2">Vedeți mereu cât timp mai poate sta azi fără orteză.</string>
+    <string name="onb_point_3">Gratuită, fără reclame, fără cont. Datele rămân pe telefonul dvs.</string>
+    <string name="onb_start">Începeți</string>
+    <string name="onb_name_title">Cum se numește copilul dvs.?</string>
+    <string name="onb_name_desc">Opțional – apare doar în aplicație.</string>
+    <string name="onb_goal_title">Câte ore pe zi?</string>
+    <string name="onb_goal_desc">Programul îl stabilește medicul ortoped – de obicei la început 23 de ore pe zi, apoi noaptea și la somnul de zi (12–14 ore).</string>
+    <string name="onb_now_title">Poartă orteza acum?</string>
+    <string name="onb_yes_on">Da, o poartă</string>
+    <string name="onb_no_off">Nu, nu o poartă</string>
+    <string name="onb_since">De când</string>
+    <string name="onb_since_now">Chiar acum</string>
+    <string name="onb_since_hint">Dacă știți de când, numărătoarea va fi corectă încă de la început.</string>
+    <string name="onb_finish">Începeți monitorizarea</string>
+    <string name="onb_step">Pasul %1$d din %2$d</string>
+
+    <!-- Notifications -->
+    <string name="notif_channel_reminders">Mementouri</string>
+    <string name="notif_channel_reminders_desc">Când trebuie pusă orteza la loc</string>
+    <string name="notif_channel_status">Numărătoare inversă</string>
+    <string name="notif_channel_status_desc">Numărătoare inversă continuă cât timp orteza e scoasă</string>
+    <string name="notif_reminder_title">Puneți orteza la loc peste %1$d min</string>
+    <string name="notif_reminder_text">Puneți-o până la %1$s ca să atingeți obiectivul de azi.</string>
+    <string name="notif_limit_title">Este timpul să puneți orteza</string>
+    <string name="notif_limit_text">Pauza planificată s-a încheiat.</string>
+    <string name="notif_limit_text_soon">Pauza se încheie la %1$s.</string>
+    <string name="notif_status_title">Fără orteză de la %1$s</string>
+    <string name="notif_status_text">Puneți-o până la %1$s</string>
+    <string name="notif_status_over">Timpul planificat s-a încheiat la %1$s</string>
+    <string name="notif_action_put_on">Puneți-o</string>
+
+    <!-- Widget and tile -->
+    <string name="widget_description">Starea ortezei cu numărătoare inversă și un buton rapid</string>
+    <string name="widget_put_on">Puneți-o</string>
+    <string name="widget_take_off">Scoateți-o</string>
+    <string name="widget_goal_done">Obiectiv atins ✓</string>
+    <string name="widget_until_goal">până la obiectiv</string>
+    <string name="widget_by">puneți-o până la %1$s</string>
+    <string name="widget_over">peste timpul planificat</string>
+    <string name="widget_paused">În pauză</string>
+    <string name="widget_preview_caption">mai poate sta fără ea</string>
+    <string name="tile_label">Orteză</string>
+    <string name="tile_on">Pusă</string>
+    <string name="tile_off_until">Scoasă · până la %1$s</string>
+    <string name="tile_paused">În pauză</string>
+</resources>

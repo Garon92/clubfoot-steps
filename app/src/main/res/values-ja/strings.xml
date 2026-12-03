@@ -1,0 +1,264 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Navigation -->
+    <string name="nav_today">今日</string>
+    <string name="nav_history">履歴</string>
+    <string name="nav_settings">設定</string>
+
+    <!-- Common -->
+    <string name="today">今日</string>
+    <string name="yesterday">昨日</string>
+    <string name="yesterday_at">昨日 %1$s</string>
+    <string name="tomorrow_at">明日 %1$s</string>
+    <string name="duration_hm">%1$d時間%2$d分</string>
+    <string name="duration_h">%1$d時間</string>
+    <string name="duration_m">%1$d分</string>
+    <string name="action_save">保存</string>
+    <string name="action_cancel">キャンセル</string>
+    <string name="action_delete">削除</string>
+    <string name="action_done">完了</string>
+    <string name="action_continue">次へ</string>
+    <string name="action_back">戻る</string>
+    <string name="action_undo">元に戻す</string>
+    <string name="action_more">その他のオプション</string>
+    <string name="action_ok">OK</string>
+
+    <!-- Brace states -->
+    <string name="brace_state_on">装着中</string>
+    <string name="brace_state_off">装具なし</string>
+    <string name="state_paused">記録を一時停止中</string>
+    <string name="state_on_since">%1$sから装着中</string>
+    <string name="state_off_since">%1$sから装具なし</string>
+    <string name="state_not_tracked">記録なし</string>
+
+    <!-- Main actions -->
+    <string name="action_put_on">装具をつける</string>
+    <string name="action_take_off">装具を外す</string>
+    <string name="action_start_off">今は外しています</string>
+    <string name="action_forgot">記録し忘れましたか？</string>
+    <string name="action_pause">記録を一時停止</string>
+    <string name="action_edit_today">今日の記録を編集</string>
+    <string name="snack_put_on">%1$sに装具をつけました</string>
+    <string name="snack_taken_off">%1$sに装具を外しました</string>
+    <string name="snack_reverted">直前の切り替えを取り消しました</string>
+    <string name="snack_paused">記録を一時停止しました</string>
+
+    <!-- Today -->
+    <string name="today_can_stay_off">外していられる残り時間</string>
+    <string name="today_put_on_by">%1$sまでにつけましょう</string>
+    <string name="today_put_on_by_tomorrow">明日の%1$sまでにつけましょう</string>
+    <string name="today_over_limit">予定の時間を過ぎています</string>
+    <string name="today_were_due">%1$sにつける予定でした</string>
+    <string name="today_were_due_yesterday">昨日の%1$sにつける予定でした</string>
+    <string name="today_until_goal">今日の目標まで</string>
+    <string name="today_goal_at">%1$sに目標達成の見込み</string>
+    <string name="today_goal_at_tomorrow">明日の%1$sに目標達成の見込み</string>
+    <string name="today_goal_done">今日の目標を達成</string>
+    <string name="today_paused_title">記録を一時停止中</string>
+    <string name="today_paused_hint">下のボタンを押すと再開します。</string>
+    <!-- The four tile labels below share a narrow tile: keep them under about 10 characters. -->
+    <string name="today_tile_worn">装具あり</string>
+    <string name="today_tile_off">装具なし</string>
+    <string name="today_tile_to_goal">目標まで</string>
+    <string name="today_tile_off_left">あと外せる</string>
+    <string name="today_tile_goal">目標</string>
+    <string name="today_card_title">今日のタイムライン</string>
+    <string name="today_partial_note">今日は記録していない時間があるため、今日の目標を%1$sに調整しています。</string>
+    <string name="today_goal_chip">目標：1日%1$s</string>
+    <string name="legend_on">装具あり</string>
+    <string name="legend_off">装具なし</string>
+    <string name="legend_paused">記録なし</string>
+
+    <!-- Forgot to switch -->
+    <string name="forgot_title_put_on">いつ装具をつけましたか？</string>
+    <string name="forgot_title_take_off">いつ装具を外しましたか？</string>
+    <string name="forgot_minutes_ago">%1$d分前</string>
+    <string name="forgot_hour_ago">1時間前</string>
+    <string name="forgot_pick_time">別の時刻…</string>
+    <string name="forgot_error_before">前回の切り替え（%1$s）より後の時刻にしてください。</string>
+    <string name="forgot_error_future">未来の時刻は選べません。</string>
+    <string name="forgot_current_on">%1$sから装具をつけています。</string>
+    <string name="forgot_current_off">%1$sから装具を外しています。</string>
+    <string name="forgot_fix_put_on">つけた時刻を修正</string>
+    <string name="forgot_fix_take_off">外した時刻を修正</string>
+
+    <!-- Day detail -->
+    <string name="day_changes">つけ外しの記録</string>
+    <string name="day_event_on">装着</string>
+    <string name="day_event_off">取り外し</string>
+    <string name="day_event_paused">記録を一時停止</string>
+    <string name="day_continues_on">前日から装着中</string>
+    <string name="day_continues_off">前日から装具なし</string>
+    <string name="day_no_changes">この日はつけ外しの記録がありません。</string>
+    <string name="day_add_period">時間帯を追加</string>
+    <string name="day_edit_change">記録を編集</string>
+    <string name="day_delete_change_q">この記録を削除しますか？</string>
+    <string name="day_error_order">%1$s〜%2$sの間の時刻にしてください。</string>
+    <string name="day_goal_met">目標達成</string>
+    <string name="day_goal_missed">目標未達成</string>
+    <string name="day_in_progress">記録中</string>
+    <string name="day_worn_of_goal">%1$s / %2$s</string>
+    <string name="day_edit_hint">記録をタップすると、時刻の修正や削除ができます。</string>
+
+    <!-- Add period -->
+    <string name="period_title">時間帯を追加</string>
+    <string name="period_hint">たとえば、記録し忘れたお風呂の時間など。</string>
+    <string name="period_from">開始</string>
+    <string name="period_to">終了</string>
+    <string name="period_until_now">現在まで</string>
+    <string name="period_error_range">終了は開始より後の時刻にしてください。</string>
+    <string name="period_error_future">未来にかかる時間帯は追加できません。</string>
+
+    <!-- History -->
+    <string name="history_title">履歴</string>
+    <string name="history_week">過去7日間</string>
+    <string name="history_average">1日平均%1$s</string>
+    <plurals name="history_met">
+        <item quantity="other">%2$d日中%1$d日で目標達成</item>
+    </plurals>
+    <string name="history_not_enough">まだデータが足りません。最初の1日が終わるとまとめが表示されます。</string>
+    <string name="history_two_weeks">過去14日間</string>
+    <string name="history_days">日ごとの記録</string>
+    <string name="history_empty">まだ記録がありません。</string>
+    <string name="history_report">医師に見せるレポート</string>
+
+    <!-- Report -->
+    <string name="report_dialog_title">医師に見せるレポート</string>
+    <string name="report_dialog_text">毎日の装着時間をまとめたPDFを作成します。送信や印刷ができます。</string>
+    <plurals name="report_last_days">
+        <item quantity="other">過去%1$d日間</item>
+    </plurals>
+    <string name="report_share">レポートを共有</string>
+    <string name="report_title">装具装着レポート</string>
+    <string name="report_child">名前：%1$s</string>
+    <string name="report_period">期間：%1$s〜%2$s</string>
+    <string name="report_generated">作成日：%1$s</string>
+    <string name="report_col_date">日付</string>
+    <string name="report_col_worn">装具あり</string>
+    <string name="report_col_off">装具なし</string>
+    <string name="report_col_untracked">記録なし</string>
+    <string name="report_col_goal">目標</string>
+    <string name="report_col_met">達成</string>
+    <string name="report_average">平均装着時間：1日%1$s</string>
+    <plurals name="report_met">
+        <item quantity="other">目標達成：%2$d日中%1$d日</item>
+    </plurals>
+    <string name="report_footer">Clubfoot Steps（保護者向けの無料アプリ）で作成。医療機器ではありません。</string>
+    <string name="report_yes">はい</string>
+    <string name="report_no">いいえ</string>
+    <string name="report_empty">この期間に記録された日はまだありません。</string>
+
+    <!-- Settings -->
+    <string name="settings_title">設定</string>
+    <string name="settings_child">お子さん</string>
+    <string name="settings_child_name">名前</string>
+    <string name="settings_child_name_hint">例：ゆい</string>
+    <string name="settings_not_set">未設定</string>
+    <string name="settings_schedule">装着スケジュール</string>
+    <string name="settings_goal">1日の目標</string>
+    <string name="settings_goal_value">1日%1$s</string>
+    <string name="settings_day_start">1日の始まり</string>
+    <string name="settings_day_start_desc">毎日の集計がリセットされる時刻です。ほとんどのご家庭は午前0時のままで大丈夫です。</string>
+    <string name="settings_reminders">リマインダー</string>
+    <string name="settings_remind_before">装具をつける前にお知らせ</string>
+    <string name="settings_remind_off">オフ</string>
+    <string name="settings_remind_minutes">%1$d分前</string>
+    <string name="settings_notify_limit">装具をつける時間になったら通知</string>
+    <string name="settings_ongoing">通知バーにカウントダウンを表示</string>
+    <string name="settings_ongoing_desc">装具をあとどれくらい外していられるかを表示します。</string>
+    <string name="settings_notifications_off">通知がオフになっています</string>
+    <string name="settings_notifications_off_desc">リマインダーを受け取れるよう、通知を許可してください。</string>
+    <string name="settings_exact">リマインダーが遅れることがあります</string>
+    <string name="settings_exact_desc">時間どおりに届くよう、「アラームとリマインダー」を許可してください。</string>
+    <string name="settings_allow">許可する</string>
+    <string name="exact_prompt_title">リマインダーを時間どおりに</string>
+    <string name="exact_prompt_text">Android ではリマインダーが数分遅れることがあります。「アラームとリマインダー」を許可すると、装具をつける時間ちょうどにお知らせします。</string>
+    <string name="action_not_now">後で</string>
+    <string name="settings_quick">クイックアクセス</string>
+    <string name="settings_add_widget">ホーム画面にウィジェットを追加</string>
+    <string name="settings_add_widget_desc">カウントダウンとボタンをホーム画面に表示します。</string>
+    <string name="settings_add_tile">クイック設定にタイルを追加</string>
+    <string name="settings_add_tile_desc">通知パネルから装具の状態を切り替えられます。</string>
+    <string name="settings_add_tile_manual">画面の上から2回下にスワイプし、鉛筆アイコンをタップして「装具」タイルをドラッグで追加してください。</string>
+    <string name="settings_appearance">外観</string>
+    <string name="settings_theme">テーマ</string>
+    <string name="theme_system">システムのデフォルト</string>
+    <string name="theme_light">ライト</string>
+    <string name="theme_dark">ダーク</string>
+    <string name="settings_language">言語</string>
+    <string name="settings_language_desc">アプリの言語はシステム設定で選べます。</string>
+    <string name="settings_data">データ</string>
+    <string name="settings_data_desc">データはすべてこのスマートフォン内に保存されます。アプリはインターネットに接続しません。</string>
+    <string name="settings_export_csv">表をエクスポート（CSV）</string>
+    <string name="settings_backup">データをバックアップ</string>
+    <string name="settings_backup_desc">新しいスマートフォンで復元できるファイルを保存します。</string>
+    <string name="settings_backup_done">バックアップを保存しました</string>
+    <string name="settings_restore">バックアップから復元</string>
+    <string name="settings_restore_q">現在の記録と設定をすべてバックアップの内容に置き換えますか？</string>
+    <string name="settings_restore_done">データを復元しました</string>
+    <string name="settings_restore_error">このファイルは Clubfoot Steps のバックアップではありません。</string>
+    <string name="settings_delete_all">すべてのデータを削除</string>
+    <string name="settings_delete_all_q">すべての記録と設定を削除しますか？この操作は元に戻せません。</string>
+    <string name="settings_about">このアプリについて</string>
+    <string name="settings_about_free">無料・広告なし・アカウント不要・オープンソース。</string>
+    <string name="settings_version">バージョン %1$s</string>
+    <string name="settings_source">ソースコードとフィードバック</string>
+    <string name="settings_privacy">プライバシーポリシー</string>
+    <string name="settings_disclaimer">Clubfoot Steps は装具をつけている時間の記録をお手伝いするアプリです。医療機器ではありません。必ず主治医の指示に従ってください。</string>
+
+    <!-- Goal picker -->
+    <string name="goal_title">1日の目標</string>
+    <string name="goal_desc">装具は1日何時間つけますか？医師の指示に従ってください。</string>
+    <string name="goal_custom">カスタム</string>
+    <string name="goal_applies_from_today">新しい目標は今日から適用されます。それより前の日は当時の目標のままです。</string>
+
+    <!-- Onboarding -->
+    <string name="onb_subtitle">内反足のお子さんのための、シンプルな装具タイマー</string>
+    <string name="onb_point_1">装具をつけた・外したをワンタップで記録。</string>
+    <string name="onb_point_2">今日あとどれくらい外していられるか、いつでも確認できます。</string>
+    <string name="onb_point_3">無料・広告なし・アカウント不要。データはお使いのスマートフォンに保存されます。</string>
+    <string name="onb_start">はじめる</string>
+    <string name="onb_name_title">お子さんのお名前は？</string>
+    <string name="onb_name_desc">任意です。名前はアプリ内にだけ表示されます。</string>
+    <string name="onb_goal_title">1日何時間つけますか？</string>
+    <string name="onb_goal_desc">装着時間は主治医が決めます。ふつうは最初は1日23時間、その後は夜とお昼寝のとき（12〜14時間）です。</string>
+    <string name="onb_now_title">今、装具をつけていますか？</string>
+    <string name="onb_yes_on">はい、つけています</string>
+    <string name="onb_no_off">いいえ、外しています</string>
+    <string name="onb_since">いつから</string>
+    <string name="onb_since_now">たった今</string>
+    <string name="onb_since_hint">いつからか分かれば、最初から正しくカウントダウンできます。</string>
+    <string name="onb_finish">記録を始める</string>
+    <string name="onb_step">ステップ %1$d/%2$d</string>
+
+    <!-- Notifications -->
+    <string name="notif_channel_reminders">リマインダー</string>
+    <string name="notif_channel_reminders_desc">装具をつけ直す時間のお知らせ</string>
+    <string name="notif_channel_status">カウントダウン</string>
+    <string name="notif_channel_status_desc">装具を外している間のカウントダウン表示</string>
+    <string name="notif_reminder_title">あと%1$d分で装具をつける時間です</string>
+    <string name="notif_reminder_text">今日の目標を達成するには、%1$sまでにつけてください。</string>
+    <string name="notif_limit_title">装具をつける時間です</string>
+    <string name="notif_limit_text">外していられる時間が終わりました。</string>
+    <string name="notif_limit_text_soon">外していられるのは%1$sまでです。</string>
+    <string name="notif_status_title">%1$sから装具なし</string>
+    <string name="notif_status_text">%1$sまでにつけましょう</string>
+    <string name="notif_status_over">予定の時間は%1$sに終わりました</string>
+    <string name="notif_action_put_on">つける</string>
+
+    <!-- Widget and tile -->
+    <string name="widget_description">装具の状態をカウントダウンとボタンで表示</string>
+    <string name="widget_put_on">つける</string>
+    <string name="widget_take_off">外す</string>
+    <string name="widget_goal_done">目標達成 ✓</string>
+    <string name="widget_until_goal">今日の目標まで</string>
+    <string name="widget_by">%1$sまでにつける</string>
+    <string name="widget_over">予定の時間を超過</string>
+    <string name="widget_paused">記録を一時停止中</string>
+    <string name="widget_preview_caption">外していられる時間</string>
+    <string name="tile_label">装具</string>
+    <string name="tile_on">装着中</string>
+    <string name="tile_off_until">外し中 · %1$sまで</string>
+    <string name="tile_paused">一時停止中</string>
+</resources>

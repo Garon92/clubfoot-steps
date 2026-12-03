@@ -1,0 +1,270 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Navigation -->
+    <string name="nav_today">Oggi</string>
+    <string name="nav_history">Cronologia</string>
+    <string name="nav_settings">Impostazioni</string>
+
+    <!-- Common -->
+    <string name="today">Oggi</string>
+    <string name="yesterday">Ieri</string>
+    <string name="yesterday_at">ieri alle %1$s</string>
+    <string name="tomorrow_at">domani alle %1$s</string>
+    <string name="duration_hm">%1$d h %2$d min</string>
+    <string name="duration_h">%1$d h</string>
+    <string name="duration_m">%1$d min</string>
+    <string name="action_save">Salva</string>
+    <string name="action_cancel">Annulla</string>
+    <string name="action_delete">Elimina</string>
+    <string name="action_done">Fine</string>
+    <string name="action_continue">Continua</string>
+    <string name="action_back">Indietro</string>
+    <string name="action_undo">Annulla</string>
+    <string name="action_more">Altre opzioni</string>
+    <string name="action_ok">OK</string>
+
+    <!-- Brace states -->
+    <string name="brace_state_on">Con tutore</string>
+    <string name="brace_state_off">Senza tutore</string>
+    <string name="state_paused">Monitoraggio in pausa</string>
+    <string name="state_on_since">Tutore messo: %1$s</string>
+    <string name="state_off_since">Tutore tolto: %1$s</string>
+    <string name="state_not_tracked">Non rilevato</string>
+
+    <!-- Main actions -->
+    <string name="action_put_on">Metti il tutore</string>
+    <string name="action_take_off">Togli il tutore</string>
+    <string name="action_start_off">Ora è senza tutore</string>
+    <string name="action_forgot">Hai dimenticato di segnarlo?</string>
+    <string name="action_pause">Metti in pausa il monitoraggio</string>
+    <string name="action_edit_today">Modifica la giornata</string>
+    <string name="snack_put_on">Tutore messo alle %1$s</string>
+    <string name="snack_taken_off">Tutore tolto alle %1$s</string>
+    <string name="snack_reverted">Cambio rimosso</string>
+    <string name="snack_paused">Monitoraggio in pausa</string>
+
+    <!-- Today -->
+    <string name="today_can_stay_off">Può restare senza tutore</string>
+    <string name="today_put_on_by">Rimettilo entro le %1$s</string>
+    <string name="today_put_on_by_tomorrow">Rimettilo domani entro le %1$s</string>
+    <string name="today_over_limit">Oltre il tempo previsto</string>
+    <string name="today_were_due">Andava rimesso alle %1$s</string>
+    <string name="today_were_due_yesterday">Andava rimesso ieri alle %1$s</string>
+    <string name="today_until_goal">Mancano all’obiettivo di oggi</string>
+    <string name="today_goal_at">L’obiettivo sarà raggiunto alle %1$s</string>
+    <string name="today_goal_at_tomorrow">L’obiettivo sarà raggiunto domani alle %1$s</string>
+    <string name="today_goal_done">Obiettivo di oggi raggiunto</string>
+    <string name="today_paused_title">Il monitoraggio è in pausa</string>
+    <string name="today_paused_hint">Tocca un pulsante qui sotto per continuare.</string>
+    <!-- The four tile labels below share a narrow tile: keep them under about 10 characters. -->
+    <string name="today_tile_worn">Con tutore</string>
+    <string name="today_tile_off">Senza</string>
+    <string name="today_tile_to_goal">Mancano</string>
+    <string name="today_tile_off_left">Margine</string>
+    <string name="today_tile_goal">Obiettivo</string>
+    <string name="today_card_title">Andamento di oggi</string>
+    <string name="today_partial_note">Una parte della giornata non è stata monitorata, quindi l’obiettivo di oggi è stato ridotto in proporzione e ora è di %1$s.</string>
+    <string name="today_goal_chip">Obiettivo: %1$s al giorno</string>
+    <string name="legend_on">Con tutore</string>
+    <string name="legend_off">Senza</string>
+    <string name="legend_paused">Non rilevato</string>
+
+    <!-- Forgot to switch -->
+    <string name="forgot_title_put_on">Quando hai messo il tutore?</string>
+    <string name="forgot_title_take_off">Quando hai tolto il tutore?</string>
+    <string name="forgot_minutes_ago">%1$d min fa</string>
+    <string name="forgot_hour_ago">1 ora fa</string>
+    <string name="forgot_pick_time">Altro orario…</string>
+    <string name="forgot_error_before">Deve essere dopo l’ultimo cambio (%1$s).</string>
+    <string name="forgot_error_future">Non può essere nel futuro.</string>
+    <string name="forgot_current_on">Tutore messo: %1$s.</string>
+    <string name="forgot_current_off">Tutore tolto: %1$s.</string>
+    <string name="forgot_fix_put_on">Correggi quando l’hai messo</string>
+    <string name="forgot_fix_take_off">Correggi quando l’hai tolto</string>
+
+    <!-- Day detail -->
+    <string name="day_changes">Cambi</string>
+    <string name="day_event_on">Tutore messo</string>
+    <string name="day_event_off">Tutore tolto</string>
+    <string name="day_event_paused">Monitoraggio in pausa</string>
+    <string name="day_continues_on">Con tutore dal giorno prima</string>
+    <string name="day_continues_off">Senza tutore dal giorno prima</string>
+    <string name="day_no_changes">Nessun cambio in questo giorno.</string>
+    <string name="day_add_period">Aggiungi un periodo</string>
+    <string name="day_edit_change">Modifica il cambio</string>
+    <string name="day_delete_change_q">Eliminare questo cambio?</string>
+    <string name="day_error_order">L’orario deve essere tra %1$s e %2$s.</string>
+    <string name="day_goal_met">Obiettivo raggiunto</string>
+    <string name="day_goal_missed">Obiettivo non raggiunto</string>
+    <string name="day_in_progress">In corso</string>
+    <string name="day_worn_of_goal">%1$s su %2$s</string>
+    <string name="day_edit_hint">Tocca un cambio per correggerne l’orario o eliminarlo.</string>
+
+    <!-- Add period -->
+    <string name="period_title">Aggiungi un periodo</string>
+    <string name="period_hint">Per esempio un bagnetto che hai dimenticato di segnare.</string>
+    <string name="period_from">Da</string>
+    <string name="period_to">A</string>
+    <string name="period_until_now">Fino a ora</string>
+    <string name="period_error_range">La fine deve essere dopo l’inizio.</string>
+    <string name="period_error_future">Il periodo non può estendersi nel futuro.</string>
+
+    <!-- History -->
+    <string name="history_title">Cronologia</string>
+    <string name="history_week">Ultimi 7 giorni</string>
+    <string name="history_average">In media %1$s al giorno</string>
+    <plurals name="history_met">
+        <item quantity="one">Obiettivo raggiunto in %1$d su %2$d giorno</item>
+        <item quantity="many">Obiettivo raggiunto in %1$d su %2$d di giorni</item>
+        <item quantity="other">Obiettivo raggiunto in %1$d su %2$d giorni</item>
+    </plurals>
+    <string name="history_not_enough">Ancora pochi dati – il riepilogo compare dopo il primo giorno completo.</string>
+    <string name="history_two_weeks">Ultimi 14 giorni</string>
+    <string name="history_days">Giorni</string>
+    <string name="history_empty">Ancora nessun dato registrato.</string>
+    <string name="history_report">Resoconto per il medico</string>
+
+    <!-- Report -->
+    <string name="report_dialog_title">Resoconto per il medico</string>
+    <string name="report_dialog_text">Crea un PDF con l’uso del tutore giorno per giorno, da inviare o stampare.</string>
+    <plurals name="report_last_days">
+        <item quantity="one">Ultimo giorno</item>
+        <item quantity="many">Ultimi %1$d di giorni</item>
+        <item quantity="other">Ultimi %1$d giorni</item>
+    </plurals>
+    <string name="report_share">Condividi resoconto</string>
+    <string name="report_title">Resoconto sull’uso del tutore</string>
+    <string name="report_child">Paziente: %1$s</string>
+    <string name="report_period">Periodo: %1$s – %2$s</string>
+    <string name="report_generated">Creato il %1$s</string>
+    <string name="report_col_date">Data</string>
+    <string name="report_col_worn">Con tutore</string>
+    <string name="report_col_off">Senza</string>
+    <string name="report_col_untracked">Non rilevato</string>
+    <string name="report_col_goal">Obiettivo</string>
+    <string name="report_col_met">Raggiunto</string>
+    <string name="report_average">Uso medio: %1$s al giorno</string>
+    <plurals name="report_met">
+        <item quantity="one">Obiettivo raggiunto: %1$d su %2$d giorno</item>
+        <item quantity="many">Obiettivo raggiunto: %1$d su %2$d di giorni</item>
+        <item quantity="other">Obiettivo raggiunto: %1$d su %2$d giorni</item>
+    </plurals>
+    <string name="report_footer">Creato con Clubfoot Steps, un’app gratuita per genitori. Non è un dispositivo medico.</string>
+    <string name="report_yes">sì</string>
+    <string name="report_no">no</string>
+    <string name="report_empty">In questo periodo non ci sono ancora giorni monitorati.</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Impostazioni</string>
+    <string name="settings_child">Bambino/a</string>
+    <string name="settings_child_name">Nome</string>
+    <string name="settings_child_name_hint">es. Emma</string>
+    <string name="settings_not_set">Non impostato</string>
+    <string name="settings_schedule">Schema di utilizzo</string>
+    <string name="settings_goal">Obiettivo giornaliero</string>
+    <string name="settings_goal_value">%1$s al giorno</string>
+    <string name="settings_day_start">Il nuovo giorno inizia alle</string>
+    <string name="settings_day_start_desc">Quando ricomincia il conteggio giornaliero. Per la maggior parte delle famiglie va bene la mezzanotte.</string>
+    <string name="settings_reminders">Promemoria</string>
+    <string name="settings_remind_before">Avvisa prima della fine della pausa</string>
+    <string name="settings_remind_off">Disattivato</string>
+    <string name="settings_remind_minutes">%1$d min prima</string>
+    <string name="settings_notify_limit">Avvisa quando è ora di mettere il tutore</string>
+    <string name="settings_ongoing">Conto alla rovescia nella barra delle notifiche</string>
+    <string name="settings_ongoing_desc">Mostra per quanto tempo può ancora restare senza tutore.</string>
+    <string name="settings_notifications_off">Le notifiche sono disattivate</string>
+    <string name="settings_notifications_off_desc">Consenti le notifiche per ricevere i promemoria.</string>
+    <string name="settings_exact">I promemoria potrebbero arrivare in ritardo</string>
+    <string name="settings_exact_desc">Consenti “Sveglie e promemoria” perché arrivino puntuali.</string>
+    <string name="settings_allow">Consenti</string>
+    <string name="exact_prompt_title">Promemoria puntuali</string>
+    <string name="exact_prompt_text">Android può ritardare i promemoria di qualche minuto. Consenti “Sveglie e promemoria” e l’app ti avviserà proprio quando è ora di rimettere il tutore.</string>
+    <string name="action_not_now">Non ora</string>
+    <string name="settings_quick">Accesso rapido</string>
+    <string name="settings_add_widget">Aggiungi widget alla schermata Home</string>
+    <string name="settings_add_widget_desc">Conto alla rovescia e pulsante direttamente nella schermata Home.</string>
+    <string name="settings_add_tile">Aggiungi riquadro alle Impostazioni rapide</string>
+    <string name="settings_add_tile_desc">Segna quando metti e togli il tutore, direttamente dall’area notifiche.</string>
+    <string name="settings_add_tile_manual">Scorri due volte verso il basso, tocca la matita e trascina il riquadro “Tutore”.</string>
+    <string name="settings_appearance">Aspetto</string>
+    <string name="settings_theme">Tema</string>
+    <string name="theme_system">Predefinito di sistema</string>
+    <string name="theme_light">Chiaro</string>
+    <string name="theme_dark">Scuro</string>
+    <string name="settings_language">Lingua</string>
+    <string name="settings_language_desc">Scegli la lingua dell’app nelle impostazioni di sistema.</string>
+    <string name="settings_data">I tuoi dati</string>
+    <string name="settings_data_desc">Tutto resta su questo telefono. L’app non ha accesso a internet.</string>
+    <string name="settings_export_csv">Esporta tabella (CSV)</string>
+    <string name="settings_backup">Backup dei dati</string>
+    <string name="settings_backup_desc">Salva un file da ripristinare su un nuovo telefono.</string>
+    <string name="settings_backup_done">Backup salvato</string>
+    <string name="settings_restore">Ripristina dal backup</string>
+    <string name="settings_restore_q">Sostituire tutte le registrazioni e le impostazioni attuali con il backup?</string>
+    <string name="settings_restore_done">Dati ripristinati</string>
+    <string name="settings_restore_error">Questo file non è un backup di Clubfoot Steps.</string>
+    <string name="settings_delete_all">Elimina tutti i dati</string>
+    <string name="settings_delete_all_q">Eliminare tutte le registrazioni e le impostazioni? L’operazione non si può annullare.</string>
+    <string name="settings_about">Informazioni</string>
+    <string name="settings_about_free">Gratuita, senza pubblicità, senza account, open source.</string>
+    <string name="settings_version">Versione %1$s</string>
+    <string name="settings_source">Codice sorgente e feedback</string>
+    <string name="settings_privacy">Informativa sulla privacy</string>
+    <string name="settings_disclaimer">Clubfoot Steps ti aiuta a tenere traccia del tempo con il tutore. Non è un dispositivo medico – segui sempre le indicazioni dell’ortopedico.</string>
+
+    <!-- Goal picker -->
+    <string name="goal_title">Obiettivo giornaliero</string>
+    <string name="goal_desc">Quante ore al giorno va portato il tutore? Segui le indicazioni del medico.</string>
+    <string name="goal_custom">Personalizzato</string>
+    <string name="goal_applies_from_today">Il nuovo obiettivo vale da oggi. I giorni precedenti mantengono l’obiettivo che avevano.</string>
+
+    <!-- Onboarding -->
+    <string name="onb_subtitle">Un semplice timer per il tutore dei bambini con piede torto</string>
+    <string name="onb_point_1">Registra con un tocco quando metti e togli il tutore.</string>
+    <string name="onb_point_2">Vedi sempre per quanto tempo può ancora restare senza tutore oggi.</string>
+    <string name="onb_point_3">Gratuita, senza pubblicità, senza account. I tuoi dati restano sul tuo telefono.</string>
+    <string name="onb_start">Inizia</string>
+    <string name="onb_name_title">Come si chiama tuo figlio o tua figlia?</string>
+    <string name="onb_name_desc">Facoltativo – viene mostrato solo nell’app.</string>
+    <string name="onb_goal_title">Quante ore al giorno?</string>
+    <string name="onb_goal_desc">È l’ortopedico a stabilire lo schema – di solito all’inizio 23 ore al giorno, poi di notte e durante i sonnellini (12–14 ore).</string>
+    <string name="onb_now_title">In questo momento ha il tutore?</string>
+    <string name="onb_yes_on">Sì, con tutore</string>
+    <string name="onb_no_off">No, senza tutore</string>
+    <string name="onb_since">Da quando?</string>
+    <string name="onb_since_now">Proprio ora</string>
+    <string name="onb_since_hint">Se sai da quando, il conto alla rovescia sarà giusto fin dall’inizio.</string>
+    <string name="onb_finish">Inizia il monitoraggio</string>
+    <string name="onb_step">Passo %1$d di %2$d</string>
+
+    <!-- Notifications -->
+    <string name="notif_channel_reminders">Promemoria</string>
+    <string name="notif_channel_reminders_desc">Quando rimettere il tutore</string>
+    <string name="notif_channel_status">Conto alla rovescia</string>
+    <string name="notif_channel_status_desc">Conto alla rovescia continuo mentre è senza tutore</string>
+    <string name="notif_reminder_title">Tutore da rimettere tra %1$d min</string>
+    <string name="notif_reminder_text">Rimettilo entro le %1$s per raggiungere l’obiettivo di oggi.</string>
+    <string name="notif_limit_title">È ora di mettere il tutore</string>
+    <string name="notif_limit_text">La pausa prevista è finita.</string>
+    <string name="notif_limit_text_soon">La pausa finisce alle %1$s.</string>
+    <string name="notif_status_title">Tutore tolto: %1$s</string>
+    <string name="notif_status_text">Rimettilo entro le %1$s</string>
+    <string name="notif_status_over">Il tempo previsto è finito alle %1$s</string>
+    <string name="notif_action_put_on">Metti il tutore</string>
+
+    <!-- Widget and tile -->
+    <string name="widget_description">Stato del tutore con conto alla rovescia e pulsante rapido</string>
+    <string name="widget_put_on">Metti</string>
+    <string name="widget_take_off">Togli</string>
+    <string name="widget_goal_done">Obiettivo ✓</string>
+    <string name="widget_until_goal">all’obiettivo di oggi</string>
+    <string name="widget_by">rimettilo alle %1$s</string>
+    <string name="widget_over">tempo superato</string>
+    <string name="widget_paused">In pausa</string>
+    <string name="widget_preview_caption">ancora senza tutore</string>
+    <string name="tile_label">Tutore</string>
+    <string name="tile_on">Messo</string>
+    <string name="tile_off_until">Rimetti alle %1$s</string>
+    <string name="tile_paused">In pausa</string>
+</resources>

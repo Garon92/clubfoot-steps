@@ -1,0 +1,267 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Navigation -->
+    <string name="nav_today">I dag</string>
+    <string name="nav_history">Historikk</string>
+    <string name="nav_settings">Innstillinger</string>
+
+    <!-- Common -->
+    <string name="today">I dag</string>
+    <string name="yesterday">I går</string>
+    <string name="yesterday_at">i går kl. %1$s</string>
+    <string name="tomorrow_at">i morgen kl. %1$s</string>
+    <string name="duration_hm">%1$d t %2$d min</string>
+    <string name="duration_h">%1$d t</string>
+    <string name="duration_m">%1$d min</string>
+    <string name="action_save">Lagre</string>
+    <string name="action_cancel">Avbryt</string>
+    <string name="action_delete">Slett</string>
+    <string name="action_done">Ferdig</string>
+    <string name="action_continue">Fortsett</string>
+    <string name="action_back">Tilbake</string>
+    <string name="action_undo">Angre</string>
+    <string name="action_more">Flere alternativer</string>
+    <string name="action_ok">OK</string>
+
+    <!-- Brace states -->
+    <string name="brace_state_on">Med skinne</string>
+    <string name="brace_state_off">Uten skinne</string>
+    <string name="state_paused">Registrering satt på pause</string>
+    <string name="state_on_since">Med skinne siden %1$s</string>
+    <string name="state_off_since">Uten skinne siden %1$s</string>
+    <string name="state_not_tracked">Ikke registrert</string>
+
+    <!-- Main actions -->
+    <string name="action_put_on">Ta på skinnen</string>
+    <string name="action_take_off">Ta av skinnen</string>
+    <string name="action_start_off">Skinnen er av nå</string>
+    <string name="action_forgot">Glemte du å trykke?</string>
+    <string name="action_pause">Sett registrering på pause</string>
+    <string name="action_edit_today">Rediger dagen i dag</string>
+    <string name="snack_put_on">Skinnen kom på kl. %1$s</string>
+    <string name="snack_taken_off">Skinnen kom av kl. %1$s</string>
+    <string name="snack_reverted">Endringen er fjernet</string>
+    <string name="snack_paused">Registrering satt på pause</string>
+
+    <!-- Today -->
+    <string name="today_can_stay_off">Kan fortsatt være uten skinne</string>
+    <string name="today_put_on_by">Ta den på senest kl. %1$s</string>
+    <string name="today_put_on_by_tomorrow">Ta den på i morgen senest kl. %1$s</string>
+    <string name="today_over_limit">Over planlagt tid</string>
+    <string name="today_were_due">Skinnen skulle vært på senest %1$s</string>
+    <string name="today_were_due_yesterday">Skinnen skulle vært på i går senest kl. %1$s</string>
+    <string name="today_until_goal">Igjen til dagens mål</string>
+    <string name="today_goal_at">Målet nås kl. %1$s</string>
+    <string name="today_goal_at_tomorrow">Målet nås i morgen kl. %1$s</string>
+    <string name="today_goal_done">Dagens mål er nådd</string>
+    <string name="today_paused_title">Registreringen er satt på pause</string>
+    <string name="today_paused_hint">Trykk på en knapp nedenfor for å fortsette.</string>
+    <!-- The four tile labels below share a narrow tile: keep them under about 10 characters. -->
+    <string name="today_tile_worn">Med skinne</string>
+    <string name="today_tile_off">Uten</string>
+    <string name="today_tile_to_goal">Til målet</string>
+    <string name="today_tile_off_left">Til gode</string>
+    <string name="today_tile_goal">Mål</string>
+    <string name="today_card_title">Dagens forløp</string>
+    <string name="today_partial_note">En del av dagen ble ikke registrert, så dagens mål er redusert til %1$s.</string>
+    <string name="today_goal_chip">Mål: %1$s om dagen</string>
+    <string name="legend_on">Med skinne</string>
+    <string name="legend_off">Uten</string>
+    <string name="legend_paused">Ikke registrert</string>
+
+    <!-- Forgot to switch -->
+    <string name="forgot_title_put_on">Når tok du på skinnen?</string>
+    <string name="forgot_title_take_off">Når tok du av skinnen?</string>
+    <string name="forgot_minutes_ago">For %1$d min siden</string>
+    <string name="forgot_hour_ago">For 1 time siden</string>
+    <string name="forgot_pick_time">Annet tidspunkt…</string>
+    <string name="forgot_error_before">Det må være etter siste endring (%1$s).</string>
+    <string name="forgot_error_future">Tidspunktet kan ikke være i fremtiden.</string>
+    <string name="forgot_current_on">Med skinne siden %1$s.</string>
+    <string name="forgot_current_off">Uten skinne siden %1$s.</string>
+    <string name="forgot_fix_put_on">Rett når skinnen kom på</string>
+    <string name="forgot_fix_take_off">Rett når skinnen kom av</string>
+
+    <!-- Day detail -->
+    <string name="day_changes">Endringer</string>
+    <string name="day_event_on">Skinnen kom på</string>
+    <string name="day_event_off">Skinnen kom av</string>
+    <string name="day_event_paused">Registrering satt på pause</string>
+    <string name="day_continues_on">Med skinne fra dagen før</string>
+    <string name="day_continues_off">Uten skinne fra dagen før</string>
+    <string name="day_no_changes">Ingen endringer denne dagen.</string>
+    <string name="day_add_period">Legg til en periode</string>
+    <string name="day_edit_change">Rediger endring</string>
+    <string name="day_delete_change_q">Vil du slette denne endringen?</string>
+    <string name="day_error_order">Tidspunktet må være mellom %1$s og %2$s.</string>
+    <string name="day_goal_met">Mål nådd</string>
+    <string name="day_goal_missed">Mål ikke nådd</string>
+    <string name="day_in_progress">Pågår</string>
+    <string name="day_worn_of_goal">%1$s av %2$s</string>
+    <string name="day_edit_hint">Trykk på en endring for å rette tidspunktet eller slette den.</string>
+
+    <!-- Add period -->
+    <string name="period_title">Legg til en periode</string>
+    <string name="period_hint">For eksempel et bad du glemte å registrere.</string>
+    <string name="period_from">Fra</string>
+    <string name="period_to">Til</string>
+    <string name="period_until_now">Til nå</string>
+    <string name="period_error_range">Slutten må være etter starten.</string>
+    <string name="period_error_future">Perioden kan ikke gå inn i fremtiden.</string>
+
+    <!-- History -->
+    <string name="history_title">Historikk</string>
+    <string name="history_week">Siste 7 dager</string>
+    <string name="history_average">I snitt %1$s om dagen</string>
+    <plurals name="history_met">
+        <item quantity="one">Mål nådd på %1$d av %2$d dag</item>
+        <item quantity="other">Mål nådd på %1$d av %2$d dager</item>
+    </plurals>
+    <string name="history_not_enough">Ikke nok data ennå – oversikten vises etter den første hele dagen.</string>
+    <string name="history_two_weeks">Siste 14 dager</string>
+    <string name="history_days">Dager</string>
+    <string name="history_empty">Ingenting registrert ennå.</string>
+    <string name="history_report">Rapport til legen</string>
+
+    <!-- Report -->
+    <string name="report_dialog_title">Rapport til legen</string>
+    <string name="report_dialog_text">Lager en PDF med den daglige tiden med skinne, som du kan sende eller skrive ut.</string>
+    <plurals name="report_last_days">
+        <item quantity="one">Siste %1$d dag</item>
+        <item quantity="other">Siste %1$d dager</item>
+    </plurals>
+    <string name="report_share">Del rapport</string>
+    <string name="report_title">Rapport over skinnebruk</string>
+    <string name="report_child">Barn: %1$s</string>
+    <string name="report_period">Periode: %1$s – %2$s</string>
+    <string name="report_generated">Opprettet %1$s</string>
+    <string name="report_col_date">Dato</string>
+    <string name="report_col_worn">Med skinne</string>
+    <string name="report_col_off">Uten</string>
+    <string name="report_col_untracked">Ukjent</string>
+    <string name="report_col_goal">Mål</string>
+    <string name="report_col_met">Nådd</string>
+    <string name="report_average">Gjennomsnittlig bruk: %1$s om dagen</string>
+    <plurals name="report_met">
+        <item quantity="one">Mål nådd: %1$d av %2$d dag</item>
+        <item quantity="other">Mål nådd: %1$d av %2$d dager</item>
+    </plurals>
+    <string name="report_footer">Laget med Clubfoot Steps, en gratis app for foreldre. Den er ikke medisinsk utstyr.</string>
+    <string name="report_yes">ja</string>
+    <string name="report_no">nei</string>
+    <string name="report_empty">Det er ingen registrerte dager i denne perioden ennå.</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Innstillinger</string>
+    <string name="settings_child">Barn</string>
+    <string name="settings_child_name">Navn</string>
+    <string name="settings_child_name_hint">f.eks. Nora</string>
+    <string name="settings_not_set">Ikke angitt</string>
+    <string name="settings_schedule">Skinneplan</string>
+    <string name="settings_goal">Daglig mål</string>
+    <string name="settings_goal_value">%1$s om dagen</string>
+    <string name="settings_day_start">Ny dag starter kl.</string>
+    <string name="settings_day_start_desc">Når den daglige tellingen starter på nytt. Midnatt passer for de fleste familier.</string>
+    <string name="settings_reminders">Påminnelser</string>
+    <string name="settings_remind_before">Påminn før pausen er over</string>
+    <string name="settings_remind_off">Av</string>
+    <string name="settings_remind_minutes">%1$d min før</string>
+    <string name="settings_notify_limit">Varsle når skinnen skal på</string>
+    <string name="settings_ongoing">Nedtelling i varslene</string>
+    <string name="settings_ongoing_desc">Viser hvor lenge skinnen kan være av.</string>
+    <string name="settings_notifications_off">Varsler er slått av</string>
+    <string name="settings_notifications_off_desc">Tillat varsler så påminnelsene kommer frem til deg.</string>
+    <string name="settings_exact">Påminnelser kan komme for sent</string>
+    <string name="settings_exact_desc">Tillat «Alarmer og påminnelser» så de kommer i tide.</string>
+    <string name="settings_allow">Tillat</string>
+    <string name="exact_prompt_title">Påminnelser på minuttet</string>
+    <string name="exact_prompt_text">Android kan forsinke påminnelser med noen minutter. Tillat «Alarmer og påminnelser», så varsler appen deg akkurat når skinnen skal på igjen.</string>
+    <string name="action_not_now">Ikke nå</string>
+    <string name="settings_quick">Rask tilgang</string>
+    <string name="settings_add_widget">Legg til modul på startskjermen</string>
+    <string name="settings_add_widget_desc">Nedtelling og en knapp rett på startskjermen.</string>
+    <string name="settings_add_tile">Legg til rute i hurtiginnstillingene</string>
+    <string name="settings_add_tile_desc">Bytt skinnestatus fra varselskuffen.</string>
+    <string name="settings_add_tile_manual">Sveip ned to ganger, trykk på blyanten og dra ruten «Skinne» inn.</string>
+    <string name="settings_appearance">Utseende</string>
+    <string name="settings_theme">Tema</string>
+    <string name="theme_system">Systemstandard</string>
+    <string name="theme_light">Lyst</string>
+    <string name="theme_dark">Mørkt</string>
+    <string name="settings_language">Språk</string>
+    <string name="settings_language_desc">Velg appspråket i systeminnstillingene.</string>
+    <string name="settings_data">Dataene dine</string>
+    <string name="settings_data_desc">Alt blir på denne telefonen. Appen har ingen internettilgang.</string>
+    <string name="settings_export_csv">Eksporter tabell (CSV)</string>
+    <string name="settings_backup">Sikkerhetskopier data</string>
+    <string name="settings_backup_desc">Lagre en fil du kan gjenopprette på en ny telefon.</string>
+    <string name="settings_backup_done">Sikkerhetskopi lagret</string>
+    <string name="settings_restore">Gjenopprett fra sikkerhetskopi</string>
+    <string name="settings_restore_q">Vil du erstatte alle nåværende registreringer og innstillinger med sikkerhetskopien?</string>
+    <string name="settings_restore_done">Dataene er gjenopprettet</string>
+    <string name="settings_restore_error">Denne filen er ikke en sikkerhetskopi fra Clubfoot Steps.</string>
+    <string name="settings_delete_all">Slett alle data</string>
+    <string name="settings_delete_all_q">Vil du slette alle registreringer og innstillinger? Dette kan ikke angres.</string>
+    <string name="settings_about">Om appen</string>
+    <string name="settings_about_free">Gratis, ingen reklame, ingen konto, åpen kildekode.</string>
+    <string name="settings_version">Versjon %1$s</string>
+    <string name="settings_source">Kildekode og tilbakemeldinger</string>
+    <string name="settings_privacy">Personvernerklæring</string>
+    <string name="settings_disclaimer">Clubfoot Steps hjelper deg å holde oversikt over tiden med skinne. Den er ikke medisinsk utstyr – følg alltid ortopedens anvisninger.</string>
+
+    <!-- Goal picker -->
+    <string name="goal_title">Daglig mål</string>
+    <string name="goal_desc">Hvor mange timer om dagen skal skinnen brukes? Følg legens råd.</string>
+    <string name="goal_custom">Annet</string>
+    <string name="goal_applies_from_today">Det nye målet gjelder fra i dag. Tidligere dager beholder målet de hadde.</string>
+
+    <!-- Onboarding -->
+    <string name="onb_subtitle">En enkel skinnetimer for barn med klumpfot</string>
+    <string name="onb_point_1">Registrer med ett trykk når skinnen kommer på og av.</string>
+    <string name="onb_point_2">Se alltid hvor lenge den kan være av i dag.</string>
+    <string name="onb_point_3">Gratis, ingen reklame, ingen konto. Dataene dine blir på telefonen din.</string>
+    <string name="onb_start">Kom i gang</string>
+    <string name="onb_name_title">Hva heter barnet ditt?</string>
+    <string name="onb_name_desc">Valgfritt – vises bare i appen.</string>
+    <string name="onb_goal_title">Hvor mange timer om dagen?</string>
+    <string name="onb_goal_desc">Ortopeden bestemmer planen – vanligvis 23 timer i døgnet i starten, senere om natten og når barnet sover på dagen (12–14 timer).</string>
+    <string name="onb_now_title">Har barnet skinnen på nå?</string>
+    <string name="onb_yes_on">Ja, skinnen er på</string>
+    <string name="onb_no_off">Nei, skinnen er av</string>
+    <string name="onb_since">Siden når?</string>
+    <string name="onb_since_now">Akkurat nå</string>
+    <string name="onb_since_hint">Hvis du vet når, stemmer nedtellingen helt fra starten.</string>
+    <string name="onb_finish">Start registreringen</string>
+    <string name="onb_step">Trinn %1$d av %2$d</string>
+
+    <!-- Notifications -->
+    <string name="notif_channel_reminders">Påminnelser</string>
+    <string name="notif_channel_reminders_desc">Når skinnen skal på igjen</string>
+    <string name="notif_channel_status">Nedtelling</string>
+    <string name="notif_channel_status_desc">Løpende nedtelling mens skinnen er av</string>
+    <string name="notif_reminder_title">Skinnen skal på om %1$d min</string>
+    <string name="notif_reminder_text">Ta den på senest kl. %1$s for å nå dagens mål.</string>
+    <string name="notif_limit_title">Tid for å ta på skinnen</string>
+    <string name="notif_limit_text">Den planlagte pausen er over.</string>
+    <string name="notif_limit_text_soon">Pausen slutter kl. %1$s.</string>
+    <string name="notif_status_title">Uten skinne siden %1$s</string>
+    <string name="notif_status_text">Ta den på senest kl. %1$s</string>
+    <string name="notif_status_over">Den planlagte tiden var ute kl. %1$s</string>
+    <string name="notif_action_put_on">Ta på</string>
+
+    <!-- Widget and tile -->
+    <string name="widget_description">Skinnestatus med nedtelling og en hurtigknapp</string>
+    <string name="widget_put_on">Ta på</string>
+    <string name="widget_take_off">Ta av</string>
+    <string name="widget_goal_done">Mål nådd ✓</string>
+    <string name="widget_until_goal">til dagens mål</string>
+    <string name="widget_by">ta på senest %1$s</string>
+    <string name="widget_over">tiden er ute</string>
+    <string name="widget_paused">På pause</string>
+    <string name="widget_preview_caption">kan fortsatt være av</string>
+    <string name="tile_label">Skinne</string>
+    <string name="tile_on">På</string>
+    <string name="tile_off_until">Av · til kl. %1$s</string>
+    <string name="tile_paused">På pause</string>
+</resources>

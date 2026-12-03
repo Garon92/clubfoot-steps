@@ -1,0 +1,270 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Navigation -->
+    <string name="nav_today">Danas</string>
+    <string name="nav_history">Povijest</string>
+    <string name="nav_settings">Postavke</string>
+
+    <!-- Common -->
+    <string name="today">Danas</string>
+    <string name="yesterday">Jučer</string>
+    <string name="yesterday_at">%1$s jučer</string>
+    <string name="tomorrow_at">%1$s sutra</string>
+    <string name="duration_hm">%1$d h %2$d min</string>
+    <string name="duration_h">%1$d h</string>
+    <string name="duration_m">%1$d min</string>
+    <string name="action_save">Spremi</string>
+    <string name="action_cancel">Odustani</string>
+    <string name="action_delete">Izbriši</string>
+    <string name="action_done">Gotovo</string>
+    <string name="action_continue">Nastavi</string>
+    <string name="action_back">Natrag</string>
+    <string name="action_undo">Poništi</string>
+    <string name="action_more">Više opcija</string>
+    <string name="action_ok">U redu</string>
+
+    <!-- Brace states -->
+    <string name="brace_state_on">S ortozom</string>
+    <string name="brace_state_off">Bez ortoze</string>
+    <string name="state_paused">Praćenje pauzirano</string>
+    <string name="state_on_since">S ortozom od %1$s</string>
+    <string name="state_off_since">Bez ortoze od %1$s</string>
+    <string name="state_not_tracked">Nije praćeno</string>
+
+    <!-- Main actions -->
+    <string name="action_put_on">Stavi ortozu</string>
+    <string name="action_take_off">Skini ortozu</string>
+    <string name="action_start_off">Trenutno je bez ortoze</string>
+    <string name="action_forgot">Zaboravili ste zabilježiti?</string>
+    <string name="action_pause">Pauziraj praćenje</string>
+    <string name="action_edit_today">Uredi današnji dan</string>
+    <string name="snack_put_on">Ortoza stavljena u %1$s</string>
+    <string name="snack_taken_off">Ortoza skinuta u %1$s</string>
+    <string name="snack_reverted">Promjena uklonjena</string>
+    <string name="snack_paused">Praćenje pauzirano</string>
+
+    <!-- Today -->
+    <string name="today_can_stay_off">Još može biti bez ortoze</string>
+    <string name="today_put_on_by">Stavite je do %1$s</string>
+    <string name="today_put_on_by_tomorrow">Stavite je sutra do %1$s</string>
+    <string name="today_over_limit">Preko planiranog vremena</string>
+    <string name="today_were_due">Ortozu je trebalo staviti u %1$s</string>
+    <string name="today_were_due_yesterday">Ortozu je trebalo staviti jučer u %1$s</string>
+    <string name="today_until_goal">Do današnjeg cilja</string>
+    <string name="today_goal_at">Cilj će biti ostvaren u %1$s</string>
+    <string name="today_goal_at_tomorrow">Cilj će biti ostvaren sutra u %1$s</string>
+    <string name="today_goal_done">Današnji cilj ostvaren</string>
+    <string name="today_paused_title">Praćenje je pauzirano</string>
+    <string name="today_paused_hint">Za nastavak dodirnite gumb ispod.</string>
+    <!-- The four tile labels below share a narrow tile: keep them under about 10 characters. -->
+    <string name="today_tile_worn">S ortozom</string>
+    <string name="today_tile_off">Bez ortoze</string>
+    <string name="today_tile_to_goal">Do cilja</string>
+    <string name="today_tile_off_left">Rezerva</string>
+    <string name="today_tile_goal">Cilj</string>
+    <string name="today_card_title">Tijek današnjeg dana</string>
+    <string name="today_partial_note">Dio današnjeg dana nije praćen pa je današnji cilj razmjerno smanjen na %1$s.</string>
+    <string name="today_goal_chip">Cilj: %1$s dnevno</string>
+    <string name="legend_on">S ortozom</string>
+    <string name="legend_off">Bez ortoze</string>
+    <string name="legend_paused">Nije praćeno</string>
+
+    <!-- Forgot to switch -->
+    <string name="forgot_title_put_on">Kada ste stavili ortozu?</string>
+    <string name="forgot_title_take_off">Kada ste skinuli ortozu?</string>
+    <string name="forgot_minutes_ago">Prije %1$d min</string>
+    <string name="forgot_hour_ago">Prije sat vremena</string>
+    <string name="forgot_pick_time">Drugo vrijeme…</string>
+    <string name="forgot_error_before">Mora biti nakon posljednje promjene (%1$s).</string>
+    <string name="forgot_error_future">Ne može biti u budućnosti.</string>
+    <string name="forgot_current_on">S ortozom od %1$s.</string>
+    <string name="forgot_current_off">Bez ortoze od %1$s.</string>
+    <string name="forgot_fix_put_on">Ispravi vrijeme stavljanja</string>
+    <string name="forgot_fix_take_off">Ispravi vrijeme skidanja</string>
+
+    <!-- Day detail -->
+    <string name="day_changes">Promjene</string>
+    <string name="day_event_on">Ortoza stavljena</string>
+    <string name="day_event_off">Ortoza skinuta</string>
+    <string name="day_event_paused">Praćenje pauzirano</string>
+    <string name="day_continues_on">S ortozom od prethodnog dana</string>
+    <string name="day_continues_off">Bez ortoze od prethodnog dana</string>
+    <string name="day_no_changes">Nema promjena za ovaj dan.</string>
+    <string name="day_add_period">Dodaj razdoblje</string>
+    <string name="day_edit_change">Uredi promjenu</string>
+    <string name="day_delete_change_q">Izbrisati ovu promjenu?</string>
+    <string name="day_error_order">Vrijeme mora biti između %1$s i %2$s.</string>
+    <string name="day_goal_met">Cilj ostvaren</string>
+    <string name="day_goal_missed">Cilj nije ostvaren</string>
+    <string name="day_in_progress">U tijeku</string>
+    <string name="day_worn_of_goal">%1$s od %2$s</string>
+    <string name="day_edit_hint">Dodirnite promjenu da biste joj ispravili vrijeme ili je izbrisali.</string>
+
+    <!-- Add period -->
+    <string name="period_title">Dodaj razdoblje</string>
+    <string name="period_hint">Na primjer, kupanje koje ste zaboravili zabilježiti.</string>
+    <string name="period_from">Od</string>
+    <string name="period_to">Do</string>
+    <string name="period_until_now">Do sada</string>
+    <string name="period_error_range">Kraj mora biti nakon početka.</string>
+    <string name="period_error_future">Razdoblje ne može sezati u budućnost.</string>
+
+    <!-- History -->
+    <string name="history_title">Povijest</string>
+    <string name="history_week">Posljednjih 7 dana</string>
+    <string name="history_average">Prosječno %1$s dnevno</string>
+    <plurals name="history_met">
+        <item quantity="one">Cilj ostvaren u %1$d od %2$d dana</item>
+        <item quantity="few">Cilj ostvaren u %1$d od %2$d dana</item>
+        <item quantity="other">Cilj ostvaren u %1$d od %2$d dana</item>
+    </plurals>
+    <string name="history_not_enough">Još nema dovoljno podataka – sažetak će se prikazati nakon prvog punog dana.</string>
+    <string name="history_two_weeks">Posljednjih 14 dana</string>
+    <string name="history_days">Dani</string>
+    <string name="history_empty">Još ništa nije zabilježeno.</string>
+    <string name="history_report">Izvješće za liječnika</string>
+
+    <!-- Report -->
+    <string name="report_dialog_title">Izvješće za liječnika</string>
+    <string name="report_dialog_text">Izrađuje PDF s dnevnim vremenima nošenja koji možete poslati ili ispisati.</string>
+    <plurals name="report_last_days">
+        <item quantity="one">Posljednji %1$d dan</item>
+        <item quantity="few">Posljednja %1$d dana</item>
+        <item quantity="other">Posljednjih %1$d dana</item>
+    </plurals>
+    <string name="report_share">Podijeli izvješće</string>
+    <string name="report_title">Izvješće o nošenju ortoze</string>
+    <string name="report_child">Dijete: %1$s</string>
+    <string name="report_period">Razdoblje: %1$s – %2$s</string>
+    <string name="report_generated">Izrađeno: %1$s</string>
+    <string name="report_col_date">Datum</string>
+    <string name="report_col_worn">S ortozom</string>
+    <string name="report_col_off">Bez ortoze</string>
+    <string name="report_col_untracked">Nije praćeno</string>
+    <string name="report_col_goal">Cilj</string>
+    <string name="report_col_met">Ostvaren</string>
+    <string name="report_average">Prosječno nošenje: %1$s dnevno</string>
+    <plurals name="report_met">
+        <item quantity="one">Cilj ostvaren: %1$d od %2$d dana</item>
+        <item quantity="few">Cilj ostvaren: %1$d od %2$d dana</item>
+        <item quantity="other">Cilj ostvaren: %1$d od %2$d dana</item>
+    </plurals>
+    <string name="report_footer">Izrađeno u besplatnoj aplikaciji Clubfoot Steps za roditelje. Nije medicinski proizvod.</string>
+    <string name="report_yes">da</string>
+    <string name="report_no">ne</string>
+    <string name="report_empty">U ovom razdoblju još nema praćenih dana.</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Postavke</string>
+    <string name="settings_child">Dijete</string>
+    <string name="settings_child_name">Ime</string>
+    <string name="settings_child_name_hint">npr. Ema</string>
+    <string name="settings_not_set">Nije postavljeno</string>
+    <string name="settings_schedule">Režim nošenja</string>
+    <string name="settings_goal">Dnevni cilj</string>
+    <string name="settings_goal_value">%1$s dnevno</string>
+    <string name="settings_day_start">Novi dan počinje u</string>
+    <string name="settings_day_start_desc">Kada dnevno brojanje kreće ispočetka. Većini obitelji odgovara ponoć.</string>
+    <string name="settings_reminders">Podsjetnici</string>
+    <string name="settings_remind_before">Podsjetnik prije kraja pauze</string>
+    <string name="settings_remind_off">Isključeno</string>
+    <string name="settings_remind_minutes">%1$d min prije</string>
+    <string name="settings_notify_limit">Obavijest kad treba staviti ortozu</string>
+    <string name="settings_ongoing">Odbrojavanje na traci obavijesti</string>
+    <string name="settings_ongoing_desc">Prikazuje koliko još može biti bez ortoze.</string>
+    <string name="settings_notifications_off">Obavijesti su isključene</string>
+    <string name="settings_notifications_off_desc">Dopustite obavijesti kako bi vam podsjetnici mogli stizati.</string>
+    <string name="settings_exact">Podsjetnici mogu kasniti</string>
+    <string name="settings_exact_desc">Dopustite „Alarmi i podsjetnici” kako bi stizali na vrijeme.</string>
+    <string name="settings_allow">Dopusti</string>
+    <string name="exact_prompt_title">Podsjetnici točno na vrijeme</string>
+    <string name="exact_prompt_text">Android može odgoditi podsjetnike za nekoliko minuta. Dopustite „Alarmi i podsjetnici” i aplikacija će vas upozoriti točno kada je vrijeme da ponovno stavite ortozu.</string>
+    <string name="action_not_now">Ne sada</string>
+    <string name="settings_quick">Brzi pristup</string>
+    <string name="settings_add_widget">Dodaj widget na početni zaslon</string>
+    <string name="settings_add_widget_desc">Odbrojavanje i gumb izravno na početnom zaslonu.</string>
+    <string name="settings_add_tile">Dodaj pločicu u Brze postavke</string>
+    <string name="settings_add_tile_desc">Mijenjajte stanje ortoze s ploče obavijesti.</string>
+    <string name="settings_add_tile_manual">Dvaput prijeđite prstom prema dolje, dodirnite olovku i povucite pločicu „Ortoza”.</string>
+    <string name="settings_appearance">Izgled</string>
+    <string name="settings_theme">Tema</string>
+    <string name="theme_system">Zadano u sustavu</string>
+    <string name="theme_light">Svijetla</string>
+    <string name="theme_dark">Tamna</string>
+    <string name="settings_language">Jezik</string>
+    <string name="settings_language_desc">Jezik aplikacije odaberite u postavkama sustava.</string>
+    <string name="settings_data">Vaši podaci</string>
+    <string name="settings_data_desc">Sve ostaje na ovom telefonu. Aplikacija nema pristup internetu.</string>
+    <string name="settings_export_csv">Izvezi tablicu (CSV)</string>
+    <string name="settings_backup">Sigurnosno kopiraj podatke</string>
+    <string name="settings_backup_desc">Sprema datoteku iz koje podatke možete vratiti na novom telefonu.</string>
+    <string name="settings_backup_done">Sigurnosna kopija spremljena</string>
+    <string name="settings_restore">Vrati iz sigurnosne kopije</string>
+    <string name="settings_restore_q">Zamijeniti sve trenutačne zapise i postavke sigurnosnom kopijom?</string>
+    <string name="settings_restore_done">Podaci su vraćeni</string>
+    <string name="settings_restore_error">Ova datoteka nije sigurnosna kopija aplikacije Clubfoot Steps.</string>
+    <string name="settings_delete_all">Izbriši sve podatke</string>
+    <string name="settings_delete_all_q">Izbrisati sve zapise i postavke? To se ne može poništiti.</string>
+    <string name="settings_about">O aplikaciji</string>
+    <string name="settings_about_free">Besplatno, bez oglasa, bez računa, otvorenog koda.</string>
+    <string name="settings_version">Verzija %1$s</string>
+    <string name="settings_source">Izvorni kod i povratne informacije</string>
+    <string name="settings_privacy">Pravila o privatnosti</string>
+    <string name="settings_disclaimer">Clubfoot Steps pomaže vam pratiti vrijeme nošenja ortoze. Nije medicinski proizvod – uvijek se pridržavajte uputa svojeg ortopeda.</string>
+
+    <!-- Goal picker -->
+    <string name="goal_title">Dnevni cilj</string>
+    <string name="goal_desc">Koliko sati dnevno dijete treba nositi ortozu? Pridržavajte se savjeta liječnika.</string>
+    <string name="goal_custom">Prilagođeno</string>
+    <string name="goal_applies_from_today">Novi cilj vrijedi od danas. Raniji dani zadržavaju cilj koji su tada imali.</string>
+
+    <!-- Onboarding -->
+    <string name="onb_subtitle">Jednostavno praćenje nošenja ortoze za djecu s krivim stopalom (PEV)</string>
+    <string name="onb_point_1">Stavljanje i skidanje ortoze zabilježite jednim dodirom.</string>
+    <string name="onb_point_2">Uvijek vidite koliko još danas može biti bez ortoze.</string>
+    <string name="onb_point_3">Besplatno, bez oglasa i bez računa. Podaci ostaju na vašem telefonu.</string>
+    <string name="onb_start">Započni</string>
+    <string name="onb_name_title">Kako se zove vaše dijete?</string>
+    <string name="onb_name_desc">Nije obavezno – prikazuje se samo u aplikaciji.</string>
+    <string name="onb_goal_title">Koliko sati dnevno?</string>
+    <string name="onb_goal_desc">Režim određuje ortoped – obično isprva 23 sata dnevno, kasnije noću i tijekom dnevnog spavanja (12–14 sati).</string>
+    <string name="onb_now_title">Nosi li dijete sada ortozu?</string>
+    <string name="onb_yes_on">Da, nosi</string>
+    <string name="onb_no_off">Ne, ne nosi</string>
+    <string name="onb_since">Od kada</string>
+    <string name="onb_since_now">Upravo sada</string>
+    <string name="onb_since_hint">Ako znate od kada, odbrojavanje će biti točno od samog početka.</string>
+    <string name="onb_finish">Započni praćenje</string>
+    <string name="onb_step">Korak %1$d od %2$d</string>
+
+    <!-- Notifications -->
+    <string name="notif_channel_reminders">Podsjetnici</string>
+    <string name="notif_channel_reminders_desc">Kada ponovno staviti ortozu</string>
+    <string name="notif_channel_status">Odbrojavanje</string>
+    <string name="notif_channel_status_desc">Stalno odbrojavanje dok je ortoza skinuta</string>
+    <string name="notif_reminder_title">Ortozu stavite za %1$d min</string>
+    <string name="notif_reminder_text">Stavite je do %1$s da biste ostvarili današnji cilj.</string>
+    <string name="notif_limit_title">Vrijeme je da stavite ortozu</string>
+    <string name="notif_limit_text">Planirana pauza je završila.</string>
+    <string name="notif_limit_text_soon">Pauza završava u %1$s.</string>
+    <string name="notif_status_title">Bez ortoze od %1$s</string>
+    <string name="notif_status_text">Stavite je do %1$s</string>
+    <string name="notif_status_over">Planirano vrijeme isteklo je u %1$s</string>
+    <string name="notif_action_put_on">Stavi</string>
+
+    <!-- Widget and tile -->
+    <string name="widget_description">Stanje ortoze s odbrojavanjem i brzim gumbom</string>
+    <string name="widget_put_on">Stavi</string>
+    <string name="widget_take_off">Skini</string>
+    <string name="widget_goal_done">Cilj ostvaren ✓</string>
+    <string name="widget_until_goal">do današnjeg cilja</string>
+    <string name="widget_by">stavite je do %1$s</string>
+    <string name="widget_over">vrijeme je isteklo</string>
+    <string name="widget_paused">Pauzirano</string>
+    <string name="widget_preview_caption">još može biti bez nje</string>
+    <string name="tile_label">Ortoza</string>
+    <string name="tile_on">Stavljena</string>
+    <string name="tile_off_until">Skinuta · do %1$s</string>
+    <string name="tile_paused">Pauzirano</string>
+</resources>

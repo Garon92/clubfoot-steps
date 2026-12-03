@@ -1,0 +1,267 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Navigation -->
+    <string name="nav_today">Bugün</string>
+    <string name="nav_history">Geçmiş</string>
+    <string name="nav_settings">Ayarlar</string>
+
+    <!-- Common -->
+    <string name="today">Bugün</string>
+    <string name="yesterday">Dün</string>
+    <string name="yesterday_at">dün %1$s</string>
+    <string name="tomorrow_at">yarın %1$s</string>
+    <string name="duration_hm">%1$d sa %2$d dk</string>
+    <string name="duration_h">%1$d sa</string>
+    <string name="duration_m">%1$d dk</string>
+    <string name="action_save">Kaydet</string>
+    <string name="action_cancel">İptal</string>
+    <string name="action_delete">Sil</string>
+    <string name="action_done">Bitti</string>
+    <string name="action_continue">Devam</string>
+    <string name="action_back">Geri</string>
+    <string name="action_undo">Geri al</string>
+    <string name="action_more">Diğer seçenekler</string>
+    <string name="action_ok">Tamam</string>
+
+    <!-- Brace states -->
+    <string name="brace_state_on">Ortez takılı</string>
+    <string name="brace_state_off">Ortezsiz</string>
+    <string name="state_paused">Takip duraklatıldı</string>
+    <string name="state_on_since">%1$s saatinden beri ortez takılı</string>
+    <string name="state_off_since">%1$s saatinden beri ortezsiz</string>
+    <string name="state_not_tracked">Takip edilmedi</string>
+
+    <!-- Main actions -->
+    <string name="action_put_on">Ortezi takın</string>
+    <string name="action_take_off">Ortezi çıkarın</string>
+    <string name="action_start_off">Şu an ortezsiz</string>
+    <string name="action_forgot">Kaydetmeyi mi unuttunuz?</string>
+    <string name="action_pause">Takibi duraklat</string>
+    <string name="action_edit_today">Bugünü düzenle</string>
+    <string name="snack_put_on">Ortez takıldı: %1$s</string>
+    <string name="snack_taken_off">Ortez çıkarıldı: %1$s</string>
+    <string name="snack_reverted">Değişiklik kaldırıldı</string>
+    <string name="snack_paused">Takip duraklatıldı</string>
+
+    <!-- Today -->
+    <string name="today_can_stay_off">Ortezsiz kalabileceği süre</string>
+    <string name="today_put_on_by">%1$s saatine kadar takın</string>
+    <string name="today_put_on_by_tomorrow">Yarın %1$s saatine kadar takın</string>
+    <string name="today_over_limit">Planlanan süre aşıldı</string>
+    <string name="today_were_due">Ortez %1$s saatinde takılmalıydı</string>
+    <string name="today_were_due_yesterday">Ortez dün %1$s saatinde takılmalıydı</string>
+    <string name="today_until_goal">Bugünkü hedefe kalan</string>
+    <string name="today_goal_at">Hedefe %1$s saatinde ulaşılacak</string>
+    <string name="today_goal_at_tomorrow">Hedefe yarın %1$s saatinde ulaşılacak</string>
+    <string name="today_goal_done">Bugünkü hedefe ulaşıldı</string>
+    <string name="today_paused_title">Takip duraklatıldı</string>
+    <string name="today_paused_hint">Devam etmek için aşağıdaki düğmelerden birine basın.</string>
+    <!-- The four tile labels below share a narrow tile: keep them under about 10 characters. -->
+    <string name="today_tile_worn">Ortezli</string>
+    <string name="today_tile_off">Ortezsiz</string>
+    <string name="today_tile_to_goal">Hedefe</string>
+    <string name="today_tile_off_left">Kalan ara</string>
+    <string name="today_tile_goal">Hedef</string>
+    <string name="today_card_title">Bugünün akışı</string>
+    <string name="today_partial_note">Bugünün bir kısmı takip edilmedi, bu yüzden bugünkü hedef %1$s olarak düşürüldü.</string>
+    <string name="today_goal_chip">Günlük hedef: %1$s</string>
+    <string name="legend_on">Ortezli</string>
+    <string name="legend_off">Ortezsiz</string>
+    <string name="legend_paused">Takip edilmedi</string>
+
+    <!-- Forgot to switch -->
+    <string name="forgot_title_put_on">Ortezi ne zaman taktınız?</string>
+    <string name="forgot_title_take_off">Ortezi ne zaman çıkardınız?</string>
+    <string name="forgot_minutes_ago">%1$d dk önce</string>
+    <string name="forgot_hour_ago">1 saat önce</string>
+    <string name="forgot_pick_time">Başka bir saat…</string>
+    <string name="forgot_error_before">Son değişiklikten (%1$s) sonra olmalı.</string>
+    <string name="forgot_error_future">Gelecekte bir saat olamaz.</string>
+    <string name="forgot_current_on">%1$s saatinden beri ortez takılı.</string>
+    <string name="forgot_current_off">%1$s saatinden beri ortezsiz.</string>
+    <string name="forgot_fix_put_on">Takılma saatini düzeltin</string>
+    <string name="forgot_fix_take_off">Çıkarılma saatini düzeltin</string>
+
+    <!-- Day detail -->
+    <string name="day_changes">Değişiklikler</string>
+    <string name="day_event_on">Takıldı</string>
+    <string name="day_event_off">Çıkarıldı</string>
+    <string name="day_event_paused">Takip duraklatıldı</string>
+    <string name="day_continues_on">Önceki günden beri ortez takılı</string>
+    <string name="day_continues_off">Önceki günden beri ortezsiz</string>
+    <string name="day_no_changes">Bu gün değişiklik yok.</string>
+    <string name="day_add_period">Zaman aralığı ekle</string>
+    <string name="day_edit_change">Değişikliği düzenle</string>
+    <string name="day_delete_change_q">Bu değişiklik silinsin mi?</string>
+    <string name="day_error_order">Saat %1$s ile %2$s arasında olmalı.</string>
+    <string name="day_goal_met">Hedefe ulaşıldı</string>
+    <string name="day_goal_missed">Hedefe ulaşılamadı</string>
+    <string name="day_in_progress">Devam ediyor</string>
+    <string name="day_worn_of_goal">%1$s / %2$s</string>
+    <string name="day_edit_hint">Saatini düzeltmek veya silmek için bir değişikliğe dokunun.</string>
+
+    <!-- Add period -->
+    <string name="period_title">Zaman aralığı ekle</string>
+    <string name="period_hint">Örneğin kaydetmeyi unuttuğunuz bir banyo.</string>
+    <string name="period_from">Başlangıç</string>
+    <string name="period_to">Bitiş</string>
+    <string name="period_until_now">Şu ana kadar</string>
+    <string name="period_error_range">Bitiş, başlangıçtan sonra olmalı.</string>
+    <string name="period_error_future">Aralık geleceğe uzanamaz.</string>
+
+    <!-- History -->
+    <string name="history_title">Geçmiş</string>
+    <string name="history_week">Son 7 gün</string>
+    <string name="history_average">Günde ortalama %1$s</string>
+    <plurals name="history_met">
+        <item quantity="one">Hedefe ulaşılan gün: %1$d / %2$d</item>
+        <item quantity="other">Hedefe ulaşılan gün: %1$d / %2$d</item>
+    </plurals>
+    <string name="history_not_enough">Henüz yeterli veri yok – özet ilk tam günden sonra görünecek.</string>
+    <string name="history_two_weeks">Son 14 gün</string>
+    <string name="history_days">Günler</string>
+    <string name="history_empty">Henüz kayıt yok.</string>
+    <string name="history_report">Doktor için rapor</string>
+
+    <!-- Report -->
+    <string name="report_dialog_title">Doktor için rapor</string>
+    <string name="report_dialog_text">Günlük kullanım sürelerini içeren, gönderebileceğiniz veya yazdırabileceğiniz bir PDF oluşturur.</string>
+    <plurals name="report_last_days">
+        <item quantity="one">Son %1$d gün</item>
+        <item quantity="other">Son %1$d gün</item>
+    </plurals>
+    <string name="report_share">Raporu paylaş</string>
+    <string name="report_title">Ortez kullanım raporu</string>
+    <string name="report_child">Çocuk: %1$s</string>
+    <string name="report_period">Dönem: %1$s – %2$s</string>
+    <string name="report_generated">Oluşturulma tarihi: %1$s</string>
+    <string name="report_col_date">Tarih</string>
+    <string name="report_col_worn">Ortezli</string>
+    <string name="report_col_off">Ortezsiz</string>
+    <string name="report_col_untracked">Takipsiz</string>
+    <string name="report_col_goal">Hedef</string>
+    <string name="report_col_met">Ulaşıldı</string>
+    <string name="report_average">Ortalama kullanım: günde %1$s</string>
+    <plurals name="report_met">
+        <item quantity="one">Hedefe ulaşılan gün: %1$d / %2$d</item>
+        <item quantity="other">Hedefe ulaşılan gün: %1$d / %2$d</item>
+    </plurals>
+    <string name="report_footer">Ebeveynler için ücretsiz bir uygulama olan Clubfoot Steps ile oluşturuldu. Tıbbi cihaz değildir.</string>
+    <string name="report_yes">evet</string>
+    <string name="report_no">hayır</string>
+    <string name="report_empty">Bu dönemde henüz takip edilen gün yok.</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Ayarlar</string>
+    <string name="settings_child">Çocuk</string>
+    <string name="settings_child_name">İsim</string>
+    <string name="settings_child_name_hint">ör. Elif</string>
+    <string name="settings_not_set">Ayarlanmadı</string>
+    <string name="settings_schedule">Kullanım planı</string>
+    <string name="settings_goal">Günlük hedef</string>
+    <string name="settings_goal_value">Günde %1$s</string>
+    <string name="settings_day_start">Yeni günün başladığı saat</string>
+    <string name="settings_day_start_desc">Günlük sayımın yeniden başladığı saat. Çoğu aile için gece yarısı uygundur.</string>
+    <string name="settings_reminders">Hatırlatıcılar</string>
+    <string name="settings_remind_before">Ara bitmeden önce hatırlat</string>
+    <string name="settings_remind_off">Kapalı</string>
+    <string name="settings_remind_minutes">%1$d dk önce</string>
+    <string name="settings_notify_limit">Ortezi takma zamanı gelince bildir</string>
+    <string name="settings_ongoing">Bildirim çubuğunda geri sayım</string>
+    <string name="settings_ongoing_desc">Daha ne kadar ortezsiz kalabileceğini gösterir.</string>
+    <string name="settings_notifications_off">Bildirimler kapalı</string>
+    <string name="settings_notifications_off_desc">Hatırlatıcıların size ulaşması için bildirimlere izin verin.</string>
+    <string name="settings_exact">Hatırlatıcılar gecikebilir</string>
+    <string name="settings_exact_desc">Zamanında gelmeleri için “Alarmlar ve hatırlatıcılar” iznini verin.</string>
+    <string name="settings_allow">İzin ver</string>
+    <string name="exact_prompt_title">Tam zamanında hatırlatıcılar</string>
+    <string name="exact_prompt_text">Android hatırlatıcıları birkaç dakika geciktirebilir. “Alarmlar ve hatırlatıcılar” iznini verirseniz uygulama, ortezi yeniden takma zamanı geldiğinde sizi tam vaktinde uyarır.</string>
+    <string name="action_not_now">Şimdi değil</string>
+    <string name="settings_quick">Hızlı erişim</string>
+    <string name="settings_add_widget">Ana ekrana widget ekle</string>
+    <string name="settings_add_widget_desc">Geri sayım ve düğme doğrudan ana ekranınızda.</string>
+    <string name="settings_add_tile">Hızlı Ayarlar kutusu ekle</string>
+    <string name="settings_add_tile_desc">Ortez durumunu bildirim panelinden değiştirin.</string>
+    <string name="settings_add_tile_manual">İki kez aşağı kaydırın, kaleme dokunun ve “Ortez” kutusunu sürükleyip ekleyin.</string>
+    <string name="settings_appearance">Görünüm</string>
+    <string name="settings_theme">Tema</string>
+    <string name="theme_system">Sistem varsayılanı</string>
+    <string name="theme_light">Açık</string>
+    <string name="theme_dark">Koyu</string>
+    <string name="settings_language">Dil</string>
+    <string name="settings_language_desc">Uygulama dilini sistem ayarlarından seçin.</string>
+    <string name="settings_data">Verileriniz</string>
+    <string name="settings_data_desc">Her şey bu telefonda kalır. Uygulamanın internet erişimi yoktur.</string>
+    <string name="settings_export_csv">Tabloyu dışa aktar (CSV)</string>
+    <string name="settings_backup">Verileri yedekle</string>
+    <string name="settings_backup_desc">Yeni bir telefonda geri yükleyebileceğiniz bir dosya kaydedin.</string>
+    <string name="settings_backup_done">Yedek kaydedildi</string>
+    <string name="settings_restore">Yedekten geri yükle</string>
+    <string name="settings_restore_q">Mevcut tüm kayıtlar ve ayarlar yedekteki verilerle değiştirilsin mi?</string>
+    <string name="settings_restore_done">Veriler geri yüklendi</string>
+    <string name="settings_restore_error">Bu dosya bir Clubfoot Steps yedeği değil.</string>
+    <string name="settings_delete_all">Tüm verileri sil</string>
+    <string name="settings_delete_all_q">Tüm kayıtlar ve ayarlar silinsin mi? Bu işlem geri alınamaz.</string>
+    <string name="settings_about">Hakkında</string>
+    <string name="settings_about_free">Ücretsiz, reklamsız, hesap gerektirmez, açık kaynak.</string>
+    <string name="settings_version">Sürüm %1$s</string>
+    <string name="settings_source">Kaynak kod ve geri bildirim</string>
+    <string name="settings_privacy">Gizlilik politikası</string>
+    <string name="settings_disclaimer">Clubfoot Steps, ortez süresini takip etmenize yardımcı olur. Tıbbi cihaz değildir – her zaman ortopedi doktorunuzun talimatlarına uyun.</string>
+
+    <!-- Goal picker -->
+    <string name="goal_title">Günlük hedef</string>
+    <string name="goal_desc">Ortez günde kaç saat takılmalı? Doktorunuzun önerisine uyun.</string>
+    <string name="goal_custom">Özel</string>
+    <string name="goal_applies_from_today">Yeni hedef bugünden itibaren geçerli. Önceki günler kendi hedeflerini korur.</string>
+
+    <!-- Onboarding -->
+    <string name="onb_subtitle">Doğuştan çarpık ayağı olan çocuklar için basit bir ortez zamanlayıcısı</string>
+    <string name="onb_point_1">Ortezin takılıp çıkarılmasını tek dokunuşla kaydedin.</string>
+    <string name="onb_point_2">Bugün daha ne kadar ortezsiz kalabileceğini her zaman görün.</string>
+    <string name="onb_point_3">Ücretsiz, reklamsız, hesap gerektirmez. Verileriniz telefonunuzda kalır.</string>
+    <string name="onb_start">Başlayalım</string>
+    <string name="onb_name_title">Çocuğunuzun adı ne?</string>
+    <string name="onb_name_desc">İsteğe bağlı – yalnızca uygulamada gösterilir.</string>
+    <string name="onb_goal_title">Günde kaç saat?</string>
+    <string name="onb_goal_desc">Programı ortopedi doktorunuz belirler – genellikle başta günde 23 saat, sonra geceleri ve gündüz uykularında (12–14 saat).</string>
+    <string name="onb_now_title">Ortez şu an takılı mı?</string>
+    <string name="onb_yes_on">Evet, takılı</string>
+    <string name="onb_no_off">Hayır, takılı değil</string>
+    <string name="onb_since">Ne zamandan beri?</string>
+    <string name="onb_since_now">Az önce</string>
+    <string name="onb_since_hint">Ne zamandan beri olduğunu biliyorsanız geri sayım baştan doğru olur.</string>
+    <string name="onb_finish">Takibe başla</string>
+    <string name="onb_step">Adım %1$d / %2$d</string>
+
+    <!-- Notifications -->
+    <string name="notif_channel_reminders">Hatırlatıcılar</string>
+    <string name="notif_channel_reminders_desc">Ortezin yeniden takılma zamanı</string>
+    <string name="notif_channel_status">Geri sayım</string>
+    <string name="notif_channel_status_desc">Ortez çıkarılmışken süren geri sayım</string>
+    <string name="notif_reminder_title">%1$d dk içinde ortezi takın</string>
+    <string name="notif_reminder_text">Bugünkü hedefe ulaşmak için %1$s saatine kadar takın.</string>
+    <string name="notif_limit_title">Ortezi takma zamanı</string>
+    <string name="notif_limit_text">Planlanan ara bitti.</string>
+    <string name="notif_limit_text_soon">Ara %1$s saatinde bitiyor.</string>
+    <string name="notif_status_title">%1$s saatinden beri ortezsiz</string>
+    <string name="notif_status_text">%1$s saatine kadar takın</string>
+    <string name="notif_status_over">Planlanan süre %1$s saatinde doldu</string>
+    <string name="notif_action_put_on">Takın</string>
+
+    <!-- Widget and tile -->
+    <string name="widget_description">Geri sayımlı ve hızlı düğmeli ortez durumu</string>
+    <string name="widget_put_on">Takın</string>
+    <string name="widget_take_off">Çıkarın</string>
+    <string name="widget_goal_done">Hedef tamam ✓</string>
+    <string name="widget_until_goal">hedefe kalan</string>
+    <string name="widget_by">en geç %1$s</string>
+    <string name="widget_over">süre aşıldı</string>
+    <string name="widget_paused">Duraklatıldı</string>
+    <string name="widget_preview_caption">ortezsiz kalabilir</string>
+    <string name="tile_label">Ortez</string>
+    <string name="tile_on">Takılı</string>
+    <string name="tile_off_until">Ortezsiz · en geç %1$s</string>
+    <string name="tile_paused">Duraklatıldı</string>
+</resources>

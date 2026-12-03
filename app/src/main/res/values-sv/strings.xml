@@ -1,0 +1,267 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Navigation -->
+    <string name="nav_today">I dag</string>
+    <string name="nav_history">Historik</string>
+    <string name="nav_settings">Inställningar</string>
+
+    <!-- Common -->
+    <string name="today">I dag</string>
+    <string name="yesterday">I går</string>
+    <string name="yesterday_at">i går kl. %1$s</string>
+    <string name="tomorrow_at">i morgon kl. %1$s</string>
+    <string name="duration_hm">%1$d h %2$d min</string>
+    <string name="duration_h">%1$d h</string>
+    <string name="duration_m">%1$d min</string>
+    <string name="action_save">Spara</string>
+    <string name="action_cancel">Avbryt</string>
+    <string name="action_delete">Ta bort</string>
+    <string name="action_done">Klar</string>
+    <string name="action_continue">Fortsätt</string>
+    <string name="action_back">Tillbaka</string>
+    <string name="action_undo">Ångra</string>
+    <string name="action_more">Fler alternativ</string>
+    <string name="action_ok">OK</string>
+
+    <!-- Brace states -->
+    <string name="brace_state_on">Med skena</string>
+    <string name="brace_state_off">Utan skena</string>
+    <string name="state_paused">Registrering pausad</string>
+    <string name="state_on_since">Med skena sedan %1$s</string>
+    <string name="state_off_since">Utan skena sedan %1$s</string>
+    <string name="state_not_tracked">Ej registrerat</string>
+
+    <!-- Main actions -->
+    <string name="action_put_on">Sätt på skenan</string>
+    <string name="action_take_off">Ta av skenan</string>
+    <string name="action_start_off">Utan skena just nu</string>
+    <string name="action_forgot">Glömde du att trycka?</string>
+    <string name="action_pause">Pausa registreringen</string>
+    <string name="action_edit_today">Redigera dagen</string>
+    <string name="snack_put_on">Skenan på kl. %1$s</string>
+    <string name="snack_taken_off">Skenan av kl. %1$s</string>
+    <string name="snack_reverted">Ändringen togs bort</string>
+    <string name="snack_paused">Registrering pausad</string>
+
+    <!-- Today -->
+    <string name="today_can_stay_off">Kan vara utan skena</string>
+    <string name="today_put_on_by">Sätt på den senast kl. %1$s</string>
+    <string name="today_put_on_by_tomorrow">Sätt på den senast i morgon kl. %1$s</string>
+    <string name="today_over_limit">Över planerad tid</string>
+    <string name="today_were_due">Skenan skulle på kl. %1$s</string>
+    <string name="today_were_due_yesterday">Skenan skulle på i går kl. %1$s</string>
+    <string name="today_until_goal">Till dagens mål</string>
+    <string name="today_goal_at">Målet nås kl. %1$s</string>
+    <string name="today_goal_at_tomorrow">Målet nås i morgon kl. %1$s</string>
+    <string name="today_goal_done">Dagens mål är nått</string>
+    <string name="today_paused_title">Registreringen är pausad</string>
+    <string name="today_paused_hint">Tryck på en knapp nedan för att fortsätta.</string>
+    <!-- The four tile labels below share a narrow tile: keep them under about 10 characters. -->
+    <string name="today_tile_worn">Med skena</string>
+    <string name="today_tile_off">Utan</string>
+    <string name="today_tile_to_goal">Till målet</string>
+    <string name="today_tile_off_left">Marginal</string>
+    <string name="today_tile_goal">Mål</string>
+    <string name="today_card_title">Dagens tidslinje</string>
+    <string name="today_partial_note">En del av dagen registrerades inte, så dagens mål har minskats proportionellt till %1$s.</string>
+    <string name="today_goal_chip">Mål: %1$s per dag</string>
+    <string name="legend_on">Med skena</string>
+    <string name="legend_off">Utan</string>
+    <string name="legend_paused">Ej registrerat</string>
+
+    <!-- Forgot to switch -->
+    <string name="forgot_title_put_on">När satte du på skenan?</string>
+    <string name="forgot_title_take_off">När tog du av skenan?</string>
+    <string name="forgot_minutes_ago">För %1$d min sedan</string>
+    <string name="forgot_hour_ago">För en timme sedan</string>
+    <string name="forgot_pick_time">Annan tid…</string>
+    <string name="forgot_error_before">Tiden måste vara efter den senaste ändringen (%1$s).</string>
+    <string name="forgot_error_future">Tiden kan inte ligga i framtiden.</string>
+    <string name="forgot_current_on">Skenan har varit på sedan %1$s.</string>
+    <string name="forgot_current_off">Skenan har varit av sedan %1$s.</string>
+    <string name="forgot_fix_put_on">Rätta när den sattes på</string>
+    <string name="forgot_fix_take_off">Rätta när den togs av</string>
+
+    <!-- Day detail -->
+    <string name="day_changes">Ändringar</string>
+    <string name="day_event_on">Skenan på</string>
+    <string name="day_event_off">Skenan av</string>
+    <string name="day_event_paused">Registrering pausad</string>
+    <string name="day_continues_on">Med skena sedan föregående dag</string>
+    <string name="day_continues_off">Utan skena sedan föregående dag</string>
+    <string name="day_no_changes">Inga ändringar den här dagen.</string>
+    <string name="day_add_period">Lägg till period</string>
+    <string name="day_edit_change">Redigera ändring</string>
+    <string name="day_delete_change_q">Ta bort den här ändringen?</string>
+    <string name="day_error_order">Tiden måste vara mellan %1$s och %2$s.</string>
+    <string name="day_goal_met">Målet nått</string>
+    <string name="day_goal_missed">Målet inte nått</string>
+    <string name="day_in_progress">Pågår</string>
+    <string name="day_worn_of_goal">%1$s av %2$s</string>
+    <string name="day_edit_hint">Tryck på en ändring för att rätta tiden eller ta bort den.</string>
+
+    <!-- Add period -->
+    <string name="period_title">Lägg till period</string>
+    <string name="period_hint">Till exempel ett bad som du glömde att registrera.</string>
+    <string name="period_from">Från</string>
+    <string name="period_to">Till</string>
+    <string name="period_until_now">Till nu</string>
+    <string name="period_error_range">Slutet måste vara efter början.</string>
+    <string name="period_error_future">Perioden kan inte sträcka sig in i framtiden.</string>
+
+    <!-- History -->
+    <string name="history_title">Historik</string>
+    <string name="history_week">Senaste 7 dagarna</string>
+    <string name="history_average">I snitt %1$s per dag</string>
+    <plurals name="history_met">
+        <item quantity="one">Målet nåddes %1$d av %2$d dag</item>
+        <item quantity="other">Målet nåddes %1$d av %2$d dagar</item>
+    </plurals>
+    <string name="history_not_enough">Inte tillräckligt med data än – sammanfattningen visas efter den första hela dagen.</string>
+    <string name="history_two_weeks">Senaste 14 dagarna</string>
+    <string name="history_days">Dagar</string>
+    <string name="history_empty">Inget registrerat än.</string>
+    <string name="history_report">Rapport till läkaren</string>
+
+    <!-- Report -->
+    <string name="report_dialog_title">Rapport till läkaren</string>
+    <string name="report_dialog_text">Skapar en pdf med bärtiden dag för dag – klar att skicka eller skriva ut.</string>
+    <plurals name="report_last_days">
+        <item quantity="one">Senaste dagen</item>
+        <item quantity="other">Senaste %1$d dagarna</item>
+    </plurals>
+    <string name="report_share">Dela rapport</string>
+    <string name="report_title">Bärtid för skenan</string>
+    <string name="report_child">Barn: %1$s</string>
+    <string name="report_period">Period: %1$s – %2$s</string>
+    <string name="report_generated">Skapad %1$s</string>
+    <string name="report_col_date">Datum</string>
+    <string name="report_col_worn">Med skena</string>
+    <string name="report_col_off">Utan</string>
+    <string name="report_col_untracked">Ej registrerat</string>
+    <string name="report_col_goal">Mål</string>
+    <string name="report_col_met">Uppnått</string>
+    <string name="report_average">Genomsnittlig bärtid: %1$s per dag</string>
+    <plurals name="report_met">
+        <item quantity="one">Målet nått: %1$d av %2$d dag</item>
+        <item quantity="other">Målet nått: %1$d av %2$d dagar</item>
+    </plurals>
+    <string name="report_footer">Skapad med Clubfoot Steps, en gratis app för föräldrar. Appen är inte en medicinteknisk produkt.</string>
+    <string name="report_yes">ja</string>
+    <string name="report_no">nej</string>
+    <string name="report_empty">Det finns inga registrerade dagar i den här perioden än.</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Inställningar</string>
+    <string name="settings_child">Barn</string>
+    <string name="settings_child_name">Namn</string>
+    <string name="settings_child_name_hint">t.ex. Emma</string>
+    <string name="settings_not_set">Inte angivet</string>
+    <string name="settings_schedule">Bärschema</string>
+    <string name="settings_goal">Dagligt mål</string>
+    <string name="settings_goal_value">%1$s per dag</string>
+    <string name="settings_day_start">Ny dag börjar kl.</string>
+    <string name="settings_day_start_desc">När den dagliga räkningen börjar om. Midnatt passar de flesta familjer.</string>
+    <string name="settings_reminders">Påminnelser</string>
+    <string name="settings_remind_before">Påminn innan pausen tar slut</string>
+    <string name="settings_remind_off">Av</string>
+    <string name="settings_remind_minutes">%1$d min innan</string>
+    <string name="settings_notify_limit">Meddela när det är dags att sätta på skenan</string>
+    <string name="settings_ongoing">Nedräkning i aviseringsfältet</string>
+    <string name="settings_ongoing_desc">Visar hur länge skenan får vara av.</string>
+    <string name="settings_notifications_off">Aviseringar är avstängda</string>
+    <string name="settings_notifications_off_desc">Tillåt aviseringar så att påminnelserna når dig.</string>
+    <string name="settings_exact">Påminnelser kan komma sent</string>
+    <string name="settings_exact_desc">Tillåt ”Alarm och påminnelser” så att de kommer i tid.</string>
+    <string name="settings_allow">Tillåt</string>
+    <string name="exact_prompt_title">Påminnelser i rätt tid</string>
+    <string name="exact_prompt_text">Android kan fördröja påminnelser med några minuter. Tillåt ”Alarm och påminnelser” så säger appen till precis när det är dags att sätta på skenan igen.</string>
+    <string name="action_not_now">Inte nu</string>
+    <string name="settings_quick">Snabbåtkomst</string>
+    <string name="settings_add_widget">Lägg till widget på startskärmen</string>
+    <string name="settings_add_widget_desc">Nedräkning och en knapp direkt på startskärmen.</string>
+    <string name="settings_add_tile">Lägg till ruta i Snabbinställningar</string>
+    <string name="settings_add_tile_desc">Registrera när skenan sätts på och tas av, direkt från aviseringspanelen.</string>
+    <string name="settings_add_tile_manual">Svep nedåt två gånger, tryck på pennan och dra in rutan ”Skena”.</string>
+    <string name="settings_appearance">Utseende</string>
+    <string name="settings_theme">Tema</string>
+    <string name="theme_system">Systemstandard</string>
+    <string name="theme_light">Ljust</string>
+    <string name="theme_dark">Mörkt</string>
+    <string name="settings_language">Språk</string>
+    <string name="settings_language_desc">Välj appens språk i systeminställningarna.</string>
+    <string name="settings_data">Dina data</string>
+    <string name="settings_data_desc">Allt stannar på den här telefonen. Appen har ingen internetåtkomst.</string>
+    <string name="settings_export_csv">Exportera tabell (CSV)</string>
+    <string name="settings_backup">Säkerhetskopiera data</string>
+    <string name="settings_backup_desc">Sparar en fil som du kan återställa på en ny telefon.</string>
+    <string name="settings_backup_done">Säkerhetskopian har sparats</string>
+    <string name="settings_restore">Återställ från säkerhetskopia</string>
+    <string name="settings_restore_q">Ersätta alla nuvarande registreringar och inställningar med säkerhetskopian?</string>
+    <string name="settings_restore_done">Data har återställts</string>
+    <string name="settings_restore_error">Den här filen är inte en säkerhetskopia från Clubfoot Steps.</string>
+    <string name="settings_delete_all">Radera all data</string>
+    <string name="settings_delete_all_q">Radera alla registreringar och inställningar? Det går inte att ångra.</string>
+    <string name="settings_about">Om appen</string>
+    <string name="settings_about_free">Gratis, utan reklam, utan konto, öppen källkod.</string>
+    <string name="settings_version">Version %1$s</string>
+    <string name="settings_source">Källkod och feedback</string>
+    <string name="settings_privacy">Integritetspolicy</string>
+    <string name="settings_disclaimer">Clubfoot Steps hjälper dig att hålla koll på bärtiden för skenan. Appen är inte en medicinteknisk produkt – följ alltid ortopedens instruktioner.</string>
+
+    <!-- Goal picker -->
+    <string name="goal_title">Dagligt mål</string>
+    <string name="goal_desc">Hur många timmar per dag ska skenan bäras? Följ läkarens råd.</string>
+    <string name="goal_custom">Eget värde</string>
+    <string name="goal_applies_from_today">Det nya målet gäller från i dag. Tidigare dagar behåller det mål de hade.</string>
+
+    <!-- Onboarding -->
+    <string name="onb_subtitle">En enkel timer för barn med klumpfot som använder skena</string>
+    <string name="onb_point_1">Registrera med ett tryck när skenan sätts på och tas av.</string>
+    <string name="onb_point_2">Se alltid hur länge skenan får vara av i dag.</string>
+    <string name="onb_point_3">Gratis, utan reklam, utan konto. Dina data stannar i din telefon.</string>
+    <string name="onb_start">Kom igång</string>
+    <string name="onb_name_title">Vad heter ditt barn?</string>
+    <string name="onb_name_desc">Valfritt – namnet visas bara i appen.</string>
+    <string name="onb_goal_title">Hur många timmar per dag?</string>
+    <string name="onb_goal_desc">Ortopeden bestämmer schemat – oftast 23 timmar om dygnet i början, senare på natten och vid tupplurar (12–14 timmar).</string>
+    <string name="onb_now_title">Har barnet skenan på just nu?</string>
+    <string name="onb_yes_on">Ja, med skena</string>
+    <string name="onb_no_off">Nej, utan skena</string>
+    <string name="onb_since">Sedan när?</string>
+    <string name="onb_since_now">Precis nu</string>
+    <string name="onb_since_hint">Om du vet sedan när, blir nedräkningen rätt från början.</string>
+    <string name="onb_finish">Börja registrera</string>
+    <string name="onb_step">Steg %1$d av %2$d</string>
+
+    <!-- Notifications -->
+    <string name="notif_channel_reminders">Påminnelser</string>
+    <string name="notif_channel_reminders_desc">När skenan ska på igen</string>
+    <string name="notif_channel_status">Nedräkning</string>
+    <string name="notif_channel_status_desc">Löpande nedräkning medan skenan är av</string>
+    <string name="notif_reminder_title">Skenan på igen om %1$d min</string>
+    <string name="notif_reminder_text">Sätt på den senast kl. %1$s för att nå dagens mål.</string>
+    <string name="notif_limit_title">Dags att sätta på skenan</string>
+    <string name="notif_limit_text">Den planerade pausen är slut.</string>
+    <string name="notif_limit_text_soon">Pausen tar slut kl. %1$s.</string>
+    <string name="notif_status_title">Utan skena sedan %1$s</string>
+    <string name="notif_status_text">Sätt på den senast kl. %1$s</string>
+    <string name="notif_status_over">Den planerade tiden tog slut kl. %1$s</string>
+    <string name="notif_action_put_on">Sätt på</string>
+
+    <!-- Widget and tile -->
+    <string name="widget_description">Skenans status med nedräkning och snabbknapp</string>
+    <string name="widget_put_on">Sätt på</string>
+    <string name="widget_take_off">Ta av</string>
+    <string name="widget_goal_done">Målet nått ✓</string>
+    <string name="widget_until_goal">till dagens mål</string>
+    <string name="widget_by">på senast kl. %1$s</string>
+    <string name="widget_over">över planerad tid</string>
+    <string name="widget_paused">Pausad</string>
+    <string name="widget_preview_caption">kan vara utan skena</string>
+    <string name="tile_label">Skena</string>
+    <string name="tile_on">På</string>
+    <string name="tile_off_until">Av · till %1$s</string>
+    <string name="tile_paused">Pausad</string>
+</resources>

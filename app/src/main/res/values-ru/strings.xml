@@ -1,0 +1,273 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Navigation -->
+    <string name="nav_today">Сегодня</string>
+    <string name="nav_history">История</string>
+    <string name="nav_settings">Настройки</string>
+
+    <!-- Common -->
+    <string name="today">Сегодня</string>
+    <string name="yesterday">Вчера</string>
+    <string name="yesterday_at">%1$s вчера</string>
+    <string name="tomorrow_at">%1$s завтра</string>
+    <string name="duration_hm">%1$d ч %2$d мин</string>
+    <string name="duration_h">%1$d ч</string>
+    <string name="duration_m">%1$d мин</string>
+    <string name="action_save">Сохранить</string>
+    <string name="action_cancel">Отмена</string>
+    <string name="action_delete">Удалить</string>
+    <string name="action_done">Готово</string>
+    <string name="action_continue">Продолжить</string>
+    <string name="action_back">Назад</string>
+    <string name="action_undo">Отменить</string>
+    <string name="action_more">Другие действия</string>
+    <string name="action_ok">ОК</string>
+
+    <!-- Brace states -->
+    <string name="brace_state_on">В брейсах</string>
+    <string name="brace_state_off">Без брейсов</string>
+    <string name="state_paused">Отслеживание приостановлено</string>
+    <string name="state_on_since">В брейсах с %1$s</string>
+    <string name="state_off_since">Без брейсов с %1$s</string>
+    <string name="state_not_tracked">Не отслеживалось</string>
+
+    <!-- Main actions -->
+    <string name="action_put_on">Надеть брейсы</string>
+    <string name="action_take_off">Снять брейсы</string>
+    <string name="action_start_off">Сейчас без брейсов</string>
+    <string name="action_forgot">Забыли переключить?</string>
+    <string name="action_pause">Приостановить отслеживание</string>
+    <string name="action_edit_today">Изменить сегодняшний день</string>
+    <string name="snack_put_on">Брейсы надеты в %1$s</string>
+    <string name="snack_taken_off">Брейсы сняты в %1$s</string>
+    <string name="snack_reverted">Изменение отменено</string>
+    <string name="snack_paused">Отслеживание приостановлено</string>
+
+    <!-- Today -->
+    <string name="today_can_stay_off">Можно ещё без брейсов</string>
+    <string name="today_put_on_by">Надеть до %1$s</string>
+    <string name="today_put_on_by_tomorrow">Надеть завтра до %1$s</string>
+    <string name="today_over_limit">Дольше запланированного</string>
+    <string name="today_were_due">Брейсы нужно было надеть в %1$s</string>
+    <string name="today_were_due_yesterday">Брейсы нужно было надеть вчера в %1$s</string>
+    <string name="today_until_goal">До цели на сегодня</string>
+    <string name="today_goal_at">Цель будет достигнута в %1$s</string>
+    <string name="today_goal_at_tomorrow">Цель будет достигнута завтра в %1$s</string>
+    <string name="today_goal_done">Цель на сегодня достигнута</string>
+    <string name="today_paused_title">Отслеживание приостановлено</string>
+    <string name="today_paused_hint">Чтобы продолжить, нажмите кнопку ниже.</string>
+    <!-- The four tile labels below share a narrow tile: keep them under about 10 characters. -->
+    <string name="today_tile_worn">В брейсах</string>
+    <string name="today_tile_off">Без них</string>
+    <string name="today_tile_to_goal">До цели</string>
+    <string name="today_tile_off_left">Запас</string>
+    <string name="today_tile_goal">Цель</string>
+    <string name="today_card_title">Хронология дня</string>
+    <string name="today_partial_note">Часть дня не отслеживалась, поэтому цель на сегодня пропорционально снижена до %1$s.</string>
+    <string name="today_goal_chip">Цель: %1$s в сутки</string>
+    <string name="legend_on">В брейсах</string>
+    <string name="legend_off">Без брейсов</string>
+    <string name="legend_paused">Не отслеживалось</string>
+
+    <!-- Forgot to switch -->
+    <string name="forgot_title_put_on">Когда вы надели брейсы?</string>
+    <string name="forgot_title_take_off">Когда вы сняли брейсы?</string>
+    <string name="forgot_minutes_ago">%1$d мин назад</string>
+    <string name="forgot_hour_ago">Час назад</string>
+    <string name="forgot_pick_time">Другое время…</string>
+    <string name="forgot_error_before">Время должно быть позже последнего изменения (%1$s).</string>
+    <string name="forgot_error_future">Время не может быть в будущем.</string>
+    <string name="forgot_current_on">Брейсы надеты с %1$s.</string>
+    <string name="forgot_current_off">Брейсы сняты с %1$s.</string>
+    <string name="forgot_fix_put_on">Исправить время надевания</string>
+    <string name="forgot_fix_take_off">Исправить время снятия</string>
+
+    <!-- Day detail -->
+    <string name="day_changes">Изменения</string>
+    <string name="day_event_on">Надеты</string>
+    <string name="day_event_off">Сняты</string>
+    <string name="day_event_paused">Отслеживание приостановлено</string>
+    <string name="day_continues_on">В брейсах с предыдущего дня</string>
+    <string name="day_continues_off">Без брейсов с предыдущего дня</string>
+    <string name="day_no_changes">В этот день изменений не было.</string>
+    <string name="day_add_period">Добавить период</string>
+    <string name="day_edit_change">Изменить запись</string>
+    <string name="day_delete_change_q">Удалить эту запись?</string>
+    <string name="day_error_order">Время должно быть между %1$s и %2$s.</string>
+    <string name="day_goal_met">Цель достигнута</string>
+    <string name="day_goal_missed">Цель не достигнута</string>
+    <string name="day_in_progress">В процессе</string>
+    <string name="day_worn_of_goal">%1$s из %2$s</string>
+    <string name="day_edit_hint">Нажмите на запись, чтобы исправить время или удалить её.</string>
+
+    <!-- Add period -->
+    <string name="period_title">Добавить период</string>
+    <string name="period_hint">Например, купание, которое вы забыли отметить.</string>
+    <string name="period_from">Начало</string>
+    <string name="period_to">Конец</string>
+    <string name="period_until_now">До сих пор</string>
+    <string name="period_error_range">Конец должен быть позже начала.</string>
+    <string name="period_error_future">Период не может заходить в будущее.</string>
+
+    <!-- History -->
+    <string name="history_title">История</string>
+    <string name="history_week">Последние 7 дней</string>
+    <string name="history_average">В среднем %1$s в сутки</string>
+    <plurals name="history_met">
+        <item quantity="one">Цель достигнута в %1$d из %2$d дня</item>
+        <item quantity="few">Цель достигнута в %1$d из %2$d дней</item>
+        <item quantity="many">Цель достигнута в %1$d из %2$d дней</item>
+        <item quantity="other">Цель достигнута в %1$d из %2$d дня</item>
+    </plurals>
+    <string name="history_not_enough">Пока мало данных – сводка появится после первого полного дня.</string>
+    <string name="history_two_weeks">Последние 14 дней</string>
+    <string name="history_days">Дни</string>
+    <string name="history_empty">Пока ничего не записано.</string>
+    <string name="history_report">Отчёт для врача</string>
+
+    <!-- Report -->
+    <string name="report_dialog_title">Отчёт для врача</string>
+    <string name="report_dialog_text">Создаёт PDF с ежедневным временем ношения, который можно отправить или распечатать.</string>
+    <plurals name="report_last_days">
+        <item quantity="one">Последний %1$d день</item>
+        <item quantity="few">Последние %1$d дня</item>
+        <item quantity="many">Последние %1$d дней</item>
+        <item quantity="other">Последние %1$d дня</item>
+    </plurals>
+    <string name="report_share">Поделиться отчётом</string>
+    <string name="report_title">Отчёт о ношении брейсов</string>
+    <string name="report_child">Ребёнок: %1$s</string>
+    <string name="report_period">Период: %1$s – %2$s</string>
+    <string name="report_generated">Дата создания: %1$s</string>
+    <string name="report_col_date">Дата</string>
+    <string name="report_col_worn">Надеты</string>
+    <string name="report_col_off">Сняты</string>
+    <string name="report_col_untracked">Не учтено</string>
+    <string name="report_col_goal">Цель</string>
+    <string name="report_col_met">Достигнута</string>
+    <string name="report_average">Среднее время ношения: %1$s в сутки</string>
+    <plurals name="report_met">
+        <item quantity="one">Цель достигнута: %1$d из %2$d дня</item>
+        <item quantity="few">Цель достигнута: %1$d из %2$d дней</item>
+        <item quantity="many">Цель достигнута: %1$d из %2$d дней</item>
+        <item quantity="other">Цель достигнута: %1$d из %2$d дня</item>
+    </plurals>
+    <string name="report_footer">Создано в бесплатном приложении Clubfoot Steps для родителей. Не медицинское изделие.</string>
+    <string name="report_yes">да</string>
+    <string name="report_no">нет</string>
+    <string name="report_empty">За этот период пока нет отслеженных дней.</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Настройки</string>
+    <string name="settings_child">Ребёнок</string>
+    <string name="settings_child_name">Имя</string>
+    <string name="settings_child_name_hint">например, Маша</string>
+    <string name="settings_not_set">Не указано</string>
+    <string name="settings_schedule">Режим ношения</string>
+    <string name="settings_goal">Дневная цель</string>
+    <string name="settings_goal_value">%1$s в сутки</string>
+    <string name="settings_day_start">Начало нового дня</string>
+    <string name="settings_day_start_desc">Когда дневной подсчёт начинается заново. Большинству семей подходит полночь.</string>
+    <string name="settings_reminders">Напоминания</string>
+    <string name="settings_remind_before">Напомнить до конца перерыва</string>
+    <string name="settings_remind_off">Выключено</string>
+    <string name="settings_remind_minutes">За %1$d мин</string>
+    <string name="settings_notify_limit">Сообщать, когда пора надеть брейсы</string>
+    <string name="settings_ongoing">Обратный отсчёт в панели уведомлений</string>
+    <string name="settings_ongoing_desc">Показывает, сколько ещё можно быть без брейсов.</string>
+    <string name="settings_notifications_off">Уведомления отключены</string>
+    <string name="settings_notifications_off_desc">Разрешите уведомления, чтобы получать напоминания.</string>
+    <string name="settings_exact">Напоминания могут опаздывать</string>
+    <string name="settings_exact_desc">Разрешите «Будильники и напоминания», чтобы они приходили вовремя.</string>
+    <string name="settings_allow">Разрешить</string>
+    <string name="exact_prompt_title">Напоминания точно вовремя</string>
+    <string name="exact_prompt_text">Android может задерживать напоминания на несколько минут. Разрешите «Будильники и напоминания», и приложение напомнит точно в тот момент, когда пора снова надеть брейсы.</string>
+    <string name="action_not_now">Не сейчас</string>
+    <string name="settings_quick">Быстрый доступ</string>
+    <string name="settings_add_widget">Добавить виджет на главный экран</string>
+    <string name="settings_add_widget_desc">Обратный отсчёт и кнопка прямо на главном экране.</string>
+    <string name="settings_add_tile">Добавить плитку в быстрые настройки</string>
+    <string name="settings_add_tile_desc">Отмечайте брейсы прямо из шторки уведомлений.</string>
+    <string name="settings_add_tile_manual">Дважды проведите вниз, нажмите на карандаш и перетащите плитку «Брейсы».</string>
+    <string name="settings_appearance">Внешний вид</string>
+    <string name="settings_theme">Тема</string>
+    <string name="theme_system">Как в системе</string>
+    <string name="theme_light">Светлая</string>
+    <string name="theme_dark">Тёмная</string>
+    <string name="settings_language">Язык</string>
+    <string name="settings_language_desc">Язык приложения выбирается в настройках системы.</string>
+    <string name="settings_data">Ваши данные</string>
+    <string name="settings_data_desc">Всё остаётся на этом телефоне. У приложения нет доступа к интернету.</string>
+    <string name="settings_export_csv">Экспорт таблицы (CSV)</string>
+    <string name="settings_backup">Создать резервную копию</string>
+    <string name="settings_backup_desc">Сохраняет файл, из которого можно восстановить данные на новом телефоне.</string>
+    <string name="settings_backup_done">Резервная копия сохранена</string>
+    <string name="settings_restore">Восстановить из резервной копии</string>
+    <string name="settings_restore_q">Заменить все текущие записи и настройки резервной копией?</string>
+    <string name="settings_restore_done">Данные восстановлены</string>
+    <string name="settings_restore_error">Этот файл не является резервной копией Clubfoot Steps.</string>
+    <string name="settings_delete_all">Удалить все данные</string>
+    <string name="settings_delete_all_q">Удалить все записи и настройки? Это действие нельзя отменить.</string>
+    <string name="settings_about">О приложении</string>
+    <string name="settings_about_free">Бесплатно, без рекламы, без аккаунта, с открытым исходным кодом.</string>
+    <string name="settings_version">Версия %1$s</string>
+    <string name="settings_source">Исходный код и отзывы</string>
+    <string name="settings_privacy">Политика конфиденциальности</string>
+    <string name="settings_disclaimer">Clubfoot Steps помогает следить за временем ношения брейсов. Это не медицинское изделие – всегда следуйте указаниям вашего ортопеда.</string>
+
+    <!-- Goal picker -->
+    <string name="goal_title">Дневная цель</string>
+    <string name="goal_desc">Сколько часов в сутки нужно носить брейсы? Следуйте рекомендациям врача.</string>
+    <string name="goal_custom">Своя</string>
+    <string name="goal_applies_from_today">Новая цель действует с сегодняшнего дня. Для прошлых дней сохраняется прежняя цель.</string>
+
+    <!-- Onboarding -->
+    <string name="onb_subtitle">Простой таймер брейсов для детей с косолапостью</string>
+    <string name="onb_point_1">Отмечайте одним касанием, когда брейсы надели и сняли.</string>
+    <string name="onb_point_2">Всегда видно, сколько ещё сегодня можно быть без брейсов.</string>
+    <string name="onb_point_3">Бесплатно, без рекламы и аккаунта. Данные остаются на вашем телефоне.</string>
+    <string name="onb_start">Начать</string>
+    <string name="onb_name_title">Как зовут вашего ребёнка?</string>
+    <string name="onb_name_desc">Необязательно – имя видно только в приложении.</string>
+    <string name="onb_goal_title">Сколько часов в сутки?</string>
+    <string name="onb_goal_desc">Режим назначает ортопед – обычно сначала 23 часа в сутки, позже ночью и во время дневного сна (12–14 часов).</string>
+    <string name="onb_now_title">Брейсы сейчас надеты?</string>
+    <string name="onb_yes_on">Да, надеты</string>
+    <string name="onb_no_off">Нет, сняты</string>
+    <string name="onb_since">С какого времени</string>
+    <string name="onb_since_now">Только что</string>
+    <string name="onb_since_hint">Если знаете время, отсчёт будет точным с самого начала.</string>
+    <string name="onb_finish">Начать отслеживание</string>
+    <string name="onb_step">Шаг %1$d из %2$d</string>
+
+    <!-- Notifications -->
+    <string name="notif_channel_reminders">Напоминания</string>
+    <string name="notif_channel_reminders_desc">Когда снова надеть брейсы</string>
+    <string name="notif_channel_status">Обратный отсчёт</string>
+    <string name="notif_channel_status_desc">Текущий отсчёт, пока брейсы сняты</string>
+    <string name="notif_reminder_title">Через %1$d мин надеть брейсы</string>
+    <string name="notif_reminder_text">Наденьте их до %1$s, чтобы выполнить цель на сегодня.</string>
+    <string name="notif_limit_title">Пора надеть брейсы</string>
+    <string name="notif_limit_text">Запланированный перерыв закончился.</string>
+    <string name="notif_limit_text_soon">Перерыв заканчивается в %1$s.</string>
+    <string name="notif_status_title">Без брейсов с %1$s</string>
+    <string name="notif_status_text">Надеть до %1$s</string>
+    <string name="notif_status_over">Запланированное время закончилось в %1$s</string>
+    <string name="notif_action_put_on">Надеть</string>
+
+    <!-- Widget and tile -->
+    <string name="widget_description">Состояние брейсов с обратным отсчётом и быстрой кнопкой</string>
+    <string name="widget_put_on">Надеть</string>
+    <string name="widget_take_off">Снять</string>
+    <string name="widget_goal_done">Выполнено ✓</string>
+    <string name="widget_until_goal">до цели на сегодня</string>
+    <string name="widget_by">надеть до %1$s</string>
+    <string name="widget_over">время вышло</string>
+    <string name="widget_paused">Пауза</string>
+    <string name="widget_preview_caption">можно ещё без них</string>
+    <string name="tile_label">Брейсы</string>
+    <string name="tile_on">Надеты</string>
+    <string name="tile_off_until">Сняты · до %1$s</string>
+    <string name="tile_paused">Пауза</string>
+</resources>

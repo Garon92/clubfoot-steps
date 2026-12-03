@@ -1,0 +1,267 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Navigation -->
+    <string name="nav_today">آج</string>
+    <string name="nav_history">ہسٹری</string>
+    <string name="nav_settings">ترتیبات</string>
+
+    <!-- Common -->
+    <string name="today">آج</string>
+    <string name="yesterday">کل</string>
+    <string name="yesterday_at">کل %1$s بجے</string>
+    <string name="tomorrow_at">کل %1$s بجے</string>
+    <string name="duration_hm">%1$d گھنٹے %2$d منٹ</string>
+    <string name="duration_h">%1$d گھنٹے</string>
+    <string name="duration_m">%1$d منٹ</string>
+    <string name="action_save">محفوظ کریں</string>
+    <string name="action_cancel">منسوخ کریں</string>
+    <string name="action_delete">حذف کریں</string>
+    <string name="action_done">ہو گیا</string>
+    <string name="action_continue">جاری رکھیں</string>
+    <string name="action_back">واپس</string>
+    <string name="action_undo">کالعدم کریں</string>
+    <string name="action_more">مزید اختیارات</string>
+    <string name="action_ok">ٹھیک ہے</string>
+
+    <!-- Brace states -->
+    <string name="brace_state_on">بریس کے ساتھ</string>
+    <string name="brace_state_off">بریس کے بغیر</string>
+    <string name="state_paused">ٹریکنگ رکی ہوئی ہے</string>
+    <string name="state_on_since">%1$s سے بریس کے ساتھ</string>
+    <string name="state_off_since">%1$s سے بریس کے بغیر</string>
+    <string name="state_not_tracked">ٹریک نہیں ہوا</string>
+
+    <!-- Main actions -->
+    <string name="action_put_on">بریس پہنائیں</string>
+    <string name="action_take_off">بریس اتاریں</string>
+    <string name="action_start_off">ابھی بریس کے بغیر</string>
+    <string name="action_forgot">بٹن دبانا بھول گئے؟</string>
+    <string name="action_pause">ٹریکنگ روکیں</string>
+    <string name="action_edit_today">آج میں ترمیم کریں</string>
+    <string name="snack_put_on">%1$s بجے سے بریس کے ساتھ</string>
+    <string name="snack_taken_off">%1$s بجے سے بریس کے بغیر</string>
+    <string name="snack_reverted">تبدیلی ہٹا دی گئی</string>
+    <string name="snack_paused">ٹریکنگ روک دی گئی</string>
+
+    <!-- Today -->
+    <string name="today_can_stay_off">بریس کے بغیر باقی وقت</string>
+    <string name="today_put_on_by">%1$s تک بریس پہنائیں</string>
+    <string name="today_put_on_by_tomorrow">کل %1$s بجے تک بریس پہنائیں</string>
+    <string name="today_over_limit">طے شدہ وقت سے زیادہ</string>
+    <string name="today_were_due">بریس پہنانے کا وقت %1$s تھا</string>
+    <string name="today_were_due_yesterday">بریس پہنانے کا وقت کل %1$s بجے تھا</string>
+    <string name="today_until_goal">آج کے ہدف تک باقی</string>
+    <string name="today_goal_at">ہدف %1$s پر پورا ہوگا</string>
+    <string name="today_goal_at_tomorrow">ہدف کل %1$s بجے پورا ہوگا</string>
+    <string name="today_goal_done">آج کا ہدف پورا ہو گیا</string>
+    <string name="today_paused_title">ٹریکنگ رکی ہوئی ہے</string>
+    <string name="today_paused_hint">جاری رکھنے کے لیے نیچے کوئی بٹن دبائیں۔</string>
+    <!-- The four tile labels below share a narrow tile: keep them under about 10 characters. -->
+    <string name="today_tile_worn">بریس کے ساتھ</string>
+    <string name="today_tile_off">بریس کے بغیر</string>
+    <string name="today_tile_to_goal">ہدف تک</string>
+    <string name="today_tile_off_left">باقی وقفہ</string>
+    <string name="today_tile_goal">ہدف</string>
+    <string name="today_card_title">آج کی ٹائم لائن</string>
+    <string name="today_partial_note">آج کا کچھ حصہ ٹریک نہیں ہوا، اس لیے آج کا ہدف کم کر کے %1$s کر دیا گیا ہے۔</string>
+    <string name="today_goal_chip">ہدف: روزانہ %1$s</string>
+    <string name="legend_on">بریس کے ساتھ</string>
+    <string name="legend_off">بریس کے بغیر</string>
+    <string name="legend_paused">ٹریک نہیں ہوا</string>
+
+    <!-- Forgot to switch -->
+    <string name="forgot_title_put_on">بریس پہنانے کا وقت کیا تھا؟</string>
+    <string name="forgot_title_take_off">بریس اتارنے کا وقت کیا تھا؟</string>
+    <string name="forgot_minutes_ago">%1$d منٹ پہلے</string>
+    <string name="forgot_hour_ago">ایک گھنٹہ پہلے</string>
+    <string name="forgot_pick_time">کوئی اور وقت…</string>
+    <string name="forgot_error_before">وقت آخری تبدیلی (%1$s) کے بعد کا ہونا چاہیے۔</string>
+    <string name="forgot_error_future">وقت مستقبل کا نہیں ہو سکتا۔</string>
+    <string name="forgot_current_on">%1$s سے بریس کے ساتھ۔</string>
+    <string name="forgot_current_off">%1$s سے بریس کے بغیر۔</string>
+    <string name="forgot_fix_put_on">بریس پہنانے کا وقت درست کریں</string>
+    <string name="forgot_fix_take_off">بریس اتارنے کا وقت درست کریں</string>
+
+    <!-- Day detail -->
+    <string name="day_changes">تبدیلیاں</string>
+    <string name="day_event_on">بریس پہنانا</string>
+    <string name="day_event_off">بریس اتارنا</string>
+    <string name="day_event_paused">ٹریکنگ روکی گئی</string>
+    <string name="day_continues_on">پچھلے دن سے بریس کے ساتھ</string>
+    <string name="day_continues_off">پچھلے دن سے بریس کے بغیر</string>
+    <string name="day_no_changes">اس دن کوئی تبدیلی نہیں۔</string>
+    <string name="day_add_period">دورانیہ شامل کریں</string>
+    <string name="day_edit_change">تبدیلی میں ترمیم</string>
+    <string name="day_delete_change_q">یہ تبدیلی حذف کریں؟</string>
+    <string name="day_error_order">وقت %1$s اور %2$s کے درمیان ہونا چاہیے۔</string>
+    <string name="day_goal_met">ہدف پورا ہوا</string>
+    <string name="day_goal_missed">ہدف پورا نہیں ہوا</string>
+    <string name="day_in_progress">جاری ہے</string>
+    <string name="day_worn_of_goal">%2$s میں سے %1$s</string>
+    <string name="day_edit_hint">وقت درست کرنے یا حذف کرنے کے لیے کسی تبدیلی پر ٹیپ کریں۔</string>
+
+    <!-- Add period -->
+    <string name="period_title">دورانیہ شامل کریں</string>
+    <string name="period_hint">مثلاً نہلانے کا وقت جو آپ درج کرنا بھول گئے۔</string>
+    <string name="period_from">شروع</string>
+    <string name="period_to">اختتام</string>
+    <string name="period_until_now">ابھی تک</string>
+    <string name="period_error_range">اختتام شروع کے بعد ہونا چاہیے۔</string>
+    <string name="period_error_future">دورانیہ مستقبل تک نہیں جا سکتا۔</string>
+
+    <!-- History -->
+    <string name="history_title">ہسٹری</string>
+    <string name="history_week">پچھلے 7 دن</string>
+    <string name="history_average">اوسط %1$s روزانہ</string>
+    <plurals name="history_met">
+        <item quantity="one">%2$d میں سے %1$d دن ہدف پورا ہوا</item>
+        <item quantity="other">%2$d میں سے %1$d دن ہدف پورا ہوا</item>
+    </plurals>
+    <string name="history_not_enough">ابھی کافی ڈیٹا نہیں – پہلا پورا دن گزرنے کے بعد خلاصہ نظر آئے گا۔</string>
+    <string name="history_two_weeks">پچھلے 14 دن</string>
+    <string name="history_days">دن</string>
+    <string name="history_empty">ابھی کچھ درج نہیں ہوا۔</string>
+    <string name="history_report">ڈاکٹر کے لیے رپورٹ</string>
+
+    <!-- Report -->
+    <string name="report_dialog_title">ڈاکٹر کے لیے رپورٹ</string>
+    <string name="report_dialog_text">روزانہ بریس پہننے کے اوقات کی PDF بناتی ہے، جسے آپ بھیج یا پرنٹ کر سکتے ہیں۔</string>
+    <plurals name="report_last_days">
+        <item quantity="one">پچھلا %1$d دن</item>
+        <item quantity="other">پچھلے %1$d دن</item>
+    </plurals>
+    <string name="report_share">رپورٹ شیئر کریں</string>
+    <string name="report_title">بریس پہننے کی رپورٹ</string>
+    <string name="report_child">بچے کا نام: %1$s</string>
+    <string name="report_period">مدت: %1$s – %2$s</string>
+    <string name="report_generated">بنانے کی تاریخ: %1$s</string>
+    <string name="report_col_date">تاریخ</string>
+    <string name="report_col_worn">بریس کے ساتھ</string>
+    <string name="report_col_off">بریس کے بغیر</string>
+    <string name="report_col_untracked">ٹریک نہیں ہوا</string>
+    <string name="report_col_goal">ہدف</string>
+    <string name="report_col_met">پورا ہوا</string>
+    <string name="report_average">بریس کا اوسط وقت: %1$s روزانہ</string>
+    <plurals name="report_met">
+        <item quantity="one">ہدف پورا ہوا: %2$d میں سے %1$d دن</item>
+        <item quantity="other">ہدف پورا ہوا: %2$d میں سے %1$d دن</item>
+    </plurals>
+    <string name="report_footer">یہ رپورٹ Clubfoot Steps سے بنی ہے، جو والدین کے لیے ایک مفت ایپ ہے۔ یہ طبی آلہ نہیں ہے۔</string>
+    <string name="report_yes">ہاں</string>
+    <string name="report_no">نہیں</string>
+    <string name="report_empty">اس مدت میں ابھی کوئی ٹریک شدہ دن نہیں ہے۔</string>
+
+    <!-- Settings -->
+    <string name="settings_title">ترتیبات</string>
+    <string name="settings_child">بچہ</string>
+    <string name="settings_child_name">نام</string>
+    <string name="settings_child_name_hint">مثلاً عائشہ</string>
+    <string name="settings_not_set">طے نہیں</string>
+    <string name="settings_schedule">بریس کا شیڈول</string>
+    <string name="settings_goal">روزانہ ہدف</string>
+    <string name="settings_goal_value">%1$s روزانہ</string>
+    <string name="settings_day_start">نیا دن شروع ہونے کا وقت</string>
+    <string name="settings_day_start_desc">روزانہ گنتی دوبارہ کب شروع ہو۔ زیادہ تر گھرانوں کے لیے آدھی رات ٹھیک رہتی ہے۔</string>
+    <string name="settings_reminders">یاد دہانیاں</string>
+    <string name="settings_remind_before">وقفہ ختم ہونے سے پہلے یاد دلائیں</string>
+    <string name="settings_remind_off">بند</string>
+    <string name="settings_remind_minutes">%1$d منٹ پہلے</string>
+    <string name="settings_notify_limit">بریس پہنانے کا وقت ہونے پر اطلاع دیں</string>
+    <string name="settings_ongoing">اطلاعات کی بار میں الٹی گنتی</string>
+    <string name="settings_ongoing_desc">دکھاتی ہے کہ بریس کے بغیر اور کتنا وقت باقی ہے۔</string>
+    <string name="settings_notifications_off">اطلاعات بند ہیں</string>
+    <string name="settings_notifications_off_desc">اطلاعات کی اجازت دیں تاکہ یاد دہانیاں آپ تک پہنچ سکیں۔</string>
+    <string name="settings_exact">یاد دہانیاں دیر سے آ سکتی ہیں</string>
+    <string name="settings_exact_desc">«الارمز اور یاد دہانیاں» کی اجازت دیں تاکہ یاد دہانیاں وقت پر آئیں۔</string>
+    <string name="settings_allow">اجازت دیں</string>
+    <string name="exact_prompt_title">بالکل وقت پر یاد دہانیاں</string>
+    <string name="exact_prompt_text">اینڈرائیڈ یاد دہانیوں میں چند منٹ کی تاخیر کر سکتا ہے۔ «الارمز اور یاد دہانیاں» کی اجازت دیں تو ایپ آپ کو ٹھیک اسی وقت بتائے گی جب بریس دوبارہ پہنانے کا وقت ہو۔</string>
+    <string name="action_not_now">ابھی نہیں</string>
+    <string name="settings_quick">فوری رسائی</string>
+    <string name="settings_add_widget">ہوم اسکرین ویجیٹ شامل کریں</string>
+    <string name="settings_add_widget_desc">الٹی گنتی اور بٹن سیدھا آپ کی ہوم اسکرین پر۔</string>
+    <string name="settings_add_tile">فوری ترتیبات میں ٹائل شامل کریں</string>
+    <string name="settings_add_tile_desc">اطلاعات کے پینل سے ہی بریس کی حالت بدلیں۔</string>
+    <string name="settings_add_tile_manual">دو بار نیچے سوائپ کریں، پنسل پر ٹیپ کریں اور «بریس» ٹائل کو اندر گھسیٹیں۔</string>
+    <string name="settings_appearance">ظاہری شکل</string>
+    <string name="settings_theme">تھیم</string>
+    <string name="theme_system">سسٹم ڈیفالٹ</string>
+    <string name="theme_light">ہلکی</string>
+    <string name="theme_dark">گہری</string>
+    <string name="settings_language">زبان</string>
+    <string name="settings_language_desc">ایپ کی زبان سسٹم کی ترتیبات میں منتخب کریں۔</string>
+    <string name="settings_data">آپ کا ڈیٹا</string>
+    <string name="settings_data_desc">سب کچھ اسی فون میں رہتا ہے۔ ایپ کو انٹرنیٹ تک رسائی نہیں ہے۔</string>
+    <string name="settings_export_csv">جدول ایکسپورٹ کریں (CSV)</string>
+    <string name="settings_backup">ڈیٹا کا بیک اپ لیں</string>
+    <string name="settings_backup_desc">ایسی فائل محفوظ کریں جس سے نئے فون پر ڈیٹا بحال کیا جا سکے۔</string>
+    <string name="settings_backup_done">بیک اپ محفوظ ہو گیا</string>
+    <string name="settings_restore">بیک اپ سے بحال کریں</string>
+    <string name="settings_restore_q">تمام موجودہ ریکارڈ اور ترتیبات کو بیک اپ سے بدل دیں؟</string>
+    <string name="settings_restore_done">ڈیٹا بحال ہو گیا</string>
+    <string name="settings_restore_error">یہ فائل Clubfoot Steps کا بیک اپ نہیں ہے۔</string>
+    <string name="settings_delete_all">سارا ڈیٹا حذف کریں</string>
+    <string name="settings_delete_all_q">تمام ریکارڈ اور ترتیبات حذف کریں؟ یہ عمل واپس نہیں ہو سکتا۔</string>
+    <string name="settings_about">ایپ کے بارے میں</string>
+    <string name="settings_about_free">مفت، اشتہارات کے بغیر، اکاؤنٹ کے بغیر، اوپن سورس۔</string>
+    <string name="settings_version">ورژن %1$s</string>
+    <string name="settings_source">سورس کوڈ اور رائے</string>
+    <string name="settings_privacy">رازداری کی پالیسی</string>
+    <string name="settings_disclaimer">ایپ Clubfoot Steps بریس کے وقت کا حساب رکھنے میں آپ کی مدد کرتی ہے۔ یہ طبی آلہ نہیں ہے – ہمیشہ اپنے آرتھوپیڈک ڈاکٹر کی ہدایات پر عمل کریں۔</string>
+
+    <!-- Goal picker -->
+    <string name="goal_title">روزانہ ہدف</string>
+    <string name="goal_desc">روزانہ کتنے گھنٹے بریس کے ساتھ رہنا ہے؟ ڈاکٹر کے مشورے پر عمل کریں۔</string>
+    <string name="goal_custom">حسب ضرورت</string>
+    <string name="goal_applies_from_today">نیا ہدف آج سے لاگو ہوگا۔ پچھلے دنوں کا ہدف وہی رہے گا جو پہلے تھا۔</string>
+
+    <!-- Onboarding -->
+    <string name="onb_subtitle">ٹیڑھے پاؤں (کلب فٹ) والے بچوں کے لیے بریس کا آسان ٹائمر</string>
+    <string name="onb_point_1">بریس پہنانا اور اتارنا ایک ٹیپ سے درج کریں۔</string>
+    <string name="onb_point_2">ہر وقت دیکھیں کہ آج بریس کے بغیر اور کتنا وقت باقی ہے۔</string>
+    <string name="onb_point_3">مفت، اشتہارات اور اکاؤنٹ کے بغیر۔ آپ کا ڈیٹا آپ کے فون میں ہی رہتا ہے۔</string>
+    <string name="onb_start">شروع کریں</string>
+    <string name="onb_name_title">آپ کے بچے کا نام کیا ہے؟</string>
+    <string name="onb_name_desc">اختیاری – یہ صرف ایپ میں دکھایا جاتا ہے۔</string>
+    <string name="onb_goal_title">روزانہ کتنے گھنٹے؟</string>
+    <string name="onb_goal_desc">شیڈول آرتھوپیڈک ڈاکٹر طے کرتے ہیں – عام طور پر شروع میں روزانہ 23 گھنٹے، پھر رات کو اور دن کی نیند میں (12–14 گھنٹے)۔</string>
+    <string name="onb_now_title">کیا بچہ ابھی بریس کے ساتھ ہے؟</string>
+    <string name="onb_yes_on">ہاں، بریس کے ساتھ</string>
+    <string name="onb_no_off">نہیں، بریس کے بغیر</string>
+    <string name="onb_since">کب سے</string>
+    <string name="onb_since_now">ابھی سے</string>
+    <string name="onb_since_hint">اگر آپ کو معلوم ہو کہ کب سے، تو الٹی گنتی شروع سے درست ہوگی۔</string>
+    <string name="onb_finish">ٹریکنگ شروع کریں</string>
+    <string name="onb_step">مرحلہ %1$d از %2$d</string>
+
+    <!-- Notifications -->
+    <string name="notif_channel_reminders">یاد دہانیاں</string>
+    <string name="notif_channel_reminders_desc">بریس دوبارہ پہنانے کا وقت</string>
+    <string name="notif_channel_status">الٹی گنتی</string>
+    <string name="notif_channel_status_desc">بریس کے بغیر وقت کی مسلسل الٹی گنتی</string>
+    <string name="notif_reminder_title">%1$d منٹ میں بریس دوبارہ پہنائیں</string>
+    <string name="notif_reminder_text">آج کا ہدف پورا کرنے کے لیے %1$s تک بریس پہنائیں۔</string>
+    <string name="notif_limit_title">بریس پہنانے کا وقت ہو گیا</string>
+    <string name="notif_limit_text">طے شدہ وقفہ ختم ہو گیا۔</string>
+    <string name="notif_limit_text_soon">وقفہ %1$s بجے ختم ہوگا۔</string>
+    <string name="notif_status_title">%1$s سے بریس کے بغیر</string>
+    <string name="notif_status_text">%1$s تک بریس پہنائیں</string>
+    <string name="notif_status_over">طے شدہ وقت %1$s بجے ختم ہو گیا</string>
+    <string name="notif_action_put_on">بریس پہنائیں</string>
+
+    <!-- Widget and tile -->
+    <string name="widget_description">الٹی گنتی اور فوری بٹن کے ساتھ بریس کی حالت</string>
+    <string name="widget_put_on">پہنائیں</string>
+    <string name="widget_take_off">اتاریں</string>
+    <string name="widget_goal_done">ہدف پورا ✓</string>
+    <string name="widget_until_goal">آج کے ہدف تک</string>
+    <string name="widget_by">%1$s تک پہنائیں</string>
+    <string name="widget_over">طے شدہ وقت سے زیادہ</string>
+    <string name="widget_paused">ٹریکنگ رکی ہے</string>
+    <string name="widget_preview_caption">بریس کے بغیر باقی</string>
+    <string name="tile_label">بریس</string>
+    <string name="tile_on">آن</string>
+    <string name="tile_off_until">آف · %1$s تک</string>
+    <string name="tile_paused">موقوف</string>
+</resources>

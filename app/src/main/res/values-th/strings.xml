@@ -1,0 +1,264 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Navigation -->
+    <string name="nav_today">วันนี้</string>
+    <string name="nav_history">ประวัติ</string>
+    <string name="nav_settings">การตั้งค่า</string>
+
+    <!-- Common -->
+    <string name="today">วันนี้</string>
+    <string name="yesterday">เมื่อวาน</string>
+    <string name="yesterday_at">เมื่อวาน %1$s</string>
+    <string name="tomorrow_at">พรุ่งนี้ %1$s</string>
+    <string name="duration_hm">%1$d ชม. %2$d นาที</string>
+    <string name="duration_h">%1$d ชม.</string>
+    <string name="duration_m">%1$d นาที</string>
+    <string name="action_save">บันทึก</string>
+    <string name="action_cancel">ยกเลิก</string>
+    <string name="action_delete">ลบ</string>
+    <string name="action_done">เสร็จสิ้น</string>
+    <string name="action_continue">ต่อไป</string>
+    <string name="action_back">ย้อนกลับ</string>
+    <string name="action_undo">เลิกทำ</string>
+    <string name="action_more">ตัวเลือกเพิ่มเติม</string>
+    <string name="action_ok">ตกลง</string>
+
+    <!-- Brace states -->
+    <string name="brace_state_on">ใส่รองเท้าดัดอยู่</string>
+    <string name="brace_state_off">ไม่ได้ใส่รองเท้าดัด</string>
+    <string name="state_paused">หยุดบันทึกชั่วคราว</string>
+    <string name="state_on_since">ใส่รองเท้าดัดตั้งแต่ %1$s</string>
+    <string name="state_off_since">ถอดรองเท้าดัดตั้งแต่ %1$s</string>
+    <string name="state_not_tracked">ไม่ได้บันทึก</string>
+
+    <!-- Main actions -->
+    <string name="action_put_on">ใส่รองเท้าดัด</string>
+    <string name="action_take_off">ถอดรองเท้าดัด</string>
+    <string name="action_start_off">ตอนนี้ไม่ได้ใส่</string>
+    <string name="action_forgot">ลืมกดบันทึกใช่ไหม</string>
+    <string name="action_pause">หยุดบันทึกชั่วคราว</string>
+    <string name="action_edit_today">แก้ไขบันทึกวันนี้</string>
+    <string name="snack_put_on">ใส่รองเท้าดัดเวลา %1$s</string>
+    <string name="snack_taken_off">ถอดรองเท้าดัดเวลา %1$s</string>
+    <string name="snack_reverted">ยกเลิกการเปลี่ยนเมื่อสักครู่แล้ว</string>
+    <string name="snack_paused">หยุดบันทึกชั่วคราวแล้ว</string>
+
+    <!-- Today -->
+    <string name="today_can_stay_off">ถอดต่อได้อีก</string>
+    <string name="today_put_on_by">ใส่กลับภายใน %1$s</string>
+    <string name="today_put_on_by_tomorrow">ใส่กลับภายในพรุ่งนี้ %1$s</string>
+    <string name="today_over_limit">เกินเวลาที่วางแผนไว้</string>
+    <string name="today_were_due">ควรใส่กลับตั้งแต่ %1$s</string>
+    <string name="today_were_due_yesterday">ควรใส่กลับตั้งแต่เมื่อวาน %1$s</string>
+    <string name="today_until_goal">เวลาที่เหลือถึงเป้าหมายวันนี้</string>
+    <string name="today_goal_at">จะถึงเป้าหมายตอน %1$s</string>
+    <string name="today_goal_at_tomorrow">จะถึงเป้าหมายพรุ่งนี้ตอน %1$s</string>
+    <string name="today_goal_done">ถึงเป้าหมายวันนี้แล้ว</string>
+    <string name="today_paused_title">หยุดบันทึกชั่วคราวอยู่</string>
+    <string name="today_paused_hint">แตะปุ่มด้านล่างเพื่อบันทึกต่อ</string>
+    <!-- The four tile labels below share a narrow tile: keep them under about 10 characters. -->
+    <string name="today_tile_worn">เวลาใส่</string>
+    <string name="today_tile_off">เวลาถอด</string>
+    <string name="today_tile_to_goal">ยังขาดอีก</string>
+    <string name="today_tile_off_left">ถอดได้อีก</string>
+    <string name="today_tile_goal">เป้าหมาย</string>
+    <string name="today_card_title">ไทม์ไลน์วันนี้</string>
+    <string name="today_partial_note">วันนี้มีช่วงที่ไม่ได้บันทึก เป้าหมายวันนี้จึงลดลงเหลือ %1$s</string>
+    <string name="today_goal_chip">เป้าหมายวันละ %1$s</string>
+    <string name="legend_on">เวลาใส่</string>
+    <string name="legend_off">เวลาถอด</string>
+    <string name="legend_paused">ไม่ได้บันทึก</string>
+
+    <!-- Forgot to switch -->
+    <string name="forgot_title_put_on">ใส่รองเท้าดัดเมื่อไร</string>
+    <string name="forgot_title_take_off">ถอดรองเท้าดัดเมื่อไร</string>
+    <string name="forgot_minutes_ago">%1$d นาทีที่แล้ว</string>
+    <string name="forgot_hour_ago">1 ชั่วโมงที่แล้ว</string>
+    <string name="forgot_pick_time">เวลาอื่น…</string>
+    <string name="forgot_error_before">ต้องเป็นเวลาหลังการเปลี่ยนครั้งล่าสุด (%1$s)</string>
+    <string name="forgot_error_future">เลือกเวลาในอนาคตไม่ได้</string>
+    <string name="forgot_current_on">ใส่รองเท้าดัดตั้งแต่ %1$s</string>
+    <string name="forgot_current_off">ถอดรองเท้าดัดตั้งแต่ %1$s</string>
+    <string name="forgot_fix_put_on">แก้ไขเวลาที่ใส่</string>
+    <string name="forgot_fix_take_off">แก้ไขเวลาที่ถอด</string>
+
+    <!-- Day detail -->
+    <string name="day_changes">การใส่และถอด</string>
+    <string name="day_event_on">ใส่</string>
+    <string name="day_event_off">ถอด</string>
+    <string name="day_event_paused">หยุดบันทึกชั่วคราว</string>
+    <string name="day_continues_on">ใส่ต่อจากวันก่อน</string>
+    <string name="day_continues_off">ถอดต่อจากวันก่อน</string>
+    <string name="day_no_changes">ไม่มีการใส่หรือถอดในวันนั้น</string>
+    <string name="day_add_period">เพิ่มช่วงเวลา</string>
+    <string name="day_edit_change">แก้ไขรายการ</string>
+    <string name="day_delete_change_q">ลบรายการนี้ใช่ไหม</string>
+    <string name="day_error_order">เวลาต้องอยู่ระหว่าง %1$s ถึง %2$s</string>
+    <string name="day_goal_met">ถึงเป้าหมาย</string>
+    <string name="day_goal_missed">ไม่ถึงเป้าหมาย</string>
+    <string name="day_in_progress">ยังไม่จบวัน</string>
+    <string name="day_worn_of_goal">%1$s จาก %2$s</string>
+    <string name="day_edit_hint">แตะรายการเพื่อแก้ไขเวลาหรือลบ</string>
+
+    <!-- Add period -->
+    <string name="period_title">เพิ่มช่วงเวลา</string>
+    <string name="period_hint">เช่น เวลาอาบน้ำที่ลืมบันทึกไว้</string>
+    <string name="period_from">ตั้งแต่</string>
+    <string name="period_to">ถึง</string>
+    <string name="period_until_now">จนถึงตอนนี้</string>
+    <string name="period_error_range">เวลาสิ้นสุดต้องอยู่หลังเวลาเริ่มต้น</string>
+    <string name="period_error_future">ช่วงเวลาต้องไม่เลยไปถึงอนาคต</string>
+
+    <!-- History -->
+    <string name="history_title">ประวัติ</string>
+    <string name="history_week">7 วันที่ผ่านมา</string>
+    <string name="history_average">เฉลี่ยวันละ %1$s</string>
+    <plurals name="history_met">
+        <item quantity="other">ถึงเป้าหมาย %1$d จาก %2$d วัน</item>
+    </plurals>
+    <string name="history_not_enough">ข้อมูลยังไม่พอ – สรุปจะแสดงหลังผ่านไปครบหนึ่งวันเต็ม</string>
+    <string name="history_two_weeks">14 วันที่ผ่านมา</string>
+    <string name="history_days">รายวัน</string>
+    <string name="history_empty">ยังไม่มีการบันทึก</string>
+    <string name="history_report">รายงานสำหรับแพทย์</string>
+
+    <!-- Report -->
+    <string name="report_dialog_title">รายงานสำหรับแพทย์</string>
+    <string name="report_dialog_text">สร้างไฟล์ PDF แสดงเวลาใส่รองเท้าดัดในแต่ละวัน ส่งหรือพิมพ์ได้</string>
+    <plurals name="report_last_days">
+        <item quantity="other">%1$d วันที่ผ่านมา</item>
+    </plurals>
+    <string name="report_share">แชร์รายงาน</string>
+    <string name="report_title">รายงานการใส่รองเท้าดัด</string>
+    <string name="report_child">ชื่อเด็ก: %1$s</string>
+    <string name="report_period">ช่วงเวลา: %1$s – %2$s</string>
+    <string name="report_generated">สร้างเมื่อ %1$s</string>
+    <string name="report_col_date">วันที่</string>
+    <string name="report_col_worn">เวลาใส่</string>
+    <string name="report_col_off">เวลาถอด</string>
+    <string name="report_col_untracked">ไม่ได้บันทึก</string>
+    <string name="report_col_goal">เป้าหมาย</string>
+    <string name="report_col_met">ถึงเป้า</string>
+    <string name="report_average">ใส่เฉลี่ยวันละ %1$s</string>
+    <plurals name="report_met">
+        <item quantity="other">ถึงเป้าหมาย %1$d จาก %2$d วัน</item>
+    </plurals>
+    <string name="report_footer">สร้างด้วย Clubfoot Steps แอปฟรีสำหรับพ่อแม่ ไม่ใช่เครื่องมือแพทย์</string>
+    <string name="report_yes">ใช่</string>
+    <string name="report_no">ไม่</string>
+    <string name="report_empty">ยังไม่มีวันที่บันทึกไว้ในช่วงเวลานี้</string>
+
+    <!-- Settings -->
+    <string name="settings_title">การตั้งค่า</string>
+    <string name="settings_child">ลูก</string>
+    <string name="settings_child_name">ชื่อ</string>
+    <string name="settings_child_name_hint">เช่น น้องมะลิ</string>
+    <string name="settings_not_set">ยังไม่ได้ตั้ง</string>
+    <string name="settings_schedule">ตารางการใส่</string>
+    <string name="settings_goal">เป้าหมายรายวัน</string>
+    <string name="settings_goal_value">วันละ %1$s</string>
+    <string name="settings_day_start">วันใหม่เริ่มเวลา</string>
+    <string name="settings_day_start_desc">เวลาที่เริ่มนับใหม่ในแต่ละวัน เที่ยงคืนเหมาะกับครอบครัวส่วนใหญ่</string>
+    <string name="settings_reminders">การเตือน</string>
+    <string name="settings_remind_before">เตือนก่อนหมดเวลาถอด</string>
+    <string name="settings_remind_off">ปิด</string>
+    <string name="settings_remind_minutes">ล่วงหน้า %1$d นาที</string>
+    <string name="settings_notify_limit">แจ้งเตือนเมื่อถึงเวลาใส่รองเท้าดัด</string>
+    <string name="settings_ongoing">นับถอยหลังในแถบการแจ้งเตือน</string>
+    <string name="settings_ongoing_desc">แสดงว่ายังถอดรองเท้าดัดได้อีกนานเท่าไร</string>
+    <string name="settings_notifications_off">การแจ้งเตือนปิดอยู่</string>
+    <string name="settings_notifications_off_desc">อนุญาตการแจ้งเตือนเพื่อให้ได้รับการเตือน</string>
+    <string name="settings_exact">การเตือนอาจมาช้า</string>
+    <string name="settings_exact_desc">อนุญาต “การปลุกและการช่วยเตือน” เพื่อให้เตือนตรงเวลา</string>
+    <string name="settings_allow">อนุญาต</string>
+    <string name="exact_prompt_title">เตือนตรงเวลา</string>
+    <string name="exact_prompt_text">Android อาจเลื่อนการเตือนออกไปสองสามนาที หากอนุญาต “การปลุกและการช่วยเตือน” แอปจะเตือนคุณตรงเวลาที่ต้องใส่รองเท้าดัดกลับ</string>
+    <string name="action_not_now">ไว้ทีหลัง</string>
+    <string name="settings_quick">เข้าถึงด่วน</string>
+    <string name="settings_add_widget">เพิ่มวิดเจ็ตบนหน้าจอหลัก</string>
+    <string name="settings_add_widget_desc">แสดงการนับถอยหลังและปุ่มบนหน้าจอหลัก</string>
+    <string name="settings_add_tile">เพิ่มไทล์ในการตั้งค่าด่วน</string>
+    <string name="settings_add_tile_desc">สลับสถานะรองเท้าดัดได้จากแผงการแจ้งเตือน</string>
+    <string name="settings_add_tile_manual">ปัดลงจากด้านบนของหน้าจอสองครั้ง แตะไอคอนดินสอ แล้วลากไทล์ “รองเท้าดัด” เข้ามา</string>
+    <string name="settings_appearance">รูปลักษณ์</string>
+    <string name="settings_theme">ธีม</string>
+    <string name="theme_system">ค่าเริ่มต้นของระบบ</string>
+    <string name="theme_light">สว่าง</string>
+    <string name="theme_dark">มืด</string>
+    <string name="settings_language">ภาษา</string>
+    <string name="settings_language_desc">เลือกภาษาของแอปได้ในการตั้งค่าระบบ</string>
+    <string name="settings_data">ข้อมูลของคุณ</string>
+    <string name="settings_data_desc">ข้อมูลทั้งหมดอยู่ในโทรศัพท์เครื่องนี้ แอปไม่มีการเชื่อมต่ออินเทอร์เน็ต</string>
+    <string name="settings_export_csv">ส่งออกตาราง (CSV)</string>
+    <string name="settings_backup">สำรองข้อมูล</string>
+    <string name="settings_backup_desc">บันทึกไฟล์ที่นำไปกู้คืนในโทรศัพท์เครื่องใหม่ได้</string>
+    <string name="settings_backup_done">บันทึกข้อมูลสำรองแล้ว</string>
+    <string name="settings_restore">กู้คืนจากข้อมูลสำรอง</string>
+    <string name="settings_restore_q">แทนที่บันทึกและการตั้งค่าปัจจุบันทั้งหมดด้วยข้อมูลสำรองใช่ไหม</string>
+    <string name="settings_restore_done">กู้คืนข้อมูลแล้ว</string>
+    <string name="settings_restore_error">ไฟล์นี้ไม่ใช่ข้อมูลสำรองของ Clubfoot Steps</string>
+    <string name="settings_delete_all">ลบข้อมูลทั้งหมด</string>
+    <string name="settings_delete_all_q">ลบบันทึกและการตั้งค่าทั้งหมดใช่ไหม การดำเนินการนี้ย้อนกลับไม่ได้</string>
+    <string name="settings_about">เกี่ยวกับ</string>
+    <string name="settings_about_free">ฟรี ไม่มีโฆษณา ไม่ต้องมีบัญชี โอเพนซอร์ส</string>
+    <string name="settings_version">เวอร์ชัน %1$s</string>
+    <string name="settings_source">ซอร์สโค้ดและความคิดเห็น</string>
+    <string name="settings_privacy">นโยบายความเป็นส่วนตัว</string>
+    <string name="settings_disclaimer">Clubfoot Steps ช่วยติดตามเวลาใส่รองเท้าดัด แต่ไม่ใช่เครื่องมือแพทย์ โปรดยึดคำแนะนำของแพทย์ออร์โธปิดิกส์ที่ดูแลลูกเป็นหลักเสมอ</string>
+
+    <!-- Goal picker -->
+    <string name="goal_title">เป้าหมายรายวัน</string>
+    <string name="goal_desc">ควรใส่รองเท้าดัดวันละกี่ชั่วโมง โปรดทำตามคำแนะนำของแพทย์</string>
+    <string name="goal_custom">กำหนดเอง</string>
+    <string name="goal_applies_from_today">เป้าหมายใหม่มีผลตั้งแต่วันนี้ วันก่อนหน้ายังใช้เป้าหมายเดิม</string>
+
+    <!-- Onboarding -->
+    <string name="onb_subtitle">ตัวจับเวลาใส่รองเท้าดัดแบบง่าย สำหรับเด็กเท้าปุก</string>
+    <string name="onb_point_1">แตะครั้งเดียวก็บันทึกการใส่หรือถอดรองเท้าดัดได้</string>
+    <string name="onb_point_2">รู้ได้ตลอดว่าวันนี้ยังถอดได้อีกนานเท่าไร</string>
+    <string name="onb_point_3">ฟรี ไม่มีโฆษณา ไม่ต้องมีบัญชี ข้อมูลอยู่ในโทรศัพท์ของคุณเท่านั้น</string>
+    <string name="onb_start">เริ่มใช้งาน</string>
+    <string name="onb_name_title">ลูกของคุณชื่ออะไร</string>
+    <string name="onb_name_desc">ไม่บังคับ – ชื่อจะแสดงในแอปเท่านั้น</string>
+    <string name="onb_goal_title">ใส่วันละกี่ชั่วโมง</string>
+    <string name="onb_goal_desc">แพทย์ออร์โธปิดิกส์จะเป็นผู้กำหนดตารางการใส่ – ช่วงแรกมักใส่วันละ 23 ชั่วโมง ต่อมาใส่เฉพาะตอนนอนกลางคืนและงีบกลางวัน (12–14 ชั่วโมง)</string>
+    <string name="onb_now_title">ตอนนี้ใส่รองเท้าดัดอยู่ไหม</string>
+    <string name="onb_yes_on">ใส่อยู่</string>
+    <string name="onb_no_off">ไม่ได้ใส่</string>
+    <string name="onb_since">ตั้งแต่เมื่อไร</string>
+    <string name="onb_since_now">เมื่อสักครู่</string>
+    <string name="onb_since_hint">ถ้ารู้เวลา การนับถอยหลังจะถูกต้องตั้งแต่แรก</string>
+    <string name="onb_finish">เริ่มบันทึก</string>
+    <string name="onb_step">ขั้นตอนที่ %1$d จาก %2$d</string>
+
+    <!-- Notifications -->
+    <string name="notif_channel_reminders">การเตือน</string>
+    <string name="notif_channel_reminders_desc">เมื่อถึงเวลาใส่รองเท้าดัดกลับ</string>
+    <string name="notif_channel_status">นับถอยหลัง</string>
+    <string name="notif_channel_status_desc">นับถอยหลังต่อเนื่องระหว่างที่ถอดรองเท้าดัด</string>
+    <string name="notif_reminder_title">อีก %1$d นาทีต้องใส่รองเท้าดัด</string>
+    <string name="notif_reminder_text">ใส่ภายใน %1$s เพื่อให้ถึงเป้าหมายวันนี้</string>
+    <string name="notif_limit_title">ถึงเวลาใส่รองเท้าดัดแล้ว</string>
+    <string name="notif_limit_text">หมดเวลาถอดตามที่วางแผนไว้แล้ว</string>
+    <string name="notif_limit_text_soon">เวลาถอดจะหมดตอน %1$s</string>
+    <string name="notif_status_title">ถอดรองเท้าดัดตั้งแต่ %1$s</string>
+    <string name="notif_status_text">ใส่กลับภายใน %1$s</string>
+    <string name="notif_status_over">เวลาที่วางแผนไว้หมดไปตั้งแต่ %1$s</string>
+    <string name="notif_action_put_on">ใส่</string>
+
+    <!-- Widget and tile -->
+    <string name="widget_description">สถานะรองเท้าดัด พร้อมนับถอยหลังและปุ่มกดด่วน</string>
+    <string name="widget_put_on">ใส่</string>
+    <string name="widget_take_off">ถอด</string>
+    <string name="widget_goal_done">ถึงเป้าหมายแล้ว ✓</string>
+    <string name="widget_until_goal">จนถึงเป้าหมายวันนี้</string>
+    <string name="widget_by">ใส่กลับภายใน %1$s</string>
+    <string name="widget_over">เกินเวลาที่วางแผนไว้</string>
+    <string name="widget_paused">หยุดชั่วคราว</string>
+    <string name="widget_preview_caption">ถอดต่อได้อีก</string>
+    <string name="tile_label">รองเท้าดัด</string>
+    <string name="tile_on">ใส่อยู่</string>
+    <string name="tile_off_until">ถอดได้ถึง %1$s</string>
+    <string name="tile_paused">หยุดชั่วคราว</string>
+</resources>

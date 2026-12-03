@@ -1,0 +1,270 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Navigation -->
+    <string name="nav_today">היום</string>
+    <string name="nav_history">היסטוריה</string>
+    <string name="nav_settings">הגדרות</string>
+
+    <!-- Common -->
+    <string name="today">היום</string>
+    <string name="yesterday">אתמול</string>
+    <string name="yesterday_at">אתמול ב-%1$s</string>
+    <string name="tomorrow_at">מחר ב-%1$s</string>
+    <string name="duration_hm">%1$d שע׳ %2$d דק׳</string>
+    <string name="duration_h">%1$d שע׳</string>
+    <string name="duration_m">%1$d דק׳</string>
+    <string name="action_save">שמירה</string>
+    <string name="action_cancel">ביטול</string>
+    <string name="action_delete">מחיקה</string>
+    <string name="action_done">סיום</string>
+    <string name="action_continue">המשך</string>
+    <string name="action_back">חזרה</string>
+    <string name="action_undo">ביטול</string>
+    <string name="action_more">אפשרויות נוספות</string>
+    <string name="action_ok">אישור</string>
+
+    <!-- Brace states -->
+    <string name="brace_state_on">עם סד</string>
+    <string name="brace_state_off">בלי סד</string>
+    <string name="state_paused">המעקב מושהה</string>
+    <string name="state_on_since">עם סד מאז %1$s</string>
+    <string name="state_off_since">בלי סד מאז %1$s</string>
+    <string name="state_not_tracked">ללא מעקב</string>
+
+    <!-- Main actions -->
+    <string name="action_put_on">לשים את הסד</string>
+    <string name="action_take_off">להוריד את הסד</string>
+    <string name="action_start_off">כרגע בלי סד</string>
+    <string name="action_forgot">שכחתם ללחוץ?</string>
+    <string name="action_pause">השהיית המעקב</string>
+    <string name="action_edit_today">עריכת היום</string>
+    <string name="snack_put_on">שמתם את הסד ב-%1$s</string>
+    <string name="snack_taken_off">הורדתם את הסד ב-%1$s</string>
+    <string name="snack_reverted">השינוי בוטל</string>
+    <string name="snack_paused">המעקב הושהה</string>
+
+    <!-- Today -->
+    <string name="today_can_stay_off">אפשר עוד בלי סד</string>
+    <string name="today_put_on_by">שימו את הסד עד %1$s</string>
+    <string name="today_put_on_by_tomorrow">שימו את הסד עד מחר ב-%1$s</string>
+    <string name="today_over_limit">מעבר לזמן המתוכנן</string>
+    <string name="today_were_due">הסד היה צריך לחזור ב-%1$s</string>
+    <string name="today_were_due_yesterday">הסד היה צריך לחזור אתמול ב-%1$s</string>
+    <string name="today_until_goal">נותר עד יעד היום</string>
+    <string name="today_goal_at">היעד יושג ב-%1$s</string>
+    <string name="today_goal_at_tomorrow">היעד יושג מחר ב-%1$s</string>
+    <string name="today_goal_done">יעד היום הושג</string>
+    <string name="today_paused_title">המעקב מושהה</string>
+    <string name="today_paused_hint">כדי להמשיך, לחצו על אחד הכפתורים למטה.</string>
+    <!-- The four tile labels below share a narrow tile: keep them under about 10 characters. -->
+    <string name="today_tile_worn">עם סד</string>
+    <string name="today_tile_off">בלי סד</string>
+    <string name="today_tile_to_goal">עד היעד</string>
+    <string name="today_tile_off_left">עוד בלי סד</string>
+    <string name="today_tile_goal">יעד</string>
+    <string name="today_card_title">מהלך היום</string>
+    <string name="today_partial_note">חלק מהיום לא היה במעקב, ולכן יעד היום הוקטן ל-%1$s.</string>
+    <string name="today_goal_chip">יעד: %1$s ביום</string>
+    <string name="legend_on">עם סד</string>
+    <string name="legend_off">בלי סד</string>
+    <string name="legend_paused">ללא מעקב</string>
+
+    <!-- Forgot to switch -->
+    <string name="forgot_title_put_on">מתי שמתם את הסד?</string>
+    <string name="forgot_title_take_off">מתי הורדתם את הסד?</string>
+    <string name="forgot_minutes_ago">לפני %1$d דק׳</string>
+    <string name="forgot_hour_ago">לפני שעה</string>
+    <string name="forgot_pick_time">שעה אחרת…</string>
+    <string name="forgot_error_before">השעה צריכה להיות אחרי השינוי האחרון (%1$s).</string>
+    <string name="forgot_error_future">השעה לא יכולה להיות בעתיד.</string>
+    <string name="forgot_current_on">עם סד מאז %1$s.</string>
+    <string name="forgot_current_off">בלי סד מאז %1$s.</string>
+    <string name="forgot_fix_put_on">לתקן מתי שמתם את הסד</string>
+    <string name="forgot_fix_take_off">לתקן מתי הורדתם את הסד</string>
+
+    <!-- Day detail -->
+    <string name="day_changes">שינויים</string>
+    <string name="day_event_on">הרכבת סד</string>
+    <string name="day_event_off">הסרת סד</string>
+    <string name="day_event_paused">השהיית מעקב</string>
+    <string name="day_continues_on">עם סד מהיום הקודם</string>
+    <string name="day_continues_off">בלי סד מהיום הקודם</string>
+    <string name="day_no_changes">אין שינויים ביום הזה.</string>
+    <string name="day_add_period">הוספת פרק זמן</string>
+    <string name="day_edit_change">עריכת שינוי</string>
+    <string name="day_delete_change_q">למחוק את השינוי הזה?</string>
+    <string name="day_error_order">השעה צריכה להיות בין %1$s לבין %2$s.</string>
+    <string name="day_goal_met">היעד הושג</string>
+    <string name="day_goal_missed">היעד לא הושג</string>
+    <string name="day_in_progress">בתהליך</string>
+    <string name="day_worn_of_goal">%1$s מתוך %2$s</string>
+    <string name="day_edit_hint">הקישו על שינוי כדי לתקן את השעה או למחוק אותו.</string>
+
+    <!-- Add period -->
+    <string name="period_title">הוספת פרק זמן</string>
+    <string name="period_hint">למשל אמבטיה ששכחתם לרשום.</string>
+    <string name="period_from">התחלה</string>
+    <string name="period_to">סיום</string>
+    <string name="period_until_now">עד עכשיו</string>
+    <string name="period_error_range">הסיום צריך להיות אחרי ההתחלה.</string>
+    <string name="period_error_future">פרק הזמן לא יכול להימשך אל העתיד.</string>
+
+    <!-- History -->
+    <string name="history_title">היסטוריה</string>
+    <string name="history_week">7 הימים האחרונים</string>
+    <string name="history_average">ממוצע: %1$s ביום</string>
+    <plurals name="history_met">
+        <item quantity="one">היעד הושג ב-%1$d מתוך יום אחד</item>
+        <item quantity="two">היעד הושג ב-%1$d מתוך יומיים</item>
+        <item quantity="other">היעד הושג ב-%1$d מתוך %2$d ימים</item>
+    </plurals>
+    <string name="history_not_enough">עדיין אין מספיק נתונים – הסיכום יופיע אחרי היום המלא הראשון.</string>
+    <string name="history_two_weeks">14 הימים האחרונים</string>
+    <string name="history_days">ימים</string>
+    <string name="history_empty">עדיין לא נרשם כלום.</string>
+    <string name="history_report">דוח לרופא</string>
+
+    <!-- Report -->
+    <string name="report_dialog_title">דוח לרופא</string>
+    <string name="report_dialog_text">יוצר קובץ PDF עם זמני הסד בכל יום, שאפשר לשלוח או להדפיס.</string>
+    <plurals name="report_last_days">
+        <item quantity="one">היום האחרון</item>
+        <item quantity="two">היומיים האחרונים</item>
+        <item quantity="other">%1$d הימים האחרונים</item>
+    </plurals>
+    <string name="report_share">שיתוף הדוח</string>
+    <string name="report_title">דוח שימוש בסד</string>
+    <string name="report_child">ילד/ה: %1$s</string>
+    <string name="report_period">תקופה: %1$s – %2$s</string>
+    <string name="report_generated">תאריך יצירה: %1$s</string>
+    <string name="report_col_date">תאריך</string>
+    <string name="report_col_worn">עם סד</string>
+    <string name="report_col_off">בלי סד</string>
+    <string name="report_col_untracked">ללא מעקב</string>
+    <string name="report_col_goal">יעד</string>
+    <string name="report_col_met">הושג</string>
+    <string name="report_average">שימוש ממוצע: %1$s ביום</string>
+    <plurals name="report_met">
+        <item quantity="one">היעד הושג: %1$d מתוך יום אחד</item>
+        <item quantity="two">היעד הושג: %1$d מתוך יומיים</item>
+        <item quantity="other">היעד הושג: %1$d מתוך %2$d ימים</item>
+    </plurals>
+    <string name="report_footer">נוצר באמצעות Clubfoot Steps, אפליקציה חינמית להורים. האפליקציה אינה מכשיר רפואי.</string>
+    <string name="report_yes">כן</string>
+    <string name="report_no">לא</string>
+    <string name="report_empty">אין עדיין ימים במעקב בתקופה הזו.</string>
+
+    <!-- Settings -->
+    <string name="settings_title">הגדרות</string>
+    <string name="settings_child">הילד/ה</string>
+    <string name="settings_child_name">שם</string>
+    <string name="settings_child_name_hint">למשל: נועה</string>
+    <string name="settings_not_set">לא הוגדר</string>
+    <string name="settings_schedule">לוח זמנים לסד</string>
+    <string name="settings_goal">יעד יומי</string>
+    <string name="settings_goal_value">%1$s ביום</string>
+    <string name="settings_day_start">שעת תחילת היום</string>
+    <string name="settings_day_start_desc">מתי הספירה היומית מתחילה מחדש. חצות מתאים לרוב המשפחות.</string>
+    <string name="settings_reminders">תזכורות</string>
+    <string name="settings_remind_before">תזכורת לפני סוף ההפסקה</string>
+    <string name="settings_remind_off">כבוי</string>
+    <string name="settings_remind_minutes">%1$d דק׳ לפני</string>
+    <string name="settings_notify_limit">התראה כשמגיע הזמן לשים את הסד</string>
+    <string name="settings_ongoing">ספירה לאחור בשורת ההתראות</string>
+    <string name="settings_ongoing_desc">מציגה כמה זמן עוד אפשר בלי סד.</string>
+    <string name="settings_notifications_off">ההתראות כבויות</string>
+    <string name="settings_notifications_off_desc">אפשרו התראות כדי שהתזכורות יגיעו אליכם.</string>
+    <string name="settings_exact">התזכורות עלולות להגיע באיחור</string>
+    <string name="settings_exact_desc">אפשרו ״שעונים מעוררים ותזכורות״ כדי שהתזכורות יגיעו בזמן.</string>
+    <string name="settings_allow">לאפשר</string>
+    <string name="exact_prompt_title">תזכורות בדיוק בזמן</string>
+    <string name="exact_prompt_text">מערכת Android עלולה לעכב תזכורות בכמה דקות. אם תאפשרו ״שעונים מעוררים ותזכורות״, האפליקציה תתריע בדיוק כשיגיע הזמן להחזיר את הסד.</string>
+    <string name="action_not_now">לא עכשיו</string>
+    <string name="settings_quick">גישה מהירה</string>
+    <string name="settings_add_widget">הוספת ווידג׳ט למסך הבית</string>
+    <string name="settings_add_widget_desc">ספירה לאחור וכפתור ישירות במסך הבית.</string>
+    <string name="settings_add_tile">הוספת אריח להגדרות המהירות</string>
+    <string name="settings_add_tile_desc">מעבר בין ״עם סד״ ל״בלי סד״ ישירות מלוח ההתראות.</string>
+    <string name="settings_add_tile_manual">החליקו למטה פעמיים, הקישו על העיפרון וגררו פנימה את האריח ״סד״.</string>
+    <string name="settings_appearance">מראה</string>
+    <string name="settings_theme">עיצוב</string>
+    <string name="theme_system">לפי המערכת</string>
+    <string name="theme_light">בהיר</string>
+    <string name="theme_dark">כהה</string>
+    <string name="settings_language">שפה</string>
+    <string name="settings_language_desc">את שפת האפליקציה בוחרים בהגדרות המערכת.</string>
+    <string name="settings_data">הנתונים שלכם</string>
+    <string name="settings_data_desc">הכול נשמר בטלפון הזה. לאפליקציה אין גישה לאינטרנט.</string>
+    <string name="settings_export_csv">ייצוא טבלה (CSV)</string>
+    <string name="settings_backup">גיבוי נתונים</string>
+    <string name="settings_backup_desc">שמירת קובץ שאפשר לשחזר ממנו בטלפון חדש.</string>
+    <string name="settings_backup_done">הגיבוי נשמר</string>
+    <string name="settings_restore">שחזור מגיבוי</string>
+    <string name="settings_restore_q">להחליף את כל הרשומות וההגדרות הנוכחיות בגיבוי?</string>
+    <string name="settings_restore_done">הנתונים שוחזרו</string>
+    <string name="settings_restore_error">הקובץ הזה אינו גיבוי של Clubfoot Steps.</string>
+    <string name="settings_delete_all">מחיקת כל הנתונים</string>
+    <string name="settings_delete_all_q">למחוק את כל הרשומות וההגדרות? אי אפשר לבטל את הפעולה.</string>
+    <string name="settings_about">מידע על האפליקציה</string>
+    <string name="settings_about_free">חינמית, בלי פרסומות, בלי חשבון, קוד פתוח.</string>
+    <string name="settings_version">גרסה %1$s</string>
+    <string name="settings_source">קוד מקור ומשוב</string>
+    <string name="settings_privacy">מדיניות פרטיות</string>
+    <string name="settings_disclaimer">האפליקציה Clubfoot Steps עוזרת לכם לעקוב אחרי זמני הסד. היא אינה מכשיר רפואי – תמיד פעלו לפי הנחיות האורתופד.</string>
+
+    <!-- Goal picker -->
+    <string name="goal_title">יעד יומי</string>
+    <string name="goal_desc">כמה שעות ביום צריך להיות עם הסד? פעלו לפי המלצת הרופא.</string>
+    <string name="goal_custom">מותאם אישית</string>
+    <string name="goal_applies_from_today">היעד החדש חל מהיום. ימים קודמים נשארים עם היעד שהיה להם.</string>
+
+    <!-- Onboarding -->
+    <string name="onb_subtitle">טיימר סד פשוט לילדים עם כף רגל קלובית</string>
+    <string name="onb_point_1">הקשה אחת כשאתם שמים או מורידים את הסד.</string>
+    <string name="onb_point_2">תמיד רואים כמה זמן עוד אפשר היום בלי סד.</string>
+    <string name="onb_point_3">חינם, בלי פרסומות ובלי חשבון. הנתונים נשארים בטלפון שלכם.</string>
+    <string name="onb_start">מתחילים</string>
+    <string name="onb_name_title">איך קוראים לילד/ה?</string>
+    <string name="onb_name_desc">לא חובה – השם מוצג רק באפליקציה.</string>
+    <string name="onb_goal_title">כמה שעות ביום?</string>
+    <string name="onb_goal_desc">האורתופד קובע את לוח הזמנים – בדרך כלל 23 שעות ביום בהתחלה, ואחר כך בלילה ובתנומות במהלך היום (12–14 שעות).</string>
+    <string name="onb_now_title">הסד על הרגליים עכשיו?</string>
+    <string name="onb_yes_on">כן, עם סד</string>
+    <string name="onb_no_off">לא, בלי סד</string>
+    <string name="onb_since">ממתי</string>
+    <string name="onb_since_now">עכשיו</string>
+    <string name="onb_since_hint">אם אתם יודעים ממתי, הספירה לאחור תהיה מדויקת מההתחלה.</string>
+    <string name="onb_finish">התחלת מעקב</string>
+    <string name="onb_step">שלב %1$d מתוך %2$d</string>
+
+    <!-- Notifications -->
+    <string name="notif_channel_reminders">תזכורות</string>
+    <string name="notif_channel_reminders_desc">מתי להחזיר את הסד</string>
+    <string name="notif_channel_status">ספירה לאחור</string>
+    <string name="notif_channel_status_desc">ספירה לאחור רציפה כל עוד הסד לא על הרגליים</string>
+    <string name="notif_reminder_title">בעוד %1$d דק׳ מחזירים את הסד</string>
+    <string name="notif_reminder_text">שימו את הסד עד %1$s כדי לעמוד ביעד היום.</string>
+    <string name="notif_limit_title">הגיע הזמן לשים את הסד</string>
+    <string name="notif_limit_text">ההפסקה המתוכננת הסתיימה.</string>
+    <string name="notif_limit_text_soon">ההפסקה מסתיימת ב-%1$s.</string>
+    <string name="notif_status_title">בלי סד מאז %1$s</string>
+    <string name="notif_status_text">שימו את הסד עד %1$s</string>
+    <string name="notif_status_over">הזמן המתוכנן הסתיים ב-%1$s</string>
+    <string name="notif_action_put_on">לשים סד</string>
+
+    <!-- Widget and tile -->
+    <string name="widget_description">מצב הסד עם ספירה לאחור וכפתור מהיר</string>
+    <string name="widget_put_on">לשים סד</string>
+    <string name="widget_take_off">להוריד סד</string>
+    <string name="widget_goal_done">היעד הושג ✓</string>
+    <string name="widget_until_goal">עד יעד היום</string>
+    <string name="widget_by">לשים עד %1$s</string>
+    <string name="widget_over">מעבר לזמן המתוכנן</string>
+    <string name="widget_paused">המעקב מושהה</string>
+    <string name="widget_preview_caption">אפשר עוד בלי סד</string>
+    <string name="tile_label">סד</string>
+    <string name="tile_on">על הרגליים</string>
+    <string name="tile_off_until">הורד · עד %1$s</string>
+    <string name="tile_paused">מושהה</string>
+</resources>

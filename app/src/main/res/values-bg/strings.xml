@@ -1,0 +1,267 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Navigation -->
+    <string name="nav_today">Днес</string>
+    <string name="nav_history">История</string>
+    <string name="nav_settings">Настройки</string>
+
+    <!-- Common -->
+    <string name="today">Днес</string>
+    <string name="yesterday">Вчера</string>
+    <string name="yesterday_at">вчера в %1$s</string>
+    <string name="tomorrow_at">утре в %1$s</string>
+    <string name="duration_hm">%1$d ч %2$d мин</string>
+    <string name="duration_h">%1$d ч</string>
+    <string name="duration_m">%1$d мин</string>
+    <string name="action_save">Запазване</string>
+    <string name="action_cancel">Отказ</string>
+    <string name="action_delete">Изтриване</string>
+    <string name="action_done">Готово</string>
+    <string name="action_continue">Продължаване</string>
+    <string name="action_back">Назад</string>
+    <string name="action_undo">Отмяна</string>
+    <string name="action_more">Още опции</string>
+    <string name="action_ok">OK</string>
+
+    <!-- Brace states -->
+    <string name="brace_state_on">С шина</string>
+    <string name="brace_state_off">Без шина</string>
+    <string name="state_paused">Проследяването е на пауза</string>
+    <string name="state_on_since">С шина от %1$s</string>
+    <string name="state_off_since">Без шина от %1$s</string>
+    <string name="state_not_tracked">Без данни</string>
+
+    <!-- Main actions -->
+    <string name="action_put_on">Сложете шината</string>
+    <string name="action_take_off">Свалете шината</string>
+    <string name="action_start_off">В момента е без шина</string>
+    <string name="action_forgot">Забравихте ли да натиснете?</string>
+    <string name="action_pause">Пауза на проследяването</string>
+    <string name="action_edit_today">Редактиране на днешния ден</string>
+    <string name="snack_put_on">Шината е сложена в %1$s</string>
+    <string name="snack_taken_off">Шината е свалена в %1$s</string>
+    <string name="snack_reverted">Промяната е премахната</string>
+    <string name="snack_paused">Проследяването е на пауза</string>
+
+    <!-- Today -->
+    <string name="today_can_stay_off">Още може да е без шина</string>
+    <string name="today_put_on_by">Сложете я до %1$s</string>
+    <string name="today_put_on_by_tomorrow">Сложете я утре до %1$s</string>
+    <string name="today_over_limit">Над планираното време</string>
+    <string name="today_were_due">Шината трябваше да е сложена в %1$s</string>
+    <string name="today_were_due_yesterday">Шината трябваше да е сложена вчера в %1$s</string>
+    <string name="today_until_goal">До днешната цел</string>
+    <string name="today_goal_at">Целта ще е изпълнена в %1$s</string>
+    <string name="today_goal_at_tomorrow">Целта ще е изпълнена утре в %1$s</string>
+    <string name="today_goal_done">Днешната цел е изпълнена</string>
+    <string name="today_paused_title">Проследяването е на пауза</string>
+    <string name="today_paused_hint">Натиснете бутон по-долу, за да продължите.</string>
+    <!-- The four tile labels below share a narrow tile: keep them under about 10 characters. -->
+    <string name="today_tile_worn">С шина</string>
+    <string name="today_tile_off">Без шина</string>
+    <string name="today_tile_to_goal">До целта</string>
+    <string name="today_tile_off_left">Резерв</string>
+    <string name="today_tile_goal">Цел</string>
+    <string name="today_card_title">Днешният ден</string>
+    <string name="today_partial_note">Част от днешния ден не е проследена, затова днешната цел е намалена на %1$s.</string>
+    <string name="today_goal_chip">Цел: %1$s на ден</string>
+    <string name="legend_on">С шина</string>
+    <string name="legend_off">Без шина</string>
+    <string name="legend_paused">Без данни</string>
+
+    <!-- Forgot to switch -->
+    <string name="forgot_title_put_on">Кога сложихте шината?</string>
+    <string name="forgot_title_take_off">Кога свалихте шината?</string>
+    <string name="forgot_minutes_ago">Преди %1$d мин</string>
+    <string name="forgot_hour_ago">Преди 1 час</string>
+    <string name="forgot_pick_time">Друг час…</string>
+    <string name="forgot_error_before">Трябва да е след последната промяна (%1$s).</string>
+    <string name="forgot_error_future">Не може да е в бъдещето.</string>
+    <string name="forgot_current_on">С шина от %1$s.</string>
+    <string name="forgot_current_off">Без шина от %1$s.</string>
+    <string name="forgot_fix_put_on">Поправете часа на слагане</string>
+    <string name="forgot_fix_take_off">Поправете часа на сваляне</string>
+
+    <!-- Day detail -->
+    <string name="day_changes">Промени</string>
+    <string name="day_event_on">Шината е сложена</string>
+    <string name="day_event_off">Шината е свалена</string>
+    <string name="day_event_paused">Пауза на проследяването</string>
+    <string name="day_continues_on">С шина от предния ден</string>
+    <string name="day_continues_off">Без шина от предния ден</string>
+    <string name="day_no_changes">Няма промени в този ден.</string>
+    <string name="day_add_period">Добавяне на период</string>
+    <string name="day_edit_change">Редактиране на промяната</string>
+    <string name="day_delete_change_q">Да се изтрие ли тази промяна?</string>
+    <string name="day_error_order">Часът трябва да е между %1$s и %2$s.</string>
+    <string name="day_goal_met">Целта е изпълнена</string>
+    <string name="day_goal_missed">Целта не е изпълнена</string>
+    <string name="day_in_progress">В ход</string>
+    <string name="day_worn_of_goal">%1$s от %2$s</string>
+    <string name="day_edit_hint">Докоснете промяна, за да поправите часа ѝ или да я изтриете.</string>
+
+    <!-- Add period -->
+    <string name="period_title">Добавяне на период</string>
+    <string name="period_hint">Например къпане, което сте забравили да отбележите.</string>
+    <string name="period_from">От</string>
+    <string name="period_to">До</string>
+    <string name="period_until_now">Досега</string>
+    <string name="period_error_range">Краят трябва да е след началото.</string>
+    <string name="period_error_future">Периодът не може да продължава в бъдещето.</string>
+
+    <!-- History -->
+    <string name="history_title">История</string>
+    <string name="history_week">Последните 7 дни</string>
+    <string name="history_average">Средно %1$s на ден</string>
+    <plurals name="history_met">
+        <item quantity="one">Целта е изпълнена в %1$d от %2$d ден</item>
+        <item quantity="other">Целта е изпълнена в %1$d от %2$d дни</item>
+    </plurals>
+    <string name="history_not_enough">Все още няма достатъчно данни – обобщението ще се появи след първия пълен ден.</string>
+    <string name="history_two_weeks">Последните 14 дни</string>
+    <string name="history_days">Дни</string>
+    <string name="history_empty">Все още няма записи.</string>
+    <string name="history_report">Отчет за лекаря</string>
+
+    <!-- Report -->
+    <string name="report_dialog_title">Отчет за лекаря</string>
+    <string name="report_dialog_text">Създава PDF файл с времето на носене по дни, който можете да изпратите или отпечатате.</string>
+    <plurals name="report_last_days">
+        <item quantity="one">Последният %1$d ден</item>
+        <item quantity="other">Последните %1$d дни</item>
+    </plurals>
+    <string name="report_share">Споделяне на отчета</string>
+    <string name="report_title">Отчет за носенето на шината</string>
+    <string name="report_child">Дете: %1$s</string>
+    <string name="report_period">Период: %1$s – %2$s</string>
+    <string name="report_generated">Създаден: %1$s</string>
+    <string name="report_col_date">Дата</string>
+    <string name="report_col_worn">С шина</string>
+    <string name="report_col_off">Без шина</string>
+    <string name="report_col_untracked">Без данни</string>
+    <string name="report_col_goal">Цел</string>
+    <string name="report_col_met">Изпълнена</string>
+    <string name="report_average">Средно носене: %1$s на ден</string>
+    <plurals name="report_met">
+        <item quantity="one">Целта е изпълнена: %1$d от %2$d ден</item>
+        <item quantity="other">Целта е изпълнена: %1$d от %2$d дни</item>
+    </plurals>
+    <string name="report_footer">Създадено с Clubfoot Steps – безплатно приложение за родители. Не е медицинско изделие.</string>
+    <string name="report_yes">да</string>
+    <string name="report_no">не</string>
+    <string name="report_empty">В този период все още няма проследени дни.</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Настройки</string>
+    <string name="settings_child">Дете</string>
+    <string name="settings_child_name">Име</string>
+    <string name="settings_child_name_hint">напр. Мария</string>
+    <string name="settings_not_set">Не е зададено</string>
+    <string name="settings_schedule">Режим на носене</string>
+    <string name="settings_goal">Дневна цел</string>
+    <string name="settings_goal_value">%1$s на ден</string>
+    <string name="settings_day_start">Новият ден започва в</string>
+    <string name="settings_day_start_desc">Кога дневното отчитане започва отначало. За повечето семейства полунощ е удобна.</string>
+    <string name="settings_reminders">Напомняния</string>
+    <string name="settings_remind_before">Напомняне преди края на почивката</string>
+    <string name="settings_remind_off">Изключено</string>
+    <string name="settings_remind_minutes">%1$d мин предварително</string>
+    <string name="settings_notify_limit">Известие, когато е време да сложите шината</string>
+    <string name="settings_ongoing">Обратно броене в лентата с известия</string>
+    <string name="settings_ongoing_desc">Показва колко още може да е без шина.</string>
+    <string name="settings_notifications_off">Известията са изключени</string>
+    <string name="settings_notifications_off_desc">Разрешете известията, за да получавате напомнянията.</string>
+    <string name="settings_exact">Напомнянията може да закъсняват</string>
+    <string name="settings_exact_desc">Разрешете „Будилници и напомняния“, за да пристигат навреме.</string>
+    <string name="settings_allow">Разрешаване</string>
+    <string name="exact_prompt_title">Напомняния точно навреме</string>
+    <string name="exact_prompt_text">Android може да забави напомнянията с няколко минути. Разрешете „Будилници и напомняния“ и приложението ще ви напомни точно когато е време шината да се сложи отново.</string>
+    <string name="action_not_now">Не сега</string>
+    <string name="settings_quick">Бърз достъп</string>
+    <string name="settings_add_widget">Добавяне на приспособление на началния екран</string>
+    <string name="settings_add_widget_desc">Обратно броене и бутон направо на началния ви екран.</string>
+    <string name="settings_add_tile">Добавяне на плочка в бързите настройки</string>
+    <string name="settings_add_tile_desc">Сменяйте състоянието на шината от панела с известия.</string>
+    <string name="settings_add_tile_manual">Плъзнете два пъти надолу, докоснете молива и преместете плочката „Шина“ при останалите.</string>
+    <string name="settings_appearance">Външен вид</string>
+    <string name="settings_theme">Тема</string>
+    <string name="theme_system">Според системата</string>
+    <string name="theme_light">Светла</string>
+    <string name="theme_dark">Тъмна</string>
+    <string name="settings_language">Език</string>
+    <string name="settings_language_desc">Изберете езика на приложението в системните настройки.</string>
+    <string name="settings_data">Вашите данни</string>
+    <string name="settings_data_desc">Всичко остава на този телефон. Приложението няма достъп до интернет.</string>
+    <string name="settings_export_csv">Експортиране на таблица (CSV)</string>
+    <string name="settings_backup">Резервно копие на данните</string>
+    <string name="settings_backup_desc">Запазва файл, който можете да възстановите на нов телефон.</string>
+    <string name="settings_backup_done">Резервното копие е запазено</string>
+    <string name="settings_restore">Възстановяване от резервно копие</string>
+    <string name="settings_restore_q">Да се заменят ли всички текущи записи и настройки с резервното копие?</string>
+    <string name="settings_restore_done">Данните са възстановени</string>
+    <string name="settings_restore_error">Този файл не е резервно копие на Clubfoot Steps.</string>
+    <string name="settings_delete_all">Изтриване на всички данни</string>
+    <string name="settings_delete_all_q">Да се изтрият ли всички записи и настройки? Това не може да бъде отменено.</string>
+    <string name="settings_about">Относно</string>
+    <string name="settings_about_free">Безплатно, без реклами, без профил, с отворен код.</string>
+    <string name="settings_version">Версия %1$s</string>
+    <string name="settings_source">Изходен код и обратна връзка</string>
+    <string name="settings_privacy">Политика за поверителност</string>
+    <string name="settings_disclaimer">Clubfoot Steps ви помага да следите колко време детето носи шината. Не е медицинско изделие – винаги следвайте указанията на ортопеда.</string>
+
+    <!-- Goal picker -->
+    <string name="goal_title">Дневна цел</string>
+    <string name="goal_desc">Колко часа на ден трябва да се носи шината? Следвайте препоръките на лекаря.</string>
+    <string name="goal_custom">Друго</string>
+    <string name="goal_applies_from_today">Новата цел важи от днес. За по-ранните дни остава целта, която са имали.</string>
+
+    <!-- Onboarding -->
+    <string name="onb_subtitle">Лесен таймер за шината при деца с вродено криво стъпало</string>
+    <string name="onb_point_1">Отбелязвайте слагането и свалянето на шината с едно докосване.</string>
+    <string name="onb_point_2">Винаги виждате колко още може да е без шина днес.</string>
+    <string name="onb_point_3">Безплатно, без реклами, без профил. Данните ви остават на телефона ви.</string>
+    <string name="onb_start">Да започнем</string>
+    <string name="onb_name_title">Как се казва детето ви?</string>
+    <string name="onb_name_desc">По желание – показва се само в приложението.</string>
+    <string name="onb_goal_title">Колко часа на ден?</string>
+    <string name="onb_goal_desc">Режимът се определя от ортопеда – обикновено в началото 23 часа на ден, по-късно през нощта и по време на дневния сън (12–14 часа).</string>
+    <string name="onb_now_title">С шина ли е в момента?</string>
+    <string name="onb_yes_on">Да, с шина е</string>
+    <string name="onb_no_off">Не, без шина е</string>
+    <string name="onb_since">Откога?</string>
+    <string name="onb_since_now">Току-що</string>
+    <string name="onb_since_hint">Ако знаете откога, обратното броене ще е точно още от началото.</string>
+    <string name="onb_finish">Започнете проследяването</string>
+    <string name="onb_step">Стъпка %1$d от %2$d</string>
+
+    <!-- Notifications -->
+    <string name="notif_channel_reminders">Напомняния</string>
+    <string name="notif_channel_reminders_desc">Кога да сложите шината отново</string>
+    <string name="notif_channel_status">Обратно броене</string>
+    <string name="notif_channel_status_desc">Текущо обратно броене, докато шината е свалена</string>
+    <string name="notif_reminder_title">Слагане на шината след %1$d мин</string>
+    <string name="notif_reminder_text">Сложете я до %1$s, за да изпълните днешната цел.</string>
+    <string name="notif_limit_title">Време е да сложите шината</string>
+    <string name="notif_limit_text">Планираната почивка свърши.</string>
+    <string name="notif_limit_text_soon">Почивката свършва в %1$s.</string>
+    <string name="notif_status_title">Без шина от %1$s</string>
+    <string name="notif_status_text">Сложете я до %1$s</string>
+    <string name="notif_status_over">Планираното време свърши в %1$s</string>
+    <string name="notif_action_put_on">Слагане</string>
+
+    <!-- Widget and tile -->
+    <string name="widget_description">Състояние на шината с обратно броене и бърз бутон</string>
+    <string name="widget_put_on">Слагане</string>
+    <string name="widget_take_off">Сваляне</string>
+    <string name="widget_goal_done">Изпълнено ✓</string>
+    <string name="widget_until_goal">до днешната цел</string>
+    <string name="widget_by">сложете до %1$s</string>
+    <string name="widget_over">времето изтече</string>
+    <string name="widget_paused">На пауза</string>
+    <string name="widget_preview_caption">още може без шина</string>
+    <string name="tile_label">Шина</string>
+    <string name="tile_on">Сложена</string>
+    <string name="tile_off_until">Свалена · до %1$s</string>
+    <string name="tile_paused">На пауза</string>
+</resources>

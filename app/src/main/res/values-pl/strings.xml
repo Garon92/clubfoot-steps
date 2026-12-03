@@ -1,0 +1,273 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Navigation -->
+    <string name="nav_today">Dziś</string>
+    <string name="nav_history">Historia</string>
+    <string name="nav_settings">Ustawienia</string>
+
+    <!-- Common -->
+    <string name="today">Dziś</string>
+    <string name="yesterday">Wczoraj</string>
+    <string name="yesterday_at">%1$s wczoraj</string>
+    <string name="tomorrow_at">%1$s jutro</string>
+    <string name="duration_hm">%1$d h %2$d min</string>
+    <string name="duration_h">%1$d h</string>
+    <string name="duration_m">%1$d min</string>
+    <string name="action_save">Zapisz</string>
+    <string name="action_cancel">Anuluj</string>
+    <string name="action_delete">Usuń</string>
+    <string name="action_done">Gotowe</string>
+    <string name="action_continue">Dalej</string>
+    <string name="action_back">Wstecz</string>
+    <string name="action_undo">Cofnij</string>
+    <string name="action_more">Więcej opcji</string>
+    <string name="action_ok">OK</string>
+
+    <!-- Brace states -->
+    <string name="brace_state_on">W szynie</string>
+    <string name="brace_state_off">Bez szyny</string>
+    <string name="state_paused">Śledzenie wstrzymane</string>
+    <string name="state_on_since">W szynie od %1$s</string>
+    <string name="state_off_since">Bez szyny od %1$s</string>
+    <string name="state_not_tracked">Nie śledzono</string>
+
+    <!-- Main actions -->
+    <string name="action_put_on">Załóż szynę</string>
+    <string name="action_take_off">Zdejmij szynę</string>
+    <string name="action_start_off">Teraz jest bez szyny</string>
+    <string name="action_forgot">Zapisujesz z opóźnieniem?</string>
+    <string name="action_pause">Wstrzymaj śledzenie</string>
+    <string name="action_edit_today">Edytuj dzisiejszy dzień</string>
+    <string name="snack_put_on">Szyna założona o %1$s</string>
+    <string name="snack_taken_off">Szyna zdjęta o %1$s</string>
+    <string name="snack_reverted">Zmiana cofnięta</string>
+    <string name="snack_paused">Śledzenie wstrzymane</string>
+
+    <!-- Today -->
+    <string name="today_can_stay_off">Jeszcze może być bez szyny</string>
+    <string name="today_put_on_by">Załóż ją do %1$s</string>
+    <string name="today_put_on_by_tomorrow">Załóż ją jutro do %1$s</string>
+    <string name="today_over_limit">Ponad zaplanowany czas</string>
+    <string name="today_were_due">Szyna miała wrócić o %1$s</string>
+    <string name="today_were_due_yesterday">Szyna miała wrócić wczoraj o %1$s</string>
+    <string name="today_until_goal">Do dzisiejszego celu</string>
+    <string name="today_goal_at">Cel osiągniesz o %1$s</string>
+    <string name="today_goal_at_tomorrow">Cel osiągniesz jutro o %1$s</string>
+    <string name="today_goal_done">Dzisiejszy cel osiągnięty</string>
+    <string name="today_paused_title">Śledzenie jest wstrzymane</string>
+    <string name="today_paused_hint">Aby kontynuować, naciśnij przycisk poniżej.</string>
+    <!-- The four tile labels below share a narrow tile: keep them under about 10 characters. -->
+    <string name="today_tile_worn">W szynie</string>
+    <string name="today_tile_off">Bez szyny</string>
+    <string name="today_tile_to_goal">Do celu</string>
+    <string name="today_tile_off_left">Zapas</string>
+    <string name="today_tile_goal">Cel</string>
+    <string name="today_card_title">Przebieg dnia</string>
+    <string name="today_partial_note">Część dnia nie była śledzona, więc dzisiejszy cel proporcjonalnie zmniejszono do %1$s.</string>
+    <string name="today_goal_chip">Cel: %1$s na dobę</string>
+    <string name="legend_on">W szynie</string>
+    <string name="legend_off">Bez szyny</string>
+    <string name="legend_paused">Nie śledzono</string>
+
+    <!-- Forgot to switch -->
+    <string name="forgot_title_put_on">Kiedy założono szynę?</string>
+    <string name="forgot_title_take_off">Kiedy zdjęto szynę?</string>
+    <string name="forgot_minutes_ago">%1$d min temu</string>
+    <string name="forgot_hour_ago">Godzinę temu</string>
+    <string name="forgot_pick_time">Inna godzina…</string>
+    <string name="forgot_error_before">Musi to być po ostatniej zmianie (%1$s).</string>
+    <string name="forgot_error_future">Godzina nie może być w przyszłości.</string>
+    <string name="forgot_current_on">W szynie od %1$s.</string>
+    <string name="forgot_current_off">Bez szyny od %1$s.</string>
+    <string name="forgot_fix_put_on">Popraw, kiedy ją założono</string>
+    <string name="forgot_fix_take_off">Popraw, kiedy ją zdjęto</string>
+
+    <!-- Day detail -->
+    <string name="day_changes">Zmiany</string>
+    <string name="day_event_on">Założono</string>
+    <string name="day_event_off">Zdjęto</string>
+    <string name="day_event_paused">Śledzenie wstrzymane</string>
+    <string name="day_continues_on">W szynie od poprzedniego dnia</string>
+    <string name="day_continues_off">Bez szyny od poprzedniego dnia</string>
+    <string name="day_no_changes">Tego dnia nie było zmian.</string>
+    <string name="day_add_period">Dodaj okres</string>
+    <string name="day_edit_change">Edytuj zmianę</string>
+    <string name="day_delete_change_q">Usunąć tę zmianę?</string>
+    <string name="day_error_order">Godzina musi być między %1$s a %2$s.</string>
+    <string name="day_goal_met">Cel osiągnięty</string>
+    <string name="day_goal_missed">Cel nieosiągnięty</string>
+    <string name="day_in_progress">W toku</string>
+    <string name="day_worn_of_goal">%1$s z %2$s</string>
+    <string name="day_edit_hint">Dotknij zmiany, aby poprawić jej godzinę lub ją usunąć.</string>
+
+    <!-- Add period -->
+    <string name="period_title">Dodaj okres</string>
+    <string name="period_hint">Na przykład kąpiel, którą zapomniano zapisać.</string>
+    <string name="period_from">Od</string>
+    <string name="period_to">Do</string>
+    <string name="period_until_now">Do teraz</string>
+    <string name="period_error_range">Koniec musi być po początku.</string>
+    <string name="period_error_future">Okres nie może sięgać w przyszłość.</string>
+
+    <!-- History -->
+    <string name="history_title">Historia</string>
+    <string name="history_week">Ostatnie 7 dni</string>
+    <string name="history_average">Średnio %1$s na dobę</string>
+    <plurals name="history_met">
+        <item quantity="one">Cel osiągnięty w %1$d z %2$d dnia</item>
+        <item quantity="few">Cel osiągnięty w %1$d z %2$d dni</item>
+        <item quantity="many">Cel osiągnięty w %1$d z %2$d dni</item>
+        <item quantity="other">Cel osiągnięty w %1$d z %2$d dnia</item>
+    </plurals>
+    <string name="history_not_enough">Na razie za mało danych – podsumowanie pojawi się po pierwszym pełnym dniu.</string>
+    <string name="history_two_weeks">Ostatnie 14 dni</string>
+    <string name="history_days">Dni</string>
+    <string name="history_empty">Nic jeszcze nie zapisano.</string>
+    <string name="history_report">Raport dla lekarza</string>
+
+    <!-- Report -->
+    <string name="report_dialog_title">Raport dla lekarza</string>
+    <string name="report_dialog_text">Tworzy plik PDF z dziennym czasem noszenia szyny – możesz go wysłać lub wydrukować.</string>
+    <plurals name="report_last_days">
+        <item quantity="one">Ostatni %1$d dzień</item>
+        <item quantity="few">Ostatnie %1$d dni</item>
+        <item quantity="many">Ostatnie %1$d dni</item>
+        <item quantity="other">Ostatnie %1$d dnia</item>
+    </plurals>
+    <string name="report_share">Udostępnij raport</string>
+    <string name="report_title">Raport z noszenia szyny</string>
+    <string name="report_child">Dziecko: %1$s</string>
+    <string name="report_period">Okres: %1$s – %2$s</string>
+    <string name="report_generated">Data utworzenia: %1$s</string>
+    <string name="report_col_date">Data</string>
+    <string name="report_col_worn">W szynie</string>
+    <string name="report_col_off">Bez szyny</string>
+    <string name="report_col_untracked">Nie śledzono</string>
+    <string name="report_col_goal">Cel</string>
+    <string name="report_col_met">Osiągnięty</string>
+    <string name="report_average">Średni czas w szynie: %1$s na dobę</string>
+    <plurals name="report_met">
+        <item quantity="one">Cel osiągnięty: %1$d z %2$d dnia</item>
+        <item quantity="few">Cel osiągnięty: %1$d z %2$d dni</item>
+        <item quantity="many">Cel osiągnięty: %1$d z %2$d dni</item>
+        <item quantity="other">Cel osiągnięty: %1$d z %2$d dnia</item>
+    </plurals>
+    <string name="report_footer">Utworzono w darmowej aplikacji Clubfoot Steps dla rodziców. To nie jest wyrób medyczny.</string>
+    <string name="report_yes">tak</string>
+    <string name="report_no">nie</string>
+    <string name="report_empty">W tym okresie nie ma jeszcze śledzonych dni.</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Ustawienia</string>
+    <string name="settings_child">Dziecko</string>
+    <string name="settings_child_name">Imię</string>
+    <string name="settings_child_name_hint">np. Zosia</string>
+    <string name="settings_not_set">Nie ustawiono</string>
+    <string name="settings_schedule">Plan noszenia</string>
+    <string name="settings_goal">Dzienny cel</string>
+    <string name="settings_goal_value">%1$s na dobę</string>
+    <string name="settings_day_start">Początek nowego dnia</string>
+    <string name="settings_day_start_desc">Od tej godziny dzień liczy się od nowa. Większości rodzin pasuje północ.</string>
+    <string name="settings_reminders">Przypomnienia</string>
+    <string name="settings_remind_before">Przypomnij przed końcem przerwy</string>
+    <string name="settings_remind_off">Wyłączone</string>
+    <string name="settings_remind_minutes">%1$d min wcześniej</string>
+    <string name="settings_notify_limit">Powiadom, gdy trzeba założyć szynę</string>
+    <string name="settings_ongoing">Odliczanie na pasku powiadomień</string>
+    <string name="settings_ongoing_desc">Pokazuje, jak długo dziecko może jeszcze być bez szyny.</string>
+    <string name="settings_notifications_off">Powiadomienia są wyłączone</string>
+    <string name="settings_notifications_off_desc">Zezwól na powiadomienia, by nie przegapić przypomnień.</string>
+    <string name="settings_exact">Przypomnienia mogą się spóźniać</string>
+    <string name="settings_exact_desc">Zezwól na „Alarmy i przypomnienia”, aby przychodziły na czas.</string>
+    <string name="settings_allow">Zezwól</string>
+    <string name="exact_prompt_title">Przypomnienia co do minuty</string>
+    <string name="exact_prompt_text">Android może opóźniać przypomnienia o kilka minut. Zezwól na „Alarmy i przypomnienia”, a aplikacja da znać dokładnie wtedy, gdy trzeba będzie znów założyć szynę.</string>
+    <string name="action_not_now">Nie teraz</string>
+    <string name="settings_quick">Szybki dostęp</string>
+    <string name="settings_add_widget">Dodaj widżet na ekran główny</string>
+    <string name="settings_add_widget_desc">Odliczanie i przycisk prosto na ekranie głównym.</string>
+    <string name="settings_add_tile">Dodaj kafelek do Szybkich ustawień</string>
+    <string name="settings_add_tile_desc">Zmieniaj stan szyny z panelu powiadomień.</string>
+    <string name="settings_add_tile_manual">Przesuń dwa razy w dół od góry ekranu, dotknij ołówka i przeciągnij kafelek „Szyna”.</string>
+    <string name="settings_appearance">Wygląd</string>
+    <string name="settings_theme">Motyw</string>
+    <string name="theme_system">Jak w systemie</string>
+    <string name="theme_light">Jasny</string>
+    <string name="theme_dark">Ciemny</string>
+    <string name="settings_language">Język</string>
+    <string name="settings_language_desc">Język aplikacji wybierzesz w ustawieniach systemu.</string>
+    <string name="settings_data">Twoje dane</string>
+    <string name="settings_data_desc">Wszystko zostaje w tym telefonie. Aplikacja nie ma dostępu do internetu.</string>
+    <string name="settings_export_csv">Eksportuj tabelę (CSV)</string>
+    <string name="settings_backup">Utwórz kopię zapasową</string>
+    <string name="settings_backup_desc">Zapisuje plik, z którego przywrócisz dane na nowym telefonie.</string>
+    <string name="settings_backup_done">Kopia zapasowa zapisana</string>
+    <string name="settings_restore">Przywróć z kopii zapasowej</string>
+    <string name="settings_restore_q">Zastąpić wszystkie obecne zapisy i ustawienia kopią zapasową?</string>
+    <string name="settings_restore_done">Dane przywrócone</string>
+    <string name="settings_restore_error">Ten plik nie jest kopią zapasową Clubfoot Steps.</string>
+    <string name="settings_delete_all">Usuń wszystkie dane</string>
+    <string name="settings_delete_all_q">Usunąć wszystkie zapisy i ustawienia? Tej operacji nie można cofnąć.</string>
+    <string name="settings_about">O aplikacji</string>
+    <string name="settings_about_free">Bezpłatna, bez reklam, bez konta, open source.</string>
+    <string name="settings_version">Wersja %1$s</string>
+    <string name="settings_source">Kod źródłowy i opinie</string>
+    <string name="settings_privacy">Polityka prywatności</string>
+    <string name="settings_disclaimer">Clubfoot Steps pomaga pilnować czasu noszenia szyny. Nie jest wyrobem medycznym – zawsze postępuj zgodnie z zaleceniami ortopedy.</string>
+
+    <!-- Goal picker -->
+    <string name="goal_title">Dzienny cel</string>
+    <string name="goal_desc">Ile godzin na dobę dziecko ma nosić szynę? Kieruj się zaleceniami lekarza.</string>
+    <string name="goal_custom">Własny</string>
+    <string name="goal_applies_from_today">Nowy cel obowiązuje od dziś. Wcześniejsze dni zachowują swój dawny cel.</string>
+
+    <!-- Onboarding -->
+    <string name="onb_subtitle">Prosty licznik noszenia szyny dla dzieci ze stopą końsko-szpotawą</string>
+    <string name="onb_point_1">Zakładanie i zdejmowanie szyny zapiszesz jednym dotknięciem.</string>
+    <string name="onb_point_2">Zawsze widzisz, jak długo dziecko może dziś jeszcze być bez szyny.</string>
+    <string name="onb_point_3">Bezpłatnie, bez reklam i bez konta. Dane zostają tylko w telefonie.</string>
+    <string name="onb_start">Zaczynamy</string>
+    <string name="onb_name_title">Jak ma na imię dziecko?</string>
+    <string name="onb_name_desc">Nieobowiązkowe – imię widać tylko w aplikacji.</string>
+    <string name="onb_goal_title">Ile godzin na dobę?</string>
+    <string name="onb_goal_desc">Plan ustala ortopeda – zwykle na początku 23 godziny na dobę, później w nocy i podczas drzemek (12–14 godzin).</string>
+    <string name="onb_now_title">Czy dziecko ma teraz założoną szynę?</string>
+    <string name="onb_yes_on">Tak, ma założoną</string>
+    <string name="onb_no_off">Nie, jest bez szyny</string>
+    <string name="onb_since">Od kiedy</string>
+    <string name="onb_since_now">Właśnie teraz</string>
+    <string name="onb_since_hint">Gdy podasz godzinę, odliczanie od początku będzie dokładne.</string>
+    <string name="onb_finish">Zacznij śledzenie</string>
+    <string name="onb_step">Krok %1$d z %2$d</string>
+
+    <!-- Notifications -->
+    <string name="notif_channel_reminders">Przypomnienia</string>
+    <string name="notif_channel_reminders_desc">Kiedy założyć szynę z powrotem</string>
+    <string name="notif_channel_status">Odliczanie</string>
+    <string name="notif_channel_status_desc">Bieżące odliczanie, gdy szyna jest zdjęta</string>
+    <string name="notif_reminder_title">Za %1$d min załóż szynę</string>
+    <string name="notif_reminder_text">Załóż ją do %1$s, aby osiągnąć dzisiejszy cel.</string>
+    <string name="notif_limit_title">Czas założyć szynę</string>
+    <string name="notif_limit_text">Zaplanowana przerwa się skończyła.</string>
+    <string name="notif_limit_text_soon">Przerwa kończy się o %1$s.</string>
+    <string name="notif_status_title">Bez szyny od %1$s</string>
+    <string name="notif_status_text">Załóż ją do %1$s</string>
+    <string name="notif_status_over">Zaplanowany czas minął o %1$s</string>
+    <string name="notif_action_put_on">Załóż</string>
+
+    <!-- Widget and tile -->
+    <string name="widget_description">Stan szyny z odliczaniem i szybkim przyciskiem</string>
+    <string name="widget_put_on">Załóż</string>
+    <string name="widget_take_off">Zdejmij</string>
+    <string name="widget_goal_done">Cel osiągnięty ✓</string>
+    <string name="widget_until_goal">do celu na dziś</string>
+    <string name="widget_by">załóż do %1$s</string>
+    <string name="widget_over">czas minął</string>
+    <string name="widget_paused">Wstrzymane</string>
+    <string name="widget_preview_caption">jeszcze bez szyny</string>
+    <string name="tile_label">Szyna</string>
+    <string name="tile_on">Założona</string>
+    <string name="tile_off_until">Zdjęta · do %1$s</string>
+    <string name="tile_paused">Wstrzymane</string>
+</resources>

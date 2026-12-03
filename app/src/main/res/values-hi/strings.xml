@@ -1,0 +1,267 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Navigation -->
+    <string name="nav_today">आज</string>
+    <string name="nav_history">इतिहास</string>
+    <string name="nav_settings">सेटिंग</string>
+
+    <!-- Common -->
+    <string name="today">आज</string>
+    <string name="yesterday">कल</string>
+    <string name="yesterday_at">कल %1$s बजे</string>
+    <string name="tomorrow_at">कल %1$s बजे</string>
+    <string name="duration_hm">%1$d घं॰ %2$d मि॰</string>
+    <string name="duration_h">%1$d घं॰</string>
+    <string name="duration_m">%1$d मि॰</string>
+    <string name="action_save">सेव करें</string>
+    <string name="action_cancel">रद्द करें</string>
+    <string name="action_delete">हटाएँ</string>
+    <string name="action_done">हो गया</string>
+    <string name="action_continue">जारी रखें</string>
+    <string name="action_back">वापस</string>
+    <string name="action_undo">वापस लें</string>
+    <string name="action_more">और विकल्प</string>
+    <string name="action_ok">ठीक है</string>
+
+    <!-- Brace states -->
+    <string name="brace_state_on">ब्रेस के साथ</string>
+    <string name="brace_state_off">ब्रेस के बिना</string>
+    <string name="state_paused">ट्रैकिंग रुकी है</string>
+    <string name="state_on_since">%1$s से ब्रेस के साथ</string>
+    <string name="state_off_since">%1$s से ब्रेस के बिना</string>
+    <string name="state_not_tracked">ट्रैक नहीं हुआ</string>
+
+    <!-- Main actions -->
+    <string name="action_put_on">ब्रेस पहनाएँ</string>
+    <string name="action_take_off">ब्रेस उतारें</string>
+    <string name="action_start_off">अभी ब्रेस के बिना</string>
+    <string name="action_forgot">बटन दबाना भूल गए?</string>
+    <string name="action_pause">ट्रैकिंग रोकें</string>
+    <string name="action_edit_today">आज का रिकॉर्ड बदलें</string>
+    <string name="snack_put_on">%1$s बजे से ब्रेस के साथ</string>
+    <string name="snack_taken_off">%1$s बजे से ब्रेस के बिना</string>
+    <string name="snack_reverted">बदलाव हटाया गया</string>
+    <string name="snack_paused">ट्रैकिंग रोक दी गई</string>
+
+    <!-- Today -->
+    <string name="today_can_stay_off">ब्रेस के बिना बाकी समय</string>
+    <string name="today_put_on_by">%1$s तक ब्रेस पहनाएँ</string>
+    <string name="today_put_on_by_tomorrow">कल %1$s बजे तक ब्रेस पहनाएँ</string>
+    <string name="today_over_limit">तय समय से ज़्यादा</string>
+    <string name="today_were_due">ब्रेस पहनाने का समय %1$s था</string>
+    <string name="today_were_due_yesterday">ब्रेस पहनाने का समय कल %1$s बजे था</string>
+    <string name="today_until_goal">आज के लक्ष्य तक बाकी</string>
+    <string name="today_goal_at">लक्ष्य %1$s पर पूरा होगा</string>
+    <string name="today_goal_at_tomorrow">लक्ष्य कल %1$s बजे पूरा होगा</string>
+    <string name="today_goal_done">आज का लक्ष्य पूरा हुआ</string>
+    <string name="today_paused_title">ट्रैकिंग रुकी हुई है</string>
+    <string name="today_paused_hint">जारी रखने के लिए नीचे कोई बटन दबाएँ।</string>
+    <!-- The four tile labels below share a narrow tile: keep them under about 10 characters. -->
+    <string name="today_tile_worn">ब्रेस के साथ</string>
+    <string name="today_tile_off">ब्रेस के बिना</string>
+    <string name="today_tile_to_goal">लक्ष्य तक</string>
+    <string name="today_tile_off_left">बाकी ब्रेक</string>
+    <string name="today_tile_goal">लक्ष्य</string>
+    <string name="today_card_title">आज की टाइमलाइन</string>
+    <string name="today_partial_note">आज का कुछ हिस्सा ट्रैक नहीं हुआ, इसलिए आज का लक्ष्य घटाकर %1$s कर दिया गया है।</string>
+    <string name="today_goal_chip">लक्ष्य: रोज़ %1$s</string>
+    <string name="legend_on">ब्रेस के साथ</string>
+    <string name="legend_off">ब्रेस के बिना</string>
+    <string name="legend_paused">ट्रैक नहीं हुआ</string>
+
+    <!-- Forgot to switch -->
+    <string name="forgot_title_put_on">आपने ब्रेस कितने बजे पहनाया?</string>
+    <string name="forgot_title_take_off">आपने ब्रेस कितने बजे उतारा?</string>
+    <string name="forgot_minutes_ago">%1$d मिनट पहले</string>
+    <string name="forgot_hour_ago">एक घंटा पहले</string>
+    <string name="forgot_pick_time">कोई और समय…</string>
+    <string name="forgot_error_before">समय आखिरी बदलाव (%1$s) के बाद का होना चाहिए।</string>
+    <string name="forgot_error_future">समय भविष्य का नहीं हो सकता।</string>
+    <string name="forgot_current_on">%1$s से ब्रेस के साथ।</string>
+    <string name="forgot_current_off">%1$s से ब्रेस के बिना।</string>
+    <string name="forgot_fix_put_on">ब्रेस पहनाने का समय ठीक करें</string>
+    <string name="forgot_fix_take_off">ब्रेस उतारने का समय ठीक करें</string>
+
+    <!-- Day detail -->
+    <string name="day_changes">बदलाव</string>
+    <string name="day_event_on">ब्रेस पहनाया</string>
+    <string name="day_event_off">ब्रेस उतारा</string>
+    <string name="day_event_paused">ट्रैकिंग रोकी</string>
+    <string name="day_continues_on">पिछले दिन से ब्रेस के साथ</string>
+    <string name="day_continues_off">पिछले दिन से ब्रेस के बिना</string>
+    <string name="day_no_changes">इस दिन कोई बदलाव नहीं।</string>
+    <string name="day_add_period">अवधि जोड़ें</string>
+    <string name="day_edit_change">बदलाव ठीक करें</string>
+    <string name="day_delete_change_q">यह बदलाव हटाएँ?</string>
+    <string name="day_error_order">समय %1$s और %2$s के बीच होना चाहिए।</string>
+    <string name="day_goal_met">लक्ष्य पूरा</string>
+    <string name="day_goal_missed">लक्ष्य पूरा नहीं</string>
+    <string name="day_in_progress">जारी है</string>
+    <string name="day_worn_of_goal">%2$s में से %1$s</string>
+    <string name="day_edit_hint">समय ठीक करने या हटाने के लिए किसी बदलाव पर टैप करें।</string>
+
+    <!-- Add period -->
+    <string name="period_title">अवधि जोड़ें</string>
+    <string name="period_hint">जैसे नहलाने का समय, जिसे दर्ज करना भूल गए थे।</string>
+    <string name="period_from">शुरू</string>
+    <string name="period_to">खत्म</string>
+    <string name="period_until_now">अभी तक</string>
+    <string name="period_error_range">खत्म होने का समय शुरू होने के बाद का होना चाहिए।</string>
+    <string name="period_error_future">अवधि भविष्य तक नहीं जा सकती।</string>
+
+    <!-- History -->
+    <string name="history_title">इतिहास</string>
+    <string name="history_week">पिछले 7 दिन</string>
+    <string name="history_average">औसत %1$s रोज़</string>
+    <plurals name="history_met">
+        <item quantity="one">%2$d में से %1$d दिन लक्ष्य पूरा हुआ</item>
+        <item quantity="other">%2$d में से %1$d दिन लक्ष्य पूरा हुआ</item>
+    </plurals>
+    <string name="history_not_enough">अभी पर्याप्त डेटा नहीं है – पहला पूरा दिन बीतने के बाद सारांश दिखेगा।</string>
+    <string name="history_two_weeks">पिछले 14 दिन</string>
+    <string name="history_days">दिन</string>
+    <string name="history_empty">अभी कुछ दर्ज नहीं हुआ।</string>
+    <string name="history_report">डॉक्टर के लिए रिपोर्ट</string>
+
+    <!-- Report -->
+    <string name="report_dialog_title">डॉक्टर के लिए रिपोर्ट</string>
+    <string name="report_dialog_text">रोज़ ब्रेस पहनने के समय की PDF बनाता है, जिसे आप भेज या प्रिंट कर सकते हैं।</string>
+    <plurals name="report_last_days">
+        <item quantity="one">पिछला %1$d दिन</item>
+        <item quantity="other">पिछले %1$d दिन</item>
+    </plurals>
+    <string name="report_share">रिपोर्ट शेयर करें</string>
+    <string name="report_title">ब्रेस पहनने की रिपोर्ट</string>
+    <string name="report_child">बच्चे का नाम: %1$s</string>
+    <string name="report_period">अवधि: %1$s – %2$s</string>
+    <string name="report_generated">बनाने की तारीख: %1$s</string>
+    <string name="report_col_date">तारीख</string>
+    <string name="report_col_worn">ब्रेस के साथ</string>
+    <string name="report_col_off">ब्रेस के बिना</string>
+    <string name="report_col_untracked">ट्रैक नहीं हुआ</string>
+    <string name="report_col_goal">लक्ष्य</string>
+    <string name="report_col_met">पूरा हुआ</string>
+    <string name="report_average">ब्रेस का औसत समय: %1$s रोज़</string>
+    <plurals name="report_met">
+        <item quantity="one">लक्ष्य पूरा हुआ: %2$d में से %1$d दिन</item>
+        <item quantity="other">लक्ष्य पूरा हुआ: %2$d में से %1$d दिन</item>
+    </plurals>
+    <string name="report_footer">यह रिपोर्ट Clubfoot Steps से बनी है, जो माता-पिता के लिए एक मुफ़्त ऐप है। यह कोई मेडिकल उपकरण नहीं है।</string>
+    <string name="report_yes">हाँ</string>
+    <string name="report_no">नहीं</string>
+    <string name="report_empty">इस अवधि में अभी कोई ट्रैक किया गया दिन नहीं है।</string>
+
+    <!-- Settings -->
+    <string name="settings_title">सेटिंग</string>
+    <string name="settings_child">बच्चा</string>
+    <string name="settings_child_name">नाम</string>
+    <string name="settings_child_name_hint">जैसे आन्या</string>
+    <string name="settings_not_set">सेट नहीं है</string>
+    <string name="settings_schedule">ब्रेस का शेड्यूल</string>
+    <string name="settings_goal">रोज़ का लक्ष्य</string>
+    <string name="settings_goal_value">रोज़ %1$s</string>
+    <string name="settings_day_start">नया दिन कब शुरू हो</string>
+    <string name="settings_day_start_desc">रोज़ की गिनती दोबारा कब शुरू हो। ज़्यादातर परिवारों के लिए आधी रात ठीक रहती है।</string>
+    <string name="settings_reminders">रिमाइंडर</string>
+    <string name="settings_remind_before">ब्रेक खत्म होने से पहले याद दिलाएँ</string>
+    <string name="settings_remind_off">बंद</string>
+    <string name="settings_remind_minutes">%1$d मिनट पहले</string>
+    <string name="settings_notify_limit">ब्रेस पहनाने का समय होने पर सूचना दें</string>
+    <string name="settings_ongoing">सूचना बार में उलटी गिनती</string>
+    <string name="settings_ongoing_desc">दिखाता है कि ब्रेस के बिना और कितना समय बचा है।</string>
+    <string name="settings_notifications_off">सूचनाएँ बंद हैं</string>
+    <string name="settings_notifications_off_desc">सूचनाओं की अनुमति दें, ताकि रिमाइंडर आप तक पहुँच सकें।</string>
+    <string name="settings_exact">रिमाइंडर देर से आ सकते हैं</string>
+    <string name="settings_exact_desc">“अलार्म और रिमाइंडर” की अनुमति दें, ताकि रिमाइंडर समय पर आएँ।</string>
+    <string name="settings_allow">अनुमति दें</string>
+    <string name="exact_prompt_title">बिल्कुल समय पर रिमाइंडर</string>
+    <string name="exact_prompt_text">Android रिमाइंडर में कुछ मिनट की देरी कर सकता है। “अलार्म और रिमाइंडर” की अनुमति दें, तो ऐप आपको ठीक उसी समय बताएगा जब ब्रेस वापस पहनाने का समय होगा।</string>
+    <string name="action_not_now">अभी नहीं</string>
+    <string name="settings_quick">क्विक ऐक्सेस</string>
+    <string name="settings_add_widget">होम स्क्रीन पर विजेट जोड़ें</string>
+    <string name="settings_add_widget_desc">उलटी गिनती और एक बटन, सीधे आपकी होम स्क्रीन पर।</string>
+    <string name="settings_add_tile">क्विक सेटिंग में टाइल जोड़ें</string>
+    <string name="settings_add_tile_desc">सूचना पैनल से ही ब्रेस की स्थिति बदलें।</string>
+    <string name="settings_add_tile_manual">दो बार नीचे स्वाइप करें, पेंसिल पर टैप करें और “ब्रेस” टाइल को अंदर खींचें।</string>
+    <string name="settings_appearance">रूप-रंग</string>
+    <string name="settings_theme">थीम</string>
+    <string name="theme_system">सिस्टम डिफ़ॉल्ट</string>
+    <string name="theme_light">हल्की</string>
+    <string name="theme_dark">गहरी</string>
+    <string name="settings_language">भाषा</string>
+    <string name="settings_language_desc">ऐप की भाषा सिस्टम सेटिंग में चुनें।</string>
+    <string name="settings_data">आपका डेटा</string>
+    <string name="settings_data_desc">सब कुछ इसी फ़ोन में रहता है। ऐप इंटरनेट का इस्तेमाल नहीं करता।</string>
+    <string name="settings_export_csv">टेबल एक्सपोर्ट करें (CSV)</string>
+    <string name="settings_backup">डेटा का बैकअप लें</string>
+    <string name="settings_backup_desc">एक फ़ाइल सेव करें, जिससे नए फ़ोन पर डेटा वापस लाया जा सके।</string>
+    <string name="settings_backup_done">बैकअप सेव हो गया</string>
+    <string name="settings_restore">बैकअप से वापस लाएँ</string>
+    <string name="settings_restore_q">सभी मौजूदा रिकॉर्ड और सेटिंग को बैकअप से बदल दें?</string>
+    <string name="settings_restore_done">डेटा वापस आ गया</string>
+    <string name="settings_restore_error">यह फ़ाइल Clubfoot Steps का बैकअप नहीं है।</string>
+    <string name="settings_delete_all">सारा डेटा हटाएँ</string>
+    <string name="settings_delete_all_q">सभी रिकॉर्ड और सेटिंग हटाएँ? इसे वापस नहीं किया जा सकता।</string>
+    <string name="settings_about">ऐप के बारे में</string>
+    <string name="settings_about_free">मुफ़्त, बिना विज्ञापन, बिना अकाउंट, ओपन सोर्स।</string>
+    <string name="settings_version">वर्शन %1$s</string>
+    <string name="settings_source">सोर्स कोड और सुझाव</string>
+    <string name="settings_privacy">निजता नीति</string>
+    <string name="settings_disclaimer">Clubfoot Steps ब्रेस के समय का हिसाब रखने में आपकी मदद करता है। यह कोई मेडिकल उपकरण नहीं है – हमेशा अपने ऑर्थोपेडिक डॉक्टर की सलाह मानें।</string>
+
+    <!-- Goal picker -->
+    <string name="goal_title">रोज़ का लक्ष्य</string>
+    <string name="goal_desc">रोज़ कितने घंटे ब्रेस पहनना है? अपने डॉक्टर की सलाह मानें।</string>
+    <string name="goal_custom">अपने हिसाब से</string>
+    <string name="goal_applies_from_today">नया लक्ष्य आज से लागू होगा। पिछले दिनों का लक्ष्य वही रहेगा जो उस समय था।</string>
+
+    <!-- Onboarding -->
+    <string name="onb_subtitle">क्लबफुट (टेढ़े पैर) वाले बच्चों के लिए आसान ब्रेस टाइमर</string>
+    <string name="onb_point_1">ब्रेस पहनाना और उतारना एक टैप में दर्ज करें।</string>
+    <string name="onb_point_2">हमेशा देखें कि आज ब्रेस के बिना और कितना समय बचा है।</string>
+    <string name="onb_point_3">मुफ़्त, बिना विज्ञापन और बिना अकाउंट। आपका डेटा आपके फ़ोन में ही रहता है।</string>
+    <string name="onb_start">शुरू करें</string>
+    <string name="onb_name_title">आपके बच्चे का नाम क्या है?</string>
+    <string name="onb_name_desc">ज़रूरी नहीं – नाम सिर्फ़ ऐप में दिखता है।</string>
+    <string name="onb_goal_title">रोज़ कितने घंटे?</string>
+    <string name="onb_goal_desc">शेड्यूल आपके ऑर्थोपेडिक डॉक्टर तय करते हैं – आमतौर पर शुरू में रोज़ 23 घंटे, फिर रात में और दिन की नींद के समय (12–14 घंटे)।</string>
+    <string name="onb_now_title">क्या अभी ब्रेस पहना हुआ है?</string>
+    <string name="onb_yes_on">हाँ, ब्रेस पहना है</string>
+    <string name="onb_no_off">नहीं, ब्रेस उतरा है</string>
+    <string name="onb_since">कब से</string>
+    <string name="onb_since_now">अभी से</string>
+    <string name="onb_since_hint">अगर आपको पता है कि कब से, तो उलटी गिनती शुरू से सही रहेगी।</string>
+    <string name="onb_finish">ट्रैकिंग शुरू करें</string>
+    <string name="onb_step">%2$d में से चरण %1$d</string>
+
+    <!-- Notifications -->
+    <string name="notif_channel_reminders">रिमाइंडर</string>
+    <string name="notif_channel_reminders_desc">ब्रेस वापस पहनाने का समय</string>
+    <string name="notif_channel_status">उलटी गिनती</string>
+    <string name="notif_channel_status_desc">ब्रेस के बिना समय की लगातार उलटी गिनती</string>
+    <string name="notif_reminder_title">%1$d मिनट में ब्रेस वापस पहनाएँ</string>
+    <string name="notif_reminder_text">आज का लक्ष्य पूरा करने के लिए %1$s तक ब्रेस पहनाएँ।</string>
+    <string name="notif_limit_title">ब्रेस पहनाने का समय हो गया</string>
+    <string name="notif_limit_text">तय ब्रेक खत्म हो गया।</string>
+    <string name="notif_limit_text_soon">ब्रेक %1$s बजे खत्म होगा।</string>
+    <string name="notif_status_title">%1$s से ब्रेस के बिना</string>
+    <string name="notif_status_text">%1$s तक ब्रेस पहनाएँ</string>
+    <string name="notif_status_over">तय समय %1$s बजे खत्म हो गया</string>
+    <string name="notif_action_put_on">ब्रेस पहनाएँ</string>
+
+    <!-- Widget and tile -->
+    <string name="widget_description">उलटी गिनती और तुरंत बटन के साथ ब्रेस की स्थिति</string>
+    <string name="widget_put_on">पहनाएँ</string>
+    <string name="widget_take_off">उतारें</string>
+    <string name="widget_goal_done">लक्ष्य पूरा ✓</string>
+    <string name="widget_until_goal">आज के लक्ष्य तक</string>
+    <string name="widget_by">%1$s तक पहनाएँ</string>
+    <string name="widget_over">तय समय से ज़्यादा</string>
+    <string name="widget_paused">ट्रैकिंग रुकी है</string>
+    <string name="widget_preview_caption">ब्रेस के बिना बाकी</string>
+    <string name="tile_label">ब्रेस</string>
+    <string name="tile_on">पहना है</string>
+    <string name="tile_off_until">उतरा · %1$s तक</string>
+    <string name="tile_paused">रुका है</string>
+</resources>

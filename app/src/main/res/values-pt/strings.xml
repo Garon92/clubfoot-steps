@@ -1,0 +1,270 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Navigation -->
+    <string name="nav_today">Hoje</string>
+    <string name="nav_history">Histórico</string>
+    <string name="nav_settings">Configurações</string>
+
+    <!-- Common -->
+    <string name="today">Hoje</string>
+    <string name="yesterday">Ontem</string>
+    <string name="yesterday_at">ontem às %1$s</string>
+    <string name="tomorrow_at">amanhã às %1$s</string>
+    <string name="duration_hm">%1$d h %2$d min</string>
+    <string name="duration_h">%1$d h</string>
+    <string name="duration_m">%1$d min</string>
+    <string name="action_save">Salvar</string>
+    <string name="action_cancel">Cancelar</string>
+    <string name="action_delete">Excluir</string>
+    <string name="action_done">Concluído</string>
+    <string name="action_continue">Continuar</string>
+    <string name="action_back">Voltar</string>
+    <string name="action_undo">Desfazer</string>
+    <string name="action_more">Mais opções</string>
+    <string name="action_ok">OK</string>
+
+    <!-- Brace states -->
+    <string name="brace_state_on">Com órtese</string>
+    <string name="brace_state_off">Sem órtese</string>
+    <string name="state_paused">Registro pausado</string>
+    <string name="state_on_since">Com órtese desde %1$s</string>
+    <string name="state_off_since">Sem órtese desde %1$s</string>
+    <string name="state_not_tracked">Sem registro</string>
+
+    <!-- Main actions -->
+    <string name="action_put_on">Colocar a órtese</string>
+    <string name="action_take_off">Tirar a órtese</string>
+    <string name="action_start_off">Está sem órtese agora</string>
+    <string name="action_forgot">Esqueceu de registrar?</string>
+    <string name="action_pause">Pausar o registro</string>
+    <string name="action_edit_today">Editar o dia de hoje</string>
+    <string name="snack_put_on">Órtese colocada às %1$s</string>
+    <string name="snack_taken_off">Órtese tirada às %1$s</string>
+    <string name="snack_reverted">Alteração removida</string>
+    <string name="snack_paused">Registro pausado</string>
+
+    <!-- Today -->
+    <string name="today_can_stay_off">Ainda pode ficar sem órtese</string>
+    <string name="today_put_on_by">Coloque até as %1$s</string>
+    <string name="today_put_on_by_tomorrow">Coloque amanhã até as %1$s</string>
+    <string name="today_over_limit">Passou do tempo previsto</string>
+    <string name="today_were_due">Era para colocar às %1$s</string>
+    <string name="today_were_due_yesterday">Era para colocar ontem às %1$s</string>
+    <string name="today_until_goal">Até a meta de hoje</string>
+    <string name="today_goal_at">A meta será cumprida às %1$s</string>
+    <string name="today_goal_at_tomorrow">A meta será cumprida amanhã às %1$s</string>
+    <string name="today_goal_done">Meta de hoje cumprida</string>
+    <string name="today_paused_title">O registro está pausado</string>
+    <string name="today_paused_hint">Toque em um botão abaixo para continuar.</string>
+    <!-- The four tile labels below share a narrow tile: keep them under about 10 characters. -->
+    <string name="today_tile_worn">Com órtese</string>
+    <string name="today_tile_off">Sem órtese</string>
+    <string name="today_tile_to_goal">Até a meta</string>
+    <string name="today_tile_off_left">Folga</string>
+    <string name="today_tile_goal">Meta</string>
+    <string name="today_card_title">Linha do tempo de hoje</string>
+    <string name="today_partial_note">Parte do dia de hoje não foi registrada, então a meta de hoje foi reduzida proporcionalmente para %1$s.</string>
+    <string name="today_goal_chip">Meta: %1$s por dia</string>
+    <string name="legend_on">Com órtese</string>
+    <string name="legend_off">Sem órtese</string>
+    <string name="legend_paused">Sem registro</string>
+
+    <!-- Forgot to switch -->
+    <string name="forgot_title_put_on">Quando você colocou a órtese?</string>
+    <string name="forgot_title_take_off">Quando você tirou a órtese?</string>
+    <string name="forgot_minutes_ago">Há %1$d min</string>
+    <string name="forgot_hour_ago">Há 1 hora</string>
+    <string name="forgot_pick_time">Outro horário…</string>
+    <string name="forgot_error_before">Precisa ser depois da última alteração (%1$s).</string>
+    <string name="forgot_error_future">Não pode ser no futuro.</string>
+    <string name="forgot_current_on">Com órtese desde %1$s.</string>
+    <string name="forgot_current_off">Sem órtese desde %1$s.</string>
+    <string name="forgot_fix_put_on">Corrigir quando foi colocada</string>
+    <string name="forgot_fix_take_off">Corrigir quando foi tirada</string>
+
+    <!-- Day detail -->
+    <string name="day_changes">Alterações</string>
+    <string name="day_event_on">Órtese colocada</string>
+    <string name="day_event_off">Órtese tirada</string>
+    <string name="day_event_paused">Registro pausado</string>
+    <string name="day_continues_on">Com órtese desde o dia anterior</string>
+    <string name="day_continues_off">Sem órtese desde o dia anterior</string>
+    <string name="day_no_changes">Nenhuma alteração neste dia.</string>
+    <string name="day_add_period">Adicionar período</string>
+    <string name="day_edit_change">Editar alteração</string>
+    <string name="day_delete_change_q">Excluir esta alteração?</string>
+    <string name="day_error_order">O horário precisa estar entre %1$s e %2$s.</string>
+    <string name="day_goal_met">Meta cumprida</string>
+    <string name="day_goal_missed">Meta não cumprida</string>
+    <string name="day_in_progress">Em andamento</string>
+    <string name="day_worn_of_goal">%1$s de %2$s</string>
+    <string name="day_edit_hint">Toque em uma alteração para corrigir o horário ou excluí-la.</string>
+
+    <!-- Add period -->
+    <string name="period_title">Adicionar período</string>
+    <string name="period_hint">Por exemplo, um banho que você esqueceu de registrar.</string>
+    <string name="period_from">De</string>
+    <string name="period_to">Até</string>
+    <string name="period_until_now">Até agora</string>
+    <string name="period_error_range">O fim precisa ser depois do início.</string>
+    <string name="period_error_future">O período não pode ir além de agora.</string>
+
+    <!-- History -->
+    <string name="history_title">Histórico</string>
+    <string name="history_week">Últimos 7 dias</string>
+    <string name="history_average">Média de %1$s por dia</string>
+    <plurals name="history_met">
+        <item quantity="one">Meta cumprida em %1$d de %2$d dia</item>
+        <item quantity="many">Meta cumprida em %1$d de %2$d de dias</item>
+        <item quantity="other">Meta cumprida em %1$d de %2$d dias</item>
+    </plurals>
+    <string name="history_not_enough">Ainda não há dados suficientes – o resumo aparece depois do primeiro dia completo.</string>
+    <string name="history_two_weeks">Últimos 14 dias</string>
+    <string name="history_days">Dias</string>
+    <string name="history_empty">Nada registrado ainda.</string>
+    <string name="history_report">Relatório para o médico</string>
+
+    <!-- Report -->
+    <string name="report_dialog_title">Relatório para o médico</string>
+    <string name="report_dialog_text">Cria um PDF com o tempo de uso de cada dia, para enviar ou imprimir.</string>
+    <plurals name="report_last_days">
+        <item quantity="one">Último %1$d dia</item>
+        <item quantity="many">Últimos %1$d de dias</item>
+        <item quantity="other">Últimos %1$d dias</item>
+    </plurals>
+    <string name="report_share">Compartilhar relatório</string>
+    <string name="report_title">Relatório de uso da órtese</string>
+    <string name="report_child">Criança: %1$s</string>
+    <string name="report_period">Período: %1$s – %2$s</string>
+    <string name="report_generated">Criado em %1$s</string>
+    <string name="report_col_date">Data</string>
+    <string name="report_col_worn">Com órtese</string>
+    <string name="report_col_off">Sem órtese</string>
+    <string name="report_col_untracked">Sem registro</string>
+    <string name="report_col_goal">Meta</string>
+    <string name="report_col_met">Cumprida</string>
+    <string name="report_average">Uso médio: %1$s por dia</string>
+    <plurals name="report_met">
+        <item quantity="one">Meta cumprida: %1$d de %2$d dia</item>
+        <item quantity="many">Meta cumprida: %1$d de %2$d de dias</item>
+        <item quantity="other">Meta cumprida: %1$d de %2$d dias</item>
+    </plurals>
+    <string name="report_footer">Criado com o Clubfoot Steps, um app gratuito para pais e mães. Não é um dispositivo médico.</string>
+    <string name="report_yes">sim</string>
+    <string name="report_no">não</string>
+    <string name="report_empty">Ainda não há dias registrados neste período.</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Configurações</string>
+    <string name="settings_child">Criança</string>
+    <string name="settings_child_name">Nome</string>
+    <string name="settings_child_name_hint">ex.: Emma</string>
+    <string name="settings_not_set">Não definido</string>
+    <string name="settings_schedule">Rotina de uso</string>
+    <string name="settings_goal">Meta diária</string>
+    <string name="settings_goal_value">%1$s por dia</string>
+    <string name="settings_day_start">O novo dia começa às</string>
+    <string name="settings_day_start_desc">Quando a contagem diária recomeça. A meia-noite funciona para a maioria das famílias.</string>
+    <string name="settings_reminders">Lembretes</string>
+    <string name="settings_remind_before">Lembrar antes do fim da pausa</string>
+    <string name="settings_remind_off">Desativado</string>
+    <string name="settings_remind_minutes">%1$d min antes</string>
+    <string name="settings_notify_limit">Avisar quando for hora de colocar a órtese</string>
+    <string name="settings_ongoing">Contagem regressiva na barra de notificações</string>
+    <string name="settings_ongoing_desc">Mostra por quanto tempo ainda pode ficar sem órtese.</string>
+    <string name="settings_notifications_off">As notificações estão desativadas</string>
+    <string name="settings_notifications_off_desc">Permita as notificações para receber os lembretes.</string>
+    <string name="settings_exact">Os lembretes podem chegar atrasados</string>
+    <string name="settings_exact_desc">Permita “Alarmes e lembretes” para que cheguem na hora certa.</string>
+    <string name="settings_allow">Permitir</string>
+    <string name="exact_prompt_title">Lembretes na hora certa</string>
+    <string name="exact_prompt_text">O Android pode atrasar os lembretes em alguns minutos. Permita “Alarmes e lembretes” e o app vai avisar você exatamente na hora de colocar a órtese de novo.</string>
+    <string name="action_not_now">Agora não</string>
+    <string name="settings_quick">Acesso rápido</string>
+    <string name="settings_add_widget">Adicionar widget à tela inicial</string>
+    <string name="settings_add_widget_desc">Contagem regressiva e um botão direto na tela inicial.</string>
+    <string name="settings_add_tile">Adicionar bloco às Configurações rápidas</string>
+    <string name="settings_add_tile_desc">Registre quando colocar e tirar a órtese direto da barra de notificações.</string>
+    <string name="settings_add_tile_manual">Deslize para baixo duas vezes, toque no lápis e arraste o bloco “Órtese”.</string>
+    <string name="settings_appearance">Aparência</string>
+    <string name="settings_theme">Tema</string>
+    <string name="theme_system">Padrão do sistema</string>
+    <string name="theme_light">Claro</string>
+    <string name="theme_dark">Escuro</string>
+    <string name="settings_language">Idioma</string>
+    <string name="settings_language_desc">Escolha o idioma do app nas configurações do sistema.</string>
+    <string name="settings_data">Seus dados</string>
+    <string name="settings_data_desc">Tudo fica neste celular. O app não tem acesso à internet.</string>
+    <string name="settings_export_csv">Exportar tabela (CSV)</string>
+    <string name="settings_backup">Fazer backup dos dados</string>
+    <string name="settings_backup_desc">Salva um arquivo que você pode restaurar em um celular novo.</string>
+    <string name="settings_backup_done">Backup salvo</string>
+    <string name="settings_restore">Restaurar backup</string>
+    <string name="settings_restore_q">Substituir todos os registros e configurações atuais pelo backup?</string>
+    <string name="settings_restore_done">Dados restaurados</string>
+    <string name="settings_restore_error">Este arquivo não é um backup do Clubfoot Steps.</string>
+    <string name="settings_delete_all">Excluir todos os dados</string>
+    <string name="settings_delete_all_q">Excluir todos os registros e configurações? Não é possível desfazer.</string>
+    <string name="settings_about">Sobre</string>
+    <string name="settings_about_free">Gratuito, sem anúncios, sem conta, código aberto.</string>
+    <string name="settings_version">Versão %1$s</string>
+    <string name="settings_source">Código-fonte e feedback</string>
+    <string name="settings_privacy">Política de privacidade</string>
+    <string name="settings_disclaimer">O Clubfoot Steps ajuda você a acompanhar o tempo de uso da órtese. Não é um dispositivo médico – siga sempre as orientações do ortopedista.</string>
+
+    <!-- Goal picker -->
+    <string name="goal_title">Meta diária</string>
+    <string name="goal_desc">Quantas horas por dia a órtese deve ser usada? Siga a orientação do médico.</string>
+    <string name="goal_custom">Personalizada</string>
+    <string name="goal_applies_from_today">A nova meta vale a partir de hoje. Os dias anteriores mantêm a meta que tinham.</string>
+
+    <!-- Onboarding -->
+    <string name="onb_subtitle">Um timer simples de órtese para crianças com pé torto</string>
+    <string name="onb_point_1">Registre com um toque quando colocar e tirar a órtese.</string>
+    <string name="onb_point_2">Veja sempre por quanto tempo ainda pode ficar sem órtese hoje.</string>
+    <string name="onb_point_3">Gratuito, sem anúncios, sem conta. Seus dados ficam no seu celular.</string>
+    <string name="onb_start">Começar</string>
+    <string name="onb_name_title">Qual é o nome do seu filho ou filha?</string>
+    <string name="onb_name_desc">Opcional – aparece só no app.</string>
+    <string name="onb_goal_title">Quantas horas por dia?</string>
+    <string name="onb_goal_desc">Quem define a rotina é o ortopedista – geralmente 23 horas por dia no início e, depois, à noite e nas sonecas (12–14 horas).</string>
+    <string name="onb_now_title">Está com a órtese agora?</string>
+    <string name="onb_yes_on">Sim, com órtese</string>
+    <string name="onb_no_off">Não, sem órtese</string>
+    <string name="onb_since">Desde quando?</string>
+    <string name="onb_since_now">Agora mesmo</string>
+    <string name="onb_since_hint">Se você souber desde quando, a contagem regressiva fica certa desde o início.</string>
+    <string name="onb_finish">Começar a registrar</string>
+    <string name="onb_step">Passo %1$d de %2$d</string>
+
+    <!-- Notifications -->
+    <string name="notif_channel_reminders">Lembretes</string>
+    <string name="notif_channel_reminders_desc">Quando colocar a órtese de novo</string>
+    <string name="notif_channel_status">Contagem regressiva</string>
+    <string name="notif_channel_status_desc">Contagem regressiva contínua enquanto está sem órtese</string>
+    <string name="notif_reminder_title">Órtese de volta em %1$d min</string>
+    <string name="notif_reminder_text">Coloque até as %1$s para cumprir a meta de hoje.</string>
+    <string name="notif_limit_title">Hora de colocar a órtese</string>
+    <string name="notif_limit_text">A pausa prevista terminou.</string>
+    <string name="notif_limit_text_soon">A pausa termina às %1$s.</string>
+    <string name="notif_status_title">Sem órtese desde %1$s</string>
+    <string name="notif_status_text">Coloque até as %1$s</string>
+    <string name="notif_status_over">O tempo previsto terminou às %1$s</string>
+    <string name="notif_action_put_on">Colocar a órtese</string>
+
+    <!-- Widget and tile -->
+    <string name="widget_description">Estado da órtese com contagem regressiva e botão rápido</string>
+    <string name="widget_put_on">Colocar</string>
+    <string name="widget_take_off">Tirar</string>
+    <string name="widget_goal_done">Meta batida ✓</string>
+    <string name="widget_until_goal">até a meta de hoje</string>
+    <string name="widget_by">colocar às %1$s</string>
+    <string name="widget_over">passou do tempo</string>
+    <string name="widget_paused">Pausado</string>
+    <string name="widget_preview_caption">pode ficar sem órtese</string>
+    <string name="tile_label">Órtese</string>
+    <string name="tile_on">Colocada</string>
+    <string name="tile_off_until">Colocar às %1$s</string>
+    <string name="tile_paused">Pausado</string>
+</resources>

@@ -1,0 +1,264 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Navigation -->
+    <string name="nav_today">Hari ini</string>
+    <string name="nav_history">Riwayat</string>
+    <string name="nav_settings">Setelan</string>
+
+    <!-- Common -->
+    <string name="today">Hari ini</string>
+    <string name="yesterday">Kemarin</string>
+    <string name="yesterday_at">kemarin %1$s</string>
+    <string name="tomorrow_at">besok %1$s</string>
+    <string name="duration_hm">%1$d j %2$d mnt</string>
+    <string name="duration_h">%1$d j</string>
+    <string name="duration_m">%1$d mnt</string>
+    <string name="action_save">Simpan</string>
+    <string name="action_cancel">Batal</string>
+    <string name="action_delete">Hapus</string>
+    <string name="action_done">Selesai</string>
+    <string name="action_continue">Lanjut</string>
+    <string name="action_back">Kembali</string>
+    <string name="action_undo">Urungkan</string>
+    <string name="action_more">Opsi lainnya</string>
+    <string name="action_ok">Oke</string>
+
+    <!-- Brace states -->
+    <string name="brace_state_on">Brace terpasang</string>
+    <string name="brace_state_off">Brace dilepas</string>
+    <string name="state_paused">Pencatatan dijeda</string>
+    <string name="state_on_since">Brace terpasang sejak %1$s</string>
+    <string name="state_off_since">Brace dilepas sejak %1$s</string>
+    <string name="state_not_tracked">Tidak dicatat</string>
+
+    <!-- Main actions -->
+    <string name="action_put_on">Pasang brace</string>
+    <string name="action_take_off">Lepas brace</string>
+    <string name="action_start_off">Sekarang sedang dilepas</string>
+    <string name="action_forgot">Lupa mencatat?</string>
+    <string name="action_pause">Jeda pencatatan</string>
+    <string name="action_edit_today">Edit catatan hari ini</string>
+    <string name="snack_put_on">Brace dipasang pukul %1$s</string>
+    <string name="snack_taken_off">Brace dilepas pukul %1$s</string>
+    <string name="snack_reverted">Perubahan tadi dibatalkan</string>
+    <string name="snack_paused">Pencatatan dijeda</string>
+
+    <!-- Today -->
+    <string name="today_can_stay_off">Boleh dilepas selama</string>
+    <string name="today_put_on_by">Pasang lagi paling lambat %1$s</string>
+    <string name="today_put_on_by_tomorrow">Pasang lagi paling lambat besok pukul %1$s</string>
+    <string name="today_over_limit">Melewati waktu yang direncanakan</string>
+    <string name="today_were_due">Seharusnya dipasang paling lambat %1$s</string>
+    <string name="today_were_due_yesterday">Seharusnya dipasang paling lambat kemarin pukul %1$s</string>
+    <string name="today_until_goal">Menuju target hari ini</string>
+    <string name="today_goal_at">Target tercapai pada %1$s</string>
+    <string name="today_goal_at_tomorrow">Target tercapai besok pukul %1$s</string>
+    <string name="today_goal_done">Target hari ini tercapai</string>
+    <string name="today_paused_title">Pencatatan sedang dijeda</string>
+    <string name="today_paused_hint">Tekan salah satu tombol di bawah untuk melanjutkan.</string>
+    <!-- The four tile labels below share a narrow tile: keep them under about 10 characters. -->
+    <string name="today_tile_worn">Terpasang</string>
+    <string name="today_tile_off">Dilepas</string>
+    <string name="today_tile_to_goal">Sisa target</string>
+    <string name="today_tile_off_left">Boleh lepas</string>
+    <string name="today_tile_goal">Target</string>
+    <string name="today_card_title">Linimasa hari ini</string>
+    <string name="today_partial_note">Sebagian hari ini tidak dicatat, jadi target hari ini dikurangi menjadi %1$s.</string>
+    <string name="today_goal_chip">Target %1$s sehari</string>
+    <string name="legend_on">Terpasang</string>
+    <string name="legend_off">Dilepas</string>
+    <string name="legend_paused">Tidak dicatat</string>
+
+    <!-- Forgot to switch -->
+    <string name="forgot_title_put_on">Kapan brace dipasang?</string>
+    <string name="forgot_title_take_off">Kapan brace dilepas?</string>
+    <string name="forgot_minutes_ago">%1$d mnt lalu</string>
+    <string name="forgot_hour_ago">1 jam lalu</string>
+    <string name="forgot_pick_time">Waktu lain…</string>
+    <string name="forgot_error_before">Waktunya harus setelah perubahan terakhir (%1$s).</string>
+    <string name="forgot_error_future">Waktunya tidak boleh di masa mendatang.</string>
+    <string name="forgot_current_on">Brace terpasang sejak %1$s.</string>
+    <string name="forgot_current_off">Brace dilepas sejak %1$s.</string>
+    <string name="forgot_fix_put_on">Koreksi waktu pasang</string>
+    <string name="forgot_fix_take_off">Koreksi waktu lepas</string>
+
+    <!-- Day detail -->
+    <string name="day_changes">Perubahan</string>
+    <string name="day_event_on">Dipasang</string>
+    <string name="day_event_off">Dilepas</string>
+    <string name="day_event_paused">Pencatatan dijeda</string>
+    <string name="day_continues_on">Terpasang sejak hari sebelumnya</string>
+    <string name="day_continues_off">Dilepas sejak hari sebelumnya</string>
+    <string name="day_no_changes">Tidak ada perubahan pada hari tersebut.</string>
+    <string name="day_add_period">Tambah periode</string>
+    <string name="day_edit_change">Edit perubahan</string>
+    <string name="day_delete_change_q">Hapus perubahan ini?</string>
+    <string name="day_error_order">Waktunya harus antara %1$s dan %2$s.</string>
+    <string name="day_goal_met">Target tercapai</string>
+    <string name="day_goal_missed">Target tidak tercapai</string>
+    <string name="day_in_progress">Sedang berjalan</string>
+    <string name="day_worn_of_goal">%1$s dari %2$s</string>
+    <string name="day_edit_hint">Ketuk perubahan untuk mengoreksi waktunya atau menghapusnya.</string>
+
+    <!-- Add period -->
+    <string name="period_title">Tambah periode</string>
+    <string name="period_hint">Misalnya waktu mandi yang lupa dicatat.</string>
+    <string name="period_from">Dari</string>
+    <string name="period_to">Sampai</string>
+    <string name="period_until_now">Sampai sekarang</string>
+    <string name="period_error_range">Waktu selesai harus setelah waktu mulai.</string>
+    <string name="period_error_future">Periode tidak boleh berlanjut ke masa mendatang.</string>
+
+    <!-- History -->
+    <string name="history_title">Riwayat</string>
+    <string name="history_week">7 hari terakhir</string>
+    <string name="history_average">Rata-rata %1$s sehari</string>
+    <plurals name="history_met">
+        <item quantity="other">Target tercapai %1$d dari %2$d hari</item>
+    </plurals>
+    <string name="history_not_enough">Data belum cukup – ringkasan muncul setelah hari penuh pertama.</string>
+    <string name="history_two_weeks">14 hari terakhir</string>
+    <string name="history_days">Per hari</string>
+    <string name="history_empty">Belum ada catatan.</string>
+    <string name="history_report">Laporan untuk dokter</string>
+
+    <!-- Report -->
+    <string name="report_dialog_title">Laporan untuk dokter</string>
+    <string name="report_dialog_text">Membuat PDF berisi waktu pemakaian harian yang bisa Anda kirim atau cetak.</string>
+    <plurals name="report_last_days">
+        <item quantity="other">%1$d hari terakhir</item>
+    </plurals>
+    <string name="report_share">Bagikan laporan</string>
+    <string name="report_title">Laporan pemakaian brace</string>
+    <string name="report_child">Anak: %1$s</string>
+    <string name="report_period">Periode: %1$s – %2$s</string>
+    <string name="report_generated">Dibuat pada %1$s</string>
+    <string name="report_col_date">Tanggal</string>
+    <string name="report_col_worn">Terpasang</string>
+    <string name="report_col_off">Dilepas</string>
+    <string name="report_col_untracked">Tidak dicatat</string>
+    <string name="report_col_goal">Target</string>
+    <string name="report_col_met">Tercapai</string>
+    <string name="report_average">Rata-rata pemakaian: %1$s sehari</string>
+    <plurals name="report_met">
+        <item quantity="other">Target tercapai: %1$d dari %2$d hari</item>
+    </plurals>
+    <string name="report_footer">Dibuat dengan Clubfoot Steps, aplikasi gratis untuk orang tua. Bukan alat kesehatan.</string>
+    <string name="report_yes">ya</string>
+    <string name="report_no">tidak</string>
+    <string name="report_empty">Belum ada hari yang dicatat dalam periode ini.</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Setelan</string>
+    <string name="settings_child">Anak</string>
+    <string name="settings_child_name">Nama</string>
+    <string name="settings_child_name_hint">mis. Aisyah</string>
+    <string name="settings_not_set">Belum diatur</string>
+    <string name="settings_schedule">Jadwal pemakaian</string>
+    <string name="settings_goal">Target harian</string>
+    <string name="settings_goal_value">%1$s sehari</string>
+    <string name="settings_day_start">Hari baru dimulai pukul</string>
+    <string name="settings_day_start_desc">Saat penghitungan harian dimulai lagi. Tengah malam cocok untuk sebagian besar keluarga.</string>
+    <string name="settings_reminders">Pengingat</string>
+    <string name="settings_remind_before">Ingatkan sebelum waktu lepas habis</string>
+    <string name="settings_remind_off">Nonaktif</string>
+    <string name="settings_remind_minutes">%1$d mnt sebelumnya</string>
+    <string name="settings_notify_limit">Beri tahu saat waktunya memasang brace</string>
+    <string name="settings_ongoing">Hitung mundur di bilah notifikasi</string>
+    <string name="settings_ongoing_desc">Menampilkan berapa lama lagi brace boleh dilepas.</string>
+    <string name="settings_notifications_off">Notifikasi nonaktif</string>
+    <string name="settings_notifications_off_desc">Izinkan notifikasi agar pengingat bisa sampai ke Anda.</string>
+    <string name="settings_exact">Pengingat mungkin terlambat</string>
+    <string name="settings_exact_desc">Izinkan “Alarm &amp; pengingat” agar pengingat datang tepat waktu.</string>
+    <string name="settings_allow">Izinkan</string>
+    <string name="exact_prompt_title">Pengingat tepat waktu</string>
+    <string name="exact_prompt_text">Android bisa menunda pengingat beberapa menit. Izinkan “Alarm &amp; pengingat”, dan aplikasi akan memberi tahu Anda tepat saat brace harus dipasang lagi.</string>
+    <string name="action_not_now">Lain kali</string>
+    <string name="settings_quick">Akses cepat</string>
+    <string name="settings_add_widget">Tambahkan widget layar utama</string>
+    <string name="settings_add_widget_desc">Hitung mundur dan tombol langsung di layar utama.</string>
+    <string name="settings_add_tile">Tambahkan kartu Setelan Cepat</string>
+    <string name="settings_add_tile_desc">Ganti status brace dari panel notifikasi.</string>
+    <string name="settings_add_tile_manual">Geser ke bawah dua kali dari atas layar, ketuk ikon pensil, lalu tarik kartu “Brace” ke dalam.</string>
+    <string name="settings_appearance">Tampilan</string>
+    <string name="settings_theme">Tema</string>
+    <string name="theme_system">Default sistem</string>
+    <string name="theme_light">Terang</string>
+    <string name="theme_dark">Gelap</string>
+    <string name="settings_language">Bahasa</string>
+    <string name="settings_language_desc">Pilih bahasa aplikasi di setelan sistem.</string>
+    <string name="settings_data">Data Anda</string>
+    <string name="settings_data_desc">Semua data tetap di ponsel ini. Aplikasi tidak memiliki akses internet.</string>
+    <string name="settings_export_csv">Ekspor tabel (CSV)</string>
+    <string name="settings_backup">Cadangkan data</string>
+    <string name="settings_backup_desc">Simpan file yang bisa dipulihkan di ponsel baru.</string>
+    <string name="settings_backup_done">Cadangan disimpan</string>
+    <string name="settings_restore">Pulihkan dari cadangan</string>
+    <string name="settings_restore_q">Ganti semua catatan dan setelan saat ini dengan cadangan?</string>
+    <string name="settings_restore_done">Data dipulihkan</string>
+    <string name="settings_restore_error">File ini bukan cadangan Clubfoot Steps.</string>
+    <string name="settings_delete_all">Hapus semua data</string>
+    <string name="settings_delete_all_q">Hapus semua catatan dan setelan? Tindakan ini tidak bisa diurungkan.</string>
+    <string name="settings_about">Tentang</string>
+    <string name="settings_about_free">Gratis, tanpa iklan, tanpa akun, open source.</string>
+    <string name="settings_version">Versi %1$s</string>
+    <string name="settings_source">Kode sumber dan masukan</string>
+    <string name="settings_privacy">Kebijakan privasi</string>
+    <string name="settings_disclaimer">Clubfoot Steps membantu Anda mencatat waktu pemakaian brace. Aplikasi ini bukan alat kesehatan – selalu ikuti petunjuk dokter ortopedi Anda.</string>
+
+    <!-- Goal picker -->
+    <string name="goal_title">Target harian</string>
+    <string name="goal_desc">Berapa jam sehari brace harus dipakai? Ikuti saran dokter Anda.</string>
+    <string name="goal_custom">Kustom</string>
+    <string name="goal_applies_from_today">Target baru berlaku mulai hari ini. Hari-hari sebelumnya tetap memakai target yang lama.</string>
+
+    <!-- Onboarding -->
+    <string name="onb_subtitle">Timer brace sederhana untuk anak dengan kaki pengkor</string>
+    <string name="onb_point_1">Catat saat brace dipasang dan dilepas dengan sekali ketuk.</string>
+    <string name="onb_point_2">Selalu tahu berapa lama lagi brace boleh dilepas hari ini.</string>
+    <string name="onb_point_3">Gratis, tanpa iklan, tanpa akun. Data Anda tetap di ponsel Anda.</string>
+    <string name="onb_start">Mulai</string>
+    <string name="onb_name_title">Siapa nama anak Anda?</string>
+    <string name="onb_name_desc">Opsional – hanya ditampilkan di aplikasi.</string>
+    <string name="onb_goal_title">Berapa jam sehari?</string>
+    <string name="onb_goal_desc">Jadwalnya ditentukan dokter ortopedi Anda – biasanya 23 jam sehari di awal, lalu saat tidur malam dan tidur siang (12–14 jam).</string>
+    <string name="onb_now_title">Apakah brace sedang terpasang?</string>
+    <string name="onb_yes_on">Ya, terpasang</string>
+    <string name="onb_no_off">Tidak, sedang dilepas</string>
+    <string name="onb_since">Sejak kapan</string>
+    <string name="onb_since_now">Baru saja</string>
+    <string name="onb_since_hint">Jika Anda tahu waktunya, hitung mundurnya tepat sejak awal.</string>
+    <string name="onb_finish">Mulai mencatat</string>
+    <string name="onb_step">Langkah %1$d dari %2$d</string>
+
+    <!-- Notifications -->
+    <string name="notif_channel_reminders">Pengingat</string>
+    <string name="notif_channel_reminders_desc">Kapan brace harus dipasang lagi</string>
+    <string name="notif_channel_status">Hitung mundur</string>
+    <string name="notif_channel_status_desc">Hitung mundur selama brace dilepas</string>
+    <string name="notif_reminder_title">Pasang brace lagi dalam %1$d menit</string>
+    <string name="notif_reminder_text">Pasang paling lambat pukul %1$s agar target hari ini tercapai.</string>
+    <string name="notif_limit_title">Waktunya memasang brace</string>
+    <string name="notif_limit_text">Waktu lepas yang direncanakan sudah habis.</string>
+    <string name="notif_limit_text_soon">Waktu lepas berakhir pukul %1$s.</string>
+    <string name="notif_status_title">Brace dilepas sejak %1$s</string>
+    <string name="notif_status_text">Pasang paling lambat pukul %1$s</string>
+    <string name="notif_status_over">Waktu yang direncanakan berakhir pukul %1$s</string>
+    <string name="notif_action_put_on">Pasang</string>
+
+    <!-- Widget and tile -->
+    <string name="widget_description">Status brace dengan hitung mundur dan tombol cepat</string>
+    <string name="widget_put_on">Pasang</string>
+    <string name="widget_take_off">Lepas</string>
+    <string name="widget_goal_done">Target tercapai ✓</string>
+    <string name="widget_until_goal">menuju target hari ini</string>
+    <string name="widget_by">pasang sebelum %1$s</string>
+    <string name="widget_over">melewati waktu rencana</string>
+    <string name="widget_paused">Dijeda</string>
+    <string name="widget_preview_caption">boleh dilepas</string>
+    <string name="tile_label">Brace</string>
+    <string name="tile_on">Terpasang</string>
+    <string name="tile_off_until">Dilepas hingga %1$s</string>
+    <string name="tile_paused">Dijeda</string>
+</resources>

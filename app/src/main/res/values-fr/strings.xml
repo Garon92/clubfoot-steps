@@ -1,0 +1,270 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Navigation -->
+    <string name="nav_today">Aujourd’hui</string>
+    <string name="nav_history">Historique</string>
+    <string name="nav_settings">Paramètres</string>
+
+    <!-- Common -->
+    <string name="today">Aujourd’hui</string>
+    <string name="yesterday">Hier</string>
+    <string name="yesterday_at">hier à %1$s</string>
+    <string name="tomorrow_at">demain à %1$s</string>
+    <string name="duration_hm">%1$d h %2$d min</string>
+    <string name="duration_h">%1$d h</string>
+    <string name="duration_m">%1$d min</string>
+    <string name="action_save">Enregistrer</string>
+    <string name="action_cancel">Annuler</string>
+    <string name="action_delete">Supprimer</string>
+    <string name="action_done">Terminé</string>
+    <string name="action_continue">Continuer</string>
+    <string name="action_back">Retour</string>
+    <string name="action_undo">Annuler</string>
+    <string name="action_more">Plus d’options</string>
+    <string name="action_ok">OK</string>
+
+    <!-- Brace states -->
+    <string name="brace_state_on">Avec attelles</string>
+    <string name="brace_state_off">Sans attelles</string>
+    <string name="state_paused">Suivi en pause</string>
+    <string name="state_on_since">Avec attelles depuis %1$s</string>
+    <string name="state_off_since">Sans attelles depuis %1$s</string>
+    <string name="state_not_tracked">Non suivi</string>
+
+    <!-- Main actions -->
+    <string name="action_put_on">Mettre les attelles</string>
+    <string name="action_take_off">Enlever les attelles</string>
+    <string name="action_start_off">Sans attelles en ce moment</string>
+    <string name="action_forgot">Vous avez oublié d’appuyer ?</string>
+    <string name="action_pause">Mettre le suivi en pause</string>
+    <string name="action_edit_today">Modifier la journée</string>
+    <string name="snack_put_on">Attelles mises à %1$s</string>
+    <string name="snack_taken_off">Attelles enlevées à %1$s</string>
+    <string name="snack_reverted">Changement supprimé</string>
+    <string name="snack_paused">Suivi en pause</string>
+
+    <!-- Today -->
+    <string name="today_can_stay_off">Peut rester sans attelles</string>
+    <string name="today_put_on_by">À remettre avant %1$s</string>
+    <string name="today_put_on_by_tomorrow">À remettre demain avant %1$s</string>
+    <string name="today_over_limit">Temps prévu dépassé</string>
+    <string name="today_were_due">Il fallait les remettre à %1$s</string>
+    <string name="today_were_due_yesterday">Il fallait les remettre hier à %1$s</string>
+    <string name="today_until_goal">Jusqu’à l’objectif du jour</string>
+    <string name="today_goal_at">L’objectif sera atteint à %1$s</string>
+    <string name="today_goal_at_tomorrow">L’objectif sera atteint demain à %1$s</string>
+    <string name="today_goal_done">Objectif du jour atteint</string>
+    <string name="today_paused_title">Le suivi est en pause</string>
+    <string name="today_paused_hint">Appuyez sur un bouton ci-dessous pour continuer.</string>
+    <!-- The four tile labels below share a narrow tile: keep them under about 10 characters. -->
+    <string name="today_tile_worn">Portées</string>
+    <string name="today_tile_off">Sans</string>
+    <string name="today_tile_to_goal">À porter</string>
+    <string name="today_tile_off_left">Marge</string>
+    <string name="today_tile_goal">Objectif</string>
+    <string name="today_card_title">Déroulé de la journée</string>
+    <string name="today_partial_note">Une partie de la journée n’a pas été suivie, l’objectif du jour est donc ramené au prorata à %1$s.</string>
+    <string name="today_goal_chip">Objectif : %1$s par jour</string>
+    <string name="legend_on">Avec attelles</string>
+    <string name="legend_off">Sans</string>
+    <string name="legend_paused">Non suivi</string>
+
+    <!-- Forgot to switch -->
+    <string name="forgot_title_put_on">Quand avez-vous mis les attelles ?</string>
+    <string name="forgot_title_take_off">Quand avez-vous enlevé les attelles ?</string>
+    <string name="forgot_minutes_ago">Il y a %1$d min</string>
+    <string name="forgot_hour_ago">Il y a une heure</string>
+    <string name="forgot_pick_time">Autre heure…</string>
+    <string name="forgot_error_before">L’heure doit être après le dernier changement (%1$s).</string>
+    <string name="forgot_error_future">L’heure ne peut pas être dans le futur.</string>
+    <string name="forgot_current_on">Attelles en place depuis %1$s.</string>
+    <string name="forgot_current_off">Attelles enlevées depuis %1$s.</string>
+    <string name="forgot_fix_put_on">Corriger l’heure de mise en place</string>
+    <string name="forgot_fix_take_off">Corriger l’heure de retrait</string>
+
+    <!-- Day detail -->
+    <string name="day_changes">Changements</string>
+    <string name="day_event_on">Attelles mises</string>
+    <string name="day_event_off">Attelles enlevées</string>
+    <string name="day_event_paused">Suivi en pause</string>
+    <string name="day_continues_on">Avec attelles depuis la veille</string>
+    <string name="day_continues_off">Sans attelles depuis la veille</string>
+    <string name="day_no_changes">Aucun changement ce jour-là.</string>
+    <string name="day_add_period">Ajouter une période</string>
+    <string name="day_edit_change">Modifier ce changement</string>
+    <string name="day_delete_change_q">Supprimer ce changement ?</string>
+    <string name="day_error_order">L’heure doit être comprise entre %1$s et %2$s.</string>
+    <string name="day_goal_met">Objectif atteint</string>
+    <string name="day_goal_missed">Objectif non atteint</string>
+    <string name="day_in_progress">En cours</string>
+    <string name="day_worn_of_goal">%1$s sur %2$s</string>
+    <string name="day_edit_hint">Appuyez sur un changement pour corriger son heure ou le supprimer.</string>
+
+    <!-- Add period -->
+    <string name="period_title">Ajouter une période</string>
+    <string name="period_hint">Par exemple un bain que vous avez oublié de noter.</string>
+    <string name="period_from">De</string>
+    <string name="period_to">À</string>
+    <string name="period_until_now">Jusqu’à maintenant</string>
+    <string name="period_error_range">La fin doit être après le début.</string>
+    <string name="period_error_future">La période ne peut pas s’étendre dans le futur.</string>
+
+    <!-- History -->
+    <string name="history_title">Historique</string>
+    <string name="history_week">7 derniers jours</string>
+    <string name="history_average">Moyenne : %1$s par jour</string>
+    <plurals name="history_met">
+        <item quantity="one">Objectif atteint %1$d fois en %2$d jour</item>
+        <item quantity="many">Objectif atteint %1$d fois en %2$d de jours</item>
+        <item quantity="other">Objectif atteint %1$d fois en %2$d jours</item>
+    </plurals>
+    <string name="history_not_enough">Pas encore assez de données – le résumé apparaîtra après la première journée complète.</string>
+    <string name="history_two_weeks">14 derniers jours</string>
+    <string name="history_days">Jours</string>
+    <string name="history_empty">Rien n’a encore été enregistré.</string>
+    <string name="history_report">Rapport pour le médecin</string>
+
+    <!-- Report -->
+    <string name="report_dialog_title">Rapport pour le médecin</string>
+    <string name="report_dialog_text">Crée un PDF avec les temps de port quotidiens, à envoyer ou à imprimer.</string>
+    <plurals name="report_last_days">
+        <item quantity="one">%1$d dernier jour</item>
+        <item quantity="many">Derniers %1$d de jours</item>
+        <item quantity="other">%1$d derniers jours</item>
+    </plurals>
+    <string name="report_share">Partager le rapport</string>
+    <string name="report_title">Rapport de port des attelles</string>
+    <string name="report_child">Enfant : %1$s</string>
+    <string name="report_period">Période : %1$s – %2$s</string>
+    <string name="report_generated">Créé le %1$s</string>
+    <string name="report_col_date">Date</string>
+    <string name="report_col_worn">Avec attelles</string>
+    <string name="report_col_off">Sans</string>
+    <string name="report_col_untracked">Non suivi</string>
+    <string name="report_col_goal">Objectif</string>
+    <string name="report_col_met">Atteint</string>
+    <string name="report_average">Temps de port moyen : %1$s par jour</string>
+    <plurals name="report_met">
+        <item quantity="one">Objectif atteint : %1$d fois en %2$d jour</item>
+        <item quantity="many">Objectif atteint : %1$d fois en %2$d de jours</item>
+        <item quantity="other">Objectif atteint : %1$d fois en %2$d jours</item>
+    </plurals>
+    <string name="report_footer">Créé avec Clubfoot Steps, une appli gratuite pour les parents. Ce n’est pas un dispositif médical.</string>
+    <string name="report_yes">oui</string>
+    <string name="report_no">non</string>
+    <string name="report_empty">Aucun jour suivi pour l’instant sur cette période.</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Paramètres</string>
+    <string name="settings_child">Enfant</string>
+    <string name="settings_child_name">Prénom</string>
+    <string name="settings_child_name_hint">p. ex. Emma</string>
+    <string name="settings_not_set">Non renseigné</string>
+    <string name="settings_schedule">Programme de port</string>
+    <string name="settings_goal">Objectif quotidien</string>
+    <string name="settings_goal_value">%1$s par jour</string>
+    <string name="settings_day_start">La journée commence à</string>
+    <string name="settings_day_start_desc">Heure à laquelle le décompte quotidien repart à zéro. Minuit convient à la plupart des familles.</string>
+    <string name="settings_reminders">Rappels</string>
+    <string name="settings_remind_before">Rappel avant la fin de la pause</string>
+    <string name="settings_remind_off">Désactivé</string>
+    <string name="settings_remind_minutes">%1$d min avant</string>
+    <string name="settings_notify_limit">Prévenir quand il est temps de remettre les attelles</string>
+    <string name="settings_ongoing">Compte à rebours dans la barre de notifications</string>
+    <string name="settings_ongoing_desc">Indique combien de temps votre enfant peut encore rester sans attelles.</string>
+    <string name="settings_notifications_off">Les notifications sont désactivées</string>
+    <string name="settings_notifications_off_desc">Autorisez les notifications pour recevoir les rappels.</string>
+    <string name="settings_exact">Les rappels peuvent arriver en retard</string>
+    <string name="settings_exact_desc">Autorisez « Alarmes et rappels » pour qu’ils arrivent à l’heure.</string>
+    <string name="settings_allow">Autoriser</string>
+    <string name="exact_prompt_title">Des rappels à l’heure pile</string>
+    <string name="exact_prompt_text">Android peut retarder les rappels de quelques minutes. Autorisez « Alarmes et rappels » et l’application vous préviendra pile au moment de remettre les attelles.</string>
+    <string name="action_not_now">Pas maintenant</string>
+    <string name="settings_quick">Accès rapide</string>
+    <string name="settings_add_widget">Ajouter un widget à l’écran d’accueil</string>
+    <string name="settings_add_widget_desc">Compte à rebours et bouton directement sur l’écran d’accueil.</string>
+    <string name="settings_add_tile">Ajouter une vignette aux Réglages rapides</string>
+    <string name="settings_add_tile_desc">Noter la pose et le retrait depuis le volet des notifications.</string>
+    <string name="settings_add_tile_manual">Balayez deux fois vers le bas, appuyez sur le crayon et faites glisser la vignette « Attelles ».</string>
+    <string name="settings_appearance">Apparence</string>
+    <string name="settings_theme">Thème</string>
+    <string name="theme_system">Selon le système</string>
+    <string name="theme_light">Clair</string>
+    <string name="theme_dark">Sombre</string>
+    <string name="settings_language">Langue</string>
+    <string name="settings_language_desc">Choisissez la langue de l’application dans les paramètres du système.</string>
+    <string name="settings_data">Vos données</string>
+    <string name="settings_data_desc">Tout reste sur ce téléphone. L’application n’a pas accès à Internet.</string>
+    <string name="settings_export_csv">Exporter le tableau (CSV)</string>
+    <string name="settings_backup">Sauvegarder les données</string>
+    <string name="settings_backup_desc">Crée un fichier que vous pourrez restaurer sur un nouveau téléphone.</string>
+    <string name="settings_backup_done">Sauvegarde enregistrée</string>
+    <string name="settings_restore">Restaurer une sauvegarde</string>
+    <string name="settings_restore_q">Remplacer tous les enregistrements et paramètres actuels par la sauvegarde ?</string>
+    <string name="settings_restore_done">Données restaurées</string>
+    <string name="settings_restore_error">Ce fichier n’est pas une sauvegarde Clubfoot Steps.</string>
+    <string name="settings_delete_all">Supprimer toutes les données</string>
+    <string name="settings_delete_all_q">Supprimer tous les enregistrements et paramètres ? Cette action est irréversible.</string>
+    <string name="settings_about">À propos</string>
+    <string name="settings_about_free">Gratuite, sans publicité, sans compte, open source.</string>
+    <string name="settings_version">Version %1$s</string>
+    <string name="settings_source">Code source et avis</string>
+    <string name="settings_privacy">Politique de confidentialité</string>
+    <string name="settings_disclaimer">Clubfoot Steps vous aide à suivre le temps de port des attelles. Ce n’est pas un dispositif médical – suivez toujours les instructions de l’orthopédiste de votre enfant.</string>
+
+    <!-- Goal picker -->
+    <string name="goal_title">Objectif quotidien</string>
+    <string name="goal_desc">Combien d’heures par jour les attelles doivent-elles être portées ? Suivez l’avis de votre médecin.</string>
+    <string name="goal_custom">Personnalisé</string>
+    <string name="goal_applies_from_today">Le nouvel objectif s’applique à partir d’aujourd’hui. Les jours précédents gardent l’objectif qu’ils avaient.</string>
+
+    <!-- Onboarding -->
+    <string name="onb_subtitle">Un minuteur d’attelles tout simple pour les enfants nés avec un pied bot</string>
+    <string name="onb_point_1">Notez la pose et le retrait des attelles d’une seule touche.</string>
+    <string name="onb_point_2">Voyez à tout moment combien de temps votre enfant peut encore rester sans attelles aujourd’hui.</string>
+    <string name="onb_point_3">Gratuite, sans publicité, sans compte. Vos données restent sur votre téléphone.</string>
+    <string name="onb_start">Commencer</string>
+    <string name="onb_name_title">Comment s’appelle votre enfant ?</string>
+    <string name="onb_name_desc">Facultatif – le prénom n’apparaît que dans l’application.</string>
+    <string name="onb_goal_title">Combien d’heures par jour ?</string>
+    <string name="onb_goal_desc">C’est l’orthopédiste qui fixe le programme – en général 23 heures par jour au début, puis la nuit et pendant les siestes (12–14 heures).</string>
+    <string name="onb_now_title">Votre enfant porte-t-il ses attelles en ce moment ?</string>
+    <string name="onb_yes_on">Oui, avec attelles</string>
+    <string name="onb_no_off">Non, sans attelles</string>
+    <string name="onb_since">Depuis quand ?</string>
+    <string name="onb_since_now">À l’instant</string>
+    <string name="onb_since_hint">Si vous savez depuis quand, le compte à rebours sera juste dès le départ.</string>
+    <string name="onb_finish">Commencer le suivi</string>
+    <string name="onb_step">Étape %1$d sur %2$d</string>
+
+    <!-- Notifications -->
+    <string name="notif_channel_reminders">Rappels</string>
+    <string name="notif_channel_reminders_desc">Quand remettre les attelles</string>
+    <string name="notif_channel_status">Compte à rebours</string>
+    <string name="notif_channel_status_desc">Compte à rebours en continu tant que les attelles sont enlevées</string>
+    <string name="notif_reminder_title">Attelles à remettre dans %1$d min</string>
+    <string name="notif_reminder_text">Remettez-les avant %1$s pour atteindre l’objectif du jour.</string>
+    <string name="notif_limit_title">C’est l’heure de remettre les attelles</string>
+    <string name="notif_limit_text">La pause prévue est terminée.</string>
+    <string name="notif_limit_text_soon">La pause se termine à %1$s.</string>
+    <string name="notif_status_title">Sans attelles depuis %1$s</string>
+    <string name="notif_status_text">À remettre avant %1$s</string>
+    <string name="notif_status_over">Le temps prévu s’est terminé à %1$s</string>
+    <string name="notif_action_put_on">Mettre les attelles</string>
+
+    <!-- Widget and tile -->
+    <string name="widget_description">État des attelles avec compte à rebours et bouton rapide</string>
+    <string name="widget_put_on">Mettre</string>
+    <string name="widget_take_off">Enlever</string>
+    <string name="widget_goal_done">Objectif ✓</string>
+    <string name="widget_until_goal">jusqu’à l’objectif</string>
+    <string name="widget_by">remettre à %1$s</string>
+    <string name="widget_over">temps prévu dépassé</string>
+    <string name="widget_paused">En pause</string>
+    <string name="widget_preview_caption">encore sans attelles</string>
+    <string name="tile_label">Attelles</string>
+    <string name="tile_on">Mises</string>
+    <string name="tile_off_until">Remettre à %1$s</string>
+    <string name="tile_paused">En pause</string>
+</resources>

@@ -35,7 +35,7 @@ CO APLIKACE UMÍ
 • Přehled pro lékaře v PDF za 7 až 90 dní – pošlete ho e-mailem nebo vytisknete.
 • Záloha do souboru a obnova na novém telefonu, export do tabulky (CSV).
 • Pozastavení sledování (nemoc, dny bez dlah), nastavitelný začátek dne, světlý i tmavý vzhled.
-• Čeština a angličtina.
+• Čeština, angličtina a dalších 35 jazyků.
 
 ZDARMA A BEZ SLEDOVÁNÍ
 • Úplně zdarma, bez reklam a bez nákupů v aplikaci.

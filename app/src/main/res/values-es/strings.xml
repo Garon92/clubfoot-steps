@@ -1,0 +1,270 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Navigation -->
+    <string name="nav_today">Hoy</string>
+    <string name="nav_history">Historial</string>
+    <string name="nav_settings">Ajustes</string>
+
+    <!-- Common -->
+    <string name="today">Hoy</string>
+    <string name="yesterday">Ayer</string>
+    <string name="yesterday_at">ayer a las %1$s</string>
+    <string name="tomorrow_at">mañana a las %1$s</string>
+    <string name="duration_hm">%1$d h %2$d min</string>
+    <string name="duration_h">%1$d h</string>
+    <string name="duration_m">%1$d min</string>
+    <string name="action_save">Guardar</string>
+    <string name="action_cancel">Cancelar</string>
+    <string name="action_delete">Eliminar</string>
+    <string name="action_done">Listo</string>
+    <string name="action_continue">Continuar</string>
+    <string name="action_back">Atrás</string>
+    <string name="action_undo">Deshacer</string>
+    <string name="action_more">Más opciones</string>
+    <string name="action_ok">Aceptar</string>
+
+    <!-- Brace states -->
+    <string name="brace_state_on">Con férula</string>
+    <string name="brace_state_off">Sin férula</string>
+    <string name="state_paused">Seguimiento en pausa</string>
+    <string name="state_on_since">Con férula desde %1$s</string>
+    <string name="state_off_since">Sin férula desde %1$s</string>
+    <string name="state_not_tracked">Sin registrar</string>
+
+    <!-- Main actions -->
+    <string name="action_put_on">Poner la férula</string>
+    <string name="action_take_off">Quitar la férula</string>
+    <string name="action_start_off">Ahora está sin férula</string>
+    <string name="action_forgot">¿Olvidaste marcar el cambio?</string>
+    <string name="action_pause">Pausar el seguimiento</string>
+    <string name="action_edit_today">Editar el día de hoy</string>
+    <string name="snack_put_on">Férula puesta a las %1$s</string>
+    <string name="snack_taken_off">Férula quitada a las %1$s</string>
+    <string name="snack_reverted">Cambio eliminado</string>
+    <string name="snack_paused">Seguimiento en pausa</string>
+
+    <!-- Today -->
+    <string name="today_can_stay_off">Puede seguir sin férula</string>
+    <string name="today_put_on_by">Pónsela antes de las %1$s</string>
+    <string name="today_put_on_by_tomorrow">Pónsela mañana antes de las %1$s</string>
+    <string name="today_over_limit">Tiempo previsto superado</string>
+    <string name="today_were_due">Había que ponérsela a las %1$s</string>
+    <string name="today_were_due_yesterday">Había que ponérsela ayer a las %1$s</string>
+    <string name="today_until_goal">Hasta la meta de hoy</string>
+    <string name="today_goal_at">La meta se cumple a las %1$s</string>
+    <string name="today_goal_at_tomorrow">La meta se cumple mañana a las %1$s</string>
+    <string name="today_goal_done">Meta de hoy cumplida</string>
+    <string name="today_paused_title">El seguimiento está en pausa</string>
+    <string name="today_paused_hint">Toca un botón de abajo para continuar.</string>
+    <!-- The four tile labels below share a narrow tile: keep them under about 10 characters. -->
+    <string name="today_tile_worn">Con férula</string>
+    <string name="today_tile_off">Sin férula</string>
+    <string name="today_tile_to_goal">Por llevar</string>
+    <string name="today_tile_off_left">Margen</string>
+    <string name="today_tile_goal">Meta</string>
+    <string name="today_card_title">El día de hoy</string>
+    <string name="today_partial_note">Parte del día no se registró, así que la meta de hoy se reduce en proporción y queda en %1$s.</string>
+    <string name="today_goal_chip">Meta: %1$s al día</string>
+    <string name="legend_on">Con férula</string>
+    <string name="legend_off">Sin férula</string>
+    <string name="legend_paused">Sin registrar</string>
+
+    <!-- Forgot to switch -->
+    <string name="forgot_title_put_on">¿Cuándo le pusiste la férula?</string>
+    <string name="forgot_title_take_off">¿Cuándo le quitaste la férula?</string>
+    <string name="forgot_minutes_ago">Hace %1$d min</string>
+    <string name="forgot_hour_ago">Hace 1 hora</string>
+    <string name="forgot_pick_time">Otra hora…</string>
+    <string name="forgot_error_before">Tiene que ser después del último cambio (%1$s).</string>
+    <string name="forgot_error_future">No puede ser en el futuro.</string>
+    <string name="forgot_current_on">Lleva la férula puesta desde %1$s.</string>
+    <string name="forgot_current_off">Está sin férula desde %1$s.</string>
+    <string name="forgot_fix_put_on">Corregir la hora en que se la pusiste</string>
+    <string name="forgot_fix_take_off">Corregir la hora en que se la quitaste</string>
+
+    <!-- Day detail -->
+    <string name="day_changes">Cambios</string>
+    <string name="day_event_on">Férula puesta</string>
+    <string name="day_event_off">Férula quitada</string>
+    <string name="day_event_paused">Seguimiento en pausa</string>
+    <string name="day_continues_on">Con férula desde el día anterior</string>
+    <string name="day_continues_off">Sin férula desde el día anterior</string>
+    <string name="day_no_changes">Sin cambios este día.</string>
+    <string name="day_add_period">Añadir un periodo</string>
+    <string name="day_edit_change">Editar cambio</string>
+    <string name="day_delete_change_q">¿Eliminar este cambio?</string>
+    <string name="day_error_order">La hora tiene que estar entre %1$s y %2$s.</string>
+    <string name="day_goal_met">Meta cumplida</string>
+    <string name="day_goal_missed">Meta no cumplida</string>
+    <string name="day_in_progress">En curso</string>
+    <string name="day_worn_of_goal">%1$s de %2$s</string>
+    <string name="day_edit_hint">Toca un cambio para corregir su hora o eliminarlo.</string>
+
+    <!-- Add period -->
+    <string name="period_title">Añadir un periodo</string>
+    <string name="period_hint">Por ejemplo, un baño que olvidaste registrar.</string>
+    <string name="period_from">Desde</string>
+    <string name="period_to">Hasta</string>
+    <string name="period_until_now">Hasta ahora</string>
+    <string name="period_error_range">El final tiene que ser posterior al inicio.</string>
+    <string name="period_error_future">El periodo no puede extenderse al futuro.</string>
+
+    <!-- History -->
+    <string name="history_title">Historial</string>
+    <string name="history_week">Últimos 7 días</string>
+    <string name="history_average">Promedio de %1$s al día</string>
+    <plurals name="history_met">
+        <item quantity="one">Meta cumplida en %1$d de %2$d día</item>
+        <item quantity="many">Meta cumplida en %1$d de %2$d de días</item>
+        <item quantity="other">Meta cumplida en %1$d de %2$d días</item>
+    </plurals>
+    <string name="history_not_enough">Aún no hay suficientes datos: el resumen aparecerá después del primer día completo.</string>
+    <string name="history_two_weeks">Últimos 14 días</string>
+    <string name="history_days">Días</string>
+    <string name="history_empty">Todavía no hay nada registrado.</string>
+    <string name="history_report">Informe para el médico</string>
+
+    <!-- Report -->
+    <string name="report_dialog_title">Informe para el médico</string>
+    <string name="report_dialog_text">Crea un PDF con el tiempo de uso diario, listo para enviar o imprimir.</string>
+    <plurals name="report_last_days">
+        <item quantity="one">Último día</item>
+        <item quantity="many">Últimos %1$d de días</item>
+        <item quantity="other">Últimos %1$d días</item>
+    </plurals>
+    <string name="report_share">Compartir informe</string>
+    <string name="report_title">Informe de uso de la férula</string>
+    <string name="report_child">Paciente: %1$s</string>
+    <string name="report_period">Periodo: %1$s – %2$s</string>
+    <string name="report_generated">Creado el %1$s</string>
+    <string name="report_col_date">Fecha</string>
+    <string name="report_col_worn">Con férula</string>
+    <string name="report_col_off">Sin férula</string>
+    <string name="report_col_untracked">Sin registrar</string>
+    <string name="report_col_goal">Meta</string>
+    <string name="report_col_met">Cumplida</string>
+    <string name="report_average">Uso promedio: %1$s al día</string>
+    <plurals name="report_met">
+        <item quantity="one">Meta cumplida: %1$d de %2$d día</item>
+        <item quantity="many">Meta cumplida: %1$d de %2$d de días</item>
+        <item quantity="other">Meta cumplida: %1$d de %2$d días</item>
+    </plurals>
+    <string name="report_footer">Creado con Clubfoot Steps, una app gratuita para familias. No es un dispositivo médico.</string>
+    <string name="report_yes">sí</string>
+    <string name="report_no">no</string>
+    <string name="report_empty">Todavía no hay días registrados en este periodo.</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Ajustes</string>
+    <string name="settings_child">Niño/a</string>
+    <string name="settings_child_name">Nombre</string>
+    <string name="settings_child_name_hint">p. ej., Emma</string>
+    <string name="settings_not_set">Sin definir</string>
+    <string name="settings_schedule">Horario de uso</string>
+    <string name="settings_goal">Meta diaria</string>
+    <string name="settings_goal_value">%1$s al día</string>
+    <string name="settings_day_start">El nuevo día empieza a las</string>
+    <string name="settings_day_start_desc">Cuándo se reinicia el recuento diario. A la mayoría de las familias les va bien la medianoche.</string>
+    <string name="settings_reminders">Recordatorios</string>
+    <string name="settings_remind_before">Avisar antes de que acabe la pausa</string>
+    <string name="settings_remind_off">Desactivado</string>
+    <string name="settings_remind_minutes">%1$d min antes</string>
+    <string name="settings_notify_limit">Avisar cuando sea hora de ponerle la férula</string>
+    <string name="settings_ongoing">Cuenta atrás en la barra de notificaciones</string>
+    <string name="settings_ongoing_desc">Muestra cuánto tiempo más puede estar sin férula.</string>
+    <string name="settings_notifications_off">Las notificaciones están desactivadas</string>
+    <string name="settings_notifications_off_desc">Permite las notificaciones para que te lleguen los recordatorios.</string>
+    <string name="settings_exact">Los recordatorios pueden llegar tarde</string>
+    <string name="settings_exact_desc">Permite «Alarmas y recordatorios» para que lleguen a tiempo.</string>
+    <string name="settings_allow">Permitir</string>
+    <string name="exact_prompt_title">Recordatorios puntuales</string>
+    <string name="exact_prompt_text">Android puede retrasar los recordatorios unos minutos. Permite «Alarmas y recordatorios» y la app te avisará justo cuando sea hora de volver a ponerle la férula.</string>
+    <string name="action_not_now">Ahora no</string>
+    <string name="settings_quick">Acceso rápido</string>
+    <string name="settings_add_widget">Añadir widget a la pantalla de inicio</string>
+    <string name="settings_add_widget_desc">Cuenta atrás y un botón directamente en la pantalla de inicio.</string>
+    <string name="settings_add_tile">Añadir botón a Ajustes rápidos</string>
+    <string name="settings_add_tile_desc">Registra cuándo le pones y le quitas la férula desde el panel de notificaciones.</string>
+    <string name="settings_add_tile_manual">Desliza dos veces hacia abajo, toca el lápiz y arrastra el botón «Férula».</string>
+    <string name="settings_appearance">Apariencia</string>
+    <string name="settings_theme">Tema</string>
+    <string name="theme_system">Según el sistema</string>
+    <string name="theme_light">Claro</string>
+    <string name="theme_dark">Oscuro</string>
+    <string name="settings_language">Idioma</string>
+    <string name="settings_language_desc">Elige el idioma de la app en los ajustes del sistema.</string>
+    <string name="settings_data">Tus datos</string>
+    <string name="settings_data_desc">Todo se queda en este teléfono. La app no tiene acceso a internet.</string>
+    <string name="settings_export_csv">Exportar tabla (CSV)</string>
+    <string name="settings_backup">Hacer copia de seguridad</string>
+    <string name="settings_backup_desc">Guarda un archivo que podrás restaurar en un teléfono nuevo.</string>
+    <string name="settings_backup_done">Copia de seguridad guardada</string>
+    <string name="settings_restore">Restaurar copia de seguridad</string>
+    <string name="settings_restore_q">¿Sustituir todos los registros y ajustes actuales por la copia de seguridad?</string>
+    <string name="settings_restore_done">Datos restaurados</string>
+    <string name="settings_restore_error">Este archivo no es una copia de seguridad de Clubfoot Steps.</string>
+    <string name="settings_delete_all">Eliminar todos los datos</string>
+    <string name="settings_delete_all_q">¿Eliminar todos los registros y ajustes? Esta acción no se puede deshacer.</string>
+    <string name="settings_about">Acerca de</string>
+    <string name="settings_about_free">Gratis, sin anuncios, sin cuenta y de código abierto.</string>
+    <string name="settings_version">Versión %1$s</string>
+    <string name="settings_source">Código fuente y comentarios</string>
+    <string name="settings_privacy">Política de privacidad</string>
+    <string name="settings_disclaimer">Clubfoot Steps te ayuda a controlar el tiempo de uso de la férula. No es un dispositivo médico: sigue siempre las indicaciones de tu ortopedista.</string>
+
+    <!-- Goal picker -->
+    <string name="goal_title">Meta diaria</string>
+    <string name="goal_desc">¿Cuántas horas al día debe llevar la férula? Sigue las indicaciones de tu médico.</string>
+    <string name="goal_custom">Personalizada</string>
+    <string name="goal_applies_from_today">La nueva meta se aplica desde hoy. Los días anteriores mantienen la meta que tenían.</string>
+
+    <!-- Onboarding -->
+    <string name="onb_subtitle">Un temporizador sencillo de la férula para niños con pie zambo</string>
+    <string name="onb_point_1">Registra con un solo toque cuándo le pones y le quitas la férula.</string>
+    <string name="onb_point_2">Consulta en todo momento cuánto tiempo más puede estar hoy sin férula.</string>
+    <string name="onb_point_3">Gratis, sin anuncios, sin cuenta. Tus datos se quedan en tu teléfono.</string>
+    <string name="onb_start">Empezar</string>
+    <string name="onb_name_title">¿Cómo se llama tu hijo o hija?</string>
+    <string name="onb_name_desc">Opcional: solo se muestra en la app.</string>
+    <string name="onb_goal_title">¿Cuántas horas al día?</string>
+    <string name="onb_goal_desc">El horario lo fija tu ortopedista: normalmente 23 horas al día al principio y, más adelante, por la noche y en las siestas (12–14 horas).</string>
+    <string name="onb_now_title">¿Lleva la férula puesta ahora?</string>
+    <string name="onb_yes_on">Sí, con férula</string>
+    <string name="onb_no_off">No, sin férula</string>
+    <string name="onb_since">¿Desde cuándo?</string>
+    <string name="onb_since_now">Ahora mismo</string>
+    <string name="onb_since_hint">Si sabes desde cuándo, la cuenta atrás será correcta desde el principio.</string>
+    <string name="onb_finish">Empezar el seguimiento</string>
+    <string name="onb_step">Paso %1$d de %2$d</string>
+
+    <!-- Notifications -->
+    <string name="notif_channel_reminders">Recordatorios</string>
+    <string name="notif_channel_reminders_desc">Cuándo volver a ponerle la férula</string>
+    <string name="notif_channel_status">Cuenta atrás</string>
+    <string name="notif_channel_status_desc">Cuenta atrás continua mientras está sin férula</string>
+    <string name="notif_reminder_title">Ponle la férula en %1$d min</string>
+    <string name="notif_reminder_text">Pónsela antes de las %1$s para cumplir la meta de hoy.</string>
+    <string name="notif_limit_title">Es hora de ponerle la férula</string>
+    <string name="notif_limit_text">La pausa prevista ha terminado.</string>
+    <string name="notif_limit_text_soon">La pausa termina a las %1$s.</string>
+    <string name="notif_status_title">Sin férula desde %1$s</string>
+    <string name="notif_status_text">Pónsela antes de las %1$s</string>
+    <string name="notif_status_over">El tiempo previsto terminó a las %1$s</string>
+    <string name="notif_action_put_on">Poner la férula</string>
+
+    <!-- Widget and tile -->
+    <string name="widget_description">Estado de la férula con cuenta atrás y botón rápido</string>
+    <string name="widget_put_on">Poner</string>
+    <string name="widget_take_off">Quitar</string>
+    <string name="widget_goal_done">Meta lograda ✓</string>
+    <string name="widget_until_goal">hasta la meta de hoy</string>
+    <string name="widget_by">ponla a las %1$s</string>
+    <string name="widget_over">tiempo superado</string>
+    <string name="widget_paused">En pausa</string>
+    <string name="widget_preview_caption">puede seguir sin férula</string>
+    <string name="tile_label">Férula</string>
+    <string name="tile_on">Puesta</string>
+    <string name="tile_off_until">Ponla a las %1$s</string>
+    <string name="tile_paused">En pausa</string>
+</resources>

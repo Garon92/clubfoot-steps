@@ -1,0 +1,273 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Navigation -->
+    <string name="nav_today">Dnes</string>
+    <string name="nav_history">História</string>
+    <string name="nav_settings">Nastavenia</string>
+
+    <!-- Common -->
+    <string name="today">Dnes</string>
+    <string name="yesterday">Včera</string>
+    <string name="yesterday_at">%1$s včera</string>
+    <string name="tomorrow_at">%1$s zajtra</string>
+    <string name="duration_hm">%1$d h %2$d min</string>
+    <string name="duration_h">%1$d h</string>
+    <string name="duration_m">%1$d min</string>
+    <string name="action_save">Uložiť</string>
+    <string name="action_cancel">Zrušiť</string>
+    <string name="action_delete">Odstrániť</string>
+    <string name="action_done">Hotovo</string>
+    <string name="action_continue">Pokračovať</string>
+    <string name="action_back">Späť</string>
+    <string name="action_undo">Vrátiť späť</string>
+    <string name="action_more">Ďalšie možnosti</string>
+    <string name="action_ok">OK</string>
+
+    <!-- Brace states -->
+    <string name="brace_state_on">S ortézou</string>
+    <string name="brace_state_off">Bez ortézy</string>
+    <string name="state_paused">Sledovanie pozastavené</string>
+    <string name="state_on_since">S ortézou od %1$s</string>
+    <string name="state_off_since">Bez ortézy od %1$s</string>
+    <string name="state_not_tracked">Nesledované</string>
+
+    <!-- Main actions -->
+    <string name="action_put_on">Nasadiť ortézu</string>
+    <string name="action_take_off">Zložiť ortézu</string>
+    <string name="action_start_off">Teraz je bez ortézy</string>
+    <string name="action_forgot">Zabudli ste prepnúť?</string>
+    <string name="action_pause">Pozastaviť sledovanie</string>
+    <string name="action_edit_today">Upraviť dnešok</string>
+    <string name="snack_put_on">S ortézou od %1$s</string>
+    <string name="snack_taken_off">Bez ortézy od %1$s</string>
+    <string name="snack_reverted">Zmena zrušená</string>
+    <string name="snack_paused">Sledovanie pozastavené</string>
+
+    <!-- Today -->
+    <string name="today_can_stay_off">Ešte môže byť bez ortézy</string>
+    <string name="today_put_on_by">Nasadiť najneskôr o %1$s</string>
+    <string name="today_put_on_by_tomorrow">Nasadiť najneskôr zajtra o %1$s</string>
+    <string name="today_over_limit">Po plánovanom čase</string>
+    <string name="today_were_due">Ortéza mala byť nasadená o %1$s</string>
+    <string name="today_were_due_yesterday">Ortéza mala byť nasadená včera o %1$s</string>
+    <string name="today_until_goal">Do splnenia cieľa zostáva</string>
+    <string name="today_goal_at">Cieľ bude splnený o %1$s</string>
+    <string name="today_goal_at_tomorrow">Cieľ bude splnený zajtra o %1$s</string>
+    <string name="today_goal_done">Dnešný cieľ splnený</string>
+    <string name="today_paused_title">Sledovanie je pozastavené</string>
+    <string name="today_paused_hint">Pokračujte klepnutím na tlačidlo nižšie.</string>
+    <!-- The four tile labels below share a narrow tile: keep them under about 10 characters. -->
+    <string name="today_tile_worn">S ortézou</string>
+    <string name="today_tile_off">Bez ortézy</string>
+    <string name="today_tile_to_goal">Do cieľa</string>
+    <string name="today_tile_off_left">Rezerva</string>
+    <string name="today_tile_goal">Cieľ</string>
+    <string name="today_card_title">Priebeh dňa</string>
+    <string name="today_partial_note">Časť dneška nebola zaznamenaná, preto je dnešný cieľ pomerne znížený na %1$s.</string>
+    <string name="today_goal_chip">Cieľ %1$s denne</string>
+    <string name="legend_on">S ortézou</string>
+    <string name="legend_off">Bez ortézy</string>
+    <string name="legend_paused">Nesledované</string>
+
+    <!-- Forgot to switch -->
+    <string name="forgot_title_put_on">Kedy ste ortézu nasadili?</string>
+    <string name="forgot_title_take_off">Kedy ste ortézu zložili?</string>
+    <string name="forgot_minutes_ago">Pred %1$d min</string>
+    <string name="forgot_hour_ago">Pred hodinou</string>
+    <string name="forgot_pick_time">Iný čas…</string>
+    <string name="forgot_error_before">Musí to byť po poslednej zmene (%1$s).</string>
+    <string name="forgot_error_future">Čas nemôže byť v budúcnosti.</string>
+    <string name="forgot_current_on">S ortézou od %1$s.</string>
+    <string name="forgot_current_off">Bez ortézy od %1$s.</string>
+    <string name="forgot_fix_put_on">Opraviť, kedy ste ju nasadili</string>
+    <string name="forgot_fix_take_off">Opraviť, kedy ste ju zložili</string>
+
+    <!-- Day detail -->
+    <string name="day_changes">Zmeny</string>
+    <string name="day_event_on">S ortézou</string>
+    <string name="day_event_off">Bez ortézy</string>
+    <string name="day_event_paused">Sledovanie pozastavené</string>
+    <string name="day_continues_on">S ortézou z predchádzajúceho dňa</string>
+    <string name="day_continues_off">Bez ortézy z predchádzajúceho dňa</string>
+    <string name="day_no_changes">V tento deň bez zmien.</string>
+    <string name="day_add_period">Pridať úsek</string>
+    <string name="day_edit_change">Upraviť zmenu</string>
+    <string name="day_delete_change_q">Odstrániť túto zmenu?</string>
+    <string name="day_error_order">Čas musí byť medzi %1$s a %2$s.</string>
+    <string name="day_goal_met">Cieľ splnený</string>
+    <string name="day_goal_missed">Cieľ nesplnený</string>
+    <string name="day_in_progress">Prebieha</string>
+    <string name="day_worn_of_goal">%1$s z %2$s</string>
+    <string name="day_edit_hint">Klepnutím na zmenu opravíte jej čas alebo ju odstránite.</string>
+
+    <!-- Add period -->
+    <string name="period_title">Pridať úsek</string>
+    <string name="period_hint">Napríklad kúpanie, ktoré ste zabudli zaznamenať.</string>
+    <string name="period_from">Od</string>
+    <string name="period_to">Do</string>
+    <string name="period_until_now">Až doteraz</string>
+    <string name="period_error_range">Koniec musí byť po začiatku.</string>
+    <string name="period_error_future">Úsek nemôže zasahovať do budúcnosti.</string>
+
+    <!-- History -->
+    <string name="history_title">História</string>
+    <string name="history_week">Posledných 7 dní</string>
+    <string name="history_average">Priemerne %1$s denne</string>
+    <plurals name="history_met">
+        <item quantity="one">Cieľ splnený v %1$d z %2$d dňa</item>
+        <item quantity="few">Cieľ splnený v %1$d z %2$d dní</item>
+        <item quantity="many">Cieľ splnený v %1$d z %2$d dní</item>
+        <item quantity="other">Cieľ splnený v %1$d z %2$d dní</item>
+    </plurals>
+    <string name="history_not_enough">Zatiaľ málo údajov – súhrn sa zobrazí po prvom celom dni.</string>
+    <string name="history_two_weeks">Posledných 14 dní</string>
+    <string name="history_days">Dni</string>
+    <string name="history_empty">Zatiaľ nič nezaznamenané.</string>
+    <string name="history_report">Prehľad pre lekára</string>
+
+    <!-- Report -->
+    <string name="report_dialog_title">Prehľad pre lekára</string>
+    <string name="report_dialog_text">Vytvorí PDF s dennými časmi nosenia, ktoré môžete poslať alebo vytlačiť.</string>
+    <plurals name="report_last_days">
+        <item quantity="one">Posledný %1$d deň</item>
+        <item quantity="few">Posledné %1$d dni</item>
+        <item quantity="many">Posledných %1$d dní</item>
+        <item quantity="other">Posledných %1$d dní</item>
+    </plurals>
+    <string name="report_share">Zdieľať prehľad</string>
+    <string name="report_title">Prehľad nosenia ortézy</string>
+    <string name="report_child">Dieťa: %1$s</string>
+    <string name="report_period">Obdobie: %1$s – %2$s</string>
+    <string name="report_generated">Vytvorené: %1$s</string>
+    <string name="report_col_date">Dátum</string>
+    <string name="report_col_worn">S ortézou</string>
+    <string name="report_col_off">Bez ortézy</string>
+    <string name="report_col_untracked">Nesledované</string>
+    <string name="report_col_goal">Cieľ</string>
+    <string name="report_col_met">Splnené</string>
+    <string name="report_average">Priemerné nosenie: %1$s denne</string>
+    <plurals name="report_met">
+        <item quantity="one">Cieľ splnený: %1$d z %2$d dňa</item>
+        <item quantity="few">Cieľ splnený: %1$d z %2$d dní</item>
+        <item quantity="many">Cieľ splnený: %1$d z %2$d dní</item>
+        <item quantity="other">Cieľ splnený: %1$d z %2$d dní</item>
+    </plurals>
+    <string name="report_footer">Vytvorené v bezplatnej aplikácii Clubfoot Steps pre rodičov. Nejde o zdravotnícku pomôcku.</string>
+    <string name="report_yes">áno</string>
+    <string name="report_no">nie</string>
+    <string name="report_empty">V tomto období zatiaľ nie sú žiadne sledované dni.</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Nastavenia</string>
+    <string name="settings_child">Dieťa</string>
+    <string name="settings_child_name">Meno</string>
+    <string name="settings_child_name_hint">napr. Ema</string>
+    <string name="settings_not_set">Nenastavené</string>
+    <string name="settings_schedule">Režim nosenia</string>
+    <string name="settings_goal">Denný cieľ</string>
+    <string name="settings_goal_value">%1$s denne</string>
+    <string name="settings_day_start">Začiatok nového dňa</string>
+    <string name="settings_day_start_desc">Kedy sa denné počítanie začína odznova. Väčšine rodín vyhovuje polnoc.</string>
+    <string name="settings_reminders">Pripomienky</string>
+    <string name="settings_remind_before">Pripomenúť pred koncom prestávky</string>
+    <string name="settings_remind_off">Vypnuté</string>
+    <string name="settings_remind_minutes">%1$d min vopred</string>
+    <string name="settings_notify_limit">Upozorniť, keď je čas nasadiť ortézu</string>
+    <string name="settings_ongoing">Odpočítavanie v lište upozornení</string>
+    <string name="settings_ongoing_desc">Ukazuje, ako dlho ešte môže byť dieťa bez ortézy.</string>
+    <string name="settings_notifications_off">Upozornenia sú vypnuté</string>
+    <string name="settings_notifications_off_desc">Povoľte upozornenia, aby vám pripomienky mohli prísť.</string>
+    <string name="settings_exact">Pripomienky môžu chodiť neskoro</string>
+    <string name="settings_exact_desc">Povoľte „Budíky a pripomenutia“, aby chodili presne.</string>
+    <string name="settings_allow">Povoliť</string>
+    <string name="exact_prompt_title">Pripomienky presne načas</string>
+    <string name="exact_prompt_text">Android môže pripomienky o pár minút oneskoriť. Keď povolíte „Budíky a pripomenutia“, aplikácia vás upozorní presne vo chvíli, keď je čas ortézu znova nasadiť.</string>
+    <string name="action_not_now">Teraz nie</string>
+    <string name="settings_quick">Rýchly prístup</string>
+    <string name="settings_add_widget">Pridať miniaplikáciu na plochu</string>
+    <string name="settings_add_widget_desc">Odpočítavanie a tlačidlo priamo na ploche.</string>
+    <string name="settings_add_tile">Pridať dlaždicu do rýchlych nastavení</string>
+    <string name="settings_add_tile_desc">Prepínajte ortézu priamo z panela upozornení.</string>
+    <string name="settings_add_tile_manual">Dvakrát potiahnite prstom nadol, klepnite na ceruzku a presuňte dlaždicu „Ortéza“.</string>
+    <string name="settings_appearance">Vzhľad</string>
+    <string name="settings_theme">Motív</string>
+    <string name="theme_system">Podľa systému</string>
+    <string name="theme_light">Svetlý</string>
+    <string name="theme_dark">Tmavý</string>
+    <string name="settings_language">Jazyk</string>
+    <string name="settings_language_desc">Jazyk aplikácie vyberiete v nastaveniach systému.</string>
+    <string name="settings_data">Vaše údaje</string>
+    <string name="settings_data_desc">Všetko zostáva v tomto telefóne. Aplikácia nemá prístup na internet.</string>
+    <string name="settings_export_csv">Exportovať tabuľku (CSV)</string>
+    <string name="settings_backup">Zálohovať údaje</string>
+    <string name="settings_backup_desc">Uloží súbor, z ktorého údaje obnovíte aj v novom telefóne.</string>
+    <string name="settings_backup_done">Záloha uložená</string>
+    <string name="settings_restore">Obnoviť zo zálohy</string>
+    <string name="settings_restore_q">Nahradiť všetky súčasné záznamy a nastavenia zálohou?</string>
+    <string name="settings_restore_done">Údaje obnovené</string>
+    <string name="settings_restore_error">Tento súbor nie je záloha Clubfoot Steps.</string>
+    <string name="settings_delete_all">Odstrániť všetky údaje</string>
+    <string name="settings_delete_all_q">Odstrániť všetky záznamy a nastavenia? Túto akciu nie je možné vrátiť späť.</string>
+    <string name="settings_about">O aplikácii</string>
+    <string name="settings_about_free">Zadarmo, bez reklám, bez účtu, open source.</string>
+    <string name="settings_version">Verzia %1$s</string>
+    <string name="settings_source">Zdrojový kód a spätná väzba</string>
+    <string name="settings_privacy">Pravidlá ochrany súkromia</string>
+    <string name="settings_disclaimer">Clubfoot Steps pomáha sledovať čas nosenia ortézy. Nie je to zdravotnícka pomôcka – vždy sa riaďte pokynmi svojho ortopéda.</string>
+
+    <!-- Goal picker -->
+    <string name="goal_title">Denný cieľ</string>
+    <string name="goal_desc">Koľko hodín denne sa má ortéza nosiť? Riaďte sa odporúčaním lekára.</string>
+    <string name="goal_custom">Vlastný</string>
+    <string name="goal_applies_from_today">Nový cieľ platí od dneška. Skoršie dni sa hodnotia podľa vtedajšieho cieľa.</string>
+
+    <!-- Onboarding -->
+    <string name="onb_subtitle">Jednoduchý časovač ortézy pre deti s PEC</string>
+    <string name="onb_point_1">Jedným dotykom zaznamenáte, kedy ortézu nasadíte a kedy ju zložíte.</string>
+    <string name="onb_point_2">Vždy uvidíte, ako dlho ešte môže byť dnes bez ortézy.</string>
+    <string name="onb_point_3">Zadarmo, bez reklám a bez účtu. Údaje zostávajú vo vašom telefóne.</string>
+    <string name="onb_start">Začať</string>
+    <string name="onb_name_title">Ako sa volá vaše dieťa?</string>
+    <string name="onb_name_desc">Nepovinné – zobrazí sa len v aplikácii.</string>
+    <string name="onb_goal_title">Koľko hodín denne?</string>
+    <string name="onb_goal_desc">Režim určuje ortopéd – spravidla najprv 23 hodín denne, neskôr cez noc a pri spánku cez deň (12–14 hodín).</string>
+    <string name="onb_now_title">Má teraz ortézu nasadenú?</string>
+    <string name="onb_yes_on">Áno, má</string>
+    <string name="onb_no_off">Nie, nemá</string>
+    <string name="onb_since">Od kedy</string>
+    <string name="onb_since_now">Práve teraz</string>
+    <string name="onb_since_hint">Ak čas poznáte, odpočítavanie bude presné hneď od začiatku.</string>
+    <string name="onb_finish">Začať sledovať</string>
+    <string name="onb_step">Krok %1$d z %2$d</string>
+
+    <!-- Notifications -->
+    <string name="notif_channel_reminders">Pripomienky</string>
+    <string name="notif_channel_reminders_desc">Kedy znova nasadiť ortézu</string>
+    <string name="notif_channel_status">Odpočítavanie</string>
+    <string name="notif_channel_status_desc">Priebežné odpočítavanie, keď je dieťa bez ortézy</string>
+    <string name="notif_reminder_title">O %1$d min nasadiť ortézu</string>
+    <string name="notif_reminder_text">Nasaďte ju najneskôr o %1$s, aby ste splnili dnešný cieľ.</string>
+    <string name="notif_limit_title">Čas nasadiť ortézu</string>
+    <string name="notif_limit_text">Plánovaná prestávka skončila.</string>
+    <string name="notif_limit_text_soon">Prestávka končí o %1$s.</string>
+    <string name="notif_status_title">Bez ortézy od %1$s</string>
+    <string name="notif_status_text">Nasadiť najneskôr o %1$s</string>
+    <string name="notif_status_over">Plánovaný čas skončil o %1$s</string>
+    <string name="notif_action_put_on">Nasadiť</string>
+
+    <!-- Widget and tile -->
+    <string name="widget_description">Stav ortézy s odpočítavaním a rýchlym tlačidlom</string>
+    <string name="widget_put_on">Nasadiť</string>
+    <string name="widget_take_off">Zložiť</string>
+    <string name="widget_goal_done">Cieľ splnený ✓</string>
+    <string name="widget_until_goal">do dnešného cieľa</string>
+    <string name="widget_by">nasadiť do %1$s</string>
+    <string name="widget_over">po plánovanom čase</string>
+    <string name="widget_paused">Pozastavené</string>
+    <string name="widget_preview_caption">ešte môže byť bez ortézy</string>
+    <string name="tile_label">Ortéza</string>
+    <string name="tile_on">Nasadená</string>
+    <string name="tile_off_until">Dole · do %1$s</string>
+    <string name="tile_paused">Pozastavené</string>
+</resources>

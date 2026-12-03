@@ -35,7 +35,7 @@ WHAT IT DOES
 • A PDF report for the doctor covering 7 to 90 days – email or print it.
 • Backup to a file and restore on a new phone, export to a table (CSV).
 • Pause tracking (illness, days without braces), set when the day starts, light and dark theme.
-• English and Czech.
+• English, Czech and 35 more languages.
 
 FREE AND PRIVATE
 • Completely free, no ads, no in-app purchases.
