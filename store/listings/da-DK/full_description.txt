@@ -1,0 +1,29 @@
+Clubfoot Steps er en enkel skinnetimer til forældre til børn med klumpfod, der behandles efter Ponseti-metoden.
+
+Efter gipsbehandlingen bruger børnene skinnen (sko og stang) 23 timer i døgnet i starten og senere om natten og når de sover til middag – ofte indtil de er fire år. Appen holder styr på, hvor længe skinnen har været af, og hvornår den skal på igen for at nå det daglige mål.
+
+HVAD APPEN KAN
+• Én stor knap: »Tag skinnen på« / »Tag skinnen af«. Et tryk ved en fejl kan fortrydes med det samme.
+• En stor nedtælling, der viser, hvor længe skinnen må være af, og hvornår den skal på igen.
+• Mens skinnen er på: nedtælling til dagens mål.
+• Et dagligt mål efter ortopædens anvisning: 23, 22, 20, 18, 16, 14, 12 timer eller et andet antal.
+• »Glemte du at trykke?« – registrér en ændring bagefter eller ret den seneste.
+• Historik: ugentligt gennemsnit, et diagram over 14 dage og hver dag på en tidslinje.
+• Alle dage kan redigeres – ret et tidspunkt, slet en ændring eller tilføj en glemt periode (for eksempel et bad).
+• Påmindelser et par minutter før, og når det er tid til at tage skinnen på igen.
+• Nedtælling i notifikationspanelet med knappen »Tag på«.
+• En widget til startskærmen og et felt i Hurtige indstillinger.
+• En PDF-rapport til lægen for 7 til 90 dage – send den på mail eller print den.
+• Sikkerhedskopi til en fil og gendannelse på en ny telefon, eksport til en tabel (CSV).
+• Sæt registreringen på pause (sygdom, dage uden skinne), vælg, hvornår dagen starter, lyst og mørkt tema.
+• Fås på 37 sprog, herunder dansk.
+
+GRATIS OG PRIVAT
+• Helt gratis, ingen reklamer og ingen køb i appen.
+• Ingen tilmelding, ingen konto.
+• Appen har ingen internetadgang – dine data bliver på din telefon.
+• Åben kildekode: github.com/Garon92/clubfoot-steps
+
+Lavet til forældre, der tager sig af skinnen hver dag. Idéer og feedback er velkomne.
+
+Bemærk: Clubfoot Steps hjælper dig med at holde styr på tiden med skinne. Den er ikke medicinsk udstyr. Følg altid ortopædens anvisninger.

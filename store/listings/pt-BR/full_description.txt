@@ -1,0 +1,29 @@
+O Clubfoot Steps é um timer simples de órtese para pais e mães de crianças com pé torto congênito tratado pelo método Ponseti.
+
+Após os gessos, as crianças usam a órtese (botinhas e barra) 23 horas por dia no início e, mais tarde, à noite e nas sonecas – muitas vezes até os quatro anos. O app acompanha há quanto tempo a criança está sem a órtese e quando é preciso colocá-la de novo para cumprir a meta diária.
+
+O QUE O APP FAZ
+• Um único botão grande: “Colocar a órtese” / “Tirar a órtese”. Um toque por engano pode ser desfeito na hora.
+• Uma contagem regressiva grande: por quanto tempo ainda pode ficar sem órtese e até que horas é preciso colocá-la de novo.
+• Com a órtese colocada, uma contagem regressiva até a meta de hoje.
+• Meta diária definida pelo ortopedista: 23, 22, 20, 18, 16, 14 ou 12 horas, ou personalizada.
+• “Esqueceu de registrar?” – adicione uma alteração mais tarde ou corrija a última.
+• Histórico: média semanal, gráfico de 14 dias e cada dia em uma linha do tempo.
+• Edite qualquer dia – corrija um horário, exclua uma alteração ou adicione um período esquecido (um banho, por exemplo).
+• Lembretes alguns minutos antes e na hora de colocar a órtese de novo.
+• Contagem regressiva na barra de notificações com o botão “Colocar a órtese”.
+• Widget para a tela inicial e bloco nas Configurações rápidas.
+• Relatório em PDF para o médico, de 7 a 90 dias – envie por e-mail ou imprima.
+• Backup em arquivo e restauração em um celular novo, exportação para tabela (CSV).
+• Pausar o registro (doença, dias sem órtese), escolher quando o dia começa, tema claro e escuro.
+• Disponível em 37 idiomas, incluindo o português.
+
+GRATUITO E PRIVADO
+• Totalmente gratuito, sem anúncios e sem compras no app.
+• Sem cadastro, sem conta.
+• O app não tem acesso à internet – seus dados ficam no seu celular.
+• Código aberto: github.com/Garon92/clubfoot-steps
+
+Feito para pais e mães que cuidam da órtese todos os dias. Ideias e sugestões são bem-vindas.
+
+Observação: o Clubfoot Steps ajuda você a acompanhar o tempo de uso da órtese. Não é um dispositivo médico. Siga sempre as orientações do ortopedista.

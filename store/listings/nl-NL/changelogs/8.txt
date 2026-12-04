@@ -1,0 +1,1 @@
+Eerste versie: spalktimer met een dagdoel, herinneringen, een aanpasbare geschiedenis, een pdf-verslag voor de arts, een widget voor het startscherm en een tegel in Snelle instellingen.

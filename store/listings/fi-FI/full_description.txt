@@ -1,0 +1,29 @@
+Clubfoot Steps on helppo tankokenkäajastin vanhemmille, joiden lapsen kampurajalkaa hoidetaan Ponseti-menetelmällä.
+
+Kipsihoidon jälkeen lapset käyttävät tankokenkiä (kengät ja niitä yhdistävä tanko) aluksi 23 tuntia vuorokaudessa, myöhemmin öisin ja päiväunien aikana – usein neljän vuoden ikään asti. Sovellus pitää kirjaa siitä, kuinka kauan tankokengät ovat olleet pois jalasta ja milloin ne pitää laittaa takaisin jalkaan, jotta päivätavoite täyttyy.
+
+MITÄ SOVELLUS OSAA
+• Yksi iso painike: ”Laita tankokengät jalkaan” / ”Ota tankokengät pois”. Vahingossa tehdyn napautuksen voi kumota heti.
+• Iso lähtölaskenta: kuinka kauan tankokengät voivat vielä olla pois ja mihin aikaan ne pitää laittaa takaisin jalkaan.
+• Kun tankokengät ovat jalassa: lähtölaskenta päivän tavoitteeseen.
+• Ortopedin määräämä päivätavoite: 23, 22, 20, 18, 16, 14, 12 tuntia tai muu tuntimäärä.
+• ”Unohtuiko merkitä?” – merkitse muutos jälkikäteen tai korjaa viimeisin.
+• Historia: viikon keskiarvo, 14 päivän kaavio ja jokainen päivä aikajanalla.
+• Muokkaa mitä tahansa päivää – korjaa aika, poista muutos tai lisää unohtunut jakso (esimerkiksi kylpy).
+• Muistutukset muutamaa minuuttia ennen ja silloin, kun on aika laittaa tankokengät takaisin jalkaan.
+• Lähtölaskenta ilmoituksena, jossa on ”Laita jalkaan” -painike.
+• Widget aloitusnäytölle ja pika-asetusruutu.
+• PDF-raportti lääkärille 7–90 päivän ajalta – lähetä se sähköpostilla tai tulosta.
+• Varmuuskopio tiedostoon ja palautus uuteen puhelimeen, vienti taulukkoon (CSV).
+• Seurannan keskeyttäminen (sairaus, päivät ilman tankokenkiä), päivän alkamisajan valinta, vaalea ja tumma teema.
+• Saatavilla 37 kielellä, myös suomeksi.
+
+ILMAINEN JA YKSITYINEN
+• Täysin ilmainen, ei mainoksia eikä sovelluksen sisäisiä ostoja.
+• Ei rekisteröitymistä, ei tiliä.
+• Sovelluksella ei ole internetyhteyttä – tietosi pysyvät puhelimessasi.
+• Avoin lähdekoodi: github.com/Garon92/clubfoot-steps
+
+Tehty vanhemmille, jotka huolehtivat tankokengistä joka päivä. Ideat ja palaute ovat tervetulleita.
+
+Huomaa: Clubfoot Steps auttaa pitämään kirjaa tankokenkien käyttöajasta. Se ei ole lääkinnällinen laite. Noudata aina ortopedin ohjeita.

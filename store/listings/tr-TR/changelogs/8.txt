@@ -1,0 +1,1 @@
+İlk sürüm: günlük hedefli ortez zamanlayıcısı, hatırlatıcılar, düzenlenebilir geçmiş, doktor için PDF rapor, ana ekran widget’ı ve Hızlı Ayarlar kutusu.

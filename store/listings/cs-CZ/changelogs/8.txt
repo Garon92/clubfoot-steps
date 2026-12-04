@@ -1,0 +1,1 @@
+První verze: časovač dlah s denním cílem, připomínky, historie s úpravami, PDF přehled pro lékaře, widget na plochu a dlaždice v rychlém nastavení.

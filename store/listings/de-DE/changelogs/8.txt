@@ -1,0 +1,1 @@
+Erste Version: Schienen-Timer mit Tagesziel, Erinnerungen, bearbeitbarem Verlauf, PDF-Bericht für den Arztbesuch, Widget für den Startbildschirm und Kachel für die Schnelleinstellungen.

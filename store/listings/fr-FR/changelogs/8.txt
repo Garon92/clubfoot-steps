@@ -1,0 +1,1 @@
+Première version : minuteur d’attelles avec objectif quotidien, rappels, historique modifiable, rapport PDF pour le médecin, widget pour l’écran d’accueil et vignette dans les Réglages rapides.

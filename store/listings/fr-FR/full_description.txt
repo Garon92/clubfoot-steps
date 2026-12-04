@@ -1,0 +1,29 @@
+Clubfoot Steps est un minuteur d’attelles tout simple pour les parents d’enfants nés avec un pied bot traité par la méthode Ponseti.
+
+Après les plâtres, les enfants portent leurs attelles (chaussures et barre) 23 heures par jour au début, puis la nuit et pendant les siestes – souvent jusqu’à l’âge de quatre ans. L’application tient le compte du temps passé sans attelles et de l’heure à laquelle il faut les remettre pour atteindre l’objectif quotidien.
+
+CE QUE FAIT L’APPLICATION
+• Un seul gros bouton : « Mettre les attelles » / « Enlever les attelles ». Un appui par erreur s’annule tout de suite.
+• Un grand compte à rebours : combien de temps votre enfant peut encore rester sans attelles, et l’heure à laquelle les remettre.
+• Pendant le port des attelles, un compte à rebours jusqu’à l’objectif du jour.
+• Un objectif quotidien fixé par l’orthopédiste : 23, 22, 20, 18, 16, 14 ou 12 heures, ou personnalisé.
+• « Vous avez oublié d’appuyer ? » – notez un changement après coup ou corrigez le dernier.
+• Historique : moyenne de la semaine, graphique sur 14 jours et déroulé de chaque journée.
+• Modifiez n’importe quel jour – corrigez une heure, supprimez un changement ou ajoutez une période oubliée (un bain, par exemple).
+• Des rappels quelques minutes avant et au moment de remettre les attelles.
+• Un compte à rebours dans la barre de notifications, avec un bouton « Mettre les attelles ».
+• Un widget pour l’écran d’accueil et une vignette dans les Réglages rapides.
+• Un rapport PDF pour le médecin sur 7 à 90 jours – à envoyer par courriel ou à imprimer.
+• Sauvegarde dans un fichier et restauration sur un nouveau téléphone, export en tableau (CSV).
+• Mise en pause du suivi (maladie, jours sans attelles), heure de début de la journée au choix, thème clair et sombre.
+• Disponible en 37 langues, dont le français.
+
+GRATUITE ET RESPECTUEUSE DE LA VIE PRIVÉE
+• Entièrement gratuite, sans publicité ni achats intégrés.
+• Sans inscription, sans compte.
+• L’application n’a pas accès à Internet – vos données restent sur votre téléphone.
+• Open source : github.com/Garon92/clubfoot-steps
+
+Conçue pour les parents qui s’occupent des attelles au quotidien. Vos idées et vos avis sont les bienvenus.
+
+Remarque : Clubfoot Steps vous aide à suivre le temps de port des attelles. Ce n’est pas un dispositif médical. Suivez toujours les instructions de l’orthopédiste de votre enfant.

@@ -1,0 +1,29 @@
+Clubfoot Steps to prosty licznik noszenia szyny dla rodziców dzieci ze stopą końsko-szpotawą leczonych metodą Ponsetiego.
+
+Po zakończeniu gipsowania dziecko nosi szynę (buciki połączone poprzeczką) początkowo 23 godziny na dobę, a później w nocy i podczas drzemek – często aż do ukończenia czterech lat. Aplikacja pilnuje, jak długo szyna jest już zdjęta i kiedy trzeba ją z powrotem założyć, żeby osiągnąć dzienny cel.
+
+CO POTRAFI APLIKACJA
+• Jeden duży przycisk: „Załóż szynę” / „Zdejmij szynę”. Przypadkowe dotknięcie możesz od razu cofnąć.
+• Duże odliczanie, jak długo dziecko może jeszcze być bez szyny, oraz godzina, do której trzeba ją znów założyć.
+• Gdy szyna jest założona – odliczanie do dzisiejszego celu.
+• Dzienny cel ustalony przez ortopedę: 23, 22, 20, 18, 16, 14, 12 godzin lub własny.
+• „Zapisujesz z opóźnieniem?” – wpisz zmianę po fakcie albo popraw ostatnią.
+• Historia: średnia z tygodnia, wykres z 14 dni i każdy dzień na osi czasu.
+• Każdy dzień możesz edytować – poprawić godzinę, usunąć zmianę albo dodać zapomniany okres (na przykład kąpiel).
+• Przypomnienia kilka minut wcześniej i w chwili, gdy trzeba znów założyć szynę.
+• Odliczanie na pasku powiadomień z przyciskiem „Załóż”.
+• Widżet na ekran główny i kafelek w Szybkich ustawieniach.
+• Raport PDF dla lekarza za okres od 7 do 90 dni – wyślij go e-mailem albo wydrukuj.
+• Kopia zapasowa do pliku i przywracanie na nowym telefonie, eksport do tabeli (CSV).
+• Wstrzymanie śledzenia (choroba, dni bez szyny), ustawienie początku dnia, jasny i ciemny motyw.
+• Dostępna w 37 językach, w tym po polsku.
+
+BEZPŁATNIE I PRYWATNIE
+• Całkowicie za darmo, bez reklam i bez zakupów w aplikacji.
+• Bez rejestracji i bez konta.
+• Aplikacja nie ma dostępu do internetu – dane zostają w Twoim telefonie.
+• Otwarty kod źródłowy: github.com/Garon92/clubfoot-steps
+
+Aplikacja powstała dla rodziców, którzy każdego dnia pilnują szyny. Pomysły i uwagi są mile widziane.
+
+Uwaga: Clubfoot Steps pomaga pilnować czasu noszenia szyny. Nie jest wyrobem medycznym. Zawsze postępuj zgodnie z zaleceniami ortopedy.

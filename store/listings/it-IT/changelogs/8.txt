@@ -1,0 +1,1 @@
+Prima versione: timer del tutore con obiettivo giornaliero, promemoria, cronologia modificabile, resoconto PDF per il medico, widget per la schermata Home e riquadro nelle Impostazioni rapide.

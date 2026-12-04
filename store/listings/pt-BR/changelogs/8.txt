@@ -1,0 +1,1 @@
+Primeira versão: timer de órtese com meta diária, lembretes, histórico editável, relatório em PDF para o médico, widget para a tela inicial e bloco nas Configurações rápidas.

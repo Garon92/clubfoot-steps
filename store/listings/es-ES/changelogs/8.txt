@@ -1,0 +1,1 @@
+Primera versión: temporizador de la férula con meta diaria, recordatorios, historial editable, informe en PDF para el médico, widget para la pantalla de inicio y botón en Ajustes rápidos.

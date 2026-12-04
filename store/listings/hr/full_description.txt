@@ -1,0 +1,29 @@
+Clubfoot Steps jednostavan je mjerač vremena nošenja ortoze za roditelje djece s krivim stopalom (PEV) koja se liječe Ponsetijevom metodom.
+
+Nakon gipsanja djeca nose ortozu (cipelice spojene šipkom) isprva 23 sata dnevno, a kasnije noću i tijekom dnevnog spavanja – često do navršene četvrte godine. Aplikacija prati koliko je dugo ortoza već skinuta i kada je treba ponovno staviti da bi se ostvario dnevni cilj.
+
+ŠTO APLIKACIJA RADI
+• Jedan veliki gumb: „Stavi ortozu” / „Skini ortozu”. Slučajni dodir možete odmah poništiti.
+• Veliko odbrojavanje koliko još dijete može biti bez ortoze i do kada je treba ponovno staviti.
+• Dok dijete nosi ortozu – odbrojavanje do današnjeg cilja.
+• Dnevni cilj koji određuje ortoped: 23, 22, 20, 18, 16, 14, 12 sati ili prilagođeni.
+• „Zaboravili ste zabilježiti?” – unesite promjenu naknadno ili ispravite posljednju.
+• Povijest: tjedni prosjek, grafikon za 14 dana i svaki dan na vremenskoj crti.
+• Svaki dan možete urediti – ispraviti vrijeme, izbrisati promjenu ili dodati zaboravljeno razdoblje (na primjer kupanje).
+• Podsjetnici nekoliko minuta prije i u trenutku kada je vrijeme ponovno staviti ortozu.
+• Odbrojavanje na traci obavijesti s gumbom „Stavi”.
+• Widget na početnom zaslonu i pločica u Brzim postavkama.
+• Izvješće za liječnika u PDF-u za razdoblje od 7 do 90 dana – pošaljite ga e-poštom ili ga ispišite.
+• Sigurnosna kopija u datoteku i vraćanje na novom telefonu, izvoz u tablicu (CSV).
+• Pauziranje praćenja (bolest, dani bez ortoze), podesivi početak dana, svijetla i tamna tema.
+• Dostupna na 37 jezika, uključujući hrvatski.
+
+BESPLATNO I PRIVATNO
+• Potpuno besplatno, bez oglasa i bez kupnji unutar aplikacije.
+• Bez registracije i bez računa.
+• Aplikacija nema pristup internetu – vaši podaci ostaju na vašem telefonu.
+• Otvoreni izvorni kod: github.com/Garon92/clubfoot-steps
+
+Aplikacija je nastala za roditelje koji svaki dan paze na ortozu. Ideje i povratne informacije dobrodošle su.
+
+Napomena: Clubfoot Steps pomaže vam pratiti vrijeme nošenja ortoze. Nije medicinski proizvod. Uvijek se pridržavajte uputa svojeg ortopeda.

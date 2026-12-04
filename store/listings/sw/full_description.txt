@@ -1,0 +1,29 @@
+Clubfoot Steps ni kipima muda rahisi cha viatu maalumu kwa wazazi wa watoto wenye miguu iliyopinda (clubfoot) wanaotibiwa kwa mbinu ya Ponseti.
+
+Baada ya plasta, watoto huvaa viatu maalumu (viatu vilivyounganishwa kwa upau) saa 23 kwa siku mwanzoni, na baadaye usiku na wakati wa kulala mchana – mara nyingi hadi umri wa miaka minne. Programu inafuatilia muda ambao mtoto amekaa bila viatu na wakati anapaswa kuvalishwa tena ili lengo la siku litimie.
+
+KAZI ZA PROGRAMU
+• Kitufe kimoja kikubwa: “Mvalishe viatu” / “Mvue viatu”. Ukibonyeza kimakosa, unaweza kutendua papo hapo.
+• Muda uliobaki kwa tarakimu kubwa: muda ambao anaweza kukaa bila viatu, na saa ya kumvalisha tena.
+• Akiwa amevaa viatu, muda uliobaki hadi lengo la leo.
+• Lengo la kila siku kama alivyoelekeza daktari wa mifupa: saa 23, 22, 20, 18, 16, 14, 12 au nyingine.
+• “Ulisahau kubonyeza?” – rekodi badiliko baadaye au rekebisha badiliko la mwisho.
+• Historia: wastani wa wiki, chati ya siku 14 na mwenendo wa kila siku.
+• Hariri siku yoyote – rekebisha muda, futa badiliko au ongeza kipindi ulichosahau kurekodi (kwa mfano, muda wa kuoga).
+• Vikumbusho dakika chache kabla, na wakati wa kumvalisha viatu tena unapofika.
+• Muda uliobaki kwenye upau wa arifa, pamoja na kitufe cha “Mvalishe”.
+• Wijeti ya skrini ya kwanza na kigae cha Mipangilio ya Haraka.
+• Ripoti ya PDF kwa daktari ya siku 7 hadi 90 – itume kwa barua pepe au ichapishe.
+• Hifadhi nakala kwenye faili na uirejeshe kwenye simu mpya, hamisha kama jedwali (CSV).
+• Sitisha ufuatiliaji (ugonjwa, siku bila viatu), chagua saa ambayo siku mpya inaanza, mandhari meupe na meusi.
+• Inapatikana kwa lugha 37, ikiwemo Kiswahili.
+
+BURE NA YA FARAGHA
+• Bure kabisa, bila matangazo, bila ununuzi ndani ya programu.
+• Bila kujisajili, bila akaunti.
+• Programu haina ufikiaji wa intaneti – data yako inabaki kwenye simu yako.
+• Programu huria: github.com/Garon92/clubfoot-steps
+
+Imetengenezwa kwa ajili ya wazazi wanaoshughulikia viatu maalumu kila siku. Mawazo na maoni yanakaribishwa.
+
+Kumbuka: Clubfoot Steps hukusaidia kufuatilia muda wa kuvaa viatu maalumu. Si kifaa cha matibabu. Fuata maelekezo ya daktari wa mifupa wa mtoto wako kila wakati.

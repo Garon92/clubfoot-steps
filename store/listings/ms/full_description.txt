@@ -1,0 +1,29 @@
+Clubfoot Steps ialah pemasa pendakap yang ringkas untuk ibu bapa kanak-kanak dengan kaki bengkok (clubfoot) yang dirawat menggunakan kaedah Ponseti.
+
+Selepas rawatan simen, kanak-kanak memakai pendakap (kasut dan palang) 23 jam sehari pada mulanya, kemudian pada waktu malam dan semasa tidur siang – selalunya sehingga umur empat tahun. Apl ini menjejaki berapa lama pendakap sudah dibuka dan bila perlu dipakai semula untuk mencapai sasaran harian.
+
+APA YANG DILAKUKAN APL INI
+• Satu butang besar: “Pakai pendakap” / “Buka pendakap”. Tersilap tekan boleh dibuat asal serta-merta.
+• Kira detik besar: berapa lama lagi pendakap boleh dibuka, dan masa untuk memakainya semula.
+• Semasa pendakap dipakai, kira detik ke sasaran hari ini.
+• Sasaran harian seperti yang ditetapkan oleh doktor ortopedik anda: 23, 22, 20, 18, 16, 14, 12 jam atau tersuai.
+• “Terlupa merekod?” – rekod perubahan yang terlepas atau betulkan perubahan terakhir.
+• Sejarah: purata mingguan, carta 14 hari dan setiap hari pada garis masa.
+• Edit mana-mana hari – betulkan masa, padam perubahan atau tambah tempoh yang terlupa direkodkan (contohnya waktu mandi).
+• Peringatan beberapa minit sebelum dan apabila tiba masa untuk memakai semula pendakap.
+• Kira detik dalam bar pemberitahuan dengan butang “Pakai”.
+• Widget skrin utama dan jubin Tetapan Pantas.
+• Laporan PDF untuk doktor bagi tempoh 7 hingga 90 hari – hantar melalui e-mel atau cetak.
+• Sandarkan ke fail dan pulihkan pada telefon baharu, eksport ke jadual (CSV).
+• Jeda penjejakan (semasa sakit, hari tanpa pendakap), tetapkan bila hari baharu bermula, tema cerah dan gelap.
+• Tersedia dalam 37 bahasa, termasuk bahasa Melayu.
+
+PERCUMA DAN MENJAGA PRIVASI
+• Percuma sepenuhnya, tanpa iklan, tanpa pembelian dalam apl.
+• Tanpa pendaftaran, tanpa akaun.
+• Apl ini tiada akses Internet – data anda kekal dalam telefon anda.
+• Sumber terbuka: github.com/Garon92/clubfoot-steps
+
+Dibuat untuk ibu bapa yang menguruskan pendakap anak setiap hari. Idea dan maklum balas amat dialu-alukan.
+
+Nota: Clubfoot Steps membantu anda menjejaki masa pemakaian pendakap. Ini bukan peranti perubatan. Sentiasa ikut arahan doktor ortopedik anda.

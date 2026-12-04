@@ -1,0 +1,29 @@
+Clubfoot Steps es un temporizador sencillo de la férula para madres y padres de niños con pie zambo tratado con el método Ponseti.
+
+Después de los yesos, los niños llevan la férula (botas y barra) al principio 23 horas al día y, más adelante, por la noche y durante las siestas, a menudo hasta los cuatro años. La app controla cuánto tiempo lleva quitada la férula y cuándo hay que volver a ponérsela para cumplir la meta diaria.
+
+QUÉ HACE LA APP
+• Un solo botón grande: «Poner la férula» / «Quitar la férula». Si lo tocas por error, puedes deshacerlo enseguida.
+• Una cuenta atrás grande: cuánto tiempo más puede seguir sin férula y a qué hora hay que volver a ponérsela.
+• Mientras lleva la férula puesta, una cuenta atrás hasta la meta de hoy.
+• La meta diaria que fije tu ortopedista: 23, 22, 20, 18, 16, 14 o 12 horas, o personalizada.
+• «¿Olvidaste marcar el cambio?»: regístralo más tarde o corrige el último cambio.
+• Historial: promedio semanal, gráfico de 14 días y cada día en una línea de tiempo.
+• Edita cualquier día: corrige una hora, elimina un cambio o añade un periodo olvidado (por ejemplo, un baño).
+• Recordatorios unos minutos antes y cuando sea hora de volver a ponerle la férula.
+• Cuenta atrás en la barra de notificaciones con el botón «Poner la férula».
+• Un widget para la pantalla de inicio y un botón en los Ajustes rápidos.
+• Un informe en PDF para el médico que abarca de 7 a 90 días: envíalo por correo electrónico o imprímelo.
+• Copia de seguridad en un archivo y restauración en un teléfono nuevo, exportación a una tabla (CSV).
+• Pausar el seguimiento (enfermedad, días sin férula), elegir a qué hora empieza el día, tema claro y oscuro.
+• Disponible en 37 idiomas, incluido el español.
+
+GRATIS Y PRIVADA
+• Totalmente gratis, sin anuncios ni compras dentro de la app.
+• Sin registro y sin cuenta.
+• La app no tiene acceso a internet: tus datos se quedan en tu teléfono.
+• Código abierto: github.com/Garon92/clubfoot-steps
+
+Hecha para madres y padres que están pendientes de la férula todos los días. Las ideas y los comentarios son bienvenidos.
+
+Nota: Clubfoot Steps te ayuda a controlar el tiempo de uso de la férula. No es un dispositivo médico. Sigue siempre las indicaciones de tu ortopedista.

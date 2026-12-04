@@ -1,0 +1,29 @@
+A Clubfoot Steps egyszerű időmérő a sínviseléshez olyan szülőknek, akiknek a dongalábas gyermekét Ponseti-módszerrel kezelik.
+
+A gipszelés után a gyerekek eleinte napi 23 órán át viselik a sínt (cipő és rúd), később éjszaka és nappali alváskor – gyakran négyéves korukig. Az alkalmazás figyeli, mennyi ideje nincs rajta a sín, és mikor kell visszatenni, hogy meglegyen a napi cél.
+
+MIT TUD AZ ALKALMAZÁS
+• Egyetlen nagy gomb: „Sín felhelyezése” / „Sín levétele”. A véletlen koppintás azonnal visszavonható.
+• Nagy visszaszámlálás: meddig lehet még sín nélkül, és hánykor kell visszatenni.
+• Amíg rajta van a sín, visszaszámlálás a mai célig.
+• Az ortopéd orvos által előírt napi cél: 23, 22, 20, 18, 16, 14, 12 óra vagy egyéni érték.
+• „Elfelejtette rögzíteni?” – utólag is beírhat egy változást, vagy javíthatja az utolsót.
+• Napló: heti átlag, 14 napos grafikon és minden nap egy idővonalon.
+• Bármelyik nap szerkeszthető – javíthat egy időpontot, törölhet egy változást, vagy hozzáadhat egy elfelejtett időszakot (például egy fürdetést).
+• Emlékeztető néhány perccel azelőtt, hogy vissza kell tenni a sínt, és amikor eljön az ideje.
+• Visszaszámlálás az értesítési sávon „Felhelyezés” gombbal.
+• Kezdőképernyő-modul és gyorsbeállítás-csempe.
+• PDF-összesítő az orvosnak 7–90 napról – e-mailben elküldheti vagy kinyomtathatja.
+• Biztonsági mentés fájlba és visszaállítás új telefonon, exportálás táblázatba (CSV).
+• A követés szüneteltetése (betegség, sín nélküli napok), a nap kezdetének beállítása, világos és sötét téma.
+• Elérhető 37 nyelven, köztük magyarul.
+
+INGYENES ÉS PRIVÁT
+• Teljesen ingyenes, reklámok és alkalmazáson belüli vásárlások nélkül.
+• Nincs regisztráció, nincs fiók.
+• Az alkalmazás nem fér hozzá az internethez – az adatai a telefonján maradnak.
+• Nyílt forráskódú: github.com/Garon92/clubfoot-steps
+
+Olyan szülőknek készült, akik nap mint nap gondoskodnak a sínviselésről. Ötleteket és visszajelzéseket szívesen fogadunk.
+
+Megjegyzés: a Clubfoot Steps segít nyomon követni a sínviselés idejét. Nem orvostechnikai eszköz. Mindig kövesse az ortopéd orvos utasításait.

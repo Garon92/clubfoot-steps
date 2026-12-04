@@ -1,0 +1,29 @@
+Clubfoot Steps adalah timer brace sederhana untuk orang tua yang anaknya menjalani pengobatan kaki pengkor (clubfoot) dengan metode Ponseti.
+
+Setelah tahap gips, anak memakai brace (sepatu dan batang penghubung) 23 jam sehari pada awalnya, lalu saat tidur malam dan tidur siang – sering kali sampai usia empat tahun. Aplikasi ini mencatat sudah berapa lama brace dilepas dan kapan harus dipasang lagi agar target harian tercapai.
+
+YANG BISA DILAKUKAN APLIKASI INI
+• Satu tombol besar: “Pasang brace” / “Lepas brace”. Salah ketuk bisa langsung diurungkan.
+• Hitung mundur besar: berapa lama lagi brace boleh dilepas, dan jam berapa harus dipasang lagi.
+• Saat brace terpasang, hitung mundur menuju target hari ini.
+• Target harian sesuai arahan dokter ortopedi Anda: 23, 22, 20, 18, 16, 14, 12 jam, atau kustom.
+• “Lupa mencatat?” – catat perubahan yang terlewat atau koreksi perubahan terakhir.
+• Riwayat: rata-rata mingguan, grafik 14 hari, dan setiap hari dalam linimasa.
+• Edit hari mana pun – koreksi waktu, hapus perubahan, atau tambahkan periode yang lupa dicatat (misalnya waktu mandi).
+• Pengingat beberapa menit sebelumnya dan saat brace harus dipasang lagi.
+• Hitung mundur di bilah notifikasi dengan tombol “Pasang”.
+• Widget layar utama dan kartu Setelan Cepat.
+• Laporan PDF untuk dokter selama 7 hingga 90 hari – kirim lewat email atau cetak.
+• Cadangkan ke file dan pulihkan di ponsel baru, ekspor ke tabel (CSV).
+• Jeda pencatatan (saat sakit, hari tanpa brace), atur kapan hari baru dimulai, tema terang dan gelap.
+• Tersedia dalam 37 bahasa, termasuk bahasa Indonesia.
+
+GRATIS DAN MENJAGA PRIVASI
+• Sepenuhnya gratis, tanpa iklan, tanpa pembelian dalam aplikasi.
+• Tanpa pendaftaran, tanpa akun.
+• Aplikasi tidak memiliki akses internet – data Anda tetap di ponsel Anda.
+• Open source: github.com/Garon92/clubfoot-steps
+
+Dibuat untuk orang tua yang setiap hari mengurus brace si kecil. Ide dan masukan sangat dinantikan.
+
+Catatan: Clubfoot Steps membantu Anda mencatat waktu pemakaian brace. Aplikasi ini bukan alat kesehatan. Selalu ikuti petunjuk dokter ortopedi Anda.

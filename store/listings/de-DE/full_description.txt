@@ -1,0 +1,29 @@
+Clubfoot Steps ist ein einfacher Schienen-Timer für Eltern von Kindern mit Klumpfuß, die nach der Ponseti-Methode behandelt werden.
+
+Nach der Gipsbehandlung tragen die Kinder ihre Schiene (Schuhe mit Stange) anfangs 23 Stunden am Tag, später nachts und beim Mittagsschlaf – oft bis zum Alter von vier Jahren. Die App behält im Blick, wie lange die Schiene schon ausgezogen ist und wann sie wieder angezogen werden muss, damit das Tagesziel erreicht wird.
+
+WAS DIE APP KANN
+• Ein großer Knopf: „Schiene anziehen“ / „Schiene ausziehen“. Ein versehentliches Tippen lässt sich sofort rückgängig machen.
+• Ein großer Countdown zeigt, wie lange die Schiene noch ausgezogen bleiben darf und um wie viel Uhr sie wieder angezogen werden muss.
+• Solange die Schiene angezogen ist: ein Countdown bis zum Tagesziel.
+• Ein Tagesziel nach Vorgabe des Orthopäden: 23, 22, 20, 18, 16, 14, 12 Stunden oder ein eigener Wert.
+• „Umschalten vergessen?“ – einen Eintrag nachträglich erfassen oder den letzten korrigieren.
+• Verlauf: Wochendurchschnitt, ein Diagramm der letzten 14 Tage und jeder Tag auf einer Zeitleiste.
+• Jeder Tag lässt sich bearbeiten – eine Uhrzeit korrigieren, einen Eintrag löschen oder einen vergessenen Zeitraum nachtragen (zum Beispiel ein Bad).
+• Erinnerungen ein paar Minuten vorher und wenn es Zeit ist, die Schiene wieder anzuziehen.
+• Ein Countdown in der Benachrichtigungsleiste mit dem Knopf „Anziehen“.
+• Ein Widget für den Startbildschirm und eine Kachel für die Schnelleinstellungen.
+• Ein PDF-Bericht für den Arztbesuch über 7 bis 90 Tage – per E-Mail verschicken oder ausdrucken.
+• Sicherung in eine Datei und Wiederherstellung auf einem neuen Smartphone, Export als Tabelle (CSV).
+• Erfassung pausieren (Krankheit, Tage ohne Schiene), Tagesbeginn einstellen, helles und dunkles Design.
+• In 37 Sprachen verfügbar, darunter Deutsch.
+
+KOSTENLOS UND PRIVAT
+• Komplett kostenlos, ohne Werbung und ohne In-App-Käufe.
+• Keine Registrierung, kein Konto.
+• Die App hat keinen Internetzugriff – Ihre Daten bleiben auf Ihrem Smartphone.
+• Open Source: github.com/Garon92/clubfoot-steps
+
+Entwickelt für Eltern, die sich jeden Tag um die Schiene kümmern. Ideen und Feedback sind willkommen.
+
+Hinweis: Clubfoot Steps hilft Ihnen, die Tragezeit der Schiene im Blick zu behalten. Die App ist kein Medizinprodukt. Halten Sie sich immer an die Vorgaben des behandelnden Orthopäden.

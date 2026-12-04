@@ -1,0 +1,29 @@
+Clubfoot Steps is een eenvoudige spalktimer voor ouders van kinderen met een klompvoet die volgens de Ponseti-methode worden behandeld.
+
+Na de gipsperiode dragen kinderen hun spalk (schoentjes met een stang) eerst 23 uur per dag en later ’s nachts en tijdens dutjes – vaak tot ze vier jaar zijn. De app houdt bij hoelang de spalk al af is en wanneer hij weer aan moet om het dagdoel te halen.
+
+WAT DE APP DOET
+• Eén grote knop: ‘Spalk aandoen’ / ‘Spalk afdoen’. Een tik per ongeluk maak je meteen ongedaan.
+• Een grote afteltimer: hoelang de spalk nog af mag blijven en hoe laat hij weer aan moet.
+• Zolang de spalk aan is, telt de app af tot het dagdoel van vandaag.
+• Een dagdoel dat de orthopeed bepaalt: 23, 22, 20, 18, 16, 14, 12 uur of een eigen waarde.
+• ‘Vergeten te tikken?’ – voer achteraf een wijziging in of corrigeer de laatste.
+• Geschiedenis: weekgemiddelde, een grafiek van 14 dagen en elke dag op een tijdlijn.
+• Pas elke dag aan – corrigeer een tijd, verwijder een wijziging of voeg een vergeten periode toe (bijvoorbeeld een badje).
+• Herinneringen een paar minuten van tevoren en op het moment dat de spalk weer aan moet.
+• Aftellen in de meldingenbalk, met een knop ‘Aandoen’.
+• Een widget voor het startscherm en een tegel in Snelle instellingen.
+• Een pdf-verslag voor de arts over 7 tot 90 dagen – mail het of druk het af.
+• Back-up naar een bestand en terugzetten op een nieuwe telefoon, export naar een tabel (CSV).
+• Bijhouden pauzeren (ziekte, dagen zonder spalk), instellen wanneer de dag begint, licht en donker thema.
+• Beschikbaar in 37 talen, waaronder het Nederlands.
+
+GRATIS EN PRIVÉ
+• Helemaal gratis, zonder advertenties en zonder in-app-aankopen.
+• Geen registratie, geen account.
+• De app heeft geen internettoegang – je gegevens blijven op je telefoon.
+• Open source: github.com/Garon92/clubfoot-steps
+
+Gemaakt voor ouders die elke dag met de spalk in de weer zijn. Ideeën en feedback zijn welkom.
+
+Let op: Clubfoot Steps helpt je de draagtijd van de spalk bij te houden. Het is geen medisch hulpmiddel. Volg altijd de instructies van de orthopeed van je kind.

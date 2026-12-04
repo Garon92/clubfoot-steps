@@ -1,0 +1,1 @@
+Pierwsza wersja: licznik noszenia szyny z dziennym celem, przypomnienia, historia z możliwością edycji, raport PDF dla lekarza, widżet na ekran główny i kafelek w Szybkich ustawieniach.

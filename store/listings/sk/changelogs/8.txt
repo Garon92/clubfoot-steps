@@ -1,0 +1,1 @@
+Prvá verzia: časovač ortézy s denným cieľom, pripomienky, história s možnosťou úprav, prehľad pre lekára v PDF, miniaplikácia na plochu a dlaždica v rýchlych nastaveniach.

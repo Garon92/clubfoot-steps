@@ -1,0 +1,29 @@
+Clubfoot Steps là ứng dụng hẹn giờ đeo nẹp đơn giản dành cho cha mẹ có con bị bàn chân khoèo đang điều trị theo phương pháp Ponseti.
+
+Sau giai đoạn bó bột, bé đeo nẹp (giày và thanh nối) 23 giờ mỗi ngày trong thời gian đầu, về sau thì khi ngủ đêm và ngủ trưa – thường cho đến khi bé lên bốn tuổi. Ứng dụng giúp bạn theo dõi nẹp đã tháo ra bao lâu và khi nào cần đeo lại để đạt mục tiêu trong ngày.
+
+ỨNG DỤNG LÀM ĐƯỢC GÌ
+• Một nút lớn: “Đeo nẹp” / “Tháo nẹp”. Lỡ bấm nhầm thì có thể hoàn tác ngay.
+• Đồng hồ đếm ngược cỡ lớn cho biết còn được tháo nẹp bao lâu, kèm giờ cần đeo lại.
+• Khi bé đang đeo nẹp: đếm ngược đến mục tiêu hôm nay.
+• Mục tiêu mỗi ngày theo chỉ định của bác sĩ chỉnh hình: 23, 22, 20, 18, 16, 14, 12 giờ hoặc tùy chỉnh.
+• “Quên ghi lại?” – ghi bù một lần thay đổi hoặc sửa lần thay đổi gần nhất.
+• Lịch sử: trung bình theo tuần, biểu đồ 14 ngày và từng ngày trên dòng thời gian.
+• Sửa bất kỳ ngày nào – chỉnh giờ, xóa một thay đổi hoặc thêm khoảng thời gian quên ghi (ví dụ giờ tắm).
+• Lời nhắc vài phút trước và đúng lúc cần đeo lại nẹp.
+• Đếm ngược trên thanh thông báo kèm nút “Đeo nẹp”.
+• Tiện ích trên màn hình chính và ô Cài đặt nhanh.
+• Báo cáo PDF cho bác sĩ trong khoảng 7 đến 90 ngày – gửi qua email hoặc in ra.
+• Sao lưu ra tệp và khôi phục trên điện thoại mới, xuất bảng (CSV).
+• Tạm dừng theo dõi (khi bé ốm, những ngày không đeo nẹp), chọn giờ bắt đầu ngày mới, giao diện sáng và tối.
+• Có 37 ngôn ngữ, trong đó có tiếng Việt.
+
+MIỄN PHÍ VÀ RIÊNG TƯ
+• Hoàn toàn miễn phí, không quảng cáo, không mua hàng trong ứng dụng.
+• Không cần đăng ký, không cần tài khoản.
+• Ứng dụng không truy cập Internet – dữ liệu chỉ lưu trên điện thoại của bạn.
+• Mã nguồn mở: github.com/Garon92/clubfoot-steps
+
+Ứng dụng được làm cho những cha mẹ ngày ngày chăm lo chuyện đeo nẹp cho con. Rất mong nhận được ý tưởng và góp ý của bạn.
+
+Lưu ý: Clubfoot Steps giúp bạn theo dõi thời gian đeo nẹp. Đây không phải là thiết bị y tế. Hãy luôn làm theo hướng dẫn của bác sĩ chỉnh hình.

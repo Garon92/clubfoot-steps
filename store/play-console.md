@@ -41,15 +41,19 @@ mírně mění – když něco nesedí, hledejte podobně pojmenovanou sekci.
    Výsledek: `app/build/outputs/bundle/release/app-release.aab`. Každý `versionCode` jde do Play Console nahrát
    jen jednou, nový balíček proto vždy sestavte z novějšího commitu.
 3. Play Console → stopa testu (později **Produkce**) → **Vytvořit verzi** → nahrajte AAB a vyplňte poznámky
-   k verzi anglicky (en-US) a česky (cs-CZ); texty „Co je nového“ jsou v `listing-*.md`.
+   k verzi: napište je do `listings/<jazyk>/changelogs/<versionCode>.txt` a vložte výstup
+   `python3 store/tools/release_notes.py <versionCode>` (všechny jazyky naráz).
 4. Projděte souhrn verze, uložte ji a odešlete ke kontrole. Upozornění, že App Bundle obsahuje nativní kód
    a nenahráli jste ladicí symboly (nativní kód je z knihoven AndroidX), je jen doporučení.
 
 ## 3. Aplikace a záznam v obchodu
 
 - Název **Clubfoot Steps**, aplikace, zdarma.
-- Výchozí jazyk **angličtina – en-US**, překlad **čeština – cs-CZ**. Telefon nastavený česky ukáže český záznam,
-  ostatní jazyky anglický. Texty: [`listing-en.md`](listing-en.md), [`listing-cs.md`](listing-cs.md).
+- Výchozí jazyk **angličtina – en-US**, překlady do všech dalších jazyků aplikace (a jejich variant, viz
+  [`README.md`](README.md)). Telefon v jazyce bez překladu ukáže anglický záznam. Texty jsou v [`listings/`](listings/).
+- Texty všech jazyků jdou nahrát najednou přes **Import překladů pomocí AI** na stránce záznamu. Import ale
+  vynechá jazyky, které mají stejný text jako jiný jazyk (ty pak přidejte přes *Spravovat jazyky*), a v perštině
+  a hindštině změnil pár znaků. Po importu proto texty porovnejte se soubory v `listings/`.
 - Grafika: ikona `graphics/icon-512.png`, hlavní obrázek `graphics/feature-graphic-en.png` a `-cs.png`,
   snímky telefonu `screenshots/en/` a `screenshots/cs/`. Překlad bez vlastní grafiky přebírá anglickou.
 - Kategorie **Pro rodiče**, web `https://garon92.github.io/clubfoot-steps/`.

@@ -1,0 +1,1 @@
+Første version: skinnetimer med et dagligt mål, påmindelser, redigerbar historik, en PDF-rapport til lægen, en widget til startskærmen og et felt i Hurtige indstillinger.

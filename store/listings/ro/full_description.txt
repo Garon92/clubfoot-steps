@@ -1,0 +1,29 @@
+Clubfoot Steps este un cronometru simplu pentru orteză, destinat părinților copiilor cu picior strâmb congenital tratat prin metoda Ponseti.
+
+După gipsuri, copiii poartă orteza (ghetuțe și bară) la început 23 de ore pe zi, apoi noaptea și la somnul de zi – adesea până la vârsta de patru ani. Aplicația urmărește de cât timp este scoasă orteza și când trebuie pusă la loc pentru a atinge obiectivul zilnic.
+
+CE FACE APLICAȚIA
+• Un singur buton mare: „Puneți orteza” / „Scoateți orteza”. O atingere din greșeală poate fi anulată imediat.
+• O numărătoare inversă mare: cât timp mai poate sta fără orteză și ora până la care trebuie pusă la loc.
+• Cât timp poartă orteza, o numărătoare inversă până la obiectivul de azi.
+• Un obiectiv zilnic stabilit de medicul ortoped: 23, 22, 20, 18, 16, 14 sau 12 ore ori unul personalizat.
+• „Ați uitat să notați?” – introduceți ulterior o modificare sau corectați-o pe ultima.
+• Istoric: media săptămânală, un grafic pe 14 zile și fiecare zi pe o axă a timpului.
+• Editați orice zi – corectați o oră, ștergeți o modificare sau adăugați un interval uitat (de exemplu, o baie).
+• Mementouri cu câteva minute înainte și atunci când este timpul să puneți orteza la loc.
+• Numărătoare inversă în bara de notificări, cu butonul „Puneți-o”.
+• Widget pentru ecranul de pornire și card în Setări rapide.
+• Raport PDF pentru medic, pe o perioadă de 7 până la 90 de zile – trimiteți-l prin e-mail sau tipăriți-l.
+• Copie de rezervă într-un fișier și restaurare pe un telefon nou, export în tabel (CSV).
+• Puneți monitorizarea pe pauză (boală, zile fără orteză), alegeți ora la care începe ziua, temă luminoasă și întunecată.
+• Disponibilă în 37 de limbi, inclusiv în limba română.
+
+GRATUITĂ ȘI CONFIDENȚIALĂ
+• Complet gratuită, fără reclame și fără achiziții în aplicație.
+• Fără înregistrare, fără cont.
+• Aplicația nu are acces la internet – datele rămân pe telefonul dvs.
+• Open source: github.com/Garon92/clubfoot-steps
+
+Creată pentru părinții care au grijă de orteză în fiecare zi. Ideile și sugestiile sunt binevenite.
+
+Notă: Clubfoot Steps vă ajută să țineți evidența timpului de purtare a ortezei. Nu este un dispozitiv medical. Urmați întotdeauna instrucțiunile medicului ortoped.

@@ -1,0 +1,29 @@
+Clubfoot Steps är en enkel timer för skenan – för föräldrar till barn med klumpfot som behandlas enligt Ponsetimetoden.
+
+Efter gipsbehandlingen bär barnen skenan (skor och stång) 23 timmar om dygnet i början och senare på natten och vid tupplurar – ofta tills de är fyra år. Appen håller koll på hur länge skenan har varit av och när den ska på igen för att nå det dagliga målet.
+
+VAD APPEN GÖR
+• En stor knapp: ”Sätt på skenan” / ”Ta av skenan”. Ett tryck av misstag kan ångras direkt.
+• En stor nedräkning som visar hur länge skenan får vara av och när den ska på igen.
+• När skenan är på: nedräkning till dagens mål.
+• Ett dagligt mål som ortopeden bestämmer: 23, 22, 20, 18, 16, 14, 12 timmar eller ett eget värde.
+• ”Glömde du att trycka?” – lägg in en ändring i efterhand eller rätta den senaste.
+• Historik: snitt för veckan, ett diagram över 14 dagar och varje dag på en tidslinje.
+• Redigera vilken dag som helst – rätta en tid, ta bort en ändring eller lägg till en bortglömd period (till exempel ett bad).
+• Påminnelser några minuter innan och när det är dags att sätta på skenan igen.
+• Nedräkning i aviseringsfältet med knappen ”Sätt på”.
+• En widget på startskärmen och en ruta i Snabbinställningar.
+• En pdf-rapport till läkaren för 7 till 90 dagar – mejla eller skriv ut den.
+• Säkerhetskopia till en fil och återställning på en ny telefon, export till en tabell (CSV).
+• Pausa registreringen (sjukdom, dagar utan skena), välj när dagen börjar, ljust och mörkt tema.
+• Finns på 37 språk, bland annat svenska.
+
+GRATIS OCH PRIVAT
+• Helt gratis, ingen reklam och inga köp i appen.
+• Ingen registrering, inget konto.
+• Appen har ingen internetåtkomst – dina data stannar i din telefon.
+• Öppen källkod: github.com/Garon92/clubfoot-steps
+
+Gjord för föräldrar som har hand om skenan varje dag. Idéer och feedback är välkomna.
+
+Observera: Clubfoot Steps hjälper dig att hålla koll på bärtiden för skenan. Appen är inte en medicinteknisk produkt. Följ alltid ortopedens instruktioner.

@@ -1,0 +1,1 @@
+Első kiadás: sínviselési időmérő napi céllal, emlékeztetők, szerkeszthető napló, PDF-összesítő az orvosnak, kezdőképernyő-modul és gyorsbeállítás-csempe.

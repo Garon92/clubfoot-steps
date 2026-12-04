@@ -1,0 +1,1 @@
+Første versjon: skinnetimer med et daglig mål, påminnelser, redigerbar historikk, en PDF-rapport til legen, en modul på startskjermen og en rute i hurtiginnstillingene.

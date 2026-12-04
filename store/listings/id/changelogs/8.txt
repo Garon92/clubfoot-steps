@@ -1,0 +1,1 @@
+Rilis pertama: timer brace dengan target harian, pengingat, riwayat yang bisa diedit, laporan PDF untuk dokter, widget layar utama, dan kartu Setelan Cepat.

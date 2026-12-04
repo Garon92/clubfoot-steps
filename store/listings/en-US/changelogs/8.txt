@@ -1,0 +1,1 @@
+First release: brace timer with a daily goal, reminders, editable history, a PDF report for the doctor, a home screen widget and a Quick Settings tile.

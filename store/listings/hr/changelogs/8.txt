@@ -1,0 +1,1 @@
+Prva verzija: mjerač vremena nošenja ortoze s dnevnim ciljem, podsjetnici, povijest koju možete uređivati, izvješće za liječnika u PDF-u, widget na početnom zaslonu i pločica u Brzim postavkama.

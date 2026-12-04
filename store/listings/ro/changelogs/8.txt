@@ -1,0 +1,1 @@
+Prima versiune: cronometru pentru orteză cu obiectiv zilnic, mementouri, istoric editabil, raport PDF pentru medic, widget pentru ecranul de pornire și card în Setări rapide.

@@ -1,0 +1,1 @@
+Första versionen: timer för skenan med ett dagligt mål, påminnelser, redigerbar historik, en pdf-rapport till läkaren, en widget på startskärmen och en ruta i Snabbinställningar.

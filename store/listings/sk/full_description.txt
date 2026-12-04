@@ -1,0 +1,29 @@
+Clubfoot Steps je jednoduchý časovač ortézy pre rodičov detí s vrodenou paličkovitou nohou (PEC) liečených Ponsetiho metódou.
+
+Po sadrovaní nosia deti ortézu (topánočky spojené tyčou) spočiatku 23 hodín denne, neskôr cez noc a pri spánku cez deň – často až do štyroch rokov. Aplikácia sleduje, ako dlho je už dieťa bez ortézy a kedy ju treba znova nasadiť, aby sa splnil denný cieľ.
+
+ČO APLIKÁCIA DOKÁŽE
+• Jedno veľké tlačidlo: „Nasadiť ortézu“ / „Zložiť ortézu“. Klepnutie omylom môžete hneď vrátiť späť.
+• Veľké odpočítavanie, ako dlho ešte môže byť dieťa bez ortézy, a čas, kedy ju treba znova nasadiť.
+• Keď je ortéza nasadená, odpočítavanie do dnešného cieľa.
+• Denný cieľ, ktorý určí váš ortopéd: 23, 22, 20, 18, 16, 14, 12 hodín alebo vlastný.
+• „Zabudli ste prepnúť?“ – zmenu zadáte aj dodatočne alebo opravíte poslednú.
+• História: týždenný priemer, graf za 14 dní a každý deň na časovej osi.
+• Každý deň sa dá upraviť – opraviť čas, odstrániť zmenu alebo doplniť zabudnutý úsek (napríklad kúpanie).
+• Pripomienky pár minút vopred a vo chvíli, keď je čas ortézu znova nasadiť.
+• Odpočítavanie v lište upozornení s tlačidlom „Nasadiť“.
+• Miniaplikácia na plochu a dlaždica v rýchlych nastaveniach.
+• Prehľad pre lekára v PDF za 7 až 90 dní – pošlite ho e-mailom alebo ho vytlačte.
+• Záloha do súboru a obnovenie v novom telefóne, export do tabuľky (CSV).
+• Pozastavenie sledovania (choroba, dni bez ortézy), nastaviteľný začiatok dňa, svetlý aj tmavý motív.
+• Dostupná v 37 jazykoch vrátane slovenčiny.
+
+ZADARMO A SÚKROMNE
+• Úplne zadarmo, bez reklám a bez nákupov v aplikácii.
+• Bez registrácie a bez účtu.
+• Aplikácia nemá prístup na internet – vaše údaje zostávajú vo vašom telefóne.
+• Otvorený zdrojový kód: github.com/Garon92/clubfoot-steps
+
+Aplikácia vznikla pre rodičov, ktorí sa o ortézu starajú každý deň. Nápady a spätná väzba sú vítané.
+
+Upozornenie: Clubfoot Steps pomáha sledovať čas nosenia ortézy. Nie je to zdravotnícka pomôcka. Vždy sa riaďte pokynmi svojho ortopéda.

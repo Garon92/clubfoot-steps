@@ -1,0 +1,1 @@
+Ensimmäinen versio: tankokenkäajastin, jossa on päivätavoite, muistutukset, muokattava historia, PDF-raportti lääkärille, widget aloitusnäytölle ja pika-asetusruutu.

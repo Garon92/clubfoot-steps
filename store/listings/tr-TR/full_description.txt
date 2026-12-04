@@ -1,0 +1,29 @@
+Clubfoot Steps, Ponseti yöntemiyle tedavi edilen doğuştan çarpık ayaklı çocukların ebeveynleri için basit bir ortez zamanlayıcısıdır.
+
+Alçı döneminden sonra çocuklar ortezi (ayakkabı ve bar) önce günde 23 saat, ardından geceleri ve gündüz uykularında kullanır – çoğu zaman dört yaşına kadar. Uygulama, çocuğun ne kadar süredir ortezsiz olduğunu ve günlük hedefe ulaşmak için ortezin ne zaman yeniden takılması gerektiğini takip eder.
+
+UYGULAMA NELER YAPAR
+• Tek büyük düğme: “Ortezi takın” / “Ortezi çıkarın”. Yanlışlıkla yapılan bir dokunuş hemen geri alınabilir.
+• Büyük geri sayım: çocuğun daha ne kadar ortezsiz kalabileceği ve ortezin saat kaçta yeniden takılması gerektiği.
+• Ortez takılıyken bugünkü hedefe kadar geri sayım.
+• Ortopedi doktorunuzun belirlediği günlük hedef: 23, 22, 20, 18, 16, 14, 12 saat veya özel bir süre.
+• “Kaydetmeyi mi unuttunuz?” – bir değişikliği sonradan girin veya sonuncusunu düzeltin.
+• Geçmiş: haftalık ortalama, 14 günlük grafik ve her gün için zaman çizelgesi.
+• Herhangi bir günü düzenleyin – bir saati düzeltin, bir değişikliği silin veya kaydetmeyi unuttuğunuz bir zaman aralığını ekleyin (örneğin bir banyo).
+• Hatırlatıcılar: ortezi yeniden takma zamanından birkaç dakika önce ve zamanı geldiğinde.
+• Bildirim çubuğunda “Takın” düğmeli geri sayım.
+• Ana ekran widget’ı ve Hızlı Ayarlar kutusu.
+• Doktor için 7 ile 90 gün arasını kapsayan PDF rapor – e-postayla gönderin veya yazdırın.
+• Dosyaya yedekleme ve yeni telefonda geri yükleme, tabloya dışa aktarma (CSV).
+• Takibi duraklatma (hastalık, ortezsiz günler), günün başlangıç saatini ayarlama, açık ve koyu tema.
+• Türkçe dahil 37 dilde kullanılabilir.
+
+ÜCRETSİZ VE GİZLİLİĞE SAYGILI
+• Tamamen ücretsiz, reklam yok, uygulama içi satın alma yok.
+• Üyelik yok, hesap yok.
+• Uygulamanın internet erişimi yoktur – verileriniz telefonunuzda kalır.
+• Açık kaynak: github.com/Garon92/clubfoot-steps
+
+Ortezle her gün ilgilenen ebeveynler için hazırlandı. Fikirlerinizi ve geri bildirimlerinizi memnuniyetle karşılarız.
+
+Not: Clubfoot Steps, ortez süresini takip etmenize yardımcı olur. Tıbbi cihaz değildir. Her zaman ortopedi doktorunuzun talimatlarına uyun.

@@ -1,0 +1,29 @@
+Clubfoot Steps è un semplice timer del tutore per i genitori di bambini con piede torto congenito trattato con il metodo Ponseti.
+
+Dopo i gessi, i bambini portano il tutore (scarpette e barra) all’inizio 23 ore al giorno, poi di notte e durante i sonnellini – spesso fino ai quattro anni. L’app tiene d’occhio da quanto tempo il tutore è stato tolto e quando va rimesso per raggiungere l’obiettivo giornaliero.
+
+COSA FA L’APP
+• Un unico grande pulsante: “Metti il tutore” / “Togli il tutore”. Un tocco per errore si può annullare subito.
+• Un grande conto alla rovescia: per quanto tempo può ancora restare senza tutore e l’ora entro cui rimetterlo.
+• Con il tutore messo, un conto alla rovescia fino all’obiettivo di oggi.
+• Un obiettivo giornaliero stabilito dall’ortopedico: 23, 22, 20, 18, 16, 14 o 12 ore, oppure personalizzato.
+• “Hai dimenticato di segnarlo?” – registra un cambio a posteriori o correggi l’ultimo.
+• Cronologia: media settimanale, grafico di 14 giorni e ogni giorno su una linea del tempo.
+• Modifica qualsiasi giorno – correggi un orario, elimina un cambio o aggiungi un periodo dimenticato (per esempio un bagnetto).
+• Promemoria qualche minuto prima e quando è ora di rimettere il tutore.
+• Conto alla rovescia nella barra delle notifiche con il pulsante “Metti il tutore”.
+• Widget per la schermata Home e riquadro nelle Impostazioni rapide.
+• Resoconto PDF per il medico, da 7 a 90 giorni – invialo per email o stampalo.
+• Backup su file e ripristino su un nuovo telefono, esportazione in tabella (CSV).
+• Metti in pausa il monitoraggio (malattia, giorni senza tutore), scegli quando inizia la giornata, tema chiaro e scuro.
+• Disponibile in 37 lingue, tra cui l’italiano.
+
+GRATUITA E RISPETTOSA DELLA PRIVACY
+• Completamente gratuita, senza pubblicità né acquisti in-app.
+• Nessuna registrazione, nessun account.
+• L’app non ha accesso a internet – i tuoi dati restano sul tuo telefono.
+• Open source: github.com/Garon92/clubfoot-steps
+
+Pensata per i genitori che ogni giorno si occupano del tutore. Idee e suggerimenti sono i benvenuti.
+
+Nota: Clubfoot Steps ti aiuta a tenere traccia del tempo con il tutore. Non è un dispositivo medico. Segui sempre le indicazioni dell’ortopedico.
