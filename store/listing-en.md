@@ -1,11 +1,12 @@
-# Google Play listing – English (en-US translation)
+# Google Play listing – English (en-US, default language)
 
-Add it in Play Console → **Grow / Store presence → Main store listing → Manage translations → English (United States)**.
+Play Console → **Store presence → Store listings → Default store listing**. Phones in languages without
+their own listing show this one.
 
 ## App name (max 30 characters)
 
 ```text
-Clubfoot Steps: Brace Timer
+Clubfoot Steps
 ```
 
 ## Short description (max 80 characters)

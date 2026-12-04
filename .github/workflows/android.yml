@@ -42,7 +42,7 @@ jobs:
             app/build/test-results/
           if-no-files-found: ignore
 
-      # Unsigned: the Play upload key never leaves the maintainer's computer.
+      # Unsigned: only release.yml and scripts/build-release.sh sign with the release key.
       - name: Upload app
         uses: actions/upload-artifact@v7
         with:

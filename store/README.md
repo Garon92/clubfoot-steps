@@ -2,7 +2,7 @@
 
 | Soubor | Obsah |
 |---|---|
-| [`play-console.md`](play-console.md) | Postup vydání krok za krokem a odpovědi do formulářů Play Console |
+| [`play-console.md`](play-console.md) | Nastavení v Play Console, odpovědi ve formulářích a vydání nové verze |
 | [`listing-cs.md`](listing-cs.md), [`listing-en.md`](listing-en.md) | Název, krátký a úplný popis, „Co je nového“ |
 | [`testers-post-cs.md`](testers-post-cs.md) | Příspěvek pro nábor testerů do uzavřeného testu |
 | `graphics/icon-512.png` | Ikona aplikace 512 × 512 (`icon.svg` je zdroj) |

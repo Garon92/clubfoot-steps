@@ -41,7 +41,8 @@ už jsou dlahy dole a kdy je potřeba je zase nasadit. Clubfoot Steps tohle poč
 
 ## Instalace z APK
 
-Aplikace zatím není na Google Play, instaluje se ze souboru APK. Odkaz nahoře vede vždy na nejnovější verzi.
+Aplikace zatím není na Google Play (připravuje se tam uzavřený test), instaluje se ze souboru APK.
+Odkaz nahoře vede vždy na nejnovější verzi.
 
 1. V telefonu s Androidem (8.0 a novějším) otevřete odkaz **Stáhnout nejnovější verzi** a stáhněte soubor
    `clubfoot-steps.apk`.
@@ -55,8 +56,12 @@ Aplikace zatím není na Google Play, instaluje se ze souboru APK. Odkaz nahoře
 i nastavení zůstanou. Aplikace sama nové verze nehledá (nemá přístup k internetu). Číslo verze najdete
 v Nastavení → O aplikaci, seznam změn u [jednotlivých verzí](https://github.com/Garon92/clubfoot-steps/releases).
 
-Všechny verze jsou podepsané stejným klíčem. Otisk certifikátu (SHA-256):
+Všechny verze na GitHubu jsou podepsané stejným klíčem. Otisk certifikátu (SHA-256):
 `84:D7:CF:4C:EE:8A:AD:0B:6D:9E:E7:FA:C5:A6:25:AC:BA:AD:35:E4:15:F7:3C:1F:2F:E5:4D:CF:35:B7:B4:28`
+
+**Přechod na verzi z Google Play:** verzi z Google Play podepisuje Google jiným klíčem, takže se přes APK
+nenainstaluje (ani naopak). Před přechodem zvolte v aplikaci Nastavení → **Zálohovat data**, aplikaci
+odinstalujte, nainstalujte ji z Google Play a v Nastavení zvolte **Obnovit ze zálohy**.
 
 ## Soukromí
 
@@ -94,7 +99,6 @@ Potřebujete JDK 21 a Android SDK (cestu k SDK v `local.properties` nebo v `ANDR
 ./gradlew :app:testDebugUnitTest     # testy
 ./gradlew :app:lintRelease           # lint
 ./gradlew :app:assembleDebug         # ladicí APK (app.clubfootsteps.debug)
-./gradlew :app:bundleRelease         # AAB pro Google Play
 ```
 
 Ladicí verze se instaluje vedle vydané (má příponu `.debug`) a obsahuje generátor ukázkových dat:
@@ -120,17 +124,21 @@ jako nejnovější verzi `v<versionName>-<versionCode>`. Odkaz ke stažení naho
 - Podepsané APK na vlastním Macu: `scripts/build-release.sh` → `app/build/outputs/apk/release/app-release.apk`.
   Skript stejně jako `release.yml` ověří certifikát a APK s jiným klíčem smaže.
 - Proměnné prostředí `CFS_KEYSTORE_*` (CI, `build-release.sh`) mají při podepisování přednost před
-  `keystore.properties` s klíčem pro nahrávání do Google Play a nikdy se s ním nemíchají.
+  `keystore.properties` a nikdy se s ním nemíchají. `keystore.properties` (necommituje se) je jen pro sestavení
+  s vlastním klíčem, třeba ve forku.
 
 ### Vydání na Google Play
 
-1. Při prvním vydání nahrajte do Play Console stejný podpisový klíč aplikace, aby šlo z APK přejít
-   na verzi z obchodu bez přeinstalace (postup v [`store/play-console.md`](store/play-console.md)).
-2. Klíč pro nahrávání: `scripts/create-upload-keystore.sh`
-   (zeptá se na heslo a uloží `keystore.properties`, který se necommituje).
-3. `./gradlew :app:bundleRelease` → `app/build/outputs/bundle/release/app-release.aab`.
+Aplikaci z Google Play podepisuje klíč, který vytvořil a drží Google. Do Play Console se nahrávají balíčky AAB
+podepsané stejným klíčem jako APK na GitHubu: pro Google Play je to klíč pro nahrávání a balíček s jiným klíčem
+Play Console odmítne.
 
-Texty, grafika a postup v Play Console jsou ve složce [`store/`](store/README.md).
+```bash
+scripts/build-release.sh :app:bundleRelease   # → app/build/outputs/bundle/release/app-release.aab
+```
+
+Nastavení aplikace v Play Console, odpovědi ve formulářích a postup vydání jsou v
+[`store/play-console.md`](store/play-console.md), texty a grafika ve složce [`store/`](store/README.md).
 
 ### Překlady
 
@@ -165,12 +173,16 @@ Ponseti method. No ads, no account, no internet permission. All data stays on th
 
 ### Installing the APK
 
-The app is not on Google Play yet. On an Android phone (8.0 or newer), download `clubfoot-steps.apk`
-with the link above and open it. Allow installing apps from that source when the phone asks, then tap
-**Install**. If Google Play Protect shows a dialog, let it scan the app or choose *More details → Install anyway*.
-To update, download the file again and install it over the app: your records and settings stay.
-Every version is signed with the same key, certificate SHA-256 fingerprint
+The app is not on Google Play yet (a closed test is being prepared there). On an Android phone (8.0 or newer),
+download `clubfoot-steps.apk` with the link above and open it. Allow installing apps from that source when the
+phone asks, then tap **Install**. If Google Play Protect shows a dialog, let it scan the app or choose
+*More details → Install anyway*. To update, download the file again and install it over the app: your records
+and settings stay. Every version on GitHub is signed with the same key, certificate SHA-256 fingerprint
 `84:D7:CF:4C:EE:8A:AD:0B:6D:9E:E7:FA:C5:A6:25:AC:BA:AD:35:E4:15:F7:3C:1F:2F:E5:4D:CF:35:B7:B4:28`.
+
+**Moving to the Google Play version:** Google signs it with a different key, so it does not install over the
+APK (or the other way round). Before switching, choose Settings → **Back up data** in the app, uninstall it,
+install it from Google Play and choose **Restore from backup** in Settings.
 
 **Privacy:** the app has no internet permission, no analytics, ads, trackers or accounts, and Android's
 cloud backup is turned off for it (move your data to a new phone with a backup file). See the

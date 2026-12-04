@@ -1,9 +1,9 @@
 #!/usr/bin/env bash
 # Podpisový klíč aplikace pro APK na GitHubu: jednou ho vytvoří, heslo uloží do Klíčenky v macOS
 # a klíč s heslem předá GitHub Actions (tajné proměnné repozitáře). Každý push do main pak vydá
-# podepsané APK. Stejný klíč jde později nahrát do Google Play jako podpisový klíč aplikace.
+# podepsané APK. Stejný klíč podepisuje i balíčky nahrávané do Google Play (klíč pro nahrávání).
 # The app's signing key for the APK on GitHub: creates it once, keeps the password in the macOS
-# Keychain and gives both to GitHub Actions as repository secrets.
+# Keychain and gives both to GitHub Actions as repository secrets. It is also Google Play's upload key.
 #
 #   scripts/setup-release-signing.sh
 #

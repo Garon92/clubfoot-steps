@@ -1,11 +1,12 @@
-# Záznam v Google Play – čeština (cs-CZ, výchozí jazyk)
+# Záznam v Google Play – čeština (cs-CZ, překlad)
 
-Texty zkopírujte do Play Console → **Růst / Přítomnost v obchodě → Hlavní záznam v obchodu**.
+Play Console → **Přítomnost v obchodě → Záznamy v obchodu → výchozí záznam → překlad čeština – cs-CZ**.
+Výchozí jazyk záznamu je angličtina ([`listing-en.md`](listing-en.md)).
 
 ## Název aplikace (max. 30 znaků)
 
 ```text
-Clubfoot Steps – časovač dlah
+Clubfoot Steps
 ```
 
 ## Krátký popis (max. 80 znaků)
@@ -64,7 +65,7 @@ První verze: časovač dlah s denním cílem, připomínky, historie s úpravam
 
 ## Kontakt a kategorie
 
-- Kategorie: **Rodičovství** (případně Medicína)
+- Kategorie: **Pro rodiče**
 - Web: `https://garon92.github.io/clubfoot-steps/`
-- E-mail: povinný a veřejně viditelný – zvolte adresu, kterou chcete ukazovat rodičům.
+- E-mail: e-mail účtu vývojáře (v obchodě je veřejný).
 - Zásady ochrany soukromí: `https://garon92.github.io/clubfoot-steps/privacy.html`

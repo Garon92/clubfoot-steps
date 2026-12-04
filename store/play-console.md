@@ -1,77 +1,61 @@
-# Vydání na Google Play krok za krokem
+# Google Play: nastavení a vydání nové verze
 
-Postup pro první vydání aplikace Clubfoot Steps na vlastním účtu vývojáře. Názvy položek v Play Console
-se občas mírně mění – když něco nesedí, hledejte podobně pojmenovanou sekci.
+Jak je Clubfoot Steps nastavená v Play Console a jak vydat novou verzi. Názvy položek v Play Console se občas
+mírně mění – když něco nesedí, hledejte podobně pojmenovanou sekci.
 
-## 0. Než začnete
+## 0. Pravidla účtu
 
 - **Uzavřený test 12 testerů × 14 dní.** Osobní účty vývojáře založené po 13. 11. 2023 musí před vydáním
   do produkce mít uzavřený test, ve kterém je alespoň 12 testerů přihlášených nepřetržitě posledních 14 dní.
-  Testery shánějte hned (text příspěvku je v [`testers-post-cs.md`](testers-post-cs.md)) a počítejte s rezervou
-  15–20 lidí, kdyby se někdo odhlásil.
-- U nových osobních účtů Google chce ověřit přístup ke skutečnému telefonu s Androidem (aplikace Play Console).
-- **Název balíčku `app.clubfootsteps` už po prvním nahrání nejde změnit.**
+  Počítejte s rezervou 15–20 lidí, kdyby se někdo odhlásil. Text příspěvku pro nábor je
+  v [`testers-post-cs.md`](testers-post-cs.md).
+- **Název balíčku `app.clubfootsteps` už nejde změnit.**
+- Kontaktní e-mail u aplikace je e-mail účtu vývojáře a v obchodě je veřejný.
 
-## 1. Klíče (jen jednou, před prvním nahráním)
+## 1. Podepisování
 
-Google Play používá *Podepisování aplikací ve službě Google Play*: aplikaci pro telefony podepisuje
-**podpisový klíč aplikace**, který drží Google, a vy do Play Console nahráváte balíčky podepsané
-**klíčem pro nahrávání**.
-
-**Podpisový klíč aplikace = stejný klíč jako u APK na GitHubu.** APK z GitHubu podepisuje klíč
-`~/.android-keys/clubfoot-steps-release.jks` (vytvořil ho `scripts/setup-release-signing.sh`). Když ho Google
-dostane jako podpisový klíč aplikace, verze z Google Play se nainstaluje přes APK z GitHubu a rodičům zůstanou
-data. S klíčem vygenerovaným Googlem by museli APK odinstalovat a přišli by o záznamy (pokud si je předtím
-nezálohují v aplikaci). **Rozhodnutí jde udělat jen při prvním vydání**, později už ne.
-
-Postup (názvy v Play Console se mohou mírně lišit):
-
-1. U první verze (krok 6) v části **Podepisování aplikací** zvolte **Změnit podpisový klíč aplikace** →
-   **Exportovat a nahrát klíč z úložiště klíčů Java**.
-2. Stáhněte nástroj PEPK a šifrovací klíč, které stránka nabídne, a spusťte příkaz, který ukáže, s těmito údaji:
-   `--keystore=$HOME/.android-keys/clubfoot-steps-release.jks --alias=release`. Na heslo se zeptá; zkopírujete
-   ho z Klíčenky příkazem `security find-generic-password -s clubfoot-steps-release-key -w | pbcopy`.
-3. Nahrajte vzniklý soubor ZIP.
-
-**Klíč pro nahrávání** vytvořte zvlášť (je bezpečnější než nahrávat podpisovým klíčem):
-
-```bash
-scripts/create-upload-keystore.sh
-keytool -export -rfc -keystore ~/.android-keys/clubfoot-steps-upload.jks -alias upload -file upload_certificate.pem
-```
-
-Skript se zeptá na heslo a vytvoří `~/.android-keys/clubfoot-steps-upload.jks` a v projektu soubor
-`keystore.properties` (je v `.gitignore`, do gitu se nedostane). Soubor `upload_certificate.pem` nahrajte
-v Play Console jako certifikát klíče pro nahrávání.
-
-- Oba soubory `.jks` i hesla si **zálohujte** (správce hesel, šifrovaný disk). Ztracený klíč pro nahrávání jde
-  přes podporu Play Console resetovat, ztracený podpisový klíč APK z GitHubu nahradit nejde.
+- **Podpisový klíč aplikace vytvořil a drží Google** (Integrita aplikace → Podepisování aplikací). Verze
+  z Google Play je proto podepsaná jiným klíčem než APK z GitHubu a jedna se nenainstaluje přes druhou.
+- **Klíčem pro nahrávání je klíč APK z GitHubu** (`~/.android-keys/clubfoot-steps-release.jks`, otisk SHA-256
+  v README). Play Console ho převzala z první nahrané verze a balíček podepsaný jiným klíčem odmítne. Kdyby se
+  klíč ztratil nebo unikl, klíč pro nahrávání jde resetovat přes podporu Play Console.
+- **Přechod z APK na Google Play** (týká se i testerů, kteří mají APK z GitHubu): v aplikaci Nastavení →
+  *Zálohovat data*, aplikaci odinstalovat, nainstalovat ji z Google Play a v Nastavení zvolit *Obnovit ze zálohy*.
 - **Ověření vývojářů Androidu.** Od roku 2027 (přesné datum Google zatím neuvedl) budou certifikované telefony
-  instalovat jen aplikace zaregistrované ověřeným vývojářem, a to i mimo Google Play. Aplikace na Google Play
-  se většinou zaregistrují samy. APK z GitHubu zaregistrujte v Play Console jako aplikaci šířenou mimo Google Play:
-  název balíčku `app.clubfootsteps` a otisk certifikátu SHA-256 z README. Neregistrované APK půjde nainstalovat
-  jen zvláštním postupem s 24hodinovým čekáním nebo přes adb.
+  instalovat jen aplikace zaregistrované ověřeným vývojářem, a to i mimo Google Play. Verze z Google Play se
+  zaregistruje sama. APK z GitHubu je podepsané jiným klíčem, proto k balíčku `app.clubfootsteps` zaregistrujte
+  v Play Console i otisk jeho certifikátu SHA-256 z README. Neregistrované APK půjde nainstalovat jen zvláštním
+  postupem s 24hodinovým čekáním nebo přes adb.
   Podrobnosti: <https://developer.android.com/developer-verification/guides>
 
-## 2. Sestavení balíčku
+## 2. Nová verze
 
-```bash
-./gradlew :app:bundleRelease
-```
+1. Commitněte změny. `versionCode` je počet commitů a zvýší se sám; před větší změnou zvyšte
+   v `app/build.gradle.kts` hodnotu `versionName` (např. `1.0.1`).
+2. Sestavte podepsaný balíček (klíč i heslo vezme skript sám z Klíčenky a ověří certifikát):
 
-Výsledek: `app/build/outputs/bundle/release/app-release.aab`. `versionCode` se počítá sám (počet commitů),
-takže každý novější commit má vyšší číslo. Před větší změnou zvyšte v `app/build.gradle.kts` hodnotu
-`versionName` (např. `1.0.1`).
+   ```bash
+   scripts/build-release.sh :app:bundleRelease
+   ```
 
-## 3. Vytvoření aplikace
+   Výsledek: `app/build/outputs/bundle/release/app-release.aab`. Každý `versionCode` jde do Play Console nahrát
+   jen jednou, nový balíček proto vždy sestavte z novějšího commitu.
+3. Play Console → stopa testu (později **Produkce**) → **Vytvořit verzi** → nahrajte AAB a vyplňte poznámky
+   k verzi anglicky (en-US) a česky (cs-CZ); texty „Co je nového“ jsou v `listing-*.md`.
+4. Projděte souhrn verze, uložte ji a odešlete ke kontrole. Upozornění, že App Bundle obsahuje nativní kód
+   a nenahráli jste ladicí symboly (nativní kód je z knihoven AndroidX), je jen doporučení.
 
-Play Console → **Vytvořit aplikaci**:
+## 3. Aplikace a záznam v obchodu
 
-- Název: `Clubfoot Steps`
-- Výchozí jazyk: čeština – cs-CZ
-- Aplikace / hra: **Aplikace**
-- Zdarma / placená: **Zdarma** (později nejde změnit na placenou)
-- Potvrďte zásady pro vývojáře a exportní předpisy USA.
+- Název **Clubfoot Steps**, aplikace, zdarma.
+- Výchozí jazyk **angličtina – en-US**, překlad **čeština – cs-CZ**. Telefon nastavený česky ukáže český záznam,
+  ostatní jazyky anglický. Texty: [`listing-en.md`](listing-en.md), [`listing-cs.md`](listing-cs.md).
+- Grafika: ikona `graphics/icon-512.png`, hlavní obrázek `graphics/feature-graphic-en.png` a `-cs.png`,
+  snímky telefonu `screenshots/en/` a `screenshots/cs/`. Překlad bez vlastní grafiky přebírá anglickou.
+- Kategorie **Pro rodiče**, web `https://garon92.github.io/clubfoot-steps/`.
+- Na podklady vytvořené umělou inteligencí se Play ptá při každém uložení záznamu: **Neoznačovat podklady**
+  (ikonu a hlavní obrázek kreslí skript z vektorové ikony aplikace, snímky jsou ze skutečné aplikace).
+- Automatický překlad záznamu ani automatická ochrana nejsou zapnuté.
 
 ## 4. Obsah aplikace (Zásady → Obsah aplikace)
 
@@ -79,45 +63,36 @@ Play Console → **Vytvořit aplikaci**:
 |---|---|
 | Zásady ochrany soukromí | `https://garon92.github.io/clubfoot-steps/privacy.html` |
 | Přístup k aplikaci | Všechny funkce jsou dostupné bez zvláštního přístupu (žádné přihlášení). |
-| Reklamy | Ne, aplikace neobsahuje reklamy. |
-| Hodnocení obsahu | Dotazník IARC: kategorie „Všechny ostatní typy aplikací“. Násilí, sexualita, vulgarismy, drogy, hazard, komunikace mezi uživateli, sdílení polohy, nákupy → všude **Ne**. Výsledek bude PEGI 3 / Everyone. |
-| Cílová skupina a obsah | Věk **18 a více** (aplikace je pro rodiče). Na otázku, zda aplikace může lákat děti, odpovězte **Ne**. |
+| Reklamy | Ne |
+| Hodnocení obsahu | Dotazník IARC, kategorie „Všechny ostatní typy aplikací“, všude **Ne** → PEGI 3, USK 0, IARC 3+. |
+| Cílová skupina a obsah | **18 a více** (aplikace je pro rodiče). |
 | Zpravodajská aplikace | Ne |
-| Bezpečnost dat | „Shromažďuje nebo sdílí aplikace některé z požadovaných typů uživatelských dat?“ → **Ne**. Aplikace nemá oprávnění k internetu, data nikdy neopustí telefon její zásluhou. V náhledu pak bude „Žádná data nejsou shromažďována ani sdílena“. |
-| Zdravotní aplikace | Formulář je povinný. Zvolte kategorii, která nejlépe odpovídá sledování léčby (např. správa léčby či onemocnění), a uveďte, že aplikace není zdravotnický prostředek. |
-| Reklamní ID | Aplikace reklamní ID nepoužívá. |
+| Bezpečnost dat | Shromažďuje nebo sdílí aplikace uživatelská data? **Ne** (nemá oprávnění k internetu). V obchodě se ukáže „Žádná data nejsou shromažďována ani sdílena“. |
+| Zdravotní aplikace | **Medikace a správa léčby** |
+| Reklamní ID | Nepoužívá |
 | Vládní aplikace / finanční funkce | Ne / žádné |
 
-## 5. Hlavní záznam v obchodu
+## 5. Uzavřený test
 
-- Texty: [`listing-cs.md`](listing-cs.md), anglický překlad [`listing-en.md`](listing-en.md)
-  (Spravovat překlady → angličtina – en-US).
-- Grafika: ikona `graphics/icon-512.png`, hlavní obrázek `graphics/feature-graphic-cs.png` (pro angličtinu `-en`),
-  snímky obrazovky telefonu `screenshots/cs/` a `screenshots/en/`.
-- Kategorie: **Rodičovství** (alternativně Medicína). Kontaktní e-mail je povinný a veřejný.
+- Stopa **Uzavřené testování – Alpha**, dostupná ve všech 178 zemích. První verze: 8 (1.0.0).
+- **Testeři**: seznam e-mailů (účty Google, na kterých mají testeři Google Play) nebo skupina Google, do které
+  se rodiče přidají sami.
+- Po schválení verze pošlete testerům **odkaz pro přihlášení k testování** (karta Testeři). Každý musí odkaz
+  otevřít, potvrdit „Stát se testerem“ a nainstalovat aplikaci z Google Play.
+- Hlídejte, ať je přihlášeno alespoň 12 lidí po celých 14 dní. Testerům řekněte, ať aplikaci opravdu používají
+  a napíšou, co jim chybí – Google se při žádosti o produkci ptá, jak test probíhal.
+- Opravy během testu: nová verze podle kroku 2 do stejné stopy.
 
-## 6. Uzavřený test
-
-1. **Testování → Uzavřené testování** → vytvořte stopu (např. „Rodiče“).
-2. **Testeři**: seznam e-mailů (účty Google, na kterých mají testeři Google Play) nebo skupina Google.
-3. **Vytvořit verzi** → nahrajte `app-release.aab`, vyplňte „Co je nového“ a odešlete ke kontrole.
-4. Po schválení pošlete testerům **odkaz pro přihlášení k testování**. Každý musí odkaz otevřít, potvrdit
-   „Stát se testerem“ a nainstalovat aplikaci z Google Play.
-5. Hlídejte, ať je přihlášeno alespoň 12 lidí po celých 14 dní. Testerům řekněte, ať aplikaci opravdu používají
-   a napíšou, co jim chybí – Google se při žádosti ptá, jak test probíhal.
-
-Opravy během testu: commitněte opravu, sestavte nový AAB (`versionCode` se zvýší sám) a nahrajte ho do stejné stopy.
-
-Než se sejde 12 testerů, můžete použít **interní testování** (Testování → Interní testování): až 100 lidí
+Než se sejde 12 testerů, jde použít i **interní testování** (Testování → Interní testování): až 100 lidí
 podle e-mailu, bez 14denní lhůty a obvykle bez dlouhé kontroly. Do podmínky pro produkci se ale nepočítá.
 
-## 7. Produkce
+## 6. Produkce
 
 Po 14 dnech: **Přehled → Požádat o přístup do produkce** (krátký dotazník o testu). Po schválení:
-**Produkce → Vytvořit verzi** → přidejte verzi z uzavřeného testu, vyberte země (Česko, Slovensko nebo
-všechny) a odešlete ke kontrole. První kontrola může trvat i několik dní.
+**Produkce → Vytvořit verzi** → přidejte verzi z uzavřeného testu, vyberte země a odešlete ke kontrole.
+První kontrola může trvat i několik dní.
 
-## 8. Užitečné odkazy
+## 7. Užitečné odkazy
 
 - Nápověda k testování pro nové osobní účty: <https://support.google.com/googleplay/android-developer/answer/14151465>
 - Bezpečnost dat: <https://support.google.com/googleplay/android-developer/answer/10787469>

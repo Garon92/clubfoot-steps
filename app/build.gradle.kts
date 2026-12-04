@@ -6,10 +6,11 @@ plugins {
 }
 
 // Release signing comes from one source, never a mix of the two:
-// - environment variables CFS_KEYSTORE_* (release.yml, scripts/build-release.sh): the key of the APK on
-//   GitHub. They win, so a keystore.properties left on the computer can never sign that APK with another
-//   key, which could not be installed over the published versions;
-// - otherwise keystore.properties (git-ignored, scripts/create-upload-keystore.sh): the Play upload key.
+// - environment variables CFS_KEYSTORE_* (release.yml, scripts/build-release.sh): the release key, which
+//   signs the APK on GitHub and is Google Play's upload key. They win, so a keystore.properties left on the
+//   computer can never sign those with another key (it would not install over the published APKs, and
+//   Play rejects it);
+// - otherwise keystore.properties (git-ignored): a build signed with your own key, e.g. in a fork.
 val signingFromEnv = System.getenv("CFS_KEYSTORE_FILE") != null
 val keystoreProps = Properties().apply {
     val file = rootProject.file("keystore.properties")

@@ -24,4 +24,7 @@ Stačí:
 2. až pošleme odkaz, otevřít ho, kliknout „Stát se testerem“ a nainstalovat appku z Google Play,
 3. 14 dní ji normálně používat a nechat nainstalovanou.
 
+Kdo už appku má ze souboru APK: verze z Google Play se přes ni nenainstaluje. Nejdřív v appce zvolte
+Nastavení → Zálohovat data, appku odinstalujte a po instalaci z Google Play zvolte Nastavení → Obnovit ze zálohy.
+
 Budeme moc rádi za každou připomínku – co chybí, co je nepochopitelné, co by vám pomohlo. 💚

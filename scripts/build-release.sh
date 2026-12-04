@@ -4,8 +4,10 @@
 # Builds the signed release APK locally with the same key GitHub Actions uses.
 #
 #   scripts/build-release.sh
+#   scripts/build-release.sh :app:bundleRelease   # i AAB pro Google Play / also the AAB for Google Play
 #
 # Výsledek: app/build/outputs/apk/release/app-release.apk
+#           (a app/build/outputs/bundle/release/app-release.aab)
 set -euo pipefail
 
 ROOT="$(cd "$(dirname "$0")/.." && pwd)"
