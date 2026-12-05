@@ -188,6 +188,12 @@
     <string name="theme_system">सिस्टम डिफ़ॉल्ट</string>
     <string name="theme_light">हल्की</string>
     <string name="theme_dark">गहरी</string>
+    <string name="settings_colors">रंग</string>
+    <string name="palette_forest">वन</string>
+    <string name="palette_mint">पुदीना</string>
+    <string name="palette_ocean">समुद्र</string>
+    <string name="palette_lavender">लैवेंडर</string>
+    <string name="palette_raspberry">रास्पबेरी</string>
     <string name="settings_language">भाषा</string>
     <string name="settings_language_desc">ऐप की भाषा सिस्टम सेटिंग में चुनें।</string>
     <string name="settings_data">आपका डेटा</string>

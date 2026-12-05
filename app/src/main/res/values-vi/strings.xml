@@ -185,6 +185,12 @@
     <string name="theme_system">Mặc định của hệ thống</string>
     <string name="theme_light">Sáng</string>
     <string name="theme_dark">Tối</string>
+    <string name="settings_colors">Màu sắc</string>
+    <string name="palette_forest">Rừng</string>
+    <string name="palette_mint">Bạc hà</string>
+    <string name="palette_ocean">Đại dương</string>
+    <string name="palette_lavender">Oải hương</string>
+    <string name="palette_raspberry">Mâm xôi</string>
     <string name="settings_language">Ngôn ngữ</string>
     <string name="settings_language_desc">Chọn ngôn ngữ của ứng dụng trong phần cài đặt hệ thống.</string>
     <string name="settings_data">Dữ liệu của bạn</string>

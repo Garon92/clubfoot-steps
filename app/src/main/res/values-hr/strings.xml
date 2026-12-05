@@ -191,6 +191,12 @@
     <string name="theme_system">Zadano u sustavu</string>
     <string name="theme_light">Svijetla</string>
     <string name="theme_dark">Tamna</string>
+    <string name="settings_colors">Boje</string>
+    <string name="palette_forest">Šuma</string>
+    <string name="palette_mint">Menta</string>
+    <string name="palette_ocean">More</string>
+    <string name="palette_lavender">Lavanda</string>
+    <string name="palette_raspberry">Malina</string>
     <string name="settings_language">Jezik</string>
     <string name="settings_language_desc">Jezik aplikacije odaberite u postavkama sustava.</string>
     <string name="settings_data">Vaši podaci</string>

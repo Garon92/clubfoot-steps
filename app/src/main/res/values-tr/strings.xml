@@ -188,6 +188,12 @@
     <string name="theme_system">Sistem varsayılanı</string>
     <string name="theme_light">Açık</string>
     <string name="theme_dark">Koyu</string>
+    <string name="settings_colors">Renkler</string>
+    <string name="palette_forest">Orman</string>
+    <string name="palette_mint">Nane</string>
+    <string name="palette_ocean">Okyanus</string>
+    <string name="palette_lavender">Lavanta</string>
+    <string name="palette_raspberry">Ahududu</string>
     <string name="settings_language">Dil</string>
     <string name="settings_language_desc">Uygulama dilini sistem ayarlarından seçin.</string>
     <string name="settings_data">Verileriniz</string>

@@ -185,6 +185,12 @@
     <string name="theme_system">Default sistem</string>
     <string name="theme_light">Terang</string>
     <string name="theme_dark">Gelap</string>
+    <string name="settings_colors">Warna</string>
+    <string name="palette_forest">Hutan</string>
+    <string name="palette_mint">Mint</string>
+    <string name="palette_ocean">Samudra</string>
+    <string name="palette_lavender">Lavender</string>
+    <string name="palette_raspberry">Raspberi</string>
     <string name="settings_language">Bahasa</string>
     <string name="settings_language_desc">Pilih bahasa aplikasi di setelan sistem.</string>
     <string name="settings_data">Data Anda</string>

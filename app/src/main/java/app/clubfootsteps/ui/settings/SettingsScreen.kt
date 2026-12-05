@@ -6,8 +6,11 @@ import android.os.Build
 import android.provider.Settings
 import androidx.activity.compose.rememberLauncherForActivityResult
 import androidx.activity.result.contract.ActivityResultContracts
+import androidx.compose.foundation.Canvas
+import androidx.compose.foundation.background
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.PaddingValues
 import androidx.compose.foundation.layout.Row
@@ -24,6 +27,8 @@ import androidx.compose.foundation.layout.windowInsetsPadding
 import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.selection.selectable
+import androidx.compose.foundation.selection.selectableGroup
+import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.material3.AlertDialog
 import androidx.compose.material3.Icon
@@ -45,11 +50,17 @@ import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.draw.clip
+import androidx.compose.ui.geometry.Offset
+import androidx.compose.ui.geometry.Size
+import androidx.compose.ui.graphics.drawscope.Stroke
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.platform.LocalResources
 import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.semantics.Role
+import androidx.compose.ui.semantics.contentDescription
+import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.unit.dp
 import androidx.core.net.toUri
 import androidx.lifecycle.compose.LifecycleResumeEffect
@@ -58,6 +69,7 @@ import app.clubfootsteps.ClubfootApplication
 import app.clubfootsteps.R
 import app.clubfootsteps.data.AppSettings
 import app.clubfootsteps.data.Backup
+import app.clubfootsteps.data.ColorPalette
 import app.clubfootsteps.data.ThemeMode
 import app.clubfootsteps.domain.MINUTE_MS
 import app.clubfootsteps.report.AppLinks
@@ -68,6 +80,9 @@ import app.clubfootsteps.tile.BraceTileService
 import app.clubfootsteps.ui.components.GoalPicker
 import app.clubfootsteps.ui.components.SectionTitle
 import app.clubfootsteps.ui.components.durationText
+import app.clubfootsteps.ui.theme.LocalDarkTheme
+import app.clubfootsteps.ui.theme.LocalStatusColors
+import app.clubfootsteps.ui.theme.tonesOf
 import app.clubfootsteps.widget.BraceWidget
 import java.time.LocalDate
 
@@ -228,8 +243,9 @@ fun SettingsScreen(
         item {
             SectionTitle(stringResource(R.string.settings_appearance))
             Group {
+                PalettePicker(settings.palette) { palette -> app.settings.update { it.copy(palette = palette) } }
                 SettingRow(
-                    R.drawable.ic_palette,
+                    R.drawable.ic_contrast,
                     stringResource(R.string.settings_theme),
                     stringResource(themeLabel(settings.theme)),
                 ) { dialog = SettingsDialog.THEME }
@@ -369,6 +385,80 @@ private fun themeLabel(mode: ThemeMode) = when (mode) {
     ThemeMode.SYSTEM -> R.string.theme_system
     ThemeMode.LIGHT -> R.string.theme_light
     ThemeMode.DARK -> R.string.theme_dark
+}
+
+private fun paletteLabel(palette: ColorPalette) = when (palette) {
+    ColorPalette.FOREST -> R.string.palette_forest
+    ColorPalette.MINT -> R.string.palette_mint
+    ColorPalette.OCEAN -> R.string.palette_ocean
+    ColorPalette.LAVENDER -> R.string.palette_lavender
+    ColorPalette.RASPBERRY -> R.string.palette_raspberry
+}
+
+/** The palettes as a row of circles; a tap recolours the app right away. */
+@Composable
+private fun PalettePicker(selected: ColorPalette, onSelect: (ColorPalette) -> Unit) {
+    Column(Modifier.padding(bottom = 12.dp)) {
+        ListItem(
+            supportingContent = { Text(stringResource(paletteLabel(selected))) },
+            leadingContent = { Icon(painterResource(R.drawable.ic_palette), contentDescription = null, modifier = Modifier.size(24.dp)) },
+            colors = ListItemDefaults.colors(containerColor = MaterialTheme.colorScheme.surfaceContainerLow),
+        ) { Text(stringResource(R.string.settings_colors)) }
+        Row(
+            Modifier
+                .fillMaxWidth()
+                .padding(horizontal = 12.dp)
+                .selectableGroup(),
+            horizontalArrangement = Arrangement.SpaceEvenly,
+        ) {
+            ColorPalette.entries.forEach { palette ->
+                PaletteSwatch(palette, selected = palette == selected) { onSelect(palette) }
+            }
+        }
+    }
+}
+
+/** One palette: its own colour on top, below the orange of a break and the palette's light tint. */
+@Composable
+private fun PaletteSwatch(palette: ColorPalette, selected: Boolean, onClick: () -> Unit) {
+    val tones = tonesOf(palette, LocalDarkTheme.current)
+    val off = LocalStatusColors.current.off
+    val edge = MaterialTheme.colorScheme.outlineVariant
+    val ring = MaterialTheme.colorScheme.onSurface
+    val label = stringResource(paletteLabel(palette))
+    Box(
+        contentAlignment = Alignment.Center,
+        modifier = Modifier
+            .size(52.dp)
+            .clip(CircleShape)
+            .selectable(selected = selected, role = Role.RadioButton, onClick = onClick)
+            .semantics { contentDescription = label },
+    ) {
+        Canvas(Modifier.fillMaxSize()) {
+            val radius = size.minDimension / 2 - (if (selected) 6.dp else 3.dp).toPx()
+            val topLeft = Offset(center.x - radius, center.y - radius)
+            val disc = Size(radius * 2, radius * 2)
+            drawArc(tones.primary, startAngle = 180f, sweepAngle = 180f, useCenter = true, topLeft = topLeft, size = disc)
+            drawArc(off, startAngle = 90f, sweepAngle = 90f, useCenter = true, topLeft = topLeft, size = disc)
+            drawArc(tones.onStateContainer, startAngle = 0f, sweepAngle = 90f, useCenter = true, topLeft = topLeft, size = disc)
+            drawCircle(edge, radius = radius, style = Stroke(1.dp.toPx()))
+            if (selected) {
+                val width = 2.dp.toPx()
+                drawCircle(ring, radius = size.minDimension / 2 - width / 2, style = Stroke(width))
+            }
+        }
+        if (selected) {
+            Icon(
+                painterResource(R.drawable.ic_check),
+                contentDescription = null,
+                tint = tones.onPrimary,
+                modifier = Modifier
+                    .size(22.dp)
+                    .background(tones.primary, CircleShape)
+                    .padding(3.dp),
+            )
+        }
+    }
 }
 
 @Composable

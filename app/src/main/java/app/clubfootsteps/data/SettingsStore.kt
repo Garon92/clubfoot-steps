@@ -8,6 +8,9 @@ import kotlinx.coroutines.flow.asStateFlow
 
 enum class ThemeMode { SYSTEM, LIGHT, DARK }
 
+/** Colour palette of the app, in the order the picker shows them. Forest is the original. */
+enum class ColorPalette { FOREST, MINT, OCEAN, LAVENDER, RASPBERRY }
+
 data class AppSettings(
     val childName: String = "",
     /** Local hour when a new tracking day starts. */
@@ -18,6 +21,7 @@ data class AppSettings(
     val ongoingNotification: Boolean = true,
     val onboardingDone: Boolean = false,
     val theme: ThemeMode = ThemeMode.SYSTEM,
+    val palette: ColorPalette = ColorPalette.FOREST,
     /** The one-time explanation of the "Alarms & reminders" permission has been shown. */
     val exactAlarmAsked: Boolean = false,
 )
@@ -44,6 +48,7 @@ class SettingsStore(context: Context) {
             putBoolean(KEY_ONGOING, new.ongoingNotification)
             putBoolean(KEY_ONBOARDING, new.onboardingDone)
             putString(KEY_THEME, new.theme.name)
+            putString(KEY_PALETTE, new.palette.name)
             putBoolean(KEY_EXACT_ASKED, new.exactAlarmAsked)
         }
         state.value = new
@@ -67,6 +72,8 @@ class SettingsStore(context: Context) {
             onboardingDone = prefs.getBoolean(KEY_ONBOARDING, defaults.onboardingDone),
             theme = runCatching { ThemeMode.valueOf(prefs.getString(KEY_THEME, null) ?: "") }
                 .getOrDefault(defaults.theme),
+            palette = runCatching { ColorPalette.valueOf(prefs.getString(KEY_PALETTE, null) ?: "") }
+                .getOrDefault(defaults.palette),
             exactAlarmAsked = prefs.getBoolean(KEY_EXACT_ASKED, defaults.exactAlarmAsked),
         )
     }
@@ -79,6 +86,7 @@ class SettingsStore(context: Context) {
         const val KEY_ONGOING = "ongoing_notification"
         const val KEY_ONBOARDING = "onboarding_done"
         const val KEY_THEME = "theme"
+        const val KEY_PALETTE = "palette"
         const val KEY_EXACT_ASKED = "exact_alarm_asked"
     }
 }

@@ -64,7 +64,7 @@ import kotlinx.coroutines.launch
 @Composable
 fun ClubfootRoot(app: ClubfootApplication) {
     val settings by app.settings.flow.collectAsStateWithLifecycle()
-    ClubfootTheme(settings.theme) {
+    ClubfootTheme(settings.theme, settings.palette) {
         Surface(color = MaterialTheme.colorScheme.background) {
             if (settings.onboardingDone) {
                 MainScreen(app, settings)

@@ -188,6 +188,12 @@
     <string name="theme_system">সিস্টেম ডিফল্ট</string>
     <string name="theme_light">হালকা</string>
     <string name="theme_dark">গাঢ়</string>
+    <string name="settings_colors">রং</string>
+    <string name="palette_forest">বন</string>
+    <string name="palette_mint">পুদিনা</string>
+    <string name="palette_ocean">সমুদ্র</string>
+    <string name="palette_lavender">ল্যাভেন্ডার</string>
+    <string name="palette_raspberry">রাস্পবেরি</string>
     <string name="settings_language">ভাষা</string>
     <string name="settings_language_desc">সিস্টেম সেটিংসে অ্যাপের ভাষা বেছে নিন।</string>
     <string name="settings_data">আপনার ডেটা</string>

@@ -10,15 +10,18 @@ import android.content.Intent
 import android.content.pm.PackageManager
 import android.os.Build
 import android.os.Bundle
+import androidx.compose.ui.graphics.toArgb
 import androidx.core.app.NotificationCompat
 import androidx.core.app.NotificationManagerCompat
 import androidx.core.content.ContextCompat
 import app.clubfootsteps.MainActivity
 import app.clubfootsteps.R
+import app.clubfootsteps.app
 import app.clubfootsteps.data.AppSettings
 import app.clubfootsteps.domain.BraceState
 import app.clubfootsteps.domain.LiveStatus
 import app.clubfootsteps.domain.alertStillHolds
+import app.clubfootsteps.ui.theme.tonesOf
 import app.clubfootsteps.util.Format
 
 object Notifications {
@@ -143,7 +146,7 @@ object Notifications {
 
     private fun base(context: Context, channel: String) = NotificationCompat.Builder(context, channel)
         .setSmallIcon(R.drawable.ic_stat_steps)
-        .setColor(ContextCompat.getColor(context, R.color.brand))
+        .setColor(tonesOf(context.app.settings.value.palette, dark = false).primary.toArgb())
         .setContentIntent(openAppIntent(context))
         .setVisibility(NotificationCompat.VISIBILITY_PUBLIC)
 

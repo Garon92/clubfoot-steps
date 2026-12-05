@@ -188,6 +188,12 @@
     <string name="theme_system">Προεπιλογή συστήματος</string>
     <string name="theme_light">Ανοιχτό</string>
     <string name="theme_dark">Σκούρο</string>
+    <string name="settings_colors">Χρώματα</string>
+    <string name="palette_forest">Δάσος</string>
+    <string name="palette_mint">Μέντα</string>
+    <string name="palette_ocean">Ωκεανός</string>
+    <string name="palette_lavender">Λεβάντα</string>
+    <string name="palette_raspberry">Σμέουρο</string>
     <string name="settings_language">Γλώσσα</string>
     <string name="settings_language_desc">Επιλέξτε τη γλώσσα της εφαρμογής στις ρυθμίσεις συστήματος.</string>
     <string name="settings_data">Τα δεδομένα σας</string>

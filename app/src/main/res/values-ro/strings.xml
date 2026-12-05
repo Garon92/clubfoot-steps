@@ -191,6 +191,12 @@
     <string name="theme_system">Prestabilită de sistem</string>
     <string name="theme_light">Luminoasă</string>
     <string name="theme_dark">Întunecată</string>
+    <string name="settings_colors">Culori</string>
+    <string name="palette_forest">Pădure</string>
+    <string name="palette_mint">Mentă</string>
+    <string name="palette_ocean">Ocean</string>
+    <string name="palette_lavender">Lavandă</string>
+    <string name="palette_raspberry">Zmeură</string>
     <string name="settings_language">Limbă</string>
     <string name="settings_language_desc">Alegeți limba aplicației din setările sistemului.</string>
     <string name="settings_data">Datele dvs.</string>

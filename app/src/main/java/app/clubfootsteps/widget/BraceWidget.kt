@@ -4,14 +4,23 @@ import android.appwidget.AppWidgetManager
 import android.appwidget.AppWidgetProvider
 import android.content.ComponentName
 import android.content.Context
+import android.content.res.ColorStateList
+import android.os.Build
 import android.os.SystemClock
 import android.view.View
 import android.widget.RemoteViews
+import androidx.annotation.RequiresApi
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.toArgb
 import app.clubfootsteps.R
 import app.clubfootsteps.app
 import app.clubfootsteps.domain.BraceState
+import app.clubfootsteps.domain.LiveStatus
 import app.clubfootsteps.system.Actions
 import app.clubfootsteps.system.Notifications
+import app.clubfootsteps.ui.theme.WidgetButtonOff
+import app.clubfootsteps.ui.theme.statusColorsOf
+import app.clubfootsteps.ui.theme.tonesOf
 import app.clubfootsteps.util.Format
 
 /** Home-screen widget: state, a live countdown (system Chronometer) and one button. */
@@ -106,7 +115,36 @@ class BraceWidget : AppWidgetProvider() {
                 }
             }
             views.setOnClickPendingIntent(R.id.widget_root, Notifications.openAppIntent(context))
+            if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.S) applyPalette(context, views, status)
             return views
+        }
+
+        /**
+         * Android 12+: the colours of the chosen palette, light and dark. Set on every update: the launcher
+         * reuses the views, and a tint once set would stay. Older Android shows the drawables' Forest colours.
+         */
+        @RequiresApi(Build.VERSION_CODES.S)
+        private fun applyPalette(context: Context, views: RemoteViews, status: LiveStatus) {
+            val palette = context.app.settings.value.palette
+            val light = statusColorsOf(palette, dark = false)
+            val dark = statusColorsOf(palette, dark = true)
+            fun tint(viewId: Int, day: Color, night: Color) = views.setColorStateList(
+                viewId,
+                "setBackgroundTintList",
+                ColorStateList.valueOf(day.toArgb()),
+                ColorStateList.valueOf(night.toArgb()),
+            )
+            when {
+                status.state == BraceState.ON -> tint(R.id.widget_root, light.onContainer, dark.onContainer)
+                status.isOverLimit -> tint(R.id.widget_root, light.overContainer, dark.overContainer)
+                status.state == BraceState.OFF -> tint(R.id.widget_root, light.offContainer, dark.offContainer)
+                else -> tint(R.id.widget_root, light.pausedContainer, dark.pausedContainer)
+            }
+            if (status.state == BraceState.ON) {
+                tint(R.id.widget_button, WidgetButtonOff, WidgetButtonOff)
+            } else {
+                tint(R.id.widget_button, tonesOf(palette, dark = false).widgetButton, tonesOf(palette, dark = true).widgetButton)
+            }
         }
     }
 }

@@ -30,7 +30,8 @@ object Backup {
                 .put("reminderMinutes", settings.reminderMinutes)
                 .put("notifyAtLimit", settings.notifyAtLimit)
                 .put("ongoingNotification", settings.ongoingNotification)
-                .put("theme", settings.theme.name),
+                .put("theme", settings.theme.name)
+                .put("palette", settings.palette.name),
         )
         root.put(
             "goals",
@@ -69,6 +70,7 @@ object Backup {
             notifyAtLimit = s.optBoolean("notifyAtLimit", current.notifyAtLimit),
             ongoingNotification = s.optBoolean("ongoingNotification", current.ongoingNotification),
             theme = runCatching { ThemeMode.valueOf(s.optString("theme")) }.getOrDefault(current.theme),
+            palette = runCatching { ColorPalette.valueOf(s.optString("palette")) }.getOrDefault(current.palette),
             onboardingDone = true,
         )
         val goalList = (0 until goals.length()).map { i ->

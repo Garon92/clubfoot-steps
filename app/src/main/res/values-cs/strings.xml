@@ -193,6 +193,12 @@
     <string name="theme_system">Podle systému</string>
     <string name="theme_light">Světlý</string>
     <string name="theme_dark">Tmavý</string>
+    <string name="settings_colors">Barvy</string>
+    <string name="palette_forest">Les</string>
+    <string name="palette_mint">Máta</string>
+    <string name="palette_ocean">Moře</string>
+    <string name="palette_lavender">Levandule</string>
+    <string name="palette_raspberry">Malina</string>
     <string name="settings_language">Jazyk</string>
     <string name="settings_language_desc">Jazyk aplikace vyberete v nastavení systému.</string>
     <string name="settings_data">Vaše data</string>

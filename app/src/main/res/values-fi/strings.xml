@@ -188,6 +188,12 @@
     <string name="theme_system">Järjestelmän oletus</string>
     <string name="theme_light">Vaalea</string>
     <string name="theme_dark">Tumma</string>
+    <string name="settings_colors">Värit</string>
+    <string name="palette_forest">Metsä</string>
+    <string name="palette_mint">Minttu</string>
+    <string name="palette_ocean">Meri</string>
+    <string name="palette_lavender">Laventeli</string>
+    <string name="palette_raspberry">Vadelma</string>
     <string name="settings_language">Kieli</string>
     <string name="settings_language_desc">Valitse sovelluksen kieli järjestelmän asetuksista.</string>
     <string name="settings_data">Tietosi</string>

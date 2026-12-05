@@ -188,6 +188,12 @@
     <string name="theme_system">Според системата</string>
     <string name="theme_light">Светла</string>
     <string name="theme_dark">Тъмна</string>
+    <string name="settings_colors">Цветове</string>
+    <string name="palette_forest">Гора</string>
+    <string name="palette_mint">Мента</string>
+    <string name="palette_ocean">Океан</string>
+    <string name="palette_lavender">Лавандула</string>
+    <string name="palette_raspberry">Малина</string>
     <string name="settings_language">Език</string>
     <string name="settings_language_desc">Изберете езика на приложението в системните настройки.</string>
     <string name="settings_data">Вашите данни</string>

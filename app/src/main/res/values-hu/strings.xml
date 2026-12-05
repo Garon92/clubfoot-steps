@@ -188,6 +188,12 @@
     <string name="theme_system">Rendszerbeállítás</string>
     <string name="theme_light">Világos</string>
     <string name="theme_dark">Sötét</string>
+    <string name="settings_colors">Színek</string>
+    <string name="palette_forest">Erdő</string>
+    <string name="palette_mint">Menta</string>
+    <string name="palette_ocean">Óceán</string>
+    <string name="palette_lavender">Levendula</string>
+    <string name="palette_raspberry">Málna</string>
     <string name="settings_language">Nyelv</string>
     <string name="settings_language_desc">Az alkalmazás nyelvét a rendszerbeállításokban választhatja ki.</string>
     <string name="settings_data">Az Ön adatai</string>

@@ -188,6 +188,12 @@
     <string name="theme_system">Systemstandard</string>
     <string name="theme_light">Hell</string>
     <string name="theme_dark">Dunkel</string>
+    <string name="settings_colors">Farben</string>
+    <string name="palette_forest">Wald</string>
+    <string name="palette_mint">Minze</string>
+    <string name="palette_ocean">Ozean</string>
+    <string name="palette_lavender">Lavendel</string>
+    <string name="palette_raspberry">Himbeere</string>
     <string name="settings_language">Sprache</string>
     <string name="settings_language_desc">Die App-Sprache wählen Sie in den Systemeinstellungen.</string>
     <string name="settings_data">Ihre Daten</string>

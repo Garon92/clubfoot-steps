@@ -194,6 +194,12 @@
     <string name="theme_system">Як у системі</string>
     <string name="theme_light">Світла</string>
     <string name="theme_dark">Темна</string>
+    <string name="settings_colors">Кольори</string>
+    <string name="palette_forest">Ліс</string>
+    <string name="palette_mint">М’ята</string>
+    <string name="palette_ocean">Океан</string>
+    <string name="palette_lavender">Лаванда</string>
+    <string name="palette_raspberry">Малина</string>
     <string name="settings_language">Мова</string>
     <string name="settings_language_desc">Мову застосунку можна вибрати в налаштуваннях системи.</string>
     <string name="settings_data">Ваші дані</string>

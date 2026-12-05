@@ -191,6 +191,12 @@
     <string name="theme_system">לפי המערכת</string>
     <string name="theme_light">בהיר</string>
     <string name="theme_dark">כהה</string>
+    <string name="settings_colors">צבעים</string>
+    <string name="palette_forest">יער</string>
+    <string name="palette_mint">נענע</string>
+    <string name="palette_ocean">אוקיינוס</string>
+    <string name="palette_lavender">לבנדר</string>
+    <string name="palette_raspberry">פטל</string>
     <string name="settings_language">שפה</string>
     <string name="settings_language_desc">את שפת האפליקציה בוחרים בהגדרות המערכת.</string>
     <string name="settings_data">הנתונים שלכם</string>

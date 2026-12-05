@@ -185,6 +185,12 @@
     <string name="theme_system">跟随系统</string>
     <string name="theme_light">浅色</string>
     <string name="theme_dark">深色</string>
+    <string name="settings_colors">颜色</string>
+    <string name="palette_forest">森林</string>
+    <string name="palette_mint">薄荷</string>
+    <string name="palette_ocean">海洋</string>
+    <string name="palette_lavender">薰衣草</string>
+    <string name="palette_raspberry">覆盆子</string>
     <string name="settings_language">语言</string>
     <string name="settings_language_desc">请在系统设置中选择应用语言。</string>
     <string name="settings_data">您的数据</string>

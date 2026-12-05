@@ -194,6 +194,12 @@
     <string name="theme_system">Как в системе</string>
     <string name="theme_light">Светлая</string>
     <string name="theme_dark">Тёмная</string>
+    <string name="settings_colors">Цвета</string>
+    <string name="palette_forest">Лес</string>
+    <string name="palette_mint">Мята</string>
+    <string name="palette_ocean">Океан</string>
+    <string name="palette_lavender">Лаванда</string>
+    <string name="palette_raspberry">Малина</string>
     <string name="settings_language">Язык</string>
     <string name="settings_language_desc">Язык приложения выбирается в настройках системы.</string>
     <string name="settings_data">Ваши данные</string>

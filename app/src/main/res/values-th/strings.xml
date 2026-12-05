@@ -185,6 +185,12 @@
     <string name="theme_system">ค่าเริ่มต้นของระบบ</string>
     <string name="theme_light">สว่าง</string>
     <string name="theme_dark">มืด</string>
+    <string name="settings_colors">สี</string>
+    <string name="palette_forest">ป่า</string>
+    <string name="palette_mint">มินต์</string>
+    <string name="palette_ocean">มหาสมุทร</string>
+    <string name="palette_lavender">ลาเวนเดอร์</string>
+    <string name="palette_raspberry">ราสเบอร์รี่</string>
     <string name="settings_language">ภาษา</string>
     <string name="settings_language_desc">เลือกภาษาของแอปได้ในการตั้งค่าระบบ</string>
     <string name="settings_data">ข้อมูลของคุณ</string>

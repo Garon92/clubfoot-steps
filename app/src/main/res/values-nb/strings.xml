@@ -188,6 +188,12 @@
     <string name="theme_system">Systemstandard</string>
     <string name="theme_light">Lyst</string>
     <string name="theme_dark">Mørkt</string>
+    <string name="settings_colors">Farger</string>
+    <string name="palette_forest">Skog</string>
+    <string name="palette_mint">Mynte</string>
+    <string name="palette_ocean">Hav</string>
+    <string name="palette_lavender">Lavendel</string>
+    <string name="palette_raspberry">Bringebær</string>
     <string name="settings_language">Språk</string>
     <string name="settings_language_desc">Velg appspråket i systeminnstillingene.</string>
     <string name="settings_data">Dataene dine</string>

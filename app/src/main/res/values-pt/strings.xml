@@ -191,6 +191,12 @@
     <string name="theme_system">Padrão do sistema</string>
     <string name="theme_light">Claro</string>
     <string name="theme_dark">Escuro</string>
+    <string name="settings_colors">Cores</string>
+    <string name="palette_forest">Floresta</string>
+    <string name="palette_mint">Menta</string>
+    <string name="palette_ocean">Oceano</string>
+    <string name="palette_lavender">Lavanda</string>
+    <string name="palette_raspberry">Framboesa</string>
     <string name="settings_language">Idioma</string>
     <string name="settings_language_desc">Escolha o idioma do app nas configurações do sistema.</string>
     <string name="settings_data">Seus dados</string>

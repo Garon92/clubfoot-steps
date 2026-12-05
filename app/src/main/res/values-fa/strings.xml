@@ -188,6 +188,12 @@
     <string name="theme_system">پیش‌فرض سیستم</string>
     <string name="theme_light">روشن</string>
     <string name="theme_dark">تیره</string>
+    <string name="settings_colors">رنگ‌ها</string>
+    <string name="palette_forest">جنگل</string>
+    <string name="palette_mint">نعناع</string>
+    <string name="palette_ocean">اقیانوس</string>
+    <string name="palette_lavender">اسطوخودوس</string>
+    <string name="palette_raspberry">تمشک</string>
     <string name="settings_language">زبان</string>
     <string name="settings_language_desc">زبان برنامه را در تنظیمات سیستم انتخاب کنید.</string>
     <string name="settings_data">داده‌های شما</string>

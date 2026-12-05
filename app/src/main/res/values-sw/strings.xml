@@ -188,6 +188,12 @@
     <string name="theme_system">Chaguomsingi la mfumo</string>
     <string name="theme_light">Meupe</string>
     <string name="theme_dark">Meusi</string>
+    <string name="settings_colors">Rangi</string>
+    <string name="palette_forest">Msitu</string>
+    <string name="palette_mint">Mnanaa</string>
+    <string name="palette_ocean">Bahari</string>
+    <string name="palette_lavender">Lavenda</string>
+    <string name="palette_raspberry">Rasiberi</string>
     <string name="settings_language">Lugha</string>
     <string name="settings_language_desc">Chagua lugha ya programu kwenye mipangilio ya mfumo.</string>
     <string name="settings_data">Data yako</string>

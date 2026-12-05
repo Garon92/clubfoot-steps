@@ -185,6 +185,12 @@
     <string name="theme_system">システムのデフォルト</string>
     <string name="theme_light">ライト</string>
     <string name="theme_dark">ダーク</string>
+    <string name="settings_colors">カラー</string>
+    <string name="palette_forest">森</string>
+    <string name="palette_mint">ミント</string>
+    <string name="palette_ocean">海</string>
+    <string name="palette_lavender">ラベンダー</string>
+    <string name="palette_raspberry">ラズベリー</string>
     <string name="settings_language">言語</string>
     <string name="settings_language_desc">アプリの言語はシステム設定で選べます。</string>
     <string name="settings_data">データ</string>

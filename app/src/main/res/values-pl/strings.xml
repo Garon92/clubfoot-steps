@@ -194,6 +194,12 @@
     <string name="theme_system">Jak w systemie</string>
     <string name="theme_light">Jasny</string>
     <string name="theme_dark">Ciemny</string>
+    <string name="settings_colors">Kolory</string>
+    <string name="palette_forest">Las</string>
+    <string name="palette_mint">Mięta</string>
+    <string name="palette_ocean">Ocean</string>
+    <string name="palette_lavender">Lawenda</string>
+    <string name="palette_raspberry">Malina</string>
     <string name="settings_language">Język</string>
     <string name="settings_language_desc">Język aplikacji wybierzesz w ustawieniach systemu.</string>
     <string name="settings_data">Twoje dane</string>

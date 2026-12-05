@@ -191,6 +191,12 @@
     <string name="theme_system">Predefinito di sistema</string>
     <string name="theme_light">Chiaro</string>
     <string name="theme_dark">Scuro</string>
+    <string name="settings_colors">Colori</string>
+    <string name="palette_forest">Bosco</string>
+    <string name="palette_mint">Menta</string>
+    <string name="palette_ocean">Oceano</string>
+    <string name="palette_lavender">Lavanda</string>
+    <string name="palette_raspberry">Lampone</string>
     <string name="settings_language">Lingua</string>
     <string name="settings_language_desc">Scegli la lingua dell’app nelle impostazioni di sistema.</string>
     <string name="settings_data">I tuoi dati</string>

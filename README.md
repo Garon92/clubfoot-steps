@@ -35,7 +35,8 @@ už jsou dlahy dole a kdy je potřeba je zase nasadit. Clubfoot Steps tohle poč
 - **Widget na plochu** a **dlaždice v rychlém nastavení** – odpočet a přepnutí bez otevírání aplikace.
 - **Přehled pro lékaře** – PDF s denními časy nošení za 7–90 dní, které jde poslat nebo vytisknout. Export do tabulky CSV.
 - **Záloha a obnova** do souboru (třeba při výměně telefonu).
-- Pozastavení sledování (nemoc, sádra, dny bez dlah), nastavitelný začátek dne, světlý i tmavý vzhled.
+- Pozastavení sledování (nemoc, sádra, dny bez dlah), nastavitelný začátek dne.
+- **Barvy na výběr**: Les, Máta, Moře, Levandule a Malina, každá ve světlé i tmavé verzi.
 - 37 jazyků: čeština, angličtina a 35 dalších. Ty jsou přeložené strojově, opravy od rodilých mluvčích jsou vítané
   (viz [CONTRIBUTING.md](CONTRIBUTING.md)). Od Androidu 13 jde jazyk aplikace přepnout zvlášť v nastavení systému.
 
@@ -178,6 +179,7 @@ Ponseti method. No ads, no account, no internet permission. All data stays on th
 - Reminders before and when it is time to put the braces back on, an ongoing countdown notification,
   a home screen widget and a Quick Settings tile.
 - A PDF report for the doctor, CSV export, backup and restore to a file.
+- Five color palettes (Forest, Mint, Ocean, Lavender, Raspberry), each in light and dark.
 - 37 languages: Czech, English and 35 machine translations (corrections from native speakers are welcome).
 
 ### Installing the APK

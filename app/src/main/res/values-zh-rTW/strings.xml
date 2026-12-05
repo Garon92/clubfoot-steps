@@ -185,6 +185,12 @@
     <string name="theme_system">系統預設</string>
     <string name="theme_light">淺色</string>
     <string name="theme_dark">深色</string>
+    <string name="settings_colors">顏色</string>
+    <string name="palette_forest">森林</string>
+    <string name="palette_mint">薄荷</string>
+    <string name="palette_ocean">海洋</string>
+    <string name="palette_lavender">薰衣草</string>
+    <string name="palette_raspberry">覆盆子</string>
     <string name="settings_language">語言</string>
     <string name="settings_language_desc">請在系統設定中選擇應用程式語言。</string>
     <string name="settings_data">您的資料</string>
