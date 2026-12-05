@@ -108,6 +108,15 @@ adb shell am broadcast -a app.clubfootsteps.debug.SEED_DEMO -p app.clubfootsteps
   --es name Ema --ei days 21 --ei goalHours 18 --ei offAgoMinutes 35
 ```
 
+Bez telefonu i bez emulátoru v počítači jde ladicí verzi vyzkoušet na GitHubu. Ručně spouštěný workflow
+[`screenshots.yml`](.github/workflows/screenshots.yml) ji pustí v emulátoru a projde skriptem (výchozí je
+`store/tools/capture_screens.sh`). Snímky obrazovek, strom UI poslední obrazovky a logcat uloží jako artefakt `screenshots`:
+
+```bash
+gh workflow run screenshots.yml --ref main -f locale=cs
+gh run download <id běhu> -n screenshots
+```
+
 ### Vydání APK
 
 Každý push do `main`, který mění aplikaci, spustí workflow [`release.yml`](.github/workflows/release.yml):

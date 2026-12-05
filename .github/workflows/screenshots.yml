@@ -1,0 +1,73 @@
+name: Screenshots
+
+# Runs the debug build in an Android emulator on GitHub and saves screenshots, the last screen's UI tree
+# and logcat as the artifact "screenshots", so screens can be checked without a phone or a local emulator.
+#
+#   gh workflow run screenshots.yml --ref <branch> [-f locale=en] [-f script=<path in the repo>]
+#   gh run download <run id> -n screenshots
+#
+# The script drives the app with adb and gets two arguments: the locale (cs or en) and the output folder.
+# The default, store/tools/capture_screens.sh, takes the store screenshots (1080 × 2400 screen).
+
+on:
+  workflow_dispatch:
+    inputs:
+      locale:
+        description: App language (cs or en)
+        default: cs
+      script:
+        description: Script that drives the app
+        default: store/tools/capture_screens.sh
+
+permissions:
+  contents: read
+
+jobs:
+  screenshots:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          fetch-depth: 0 # versionCode = number of commits, as in the real builds
+
+      - uses: actions/setup-java@v6
+        with:
+          distribution: temurin
+          java-version: 21
+
+      - uses: android-actions/setup-android@v4
+
+      - uses: gradle/actions/setup-gradle@v6
+
+      - name: Debug APK
+        run: ./gradlew --console=plain :app:assembleDebug
+
+      - name: Enable KVM
+        run: |
+          echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm4all.rules
+          sudo udevadm control --reload-rules
+          sudo udevadm trigger --name-match=kvm
+
+      - name: Run the app in the emulator
+        uses: reactivecircus/android-emulator-runner@v2
+        env:
+          LOCALE: ${{ inputs.locale }}
+          SCRIPT: ${{ inputs.script }}
+          TZ: Europe/Prague
+        with:
+          api-level: 36
+          target: google_apis
+          arch: x86_64
+          profile: pixel_6
+          disable-animations: true
+          emulator-options: -no-window -no-snapshot -noaudio -no-boot-anim -camera-back none -gpu swiftshader_indirect -timezone Europe/Prague
+          script: bash .github/scripts/emulator-session.sh
+
+      - name: Upload screenshots
+        if: always()
+        uses: actions/upload-artifact@v7
+        with:
+          name: screenshots
+          path: screenshots/
+          if-no-files-found: ignore
