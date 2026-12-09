@@ -261,12 +261,11 @@
     <string name="widget_description">État des attelles avec compte à rebours et bouton rapide</string>
     <string name="widget_put_on">Mettre</string>
     <string name="widget_take_off">Enlever</string>
-    <string name="widget_goal_done">Objectif ✓</string>
-    <string name="widget_until_goal">jusqu’à l’objectif</string>
     <string name="widget_by">remettre à %1$s</string>
     <string name="widget_over">temps prévu dépassé</string>
     <string name="widget_paused">En pause</string>
-    <string name="widget_preview_caption">encore sans attelles</string>
+    <string name="widget_can_stay_off">encore sans attelles</string>
+    <string name="widget_rest">compte à rebours de retour à %1$s</string>
     <string name="tile_label">Attelles</string>
     <string name="tile_on">Mises</string>
     <string name="tile_off_until">Remettre à %1$s</string>

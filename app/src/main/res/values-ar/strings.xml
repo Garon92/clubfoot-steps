@@ -270,12 +270,11 @@
     <string name="widget_description">حالة الحذاء الطبي مع عد تنازلي وزر سريع</string>
     <string name="widget_put_on">ارتداء</string>
     <string name="widget_take_off">خلع</string>
-    <string name="widget_goal_done">تحقق الهدف ✓</string>
-    <string name="widget_until_goal">حتى هدف اليوم</string>
     <string name="widget_by">أعِده قبل %1$s</string>
     <string name="widget_over">تجاوز الوقت المخطط</string>
     <string name="widget_paused">التتبع متوقف</string>
-    <string name="widget_preview_caption">يمكن البقاء بدونه</string>
+    <string name="widget_can_stay_off">يمكن البقاء بدونه</string>
+    <string name="widget_rest">يعود العد التنازلي الساعة %1$s</string>
     <string name="tile_label">الحذاء الطبي</string>
     <string name="tile_on">في القدمين</string>
     <string name="tile_off_until">مخلوع · حتى %1$s</string>

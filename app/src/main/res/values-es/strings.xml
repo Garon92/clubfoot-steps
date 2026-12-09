@@ -261,12 +261,11 @@
     <string name="widget_description">Estado de la férula con cuenta atrás y botón rápido</string>
     <string name="widget_put_on">Poner</string>
     <string name="widget_take_off">Quitar</string>
-    <string name="widget_goal_done">Meta lograda ✓</string>
-    <string name="widget_until_goal">hasta la meta de hoy</string>
     <string name="widget_by">ponla a las %1$s</string>
     <string name="widget_over">tiempo superado</string>
     <string name="widget_paused">En pausa</string>
-    <string name="widget_preview_caption">puede seguir sin férula</string>
+    <string name="widget_can_stay_off">puede seguir sin férula</string>
+    <string name="widget_rest">la cuenta atrás vuelve a las %1$s</string>
     <string name="tile_label">Férula</string>
     <string name="tile_on">Puesta</string>
     <string name="tile_off_until">Ponla a las %1$s</string>

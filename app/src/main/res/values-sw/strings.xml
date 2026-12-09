@@ -258,12 +258,11 @@
     <string name="widget_description">Hali ya viatu maalumu, muda uliobaki na kitufe cha haraka</string>
     <string name="widget_put_on">Mvalishe</string>
     <string name="widget_take_off">Mvue</string>
-    <string name="widget_goal_done">Lengo ✓</string>
-    <string name="widget_until_goal">hadi lengo la leo</string>
     <string name="widget_by">kufikia saa %1$s</string>
     <string name="widget_over">muda umepita</string>
     <string name="widget_paused">Imesitishwa</string>
-    <string name="widget_preview_caption">anaweza kukaa hivyo</string>
+    <string name="widget_can_stay_off">anaweza kukaa hivyo</string>
+    <string name="widget_rest">muda uliobaki utarudi saa %1$s</string>
     <string name="tile_label">Viatu maalumu</string>
     <string name="tile_on">Amevaa</string>
     <string name="tile_off_until">Amevua · hadi %1$s</string>

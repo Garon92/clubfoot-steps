@@ -1,5 +1,6 @@
 package app.clubfootsteps.widget
 
+import android.app.PendingIntent
 import android.appwidget.AppWidgetManager
 import android.appwidget.AppWidgetProvider
 import android.content.ComponentName
@@ -23,7 +24,11 @@ import app.clubfootsteps.ui.theme.statusColorsOf
 import app.clubfootsteps.ui.theme.tonesOf
 import app.clubfootsteps.util.Format
 
-/** Home-screen widget: state, a live countdown (system Chronometer) and one button. */
+/**
+ * Home-screen widget: the state, the time without braces left today (a live countdown, a system
+ * Chronometer, while they are off) and one button. Once the braces are on with nothing left to count
+ * until the morning, it shows only the state and when the countdown is back.
+ */
 class BraceWidget : AppWidgetProvider() {
 
     override fun onUpdate(context: Context, manager: AppWidgetManager, ids: IntArray) {
@@ -65,23 +70,42 @@ class BraceWidget : AppWidgetProvider() {
                 views.setTextViewText(R.id.widget_big, text)
             }
 
+            fun showNoNumber() {
+                views.setViewVisibility(R.id.widget_chrono, View.GONE)
+                views.setViewVisibility(R.id.widget_big, View.GONE)
+                views.setChronometer(R.id.widget_chrono, elapsed, null, false)
+            }
+
+            // The launcher applies an update on top of the views it shows, so every state sets the
+            // button's visibility too.
+            fun showButton(label: Int, background: Int, action: PendingIntent) {
+                views.setViewVisibility(R.id.widget_button, View.VISIBLE)
+                views.setTextViewText(R.id.widget_button, context.getString(label))
+                views.setInt(R.id.widget_button, "setBackgroundResource", background)
+                views.setOnClickPendingIntent(R.id.widget_button, action)
+            }
+
             when (status.state) {
                 BraceState.ON -> {
-                    views.setInt(R.id.widget_root, "setBackgroundResource", R.drawable.widget_bg_on)
                     views.setTextViewText(R.id.widget_state, context.getString(R.string.brace_state_on))
-                    if (status.goalReached) {
-                        showText(context.getString(R.string.widget_goal_done))
+                    val rest = status.restUntil
+                    if (rest != null) {
+                        // Nothing to count down until the morning: the countdown and the button step aside.
+                        views.setInt(R.id.widget_root, "setBackgroundResource", R.drawable.widget_bg_paused)
+                        showNoNumber()
                         views.setTextViewText(
                             R.id.widget_caption,
-                            Format.duration(context, status.today.wornMs),
+                            context.getString(R.string.widget_rest, Format.clock(context, rest)),
                         )
+                        views.setViewVisibility(R.id.widget_button, View.GONE)
                     } else {
-                        showChrono(status.wearRemainingMs)
-                        views.setTextViewText(R.id.widget_caption, context.getString(R.string.widget_until_goal))
+                        // The time without braces left today stands still while they are on: plain text.
+                        views.setInt(R.id.widget_root, "setBackgroundResource", R.drawable.widget_bg_on)
+                        showText(Format.duration(context, status.offRemainingMs))
+                        views.setTextViewText(R.id.widget_caption, context.getString(R.string.widget_can_stay_off))
+                        val takeOff = Actions.takeOffIntent(context)
+                        showButton(R.string.widget_take_off, R.drawable.widget_button_off, takeOff)
                     }
-                    views.setTextViewText(R.id.widget_button, context.getString(R.string.widget_take_off))
-                    views.setInt(R.id.widget_button, "setBackgroundResource", R.drawable.widget_button_off)
-                    views.setOnClickPendingIntent(R.id.widget_button, Actions.takeOffIntent(context))
                 }
                 BraceState.OFF -> {
                     val deadline = status.offDeadline ?: status.now
@@ -100,18 +124,14 @@ class BraceWidget : AppWidgetProvider() {
                             context.getString(R.string.widget_by, Format.clock(context, deadline))
                         },
                     )
-                    views.setTextViewText(R.id.widget_button, context.getString(R.string.widget_put_on))
-                    views.setInt(R.id.widget_button, "setBackgroundResource", R.drawable.widget_button_on)
-                    views.setOnClickPendingIntent(R.id.widget_button, Actions.putOnIntent(context))
+                    showButton(R.string.widget_put_on, R.drawable.widget_button_on, Actions.putOnIntent(context))
                 }
                 BraceState.PAUSED -> {
                     views.setInt(R.id.widget_root, "setBackgroundResource", R.drawable.widget_bg_paused)
                     views.setTextViewText(R.id.widget_state, context.getString(R.string.widget_paused))
                     showText("–")
                     views.setTextViewText(R.id.widget_caption, "")
-                    views.setTextViewText(R.id.widget_button, context.getString(R.string.widget_put_on))
-                    views.setInt(R.id.widget_button, "setBackgroundResource", R.drawable.widget_button_on)
-                    views.setOnClickPendingIntent(R.id.widget_button, Actions.putOnIntent(context))
+                    showButton(R.string.widget_put_on, R.drawable.widget_button_on, Actions.putOnIntent(context))
                 }
             }
             views.setOnClickPendingIntent(R.id.widget_root, Notifications.openAppIntent(context))
@@ -135,6 +155,7 @@ class BraceWidget : AppWidgetProvider() {
                 ColorStateList.valueOf(night.toArgb()),
             )
             when {
+                status.restUntil != null -> tint(R.id.widget_root, light.pausedContainer, dark.pausedContainer)
                 status.state == BraceState.ON -> tint(R.id.widget_root, light.onContainer, dark.onContainer)
                 status.isOverLimit -> tint(R.id.widget_root, light.overContainer, dark.overContainer)
                 status.state == BraceState.OFF -> tint(R.id.widget_root, light.offContainer, dark.offContainer)

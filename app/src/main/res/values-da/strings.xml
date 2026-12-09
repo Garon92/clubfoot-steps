@@ -258,12 +258,11 @@
     <string name="widget_description">Skinnestatus med nedtælling og en hurtig knap</string>
     <string name="widget_put_on">Tag på</string>
     <string name="widget_take_off">Tag af</string>
-    <string name="widget_goal_done">Mål nået ✓</string>
-    <string name="widget_until_goal">til dagens mål</string>
     <string name="widget_by">tag på senest %1$s</string>
     <string name="widget_over">tiden er gået</string>
     <string name="widget_paused">På pause</string>
-    <string name="widget_preview_caption">kan stadig være af</string>
+    <string name="widget_can_stay_off">kan stadig være af</string>
+    <string name="widget_rest">nedtælling igen fra kl. %1$s</string>
     <string name="tile_label">Skinne</string>
     <string name="tile_on">På</string>
     <string name="tile_off_until">Af · til kl. %1$s</string>

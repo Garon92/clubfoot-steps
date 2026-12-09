@@ -264,12 +264,11 @@
     <string name="widget_description">Состояние брейсов с обратным отсчётом и быстрой кнопкой</string>
     <string name="widget_put_on">Надеть</string>
     <string name="widget_take_off">Снять</string>
-    <string name="widget_goal_done">Выполнено ✓</string>
-    <string name="widget_until_goal">до цели на сегодня</string>
     <string name="widget_by">надеть до %1$s</string>
     <string name="widget_over">время вышло</string>
     <string name="widget_paused">Пауза</string>
-    <string name="widget_preview_caption">можно ещё без них</string>
+    <string name="widget_can_stay_off">можно ещё без них</string>
+    <string name="widget_rest">отсчёт снова с %1$s</string>
     <string name="tile_label">Брейсы</string>
     <string name="tile_on">Надеты</string>
     <string name="tile_off_until">Сняты · до %1$s</string>

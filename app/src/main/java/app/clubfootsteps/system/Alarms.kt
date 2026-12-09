@@ -17,7 +17,8 @@ import app.clubfootsteps.domain.inexactWindowStart
 
 /**
  * Three alarms at most: a reminder before the break ends, one when it ends, and a silent
- * refresh (goal reached, next day) that keeps the widget, tile and notification current.
+ * refresh (goal reached, next day, the widget's morning) that keeps the widget, tile and
+ * notification current.
  *
  * With the "Alarms & reminders" permission the alerts are exact. Without it, Android would
  * deliver a plain inexact alarm up to 75 % of its lead time late, so each alert gets a
@@ -67,7 +68,12 @@ object Alarms {
             }
         }
 
-        val refreshAt = listOfNotNull(status.today.end, status.goalEta, deadline?.takeIf { it > now }).minOrNull()
+        val refreshAt = listOfNotNull(
+            status.today.end,
+            status.goalEta,
+            deadline?.takeIf { it > now },
+            status.restUntil?.takeIf { it > now },
+        ).minOrNull()
         if (refreshAt != null) set(context, manager, KIND_REFRESH, refreshAt + SECOND_MS, 0L)
     }
 

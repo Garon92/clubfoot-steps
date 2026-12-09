@@ -255,12 +255,11 @@
     <string name="widget_description">สถานะรองเท้าดัด พร้อมนับถอยหลังและปุ่มกดด่วน</string>
     <string name="widget_put_on">ใส่</string>
     <string name="widget_take_off">ถอด</string>
-    <string name="widget_goal_done">ถึงเป้าหมายแล้ว ✓</string>
-    <string name="widget_until_goal">จนถึงเป้าหมายวันนี้</string>
     <string name="widget_by">ใส่กลับภายใน %1$s</string>
     <string name="widget_over">เกินเวลาที่วางแผนไว้</string>
     <string name="widget_paused">หยุดชั่วคราว</string>
-    <string name="widget_preview_caption">ถอดต่อได้อีก</string>
+    <string name="widget_can_stay_off">ถอดต่อได้อีก</string>
+    <string name="widget_rest">นับถอยหลังอีกครั้งเวลา %1$s</string>
     <string name="tile_label">รองเท้าดัด</string>
     <string name="tile_on">ใส่อยู่</string>
     <string name="tile_off_until">ถอดได้ถึง %1$s</string>

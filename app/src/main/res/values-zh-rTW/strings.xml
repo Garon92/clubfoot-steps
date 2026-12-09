@@ -255,12 +255,11 @@
     <string name="widget_description">顯示矯正鞋狀態、倒數計時和快速按鈕</string>
     <string name="widget_put_on">穿上</string>
     <string name="widget_take_off">脫下</string>
-    <string name="widget_goal_done">目標已達成 ✓</string>
-    <string name="widget_until_goal">距離今日目標</string>
     <string name="widget_by">最晚 %1$s 穿上</string>
     <string name="widget_over">已超過預定時間</string>
     <string name="widget_paused">記錄已暫停</string>
-    <string name="widget_preview_caption">還可以不穿</string>
+    <string name="widget_can_stay_off">還可以不穿</string>
+    <string name="widget_rest">%1$s 恢復倒數計時</string>
     <string name="tile_label">矯正鞋</string>
     <string name="tile_on">穿著</string>
     <string name="tile_off_until">未穿 · 最晚 %1$s</string>

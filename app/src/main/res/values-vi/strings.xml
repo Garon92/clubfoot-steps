@@ -255,12 +255,11 @@
     <string name="widget_description">Trạng thái nẹp với đồng hồ đếm ngược và nút bấm nhanh</string>
     <string name="widget_put_on">Đeo nẹp</string>
     <string name="widget_take_off">Tháo nẹp</string>
-    <string name="widget_goal_done">Đạt mục tiêu ✓</string>
-    <string name="widget_until_goal">đến mục tiêu hôm nay</string>
     <string name="widget_by">đeo lại trước %1$s</string>
     <string name="widget_over">quá thời gian dự kiến</string>
     <string name="widget_paused">Đã tạm dừng</string>
-    <string name="widget_preview_caption">còn được tháo</string>
+    <string name="widget_can_stay_off">còn được tháo</string>
+    <string name="widget_rest">đếm ngược lại từ %1$s</string>
     <string name="tile_label">Nẹp</string>
     <string name="tile_on">Đang đeo</string>
     <string name="tile_off_until">Đã tháo · đến %1$s</string>

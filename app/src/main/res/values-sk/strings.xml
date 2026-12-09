@@ -264,12 +264,11 @@
     <string name="widget_description">Stav ortézy s odpočítavaním a rýchlym tlačidlom</string>
     <string name="widget_put_on">Nasadiť</string>
     <string name="widget_take_off">Zložiť</string>
-    <string name="widget_goal_done">Cieľ splnený ✓</string>
-    <string name="widget_until_goal">do dnešného cieľa</string>
     <string name="widget_by">nasadiť do %1$s</string>
     <string name="widget_over">po plánovanom čase</string>
     <string name="widget_paused">Pozastavené</string>
-    <string name="widget_preview_caption">ešte môže byť bez ortézy</string>
+    <string name="widget_can_stay_off">ešte môže byť bez ortézy</string>
+    <string name="widget_rest">odpočítavanie opäť od %1$s</string>
     <string name="tile_label">Ortéza</string>
     <string name="tile_on">Nasadená</string>
     <string name="tile_off_until">Dole · do %1$s</string>

@@ -31,8 +31,8 @@ už jsou dlahy dole a kdy je potřeba je zase nasadit. Clubfoot Steps tohle poč
 - **Denní cíl** podle ortopeda (23, 22, 20, 18, 16, 14, 12 h nebo vlastní). Změna cíle platí od daného dne, starší dny si nechávají svůj cíl.
 - **„Zapomněli jste přepnout?“** – zpětné zadání času (před 5–60 min nebo libovolný čas) a oprava času posledního přepnutí.
 - **Historie** – průměr za 7 dní, graf 14 dní, seznam dní. U každého dne lze opravit nebo smazat změny a doplnit zapomenutý úsek (třeba koupání).
-- **Připomínky** – upozornění pár minut předem a ve chvíli, kdy je čas dlahy nasadit. Během pauzy odpočet v oznamovací liště s tlačítkem „Nasadit“.
-- **Widget na plochu** a **dlaždice v rychlém nastavení** – odpočet a přepnutí bez otevírání aplikace.
+- **Připomínky** – upozornění pár minut předem a ve chvíli, kdy je čas dlahy nasadit. Během pauzy odpočet v oznamovací liště i na zamčené obrazovce s tlačítkem „Nasadit“ (na Androidu 16 navíc odpočet nahoře ve stavovém řádku).
+- **Widget na plochu** a **dlaždice v rychlém nastavení** – odpočet a přepnutí bez otevírání aplikace. Widget ukazuje, kolik ještě může být dítě bez dlah. Když už na dnešek nic nezbývá, odpočet se schová a vrátí se v 6:00 ráno.
 - **Přehled pro lékaře** – PDF s denními časy nošení za 7–90 dní, které jde poslat nebo vytisknout. Export do tabulky CSV.
 - **Záloha a obnova** do souboru (třeba při výměně telefonu).
 - Pozastavení sledování (nemoc, sádra, dny bez dlah), nastavitelný začátek dne.
@@ -176,8 +176,10 @@ Ponseti method. No ads, no account, no internet permission. All data stays on th
 - A daily goal set by your orthopedist (23 h to 12 h, or custom); goal changes apply from that day on.
 - "Forgot to switch?" for entering a change after the fact or correcting the last one.
 - History: 7-day average, 14-day chart, every day editable (fix or delete changes, add a forgotten period).
-- Reminders before and when it is time to put the braces back on, an ongoing countdown notification,
-  a home screen widget and a Quick Settings tile.
+- Reminders before and when it is time to put the braces back on, an ongoing countdown notification
+  that shows on the lock screen too (a Live Update on Android 16), a home screen widget and a Quick
+  Settings tile. The widget shows how long the braces can stay off; once nothing is left for the day,
+  it hides the countdown until 6:00 in the morning.
 - A PDF report for the doctor, CSV export, backup and restore to a file.
 - Five color palettes (Forest, Mint, Ocean, Lavender, Raspberry), each in light and dark.
 - 37 languages: Czech, English and 35 machine translations (corrections from native speakers are welcome).

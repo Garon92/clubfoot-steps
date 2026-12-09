@@ -261,12 +261,11 @@
     <string name="widget_description">מצב הסד עם ספירה לאחור וכפתור מהיר</string>
     <string name="widget_put_on">לשים סד</string>
     <string name="widget_take_off">להוריד סד</string>
-    <string name="widget_goal_done">היעד הושג ✓</string>
-    <string name="widget_until_goal">עד יעד היום</string>
     <string name="widget_by">לשים עד %1$s</string>
     <string name="widget_over">מעבר לזמן המתוכנן</string>
     <string name="widget_paused">המעקב מושהה</string>
-    <string name="widget_preview_caption">אפשר עוד בלי סד</string>
+    <string name="widget_can_stay_off">אפשר עוד בלי סד</string>
+    <string name="widget_rest">הספירה לאחור חוזרת ב-%1$s</string>
     <string name="tile_label">סד</string>
     <string name="tile_on">על הרגליים</string>
     <string name="tile_off_until">הורד · עד %1$s</string>

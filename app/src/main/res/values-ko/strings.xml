@@ -255,12 +255,11 @@
     <string name="widget_description">보조기 상태를 카운트다운과 빠른 버튼으로 표시</string>
     <string name="widget_put_on">착용</string>
     <string name="widget_take_off">벗기</string>
-    <string name="widget_goal_done">목표 달성 ✓</string>
-    <string name="widget_until_goal">오늘 목표까지</string>
     <string name="widget_by">%1$s까지 착용</string>
     <string name="widget_over">예정 시간 초과</string>
     <string name="widget_paused">기록 일시중지</string>
-    <string name="widget_preview_caption">벗고 있어도 되는 시간</string>
+    <string name="widget_can_stay_off">벗고 있어도 되는 시간</string>
+    <string name="widget_rest">%1$s에 카운트다운 재개</string>
     <string name="tile_label">보조기</string>
     <string name="tile_on">착용 중</string>
     <string name="tile_off_until">미착용 · %1$s까지</string>

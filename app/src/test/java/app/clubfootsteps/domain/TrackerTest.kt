@@ -184,4 +184,87 @@ class TrackerTest {
         assertEquals(17 * HOUR_MS + 59 * MINUTE_MS, day.wornMs)
         assertTrue(day.goalMet)
     }
+
+    @Test
+    fun `widget shows the time left without braces until it is used up, then rests until 6_00`() {
+        // 23 h a day: one hour without braces, used up by a bath from 18:00 to 19:00.
+        val tracker = Tracker(
+            listOf(
+                ev("2026-12-02", "20:00", BraceState.ON),
+                ev("2026-12-03", "18:00", BraceState.OFF),
+                ev("2026-12-03", "19:00", BraceState.ON),
+            ),
+            goal(23),
+            DayClock(zone, 0),
+        )
+        val beforeBath = tracker.liveStatus(at("2026-12-03", "17:00"))
+        assertNull(beforeBath.restUntil)
+        assertEquals(HOUR_MS, beforeBath.offRemainingMs)
+        assertNull(tracker.liveStatus(at("2026-12-03", "18:30")).restUntil) // braces off: the countdown runs
+
+        val afterBath = tracker.liveStatus(at("2026-12-03", "19:00"))
+        assertEquals(at("2026-12-04", "06:00"), afterBath.restUntil)
+        // A new day starts at midnight, but the widget still rests until the morning.
+        assertEquals(at("2026-12-04", "06:00"), tracker.liveStatus(at("2026-12-04", "03:00")).restUntil)
+        assertNull(tracker.liveStatus(at("2026-12-04", "06:00")).restUntil)
+    }
+
+    @Test
+    fun `widget rests once the goal is met and wakes when the braces come off`() {
+        // 12 h a day: worn until 7:00 and again from 17:00, so the goal is met at 22:00.
+        val tracker = Tracker(
+            listOf(
+                ev("2026-12-02", "20:00", BraceState.ON),
+                ev("2026-12-03", "07:00", BraceState.OFF),
+                ev("2026-12-03", "17:00", BraceState.ON),
+            ),
+            goal(12),
+            DayClock(zone, 0),
+        )
+        val night = tracker.liveStatus(at("2026-12-03", "22:30"))
+        assertTrue(night.goalReached)
+        assertEquals(at("2026-12-04", "06:00"), night.restUntil)
+        // Still before the goal: the widget shows the time left without braces.
+        assertNull(tracker.liveStatus(at("2026-12-03", "21:00")).restUntil)
+
+        val offAtNight = Tracker(
+            tracker.timeline.events + ev("2026-12-03", "23:00", BraceState.OFF),
+            goal(12),
+            DayClock(zone, 0),
+        )
+        assertNull(offAtNight.liveStatus(at("2026-12-03", "23:10")).restUntil)
+    }
+
+    @Test
+    fun `widget morning follows a day that starts later than 6_00`() {
+        // The day starts at 8:00: the time without braces is back only then.
+        val tracker = Tracker(
+            listOf(
+                ev("2026-12-02", "20:00", BraceState.ON),
+                ev("2026-12-03", "10:00", BraceState.OFF),
+                ev("2026-12-03", "11:00", BraceState.ON),
+            ),
+            goal(23),
+            DayClock(zone, 8),
+        )
+        assertEquals(at("2026-12-04", "08:00"), tracker.liveStatus(at("2026-12-03", "12:00")).restUntil)
+        assertNull(tracker.liveStatus(at("2026-12-04", "08:00")).restUntil)
+    }
+
+    @Test
+    fun `widget rest after an evening day start lasts until the next day starts`() {
+        // The day starts at 18:00; its hour without braces is used up by 19:00.
+        val tracker = Tracker(
+            listOf(
+                ev("2026-12-02", "12:00", BraceState.ON),
+                ev("2026-12-02", "18:00", BraceState.OFF),
+                ev("2026-12-02", "19:00", BraceState.ON),
+            ),
+            goal(23),
+            DayClock(zone, 18),
+        )
+        assertEquals(at("2026-12-03", "18:00"), tracker.liveStatus(at("2026-12-02", "20:00")).restUntil)
+        // The new day's hour is there from its start, evening or not.
+        assertNull(tracker.liveStatus(at("2026-12-03", "18:30")).restUntil)
+    }
 }

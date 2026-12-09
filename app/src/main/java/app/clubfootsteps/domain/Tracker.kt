@@ -1,6 +1,7 @@
 package app.clubfootsteps.domain
 
 import java.time.LocalDate
+import java.time.LocalTime
 
 /** Sorted list of state changes with fast lookups. Before the first event the state is [BraceState.PAUSED]. */
 class Timeline(events: List<BraceEvent>) {
@@ -103,6 +104,11 @@ data class LiveStatus(
     val offDeadline: Long?,
     /** While braces are on: when today's goal will be reached. */
     val goalEta: Long?,
+    /**
+     * While the braces are on and there is nothing left to count down until the morning: when the
+     * widget shows its countdown again. Null while it shows it.
+     */
+    val restUntil: Long?,
 ) {
     val offRemainingMs: Long get() = offDeadline?.let { it - now } ?: 0L
     val isOverLimit: Boolean get() = state == BraceState.OFF && offDeadline != null && now >= offDeadline
@@ -162,8 +168,36 @@ class Tracker(
             }
         }
         val eta = if (state == BraceState.ON && !goalReached) now + wearRemaining else null
-        return LiveStatus(now, state, timeline.runStart(now), today, wearRemaining, goalReached, deadline, eta)
+        val rest = if (state == BraceState.ON) {
+            val usedUp = deadline != null && deadline - now < GOAL_TOLERANCE_MS
+            restUntil(day, now, done = goalReached || usedUp)
+        } else {
+            null
+        }
+        return LiveStatus(now, state, timeline.runStart(now), today, wearRemaining, goalReached, deadline, eta, rest)
     }
+
+    /**
+     * With the braces on, the countdown rests overnight: from the moment [day] has nothing left to count
+     * ([done]: its time without braces is used up or its goal is met) until the next morning, and in the
+     * small hours of a day that starts before [MORNING_HOUR]. Taking the braces off ends the rest at once.
+     */
+    private fun restUntil(day: LocalDate, now: Long, done: Boolean): Long? {
+        if (done) return morningOf(day.plusDays(1))
+        val morning = morningOf(day)
+        return if (now < morning) morning else null
+    }
+
+    /**
+     * [MORNING_HOUR] in a [day] that starts earlier (at midnight, say). A day that starts at
+     * [MORNING_HOUR] or later has its morning at its start: it has nothing to count before.
+     */
+    private fun morningOf(day: LocalDate): Long =
+        if (clock.startHour < MORNING_HOUR) {
+            clock.instantInDay(day, LocalTime.of(MORNING_HOUR, 0))
+        } else {
+            clock.startOf(day)
+        }
 
     /** All days from the first record until today, newest first. */
     fun history(now: Long): List<DayStats> {

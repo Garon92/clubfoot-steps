@@ -28,10 +28,15 @@
         android:textColor="@color/widget_text"
         android:textSize="30sp" />
 
+    <!-- Shrinks to fit: "11 h 30 min" is long in some languages. -->
     <TextView
         android:id="@+id/widget_big"
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
+        android:layout_width="match_parent"
+        android:layout_height="32dp"
+        android:autoSizeMaxTextSize="22sp"
+        android:autoSizeMinTextSize="12sp"
+        android:autoSizeTextType="uniform"
+        android:gravity="center_vertical"
         android:maxLines="1"
         android:textColor="@color/widget_text"
         android:textSize="22sp"

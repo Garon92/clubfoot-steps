@@ -264,12 +264,11 @@
     <string name="widget_description">Стан брейсів із відліком і швидкою кнопкою</string>
     <string name="widget_put_on">Надіти</string>
     <string name="widget_take_off">Зняти</string>
-    <string name="widget_goal_done">Виконано ✓</string>
-    <string name="widget_until_goal">до цілі на сьогодні</string>
     <string name="widget_by">надіти до %1$s</string>
     <string name="widget_over">час минув</string>
     <string name="widget_paused">Призупинено</string>
-    <string name="widget_preview_caption">ще можна без брейсів</string>
+    <string name="widget_can_stay_off">ще можна без брейсів</string>
+    <string name="widget_rest">відлік знову з %1$s</string>
     <string name="tile_label">Брейси</string>
     <string name="tile_on">Надіті</string>
     <string name="tile_off_until">Зняті · до %1$s</string>

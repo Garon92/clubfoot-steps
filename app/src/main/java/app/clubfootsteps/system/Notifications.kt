@@ -2,6 +2,7 @@ package app.clubfootsteps.system
 
 import android.Manifest
 import android.annotation.SuppressLint
+import android.app.Notification
 import android.app.NotificationChannel
 import android.app.NotificationManager
 import android.app.PendingIntent
@@ -26,7 +27,15 @@ import app.clubfootsteps.util.Format
 
 object Notifications {
     private const val CHANNEL_REMINDERS = "reminders"
-    private const val CHANNEL_STATUS = "status"
+
+    /**
+     * The ongoing countdown. Its importance is "default" with no sound or vibration: a silent channel
+     * ("low") is left off the lock screen on many phones, and the countdown is meant to be read there.
+     */
+    private const val CHANNEL_COUNTDOWN = "countdown"
+
+    /** Up to 1.1.0 the countdown used this silent channel; Android won't raise a channel's importance. */
+    private const val CHANNEL_STATUS_OLD = "status"
     private const val ID_STATUS = 1
     private const val ID_ALERT = 2
     private const val EXTRA_DEADLINE = "app.clubfootsteps.DEADLINE"
@@ -40,14 +49,18 @@ object Notifications {
                 NotificationManager.IMPORTANCE_HIGH,
             ).apply { description = context.getString(R.string.notif_channel_reminders_desc) },
         )
+        manager.deleteNotificationChannel(CHANNEL_STATUS_OLD)
         manager.createNotificationChannel(
             NotificationChannel(
-                CHANNEL_STATUS,
+                CHANNEL_COUNTDOWN,
                 context.getString(R.string.notif_channel_status),
-                NotificationManager.IMPORTANCE_LOW,
+                NotificationManager.IMPORTANCE_DEFAULT,
             ).apply {
                 description = context.getString(R.string.notif_channel_status_desc)
                 setShowBadge(false)
+                setSound(null, null)
+                enableVibration(false)
+                lockscreenVisibility = Notification.VISIBILITY_PUBLIC
             },
         )
     }
@@ -115,7 +128,11 @@ object Notifications {
         .addAction(0, context.getString(R.string.notif_action_put_on), Actions.putOnIntent(context))
         .addExtras(Bundle().apply { putLong(EXTRA_DEADLINE, deadline) })
 
-    /** Ongoing countdown while the braces are off; removed otherwise. */
+    /**
+     * Ongoing countdown while the braces are off; removed otherwise. Public, so the lock screen shows
+     * it in full. On Android 16+ it asks to be a Live Update: on top of the lock screen and as a
+     * countdown chip in the status bar.
+     */
     fun updateStatus(context: Context, status: LiveStatus, settings: AppSettings) {
         val deadline = status.offDeadline
         if (!settings.ongoingNotification || status.state != BraceState.OFF || deadline == null) {
@@ -128,13 +145,12 @@ object Notifications {
         } else {
             context.getString(R.string.notif_status_text, Format.clock(context, deadline))
         }
-        val builder = base(context, CHANNEL_STATUS)
+        val builder = base(context, CHANNEL_COUNTDOWN)
             .setContentTitle(context.getString(R.string.notif_status_title, since))
             .setContentText(text)
             .setOngoing(true)
             .setOnlyAlertOnce(true)
-            .setSilent(true)
-            .setPriority(NotificationCompat.PRIORITY_LOW)
+            .setRequestPromotedOngoing(true)
             .setCategory(NotificationCompat.CATEGORY_STATUS)
             .setWhen(deadline)
             .setShowWhen(true)

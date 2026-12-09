@@ -258,12 +258,11 @@
     <string name="widget_description">Sínállapot visszaszámlálással és gyorsgombbal</string>
     <string name="widget_put_on">Felhelyezés</string>
     <string name="widget_take_off">Levétel</string>
-    <string name="widget_goal_done">Cél teljesítve ✓</string>
-    <string name="widget_until_goal">a mai célig</string>
     <string name="widget_by">tegye fel %1$s-ig</string>
     <string name="widget_over">túl a tervezett időn</string>
     <string name="widget_paused">Szünetel</string>
-    <string name="widget_preview_caption">még lehet sín nélkül</string>
+    <string name="widget_can_stay_off">még lehet sín nélkül</string>
+    <string name="widget_rest">visszaszámlálás újra ekkor: %1$s</string>
     <string name="tile_label">Sín</string>
     <string name="tile_on">Felhelyezve</string>
     <string name="tile_off_until">Levéve · %1$s-ig</string>

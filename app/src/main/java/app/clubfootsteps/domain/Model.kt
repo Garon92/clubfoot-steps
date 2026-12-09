@@ -10,6 +10,9 @@ const val DEFAULT_GOAL_MINUTES = 23 * 60
 /** A day counts as "goal met" when it is at most this much short (avoids 17 h 59 min 30 s ✗). */
 const val GOAL_TOLERANCE_MS = MINUTE_MS
 
+/** After a night with nothing left to count down, the widget shows its countdown again at this hour. */
+const val MORNING_HOUR = 6
+
 enum class BraceState(val code: Int) {
     OFF(0),
     ON(1),

@@ -255,12 +255,11 @@
     <string name="widget_description">Status pendakap dengan kira detik dan butang pantas</string>
     <string name="widget_put_on">Pakai</string>
     <string name="widget_take_off">Buka</string>
-    <string name="widget_goal_done">Sasaran dicapai ✓</string>
-    <string name="widget_until_goal">menuju sasaran hari ini</string>
     <string name="widget_by">pakai sebelum %1$s</string>
     <string name="widget_over">melebihi masa dirancang</string>
     <string name="widget_paused">Dijeda</string>
-    <string name="widget_preview_caption">boleh dibuka</string>
+    <string name="widget_can_stay_off">boleh dibuka</string>
+    <string name="widget_rest">kira detik semula pada %1$s</string>
     <string name="tile_label">Pendakap</string>
     <string name="tile_on">Dipakai</string>
     <string name="tile_off_until">Dibuka hingga %1$s</string>

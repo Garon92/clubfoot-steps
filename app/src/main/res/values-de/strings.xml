@@ -258,12 +258,11 @@
     <string name="widget_description">Schienenstatus mit Countdown und Schnelltaste</string>
     <string name="widget_put_on">Anziehen</string>
     <string name="widget_take_off">Ausziehen</string>
-    <string name="widget_goal_done">Ziel erreicht ✓</string>
-    <string name="widget_until_goal">bis zum Tagesziel</string>
     <string name="widget_by">bis %1$s anziehen</string>
     <string name="widget_over">Zeit überschritten</string>
     <string name="widget_paused">Pausiert</string>
-    <string name="widget_preview_caption">noch ohne Schiene</string>
+    <string name="widget_can_stay_off">noch ohne Schiene</string>
+    <string name="widget_rest">Countdown wieder ab %1$s</string>
     <string name="tile_label">Schiene</string>
     <string name="tile_on">An</string>
     <string name="tile_off_until">Aus · bis %1$s</string>

@@ -259,12 +259,11 @@
     <string name="widget_description">Brace status with a countdown and a quick button</string>
     <string name="widget_put_on">Put on</string>
     <string name="widget_take_off">Take off</string>
-    <string name="widget_goal_done">Goal reached ✓</string>
-    <string name="widget_until_goal">until today’s goal</string>
     <string name="widget_by">put on by %1$s</string>
     <string name="widget_over">over the planned time</string>
     <string name="widget_paused">Tracking paused</string>
-    <string name="widget_preview_caption">can stay off</string>
+    <string name="widget_can_stay_off">can stay off</string>
+    <string name="widget_rest">countdown back at %1$s</string>
     <string name="tile_label">Braces</string>
     <string name="tile_on">On</string>
     <string name="tile_off_until">Off · until %1$s</string>

@@ -258,12 +258,11 @@
     <string name="widget_description">وضعیت بریس با شمارش معکوس و دکمهٔ سریع</string>
     <string name="widget_put_on">بستن</string>
     <string name="widget_take_off">باز کردن</string>
-    <string name="widget_goal_done">هدف محقق شد ✓</string>
-    <string name="widget_until_goal">تا هدف امروز</string>
     <string name="widget_by">بستن تا %1$s</string>
     <string name="widget_over">بیش از زمان تعیین‌شده</string>
     <string name="widget_paused">ثبت متوقف شده</string>
-    <string name="widget_preview_caption">می‌تواند بدون بریس باشد</string>
+    <string name="widget_can_stay_off">می‌تواند بدون بریس باشد</string>
+    <string name="widget_rest">شمارش معکوس دوباره از %1$s</string>
     <string name="tile_label">بریس</string>
     <string name="tile_on">بسته</string>
     <string name="tile_off_until">باز · تا %1$s</string>

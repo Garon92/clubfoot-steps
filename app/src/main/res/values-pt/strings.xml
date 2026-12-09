@@ -261,12 +261,11 @@
     <string name="widget_description">Estado da órtese com contagem regressiva e botão rápido</string>
     <string name="widget_put_on">Colocar</string>
     <string name="widget_take_off">Tirar</string>
-    <string name="widget_goal_done">Meta batida ✓</string>
-    <string name="widget_until_goal">até a meta de hoje</string>
     <string name="widget_by">colocar às %1$s</string>
     <string name="widget_over">passou do tempo</string>
     <string name="widget_paused">Pausado</string>
-    <string name="widget_preview_caption">pode ficar sem órtese</string>
+    <string name="widget_can_stay_off">pode ficar sem órtese</string>
+    <string name="widget_rest">contagem regressiva volta às %1$s</string>
     <string name="tile_label">Órtese</string>
     <string name="tile_on">Colocada</string>
     <string name="tile_off_until">Colocar às %1$s</string>

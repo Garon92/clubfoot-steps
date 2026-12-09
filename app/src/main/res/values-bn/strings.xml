@@ -258,12 +258,11 @@
     <string name="widget_description">কাউন্টডাউন আর দ্রুত বোতামসহ ব্রেসের অবস্থা</string>
     <string name="widget_put_on">পরান</string>
     <string name="widget_take_off">খুলুন</string>
-    <string name="widget_goal_done">লক্ষ্য পূরণ ✓</string>
-    <string name="widget_until_goal">আজকের লক্ষ্য পর্যন্ত</string>
     <string name="widget_by">%1$s-এর মধ্যে পরান</string>
     <string name="widget_over">নির্ধারিত সময় পেরিয়ে গেছে</string>
     <string name="widget_paused">ট্র্যাকিং থেমে আছে</string>
-    <string name="widget_preview_caption">আরও খোলা রাখা যাবে</string>
+    <string name="widget_can_stay_off">আরও খোলা রাখা যাবে</string>
+    <string name="widget_rest">কাউন্টডাউন আবার %1$s থেকে</string>
     <string name="tile_label">ব্রেস</string>
     <string name="tile_on">পরা আছে</string>
     <string name="tile_off_until">খোলা · %1$s পর্যন্ত</string>

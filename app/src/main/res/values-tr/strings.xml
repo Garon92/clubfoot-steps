@@ -258,12 +258,11 @@
     <string name="widget_description">Geri sayımlı ve hızlı düğmeli ortez durumu</string>
     <string name="widget_put_on">Takın</string>
     <string name="widget_take_off">Çıkarın</string>
-    <string name="widget_goal_done">Hedef tamam ✓</string>
-    <string name="widget_until_goal">hedefe kalan</string>
     <string name="widget_by">en geç %1$s</string>
     <string name="widget_over">süre aşıldı</string>
     <string name="widget_paused">Duraklatıldı</string>
-    <string name="widget_preview_caption">ortezsiz kalabilir</string>
+    <string name="widget_can_stay_off">ortezsiz kalabilir</string>
+    <string name="widget_rest">geri sayım yeniden: %1$s</string>
     <string name="tile_label">Ortez</string>
     <string name="tile_on">Takılı</string>
     <string name="tile_off_until">Ortezsiz · en geç %1$s</string>

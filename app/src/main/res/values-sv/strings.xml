@@ -258,12 +258,11 @@
     <string name="widget_description">Skenans status med nedräkning och snabbknapp</string>
     <string name="widget_put_on">Sätt på</string>
     <string name="widget_take_off">Ta av</string>
-    <string name="widget_goal_done">Målet nått ✓</string>
-    <string name="widget_until_goal">till dagens mål</string>
     <string name="widget_by">på senast kl. %1$s</string>
     <string name="widget_over">över planerad tid</string>
     <string name="widget_paused">Pausad</string>
-    <string name="widget_preview_caption">kan vara utan skena</string>
+    <string name="widget_can_stay_off">kan vara utan skena</string>
+    <string name="widget_rest">nedräkning igen från kl. %1$s</string>
     <string name="tile_label">Skena</string>
     <string name="tile_on">På</string>
     <string name="tile_off_until">Av · till %1$s</string>

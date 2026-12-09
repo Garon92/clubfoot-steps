@@ -258,12 +258,11 @@
     <string name="widget_description">الٹی گنتی اور فوری بٹن کے ساتھ بریس کی حالت</string>
     <string name="widget_put_on">پہنائیں</string>
     <string name="widget_take_off">اتاریں</string>
-    <string name="widget_goal_done">ہدف پورا ✓</string>
-    <string name="widget_until_goal">آج کے ہدف تک</string>
     <string name="widget_by">%1$s تک پہنائیں</string>
     <string name="widget_over">طے شدہ وقت سے زیادہ</string>
     <string name="widget_paused">ٹریکنگ رکی ہے</string>
-    <string name="widget_preview_caption">بریس کے بغیر باقی</string>
+    <string name="widget_can_stay_off">بریس کے بغیر باقی</string>
+    <string name="widget_rest">الٹی گنتی دوبارہ %1$s سے</string>
     <string name="tile_label">بریس</string>
     <string name="tile_on">آن</string>
     <string name="tile_off_until">آف · %1$s تک</string>

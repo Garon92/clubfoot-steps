@@ -255,12 +255,11 @@
     <string name="widget_description">Status brace dengan hitung mundur dan tombol cepat</string>
     <string name="widget_put_on">Pasang</string>
     <string name="widget_take_off">Lepas</string>
-    <string name="widget_goal_done">Target tercapai ✓</string>
-    <string name="widget_until_goal">menuju target hari ini</string>
     <string name="widget_by">pasang sebelum %1$s</string>
     <string name="widget_over">melewati waktu rencana</string>
     <string name="widget_paused">Dijeda</string>
-    <string name="widget_preview_caption">boleh dilepas</string>
+    <string name="widget_can_stay_off">boleh dilepas</string>
+    <string name="widget_rest">hitung mundur lagi pukul %1$s</string>
     <string name="tile_label">Brace</string>
     <string name="tile_on">Terpasang</string>
     <string name="tile_off_until">Dilepas hingga %1$s</string>

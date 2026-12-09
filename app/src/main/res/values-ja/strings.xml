@@ -255,12 +255,11 @@
     <string name="widget_description">装具の状態をカウントダウンとボタンで表示</string>
     <string name="widget_put_on">つける</string>
     <string name="widget_take_off">外す</string>
-    <string name="widget_goal_done">目標達成 ✓</string>
-    <string name="widget_until_goal">今日の目標まで</string>
     <string name="widget_by">%1$sまでにつける</string>
     <string name="widget_over">予定の時間を超過</string>
     <string name="widget_paused">記録を一時停止中</string>
-    <string name="widget_preview_caption">外していられる時間</string>
+    <string name="widget_can_stay_off">外していられる時間</string>
+    <string name="widget_rest">%1$sにカウントダウン再開</string>
     <string name="tile_label">装具</string>
     <string name="tile_on">装着中</string>
     <string name="tile_off_until">外し中 · %1$sまで</string>

@@ -258,12 +258,11 @@
     <string name="widget_description">Κατάσταση κηδεμόνα με αντίστροφη μέτρηση και γρήγορο κουμπί</string>
     <string name="widget_put_on">Βάλτε τον</string>
     <string name="widget_take_off">Βγάλτε τον</string>
-    <string name="widget_goal_done">Στόχος ✓</string>
-    <string name="widget_until_goal">μέχρι τον στόχο</string>
     <string name="widget_by">έως τις %1$s</string>
     <string name="widget_over">πέρασε η ώρα</string>
     <string name="widget_paused">Σε παύση</string>
-    <string name="widget_preview_caption">μπορεί να μείνει έτσι</string>
+    <string name="widget_can_stay_off">μπορεί να μείνει έτσι</string>
+    <string name="widget_rest">αντίστροφη μέτρηση ξανά στις %1$s</string>
     <string name="tile_label">Κηδεμόνας</string>
     <string name="tile_on">Φοριέται</string>
     <string name="tile_off_until">Βγαλμένος ως %1$s</string>

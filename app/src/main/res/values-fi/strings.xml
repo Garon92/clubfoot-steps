@@ -258,12 +258,11 @@
     <string name="widget_description">Tankokenkien tila, lähtölaskenta ja pikapainike</string>
     <string name="widget_put_on">Laita jalkaan</string>
     <string name="widget_take_off">Ota pois</string>
-    <string name="widget_goal_done">Tavoite ✓</string>
-    <string name="widget_until_goal">päivän tavoitteeseen</string>
     <string name="widget_by">viimeistään klo %1$s</string>
     <string name="widget_over">aika ylittyi</string>
     <string name="widget_paused">Keskeytetty</string>
-    <string name="widget_preview_caption">saa olla vielä ilman</string>
+    <string name="widget_can_stay_off">saa olla vielä ilman</string>
+    <string name="widget_rest">lähtölaskenta jatkuu klo %1$s</string>
     <string name="tile_label">Tankokengät</string>
     <string name="tile_on">Jalassa</string>
     <string name="tile_off_until">Pois · klo %1$s asti</string>

@@ -258,12 +258,11 @@
     <string name="widget_description">Състояние на шината с обратно броене и бърз бутон</string>
     <string name="widget_put_on">Слагане</string>
     <string name="widget_take_off">Сваляне</string>
-    <string name="widget_goal_done">Изпълнено ✓</string>
-    <string name="widget_until_goal">до днешната цел</string>
     <string name="widget_by">сложете до %1$s</string>
     <string name="widget_over">времето изтече</string>
     <string name="widget_paused">На пауза</string>
-    <string name="widget_preview_caption">още може без шина</string>
+    <string name="widget_can_stay_off">още може без шина</string>
+    <string name="widget_rest">обратното броене отново от %1$s</string>
     <string name="tile_label">Шина</string>
     <string name="tile_on">Сложена</string>
     <string name="tile_off_until">Свалена · до %1$s</string>

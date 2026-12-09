@@ -261,12 +261,11 @@
     <string name="widget_description">Stato del tutore con conto alla rovescia e pulsante rapido</string>
     <string name="widget_put_on">Metti</string>
     <string name="widget_take_off">Togli</string>
-    <string name="widget_goal_done">Obiettivo ✓</string>
-    <string name="widget_until_goal">all’obiettivo di oggi</string>
     <string name="widget_by">rimettilo alle %1$s</string>
     <string name="widget_over">tempo superato</string>
     <string name="widget_paused">In pausa</string>
-    <string name="widget_preview_caption">ancora senza tutore</string>
+    <string name="widget_can_stay_off">ancora senza tutore</string>
+    <string name="widget_rest">conto alla rovescia di nuovo alle %1$s</string>
     <string name="tile_label">Tutore</string>
     <string name="tile_on">Messo</string>
     <string name="tile_off_until">Rimetti alle %1$s</string>

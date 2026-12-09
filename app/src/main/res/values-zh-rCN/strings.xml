@@ -255,12 +255,11 @@
     <string name="widget_description">显示支具状态、倒计时和快捷按钮</string>
     <string name="widget_put_on">穿上</string>
     <string name="widget_take_off">脱下</string>
-    <string name="widget_goal_done">目标已达成 ✓</string>
-    <string name="widget_until_goal">距今日目标</string>
     <string name="widget_by">最晚 %1$s 穿上</string>
     <string name="widget_over">已超出计划时间</string>
     <string name="widget_paused">记录已暂停</string>
-    <string name="widget_preview_caption">还可以不穿</string>
+    <string name="widget_can_stay_off">还可以不穿</string>
+    <string name="widget_rest">%1$s 恢复倒计时</string>
     <string name="tile_label">支具</string>
     <string name="tile_on">穿着</string>
     <string name="tile_off_until">未穿 · 最晚 %1$s</string>

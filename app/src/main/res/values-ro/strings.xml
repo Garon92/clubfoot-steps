@@ -261,12 +261,11 @@
     <string name="widget_description">Starea ortezei cu numărătoare inversă și un buton rapid</string>
     <string name="widget_put_on">Puneți-o</string>
     <string name="widget_take_off">Scoateți-o</string>
-    <string name="widget_goal_done">Obiectiv atins ✓</string>
-    <string name="widget_until_goal">până la obiectiv</string>
     <string name="widget_by">puneți-o până la %1$s</string>
     <string name="widget_over">peste timpul planificat</string>
     <string name="widget_paused">În pauză</string>
-    <string name="widget_preview_caption">mai poate sta fără ea</string>
+    <string name="widget_can_stay_off">mai poate sta fără ea</string>
+    <string name="widget_rest">numărătoarea inversă revine la %1$s</string>
     <string name="tile_label">Orteză</string>
     <string name="tile_on">Pusă</string>
     <string name="tile_off_until">Scoasă · până la %1$s</string>

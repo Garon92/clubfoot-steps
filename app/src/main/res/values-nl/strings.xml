@@ -258,12 +258,11 @@
     <string name="widget_description">Spalkstatus met aftellen en een snelknop</string>
     <string name="widget_put_on">Aandoen</string>
     <string name="widget_take_off">Afdoen</string>
-    <string name="widget_goal_done">Doel gehaald ✓</string>
-    <string name="widget_until_goal">tot het dagdoel</string>
     <string name="widget_by">weer aan om %1$s</string>
     <string name="widget_over">langer dan gepland</string>
     <string name="widget_paused">Gepauzeerd</string>
-    <string name="widget_preview_caption">mag nog af blijven</string>
+    <string name="widget_can_stay_off">mag nog af blijven</string>
+    <string name="widget_rest">aftellen weer vanaf %1$s</string>
     <string name="tile_label">Spalk</string>
     <string name="tile_on">Aan</string>
     <string name="tile_off_until">Af · tot %1$s</string>

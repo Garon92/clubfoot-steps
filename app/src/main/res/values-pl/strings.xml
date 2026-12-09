@@ -264,12 +264,11 @@
     <string name="widget_description">Stan szyny z odliczaniem i szybkim przyciskiem</string>
     <string name="widget_put_on">Załóż</string>
     <string name="widget_take_off">Zdejmij</string>
-    <string name="widget_goal_done">Cel osiągnięty ✓</string>
-    <string name="widget_until_goal">do celu na dziś</string>
     <string name="widget_by">załóż do %1$s</string>
     <string name="widget_over">czas minął</string>
     <string name="widget_paused">Wstrzymane</string>
-    <string name="widget_preview_caption">jeszcze bez szyny</string>
+    <string name="widget_can_stay_off">jeszcze bez szyny</string>
+    <string name="widget_rest">odliczanie znów od %1$s</string>
     <string name="tile_label">Szyna</string>
     <string name="tile_on">Założona</string>
     <string name="tile_off_until">Zdjęta · do %1$s</string>

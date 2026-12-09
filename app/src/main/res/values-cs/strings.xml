@@ -263,12 +263,11 @@
     <string name="widget_description">Stav dlah s odpočtem a rychlým tlačítkem</string>
     <string name="widget_put_on">Nasadit</string>
     <string name="widget_take_off">Sundat</string>
-    <string name="widget_goal_done">Cíl splněn ✓</string>
-    <string name="widget_until_goal">do dnešního cíle</string>
     <string name="widget_by">nasadit do %1$s</string>
     <string name="widget_over">přes plánovaný čas</string>
     <string name="widget_paused">Pozastaveno</string>
-    <string name="widget_preview_caption">ještě může být bez dlah</string>
+    <string name="widget_can_stay_off">ještě může být bez dlah</string>
+    <string name="widget_rest">odpočet zase od %1$s</string>
     <string name="tile_label">Dlahy</string>
     <string name="tile_on">Nasazené</string>
     <string name="tile_off_until">Dole · do %1$s</string>
