@@ -203,7 +203,7 @@
     <string name="lock_widget_title">লক স্ক্রিনে উইজেট</string>
     <string name="lock_widget_desc">ফোন আনলক না করেই দেখতে</string>
     <string name="lock_widget_samsung">Samsung ফোনে অন্য অ্যাপের উইজেট Good Lock অ্যাপ দিয়ে লক স্ক্রিনে রাখা যায়:\n1. Galaxy Store থেকে Good Lock ইনস্টল করুন।\n2. Good Lock-এ LockStar মডিউল যোগ করে খুলুন।\n3. LockStar চালু করুন, লক স্ক্রিন সম্পাদনা করুন এবং Clubfoot Steps উইজেট যোগ করুন।</string>
-    <string name="lock_widget_android">কিছু ফোন লক স্ক্রিনে উইজেট দেখাতে পারে, যেমন Android 16 বা নতুন সংস্করণের Google Pixel:\n1. ফোনের সেটিংসে “লক স্ক্রিনে উইজেট” চালু করুন (ডিসপ্লে → লক স্ক্রিন)।\n2. লক স্ক্রিনে ডান প্রান্ত থেকে বাঁ দিকে সোয়াইপ করুন।\n3. খালি জায়গায় ট্যাপ করুন, তারপর “উইজেট যোগ করুন” চেপে Clubfoot Steps বেছে নিন।</string>
+    <string name="lock_widget_android">কিছু ফোন লক স্ক্রিনে উইজেট দেখাতে পারে, যেমন Android 16 বা নতুন সংস্করণের Google Pixel:\n1. ফোনের সেটিংসে “লক স্ক্রিনে উইজেট” চালু করুন (ডিসপ্লে ও টাচ → লক স্ক্রিন)।\n2. লক স্ক্রিনে ডান দিক থেকে বাঁ দিকে সোয়াইপ করুন।\n3. সেখানে থাকা কোনো একটি উইজেট টাচ করে ধরে রাখুন এবং ফোন আনলক করুন।\n4. উপরে বাঁ দিকে “উইজেট যোগ করুন” ট্যাপ করে Clubfoot Steps বেছে নিন। সেখানে শুধু “সরান” দেখলে আগে বেছে নেওয়া উইজেটটিতে ট্যাপ করুন।</string>
     <string name="lock_widget_fallback">আপনার ফোনে এটি না হলে, ব্রেস খোলা থাকার সময় লক স্ক্রিনে বিজ্ঞপ্তি হিসেবে কাউন্টডাউন দেখা যাবে।</string>
     <string name="lock_widget_open_settings">সেটিংস খুলুন</string>
     <string name="palette_sage">সেজ</string>

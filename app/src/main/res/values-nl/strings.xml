@@ -203,7 +203,7 @@
     <string name="lock_widget_title">Widget op het vergrendelscherm</string>
     <string name="lock_widget_desc">Zien zonder je telefoon te ontgrendelen</string>
     <string name="lock_widget_samsung">Op Samsung-telefoons zet je widgets van andere apps op het vergrendelscherm met de app Good Lock:\n1. Installeer Good Lock uit de Galaxy Store.\n2. Voeg in Good Lock de module LockStar toe en open die.\n3. Zet LockStar aan, bewerk het vergrendelscherm en voeg de widget Clubfoot Steps toe.</string>
-    <string name="lock_widget_android">Sommige telefoons kunnen widgets op het vergrendelscherm tonen, bijvoorbeeld Google Pixel met Android 16 of hoger:\n1. Zet in de instellingen van je telefoon Widgets op vergrendelscherm aan (Scherm → Vergrendelscherm).\n2. Swipe op het vergrendelscherm van de rechterrand naar links.\n3. Tik op een lege plek, daarna op Widget toevoegen, en kies Clubfoot Steps.</string>
+    <string name="lock_widget_android">Sommige telefoons kunnen widgets op het vergrendelscherm tonen, bijvoorbeeld Google Pixel met Android 16 of hoger:\n1. Zet in de instellingen van je telefoon Widgets op vergrendelscherm aan (Scherm en aanraking → Vergrendelscherm).\n2. Swipe op het vergrendelscherm van rechts naar links.\n3. Houd een van de widgets daar ingedrukt en ontgrendel je telefoon.\n4. Tik linksboven op Widget toevoegen en kies Clubfoot Steps. Zie je daar alleen Verwijderen, tik dan eerst op de geselecteerde widget.</string>
     <string name="lock_widget_fallback">Kan je telefoon dit niet, dan staat het aftellen toch als melding op het vergrendelscherm zolang de spalk af is.</string>
     <string name="lock_widget_open_settings">Instellingen openen</string>
     <string name="palette_sage">Salie</string>

@@ -204,7 +204,7 @@
     <string name="lock_widget_title">Widget on the lock screen</string>
     <string name="lock_widget_desc">See it without unlocking the phone</string>
     <string name="lock_widget_samsung">Samsung phones put other apps’ widgets on the lock screen with the Good Lock app:\n1. Install Good Lock from the Galaxy Store.\n2. In Good Lock, add the LockStar module and open it.\n3. Turn LockStar on, edit the lock screen and add the Clubfoot Steps widget.</string>
-    <string name="lock_widget_android">Some phones can show widgets on the lock screen, for example Google Pixel with Android 16 or later:\n1. In the phone’s settings, turn on Widgets on lock screen (Display → Lock screen).\n2. On the lock screen, swipe from the right edge to the left.\n3. Tap an empty spot, then Add widget, and choose Clubfoot Steps.</string>
+    <string name="lock_widget_android">Some phones can show widgets on the lock screen, for example Google Pixel with Android 16 or later:\n1. In the phone’s settings, turn on Widgets on lock screen (Display &amp; touch → Lock screen).\n2. On the lock screen, swipe from right to left.\n3. Touch and hold one of the widgets there and unlock the phone.\n4. Tap Add widget at the top left and choose Clubfoot Steps. If you only see Remove there, tap the selected widget first.</string>
     <string name="lock_widget_fallback">If your phone can’t do this, the countdown still shows on the lock screen as a notification while the braces are off.</string>
     <string name="lock_widget_open_settings">Open settings</string>
     <string name="palette_sage">Sage</string>

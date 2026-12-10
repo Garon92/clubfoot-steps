@@ -206,7 +206,7 @@
     <string name="lock_widget_title">ווידג׳ט במסך הנעילה</string>
     <string name="lock_widget_desc">כדי לראות אותו בלי לבטל את הנעילה</string>
     <string name="lock_widget_samsung">בטלפונים של Samsung, ווידג׳טים של אפליקציות אחרות מוסיפים למסך הנעילה דרך האפליקציה Good Lock:\n1. התקינו את Good Lock מ-Galaxy Store.\n2. ב-Good Lock הוסיפו את המודול LockStar ופתחו אותו.\n3. הפעילו את LockStar, ערכו את מסך הנעילה והוסיפו את הווידג׳ט Clubfoot Steps.</string>
-    <string name="lock_widget_android">חלק מהטלפונים מציגים ווידג׳טים במסך הנעילה, למשל Google Pixel עם Android 16 ואילך:\n1. בהגדרות הטלפון, הפעילו את ״ווידג׳טים במסך הנעילה״ (תצוגה ← מסך הנעילה).\n2. במסך הנעילה, החליקו מהקצה הימני שמאלה.\n3. הקישו על מקום פנוי, אחר כך על ״הוספת ווידג׳ט״, ובחרו ב-Clubfoot Steps.</string>
+    <string name="lock_widget_android">חלק מהטלפונים מציגים ווידג׳טים במסך הנעילה, למשל Google Pixel עם Android 16 ואילך:\n1. בהגדרות הטלפון, הפעילו את ״ווידג׳טים במסך הנעילה״ (תצוגה ומגע ← מסך הנעילה).\n2. במסך הנעילה, החליקו מקצה המסך לכיוון המרכז.\n3. לחצו לחיצה ארוכה על אחד הווידג׳טים שמופיעים שם ובטלו את נעילת הטלפון.\n4. הקישו על ״הוספת ווידג׳ט״ בחלק העליון ובחרו ב-Clubfoot Steps. אם מופיע שם רק ״הסרה״, הקישו קודם על הווידג׳ט שנבחר.</string>
     <string name="lock_widget_fallback">אם הטלפון לא תומך בזה, הספירה לאחור עדיין מופיעה במסך הנעילה כהתראה כל עוד הסד מוסר.</string>
     <string name="lock_widget_open_settings">פתיחת ההגדרות</string>
     <string name="palette_sage">מרווה</string>

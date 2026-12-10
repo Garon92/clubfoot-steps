@@ -200,7 +200,7 @@
     <string name="lock_widget_title">锁屏小组件</string>
     <string name="lock_widget_desc">无需解锁即可查看</string>
     <string name="lock_widget_samsung">在三星手机上，可以用 Good Lock 应用把其他应用的小组件放到锁屏上：\n1. 从 Galaxy Store 安装 Good Lock。\n2. 在 Good Lock 中添加 LockStar 模块并打开。\n3. 开启 LockStar，编辑锁屏，然后添加 Clubfoot Steps 小组件。</string>
-    <string name="lock_widget_android">部分手机可以在锁屏上显示小组件，例如 Android 16 及更高版本的 Google Pixel：\n1. 在手机设置中开启“锁屏小组件”（显示 → 锁屏）。\n2. 在锁屏上从右边缘向左滑动。\n3. 点按空白处，再点按“添加小组件”，然后选择 Clubfoot Steps。</string>
+    <string name="lock_widget_android">部分手机可以在锁屏上显示小组件，例如 Android 16 及更高版本的 Google Pixel：\n1. 在手机设置中开启“锁屏小组件”（显示和触控 → 锁屏）。\n2. 在锁屏上从右向左滑动。\n3. 长按那里的任意一个小组件，然后解锁手机。\n4. 点按左上角的“添加小组件”，然后选择 Clubfoot Steps。如果那里只有“移除”，请先点按已选中的小组件。</string>
     <string name="lock_widget_fallback">如果手机不支持，在脱下支具期间，倒计时仍会以通知形式显示在锁屏上。</string>
     <string name="lock_widget_open_settings">打开设置</string>
     <string name="palette_sage">鼠尾草</string>

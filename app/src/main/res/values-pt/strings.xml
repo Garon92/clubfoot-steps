@@ -206,7 +206,7 @@
     <string name="lock_widget_title">Widget na tela de bloqueio</string>
     <string name="lock_widget_desc">Para ver sem desbloquear o celular</string>
     <string name="lock_widget_samsung">Nos celulares Samsung, widgets de outros apps vão para a tela de bloqueio pelo app Good Lock:\n1. Instale o Good Lock pela Galaxy Store.\n2. No Good Lock, adicione o módulo LockStar e abra-o.\n3. Ative o LockStar, edite a tela de bloqueio e adicione o widget do Clubfoot Steps.</string>
-    <string name="lock_widget_android">Alguns celulares mostram widgets na tela de bloqueio, como o Google Pixel com Android 16 ou mais recente:\n1. Nas configurações do celular, ative Widgets na tela de bloqueio (Tela → Tela de bloqueio).\n2. Na tela de bloqueio, deslize da borda direita para a esquerda.\n3. Toque em um espaço vazio, depois em Adicionar widget, e escolha Clubfoot Steps.</string>
+    <string name="lock_widget_android">Alguns celulares mostram widgets na tela de bloqueio, como o Google Pixel com Android 16 ou mais recente:\n1. Nas configurações do celular, ative Widgets na tela de bloqueio (Tela e toque → Tela de bloqueio).\n2. Na tela de bloqueio, deslize da direita para a esquerda.\n3. Toque e mantenha pressionado um dos widgets que aparecem ali e desbloqueie o celular.\n4. Toque em Adicionar widget no canto superior esquerdo e escolha Clubfoot Steps. Se aparecer só Remover, toque antes no widget selecionado.</string>
     <string name="lock_widget_fallback">Se o seu celular não permitir, a contagem regressiva ainda aparece na tela de bloqueio como notificação enquanto a órtese estiver fora.</string>
     <string name="lock_widget_open_settings">Abrir configurações</string>
     <string name="palette_sage">Sálvia</string>

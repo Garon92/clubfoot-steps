@@ -203,7 +203,7 @@
     <string name="lock_widget_title">Widget på låseskærmen</string>
     <string name="lock_widget_desc">Se den uden at låse telefonen op</string>
     <string name="lock_widget_samsung">På Samsung-telefoner kommer andre apps’ widgets på låseskærmen med appen Good Lock:\n1. Installer Good Lock fra Galaxy Store.\n2. Tilføj modulet LockStar i Good Lock, og åbn det.\n3. Slå LockStar til, rediger låseskærmen, og tilføj widgetten Clubfoot Steps.</string>
-    <string name="lock_widget_android">Nogle telefoner kan vise widgets på låseskærmen, fx Google Pixel med Android 16 eller nyere:\n1. Slå Widgets på låseskærmen til i telefonens indstillinger (Skærm → Låseskærm).\n2. Stryg fra højre kant mod venstre på låseskærmen.\n3. Tryk på et tomt sted, derefter på Tilføj widget, og vælg Clubfoot Steps.</string>
+    <string name="lock_widget_android">Nogle telefoner kan vise widgets på låseskærmen, fx Google Pixel med Android 16 eller nyere:\n1. Slå Widgets på låseskærmen til i telefonens indstillinger (Skærm og berøring → Låseskærm).\n2. Stryg fra højre mod venstre på låseskærmen.\n3. Hold fingeren på en af widgettene dér, og lås telefonen op.\n4. Tryk på Tilføj widget øverst til venstre, og vælg Clubfoot Steps. Hvis du kun ser Fjern dér, så tryk først på den markerede widget.</string>
     <string name="lock_widget_fallback">Hvis din telefon ikke kan det, vises nedtællingen stadig på låseskærmen som en notifikation, mens skinnen er af.</string>
     <string name="lock_widget_open_settings">Åbn indstillinger</string>
     <string name="palette_sage">Salvie</string>

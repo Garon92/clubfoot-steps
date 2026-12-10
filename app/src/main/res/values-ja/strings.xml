@@ -200,7 +200,7 @@
     <string name="lock_widget_title">ロック画面のウィジェット</string>
     <string name="lock_widget_desc">ロックを解除せずに確認できます</string>
     <string name="lock_widget_samsung">Samsung のスマートフォンでは、Good Lock アプリを使うと他のアプリのウィジェットをロック画面に置けます。\n1. Galaxy Store から Good Lock をインストールします。\n2. Good Lock で LockStar モジュールを追加して開きます。\n3. LockStar をオンにしてロック画面を編集し、Clubfoot Steps のウィジェットを追加します。</string>
-    <string name="lock_widget_android">ロック画面にウィジェットを表示できるスマートフォンもあります（Android 16 以降の Google Pixel など）。\n1. スマートフォンの設定で「ロック画面のウィジェット」をオンにします（ディスプレイ → ロック画面）。\n2. ロック画面で右端から左へスワイプします。\n3. 空いている場所をタップし、「ウィジェットを追加」で Clubfoot Steps を選びます。</string>
+    <string name="lock_widget_android">ロック画面にウィジェットを表示できるスマートフォンもあります（Android 16 以降の Google Pixel など）。\n1. スマートフォンの設定で「ロック画面のウィジェット」をオンにします（ディスプレイとタップ → ロック画面）。\n2. ロック画面で右から左へスワイプします。\n3. 表示されているウィジェットのどれかを長押しして、ロックを解除します。\n4. 左上の「ウィジェットを追加」をタップし、Clubfoot Steps を選びます。「削除」しか表示されない場合は、先に選択中のウィジェットをタップします。</string>
     <string name="lock_widget_fallback">スマートフォンが対応していない場合でも、装具を外している間はカウントダウンが通知としてロック画面に表示されます。</string>
     <string name="lock_widget_open_settings">設定を開く</string>
     <string name="palette_sage">セージ</string>

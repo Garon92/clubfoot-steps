@@ -209,7 +209,7 @@
     <string name="lock_widget_title">Widżet na ekranie blokady</string>
     <string name="lock_widget_desc">Widoczny bez odblokowywania telefonu</string>
     <string name="lock_widget_samsung">Na telefonach Samsung widżety innych aplikacji dodaje się do ekranu blokady aplikacją Good Lock:\n1. Zainstaluj Good Lock ze sklepu Galaxy Store.\n2. W Good Lock dodaj moduł LockStar i go otwórz.\n3. Włącz LockStar, edytuj ekran blokady i dodaj widżet Clubfoot Steps.</string>
-    <string name="lock_widget_android">Niektóre telefony potrafią pokazywać widżety na ekranie blokady, na przykład Google Pixel z Androidem 16 lub nowszym:\n1. W ustawieniach telefonu włącz Widżety na ekranie blokady (Wyświetlacz → Ekran blokady).\n2. Na ekranie blokady przesuń palcem od prawej krawędzi w lewo.\n3. Dotknij pustego miejsca, potem Dodaj widżet i wybierz Clubfoot Steps.</string>
+    <string name="lock_widget_android">Niektóre telefony potrafią pokazywać widżety na ekranie blokady, na przykład Google Pixel z Androidem 16 lub nowszym:\n1. W ustawieniach telefonu włącz Widżety na ekranie blokady (Wyświetlacz i dotyk → Ekran blokady).\n2. Na ekranie blokady przesuń palcem od prawej do lewej.\n3. Przytrzymaj jeden z widżetów, które tam są, i odblokuj telefon.\n4. Dotknij przycisku Dodaj widżet w lewym górnym rogu i wybierz Clubfoot Steps. Jeśli widzisz tam tylko Usuń, najpierw dotknij zaznaczonego widżetu.</string>
     <string name="lock_widget_fallback">Jeśli telefon tego nie potrafi, odliczanie i tak widać na ekranie blokady jako powiadomienie, dopóki szyna jest zdjęta.</string>
     <string name="lock_widget_open_settings">Otwórz ustawienia</string>
     <string name="palette_sage">Szałwia</string>

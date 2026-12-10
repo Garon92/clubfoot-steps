@@ -200,7 +200,7 @@
     <string name="lock_widget_title">Widget pada skrin kunci</string>
     <string name="lock_widget_desc">Lihat tanpa membuka kunci telefon</string>
     <string name="lock_widget_samsung">Pada telefon Samsung, widget apl lain diletakkan pada skrin kunci menggunakan apl Good Lock:\n1. Pasang Good Lock dari Galaxy Store.\n2. Dalam Good Lock, tambah modul LockStar dan bukanya.\n3. Hidupkan LockStar, edit skrin kunci dan tambah widget Clubfoot Steps.</string>
-    <string name="lock_widget_android">Sesetengah telefon boleh menunjukkan widget pada skrin kunci, contohnya Google Pixel dengan Android 16 atau lebih baharu:\n1. Dalam tetapan telefon, hidupkan Widget pada skrin kunci (Paparan → Skrin kunci).\n2. Pada skrin kunci, leret dari tepi kanan ke kiri.\n3. Ketik ruang kosong, kemudian Tambah widget, dan pilih Clubfoot Steps.</string>
+    <string name="lock_widget_android">Sesetengah telefon boleh menunjukkan widget pada skrin kunci, contohnya Google Pixel dengan Android 16 atau lebih baharu:\n1. Dalam tetapan telefon, hidupkan Widget pada skrin kunci (Paparan &amp; sentuhan → Skrin kunci).\n2. Pada skrin kunci, leret dari kanan ke kiri.\n3. Sentuh lama salah satu widget di situ dan buka kunci telefon.\n4. Ketik Tambah widget di bahagian atas sebelah kiri dan pilih Clubfoot Steps. Jika hanya ada Alih keluar, ketik widget yang dipilih dahulu.</string>
     <string name="lock_widget_fallback">Jika telefon anda tidak menyokongnya, kiraan detik tetap dipaparkan pada skrin kunci sebagai pemberitahuan semasa pendakap dibuka.</string>
     <string name="lock_widget_open_settings">Buka tetapan</string>
     <string name="palette_sage">Sage</string>

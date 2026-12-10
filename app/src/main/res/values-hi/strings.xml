@@ -203,7 +203,7 @@
     <string name="lock_widget_title">लॉक स्क्रीन पर विजेट</string>
     <string name="lock_widget_desc">फ़ोन अनलॉक किए बिना देखने के लिए</string>
     <string name="lock_widget_samsung">Samsung फ़ोन पर दूसरे ऐप के विजेट Good Lock ऐप से लॉक स्क्रीन पर लगते हैं:\n1. Galaxy Store से Good Lock इंस्टॉल करें।\n2. Good Lock में LockStar मॉड्यूल जोड़ें और उसे खोलें।\n3. LockStar चालू करें, लॉक स्क्रीन बदलें और Clubfoot Steps विजेट जोड़ें।</string>
-    <string name="lock_widget_android">कुछ फ़ोन लॉक स्क्रीन पर विजेट दिखा सकते हैं, जैसे Android 16 या नए वर्शन वाला Google Pixel:\n1. फ़ोन की सेटिंग में “लॉक स्क्रीन पर विजेट” चालू करें (डिस्प्ले → लॉक स्क्रीन)।\n2. लॉक स्क्रीन पर दाएँ किनारे से बाईं ओर स्वाइप करें।\n3. किसी खाली जगह पर टैप करें, फिर “विजेट जोड़ें” और Clubfoot Steps चुनें।</string>
+    <string name="lock_widget_android">कुछ फ़ोन लॉक स्क्रीन पर विजेट दिखा सकते हैं, जैसे Android 16 या नए वर्शन वाला Google Pixel:\n1. फ़ोन की सेटिंग में “लॉक स्क्रीन पर विजेट” चालू करें (डिस्प्ले और टच → लॉक स्क्रीन)।\n2. लॉक स्क्रीन पर दाईं ओर से बाईं ओर स्वाइप करें।\n3. वहाँ मौजूद किसी विजेट को दबाकर रखें और फ़ोन अनलॉक करें।\n4. ऊपर बाईं ओर “विजेट जोड़ें” पर टैप करें और Clubfoot Steps चुनें। अगर वहाँ सिर्फ़ “हटाएँ” दिखे, तो पहले चुने गए विजेट पर टैप करें।</string>
     <string name="lock_widget_fallback">अगर आपके फ़ोन में यह सुविधा नहीं है, तो ब्रेस उतरे रहने तक उलटी गिनती लॉक स्क्रीन पर सूचना के रूप में दिखती रहेगी।</string>
     <string name="lock_widget_open_settings">सेटिंग खोलें</string>
     <string name="palette_sage">सेज</string>

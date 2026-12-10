@@ -200,7 +200,7 @@
     <string name="lock_widget_title">螢幕鎖定畫面小工具</string>
     <string name="lock_widget_desc">不必解鎖就能查看</string>
     <string name="lock_widget_samsung">在三星手機上，可以用 Good Lock 應用程式把其他應用程式的小工具放到螢幕鎖定畫面：\n1. 從 Galaxy Store 安裝 Good Lock。\n2. 在 Good Lock 中新增 LockStar 模組並開啟。\n3. 開啟 LockStar，編輯螢幕鎖定畫面，然後新增 Clubfoot Steps 小工具。</string>
-    <string name="lock_widget_android">部分手機可以在螢幕鎖定畫面顯示小工具，例如搭載 Android 16 以上版本的 Google Pixel：\n1. 在手機設定中開啟「螢幕鎖定畫面小工具」（螢幕 → 螢幕鎖定畫面）。\n2. 在螢幕鎖定畫面上從右側邊緣向左滑動。\n3. 輕觸空白處，再輕觸「新增小工具」，然後選擇 Clubfoot Steps。</string>
+    <string name="lock_widget_android">部分手機可以在螢幕鎖定畫面顯示小工具，例如搭載 Android 16 以上版本的 Google Pixel：\n1. 在手機設定中開啟「螢幕鎖定畫面小工具」（螢幕和觸控 → 螢幕鎖定畫面）。\n2. 在螢幕鎖定畫面上從右向左滑動。\n3. 按住那裡的任一個小工具，然後解鎖手機。\n4. 輕觸左上角的「新增小工具」，然後選擇 Clubfoot Steps。如果那裡只有「移除」，請先輕觸已選取的小工具。</string>
     <string name="lock_widget_fallback">如果手機不支援，在脫下矯正鞋期間，倒數計時仍會以通知形式顯示在螢幕鎖定畫面上。</string>
     <string name="lock_widget_open_settings">開啟設定</string>
     <string name="palette_sage">鼠尾草</string>

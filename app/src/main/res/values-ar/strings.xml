@@ -215,7 +215,7 @@
     <string name="lock_widget_title">الأداة على شاشة القفل</string>
     <string name="lock_widget_desc">لرؤيتها دون فتح قفل الهاتف</string>
     <string name="lock_widget_samsung">في هواتف Samsung تُضاف أدوات التطبيقات الأخرى إلى شاشة القفل عبر تطبيق Good Lock:\n1. ثبّت Good Lock من Galaxy Store.\n2. في Good Lock، أضف وحدة LockStar وافتحها.\n3. شغّل LockStar، وعدّل شاشة القفل، وأضف أداة Clubfoot Steps.</string>
-    <string name="lock_widget_android">بعض الهواتف تعرض الأدوات على شاشة القفل، مثل Google Pixel بنظام Android 16 أو أحدث:\n1. في إعدادات الهاتف، فعّل «الأدوات على شاشة القفل» (العرض ← شاشة القفل).\n2. على شاشة القفل، اسحب من الحافة اليمنى نحو اليسار.\n3. اضغط على مكان فارغ، ثم «إضافة أداة»، واختر Clubfoot Steps.</string>
+    <string name="lock_widget_android">بعض الهواتف تعرض الأدوات على شاشة القفل، مثل Google Pixel بنظام Android 16 أو أحدث:\n1. في إعدادات الهاتف، فعّل «الأدوات على شاشة القفل» (العرض واللمس ← شاشة القفل).\n2. على شاشة القفل، اسحب من حافة الشاشة نحو المنتصف.\n3. المس مع الاستمرار إحدى الأدوات الموجودة هناك وافتح قفل الهاتف.\n4. اضغط على «إضافة أداة» في الأعلى واختر Clubfoot Steps. إذا لم ترَ هناك سوى «إزالة»، فاضغط أولًا على الأداة المحددة.</string>
     <string name="lock_widget_fallback">إذا لم يدعم هاتفك ذلك، فسيظل العد التنازلي ظاهرًا على شاشة القفل كإشعار ما دام الحذاء مخلوعًا.</string>
     <string name="lock_widget_open_settings">فتح الإعدادات</string>
     <string name="palette_sage">المريمية</string>

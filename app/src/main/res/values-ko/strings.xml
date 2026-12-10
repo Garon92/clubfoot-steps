@@ -200,7 +200,7 @@
     <string name="lock_widget_title">잠금 화면 위젯</string>
     <string name="lock_widget_desc">잠금 해제 없이 볼 수 있어요</string>
     <string name="lock_widget_samsung">삼성 휴대전화에서는 Good Lock 앱으로 다른 앱의 위젯을 잠금 화면에 놓을 수 있어요.\n1. Galaxy Store에서 Good Lock을 설치하세요.\n2. Good Lock에서 LockStar 모듈을 추가하고 여세요.\n3. LockStar를 켜고 잠금 화면을 편집한 다음 Clubfoot Steps 위젯을 추가하세요.</string>
-    <string name="lock_widget_android">일부 휴대전화는 잠금 화면에 위젯을 보여 줄 수 있어요. Android 16 이상의 Google Pixel이 그래요.\n1. 휴대전화 설정에서 ‘잠금 화면 위젯’을 켜세요(디스플레이 → 잠금 화면).\n2. 잠금 화면에서 오른쪽 가장자리부터 왼쪽으로 스와이프하세요.\n3. 빈 곳을 탭한 다음 ‘위젯 추가’를 누르고 Clubfoot Steps를 고르세요.</string>
+    <string name="lock_widget_android">일부 휴대전화는 잠금 화면에 위젯을 보여 줄 수 있어요. Android 16 이상의 Google Pixel이 그래요.\n1. 휴대전화 설정에서 ‘잠금 화면 위젯’을 켜세요(디스플레이 및 터치 → 잠금 화면).\n2. 잠금 화면에서 오른쪽에서 왼쪽으로 스와이프하세요.\n3. 거기 있는 위젯 하나를 길게 누르고 휴대전화 잠금을 해제하세요.\n4. 왼쪽 위의 ‘위젯 추가’를 탭하고 Clubfoot Steps를 고르세요. ‘삭제’만 보이면 먼저 선택된 위젯을 탭하세요.</string>
     <string name="lock_widget_fallback">휴대전화가 지원하지 않아도, 보조기를 벗고 있는 동안에는 카운트다운이 알림으로 잠금 화면에 보여요.</string>
     <string name="lock_widget_open_settings">설정 열기</string>
     <string name="palette_sage">세이지</string>

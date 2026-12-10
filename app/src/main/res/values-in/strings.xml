@@ -200,7 +200,7 @@
     <string name="lock_widget_title">Widget di layar kunci</string>
     <string name="lock_widget_desc">Agar terlihat tanpa membuka kunci</string>
     <string name="lock_widget_samsung">Di ponsel Samsung, widget aplikasi lain dipasang di layar kunci dengan aplikasi Good Lock:\n1. Instal Good Lock dari Galaxy Store.\n2. Di Good Lock, tambahkan modul LockStar lalu buka.\n3. Aktifkan LockStar, edit layar kunci, lalu tambahkan widget Clubfoot Steps.</string>
-    <string name="lock_widget_android">Beberapa ponsel bisa menampilkan widget di layar kunci, misalnya Google Pixel dengan Android 16 atau lebih baru:\n1. Di setelan ponsel, aktifkan Widget di layar kunci (Tampilan → Layar kunci).\n2. Di layar kunci, geser dari tepi kanan ke kiri.\n3. Ketuk tempat kosong, lalu Tambahkan widget, dan pilih Clubfoot Steps.</string>
+    <string name="lock_widget_android">Beberapa ponsel bisa menampilkan widget di layar kunci, misalnya Google Pixel dengan Android 16 atau lebih baru:\n1. Di setelan ponsel, aktifkan Widget di layar kunci (Layar &amp; sentuhan → Layar kunci).\n2. Di layar kunci, geser dari kanan ke kiri.\n3. Sentuh lama salah satu widget di sana, lalu buka kunci ponsel.\n4. Ketuk Tambahkan widget di kiri atas, lalu pilih Clubfoot Steps. Jika hanya ada Hapus, ketuk dulu widget yang dipilih.</string>
     <string name="lock_widget_fallback">Jika ponsel Anda tidak bisa, hitung mundur tetap muncul di layar kunci sebagai notifikasi selama brace dilepas.</string>
     <string name="lock_widget_open_settings">Buka setelan</string>
     <string name="palette_sage">Sage</string>

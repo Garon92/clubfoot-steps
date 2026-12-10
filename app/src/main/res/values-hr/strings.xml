@@ -206,7 +206,7 @@
     <string name="lock_widget_title">Widget na zaključanom zaslonu</string>
     <string name="lock_widget_desc">Da se vidi bez otključavanja</string>
     <string name="lock_widget_samsung">Na Samsung telefonima widgeti drugih aplikacija stavljaju se na zaključani zaslon aplikacijom Good Lock:\n1. Instalirajte Good Lock iz trgovine Galaxy Store.\n2. U Good Locku dodajte modul LockStar i otvorite ga.\n3. Uključite LockStar, uredite zaključani zaslon i dodajte widget Clubfoot Steps.</string>
-    <string name="lock_widget_android">Neki telefoni mogu prikazati widgete na zaključanom zaslonu, primjerice Google Pixel s Androidom 16 ili novijim:\n1. U postavkama telefona uključite Widgete na zaključanom zaslonu (Zaslon → Zaključani zaslon).\n2. Na zaključanom zaslonu prijeđite prstom od desnog ruba ulijevo.\n3. Dodirnite prazno mjesto, zatim Dodaj widget i odaberite Clubfoot Steps.</string>
+    <string name="lock_widget_android">Neki telefoni mogu prikazati widgete na zaključanom zaslonu, primjerice Google Pixel s Androidom 16 ili novijim:\n1. U postavkama telefona uključite Widgete na zaključanom zaslonu (Zaslon i dodir → Zaključani zaslon).\n2. Na zaključanom zaslonu prijeđite prstom zdesna ulijevo.\n3. Dodirnite i zadržite jedan od tamošnjih widgeta i otključajte telefon.\n4. Gore lijevo dodirnite Dodaj widget i odaberite Clubfoot Steps. Ako ondje vidite samo Ukloni, najprije dodirnite označeni widget.</string>
     <string name="lock_widget_fallback">Ako vaš telefon to ne može, odbrojavanje se ipak vidi na zaključanom zaslonu kao obavijest dok je ortoza skinuta.</string>
     <string name="lock_widget_open_settings">Otvori postavke</string>
     <string name="palette_sage">Kadulja</string>

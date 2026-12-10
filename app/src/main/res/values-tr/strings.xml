@@ -203,7 +203,7 @@
     <string name="lock_widget_title">Kilit ekranında widget</string>
     <string name="lock_widget_desc">Telefonun kilidini açmadan görün</string>
     <string name="lock_widget_samsung">Samsung telefonlarda diğer uygulamaların widget’ları Good Lock uygulamasıyla kilit ekranına eklenir:\n1. Good Lock’u Galaxy Store’dan yükleyin.\n2. Good Lock’ta LockStar modülünü ekleyip açın.\n3. LockStar’ı açın, kilit ekranını düzenleyin ve Clubfoot Steps widget’ını ekleyin.</string>
-    <string name="lock_widget_android">Bazı telefonlar kilit ekranında widget gösterebilir, örneğin Android 16 veya sonrasını kullanan Google Pixel:\n1. Telefonun ayarlarında Kilit ekranında widget’lar seçeneğini açın (Ekran → Kilit ekranı).\n2. Kilit ekranında sağ kenardan sola doğru kaydırın.\n3. Boş bir yere dokunun, ardından Widget ekle’ye dokunup Clubfoot Steps’i seçin.</string>
+    <string name="lock_widget_android">Bazı telefonlar kilit ekranında widget gösterebilir, örneğin Android 16 veya sonrasını kullanan Google Pixel:\n1. Telefonun ayarlarında Kilit ekranında widget’lar seçeneğini açın (Ekran ve dokunma → Kilit ekranı).\n2. Kilit ekranında sağdan sola doğru kaydırın.\n3. Oradaki widget’lardan birine dokunup basılı tutun ve telefonun kilidini açın.\n4. Sol üstteki Widget ekle’ye dokunup Clubfoot Steps’i seçin. Orada yalnızca Kaldır görünüyorsa önce seçili widget’a dokunun.</string>
     <string name="lock_widget_fallback">Telefonunuz bunu desteklemiyorsa, ortez çıkarılmışken geri sayım yine de kilit ekranında bildirim olarak görünür.</string>
     <string name="lock_widget_open_settings">Ayarları aç</string>
     <string name="palette_sage">Adaçayı</string>

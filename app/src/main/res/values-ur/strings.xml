@@ -203,7 +203,7 @@
     <string name="lock_widget_title">لاک اسکرین پر ویجیٹ</string>
     <string name="lock_widget_desc">فون ان لاک کیے بغیر دیکھیں</string>
     <string name="lock_widget_samsung">Samsung فونز پر دوسری ایپس کے ویجیٹ Good Lock ایپ کے ذریعے لاک اسکرین پر لگتے ہیں:\n1. Galaxy Store سے Good Lock انسٹال کریں۔\n2. Good Lock میں LockStar ماڈیول شامل کریں اور اسے کھولیں۔\n3. LockStar آن کریں، لاک اسکرین میں ترمیم کریں اور Clubfoot Steps ویجیٹ شامل کریں۔</string>
-    <string name="lock_widget_android">کچھ فون لاک اسکرین پر ویجیٹ دکھا سکتے ہیں، جیسے Android 16 یا نئے ورژن والا Google Pixel:\n1. فون کی ترتیبات میں ”لاک اسکرین پر ویجیٹس“ آن کریں (ڈسپلے ← لاک اسکرین)۔\n2. لاک اسکرین پر دائیں کنارے سے بائیں طرف سوائپ کریں۔\n3. کسی خالی جگہ پر تھپتھپائیں، پھر ”ویجیٹ شامل کریں“ پر، اور Clubfoot Steps منتخب کریں۔</string>
+    <string name="lock_widget_android">کچھ فون لاک اسکرین پر ویجیٹ دکھا سکتے ہیں، جیسے Android 16 یا نئے ورژن والا Google Pixel:\n1. فون کی ترتیبات میں ”لاک اسکرین پر ویجیٹس“ آن کریں (ڈسپلے اور ٹچ ← لاک اسکرین)۔\n2. لاک اسکرین پر اسکرین کے کنارے سے درمیان کی طرف سوائپ کریں۔\n3. وہاں موجود کسی ویجیٹ کو دبا کر رکھیں اور فون ان لاک کریں۔\n4. اوپر ”ویجیٹ شامل کریں“ پر تھپتھپائیں اور Clubfoot Steps منتخب کریں۔ اگر وہاں صرف ”ہٹائیں“ نظر آئے تو پہلے منتخب ویجیٹ پر تھپتھپائیں۔</string>
     <string name="lock_widget_fallback">اگر آپ کا فون یہ نہیں کر سکتا تو بریس اترے رہنے تک الٹی گنتی لاک اسکرین پر اطلاع کی صورت میں نظر آتی رہے گی۔</string>
     <string name="lock_widget_open_settings">ترتیبات کھولیں</string>
     <string name="palette_sage">سیج</string>

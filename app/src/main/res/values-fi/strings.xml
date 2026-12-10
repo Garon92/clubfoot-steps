@@ -203,7 +203,7 @@
     <string name="lock_widget_title">Widget lukitusnäytöllä</string>
     <string name="lock_widget_desc">Näet sen avaamatta lukitusta</string>
     <string name="lock_widget_samsung">Samsung-puhelimissa muiden sovellusten widgetit saa lukitusnäytölle Good Lock -sovelluksella:\n1. Asenna Good Lock Galaxy Storesta.\n2. Lisää Good Lockissa LockStar-moduuli ja avaa se.\n3. Ota LockStar käyttöön, muokkaa lukitusnäyttöä ja lisää Clubfoot Steps -widget.</string>
-    <string name="lock_widget_android">Jotkin puhelimet voivat näyttää widgetejä lukitusnäytöllä, esimerkiksi Google Pixel, jossa on Android 16 tai uudempi:\n1. Laita puhelimen asetuksista päälle Widgetit lukitusnäytöllä (Näyttö → Lukitusnäyttö).\n2. Pyyhkäise lukitusnäytöllä oikeasta reunasta vasemmalle.\n3. Napauta tyhjää kohtaa, sitten Lisää widget, ja valitse Clubfoot Steps.</string>
+    <string name="lock_widget_android">Jotkin puhelimet voivat näyttää widgetejä lukitusnäytöllä, esimerkiksi Google Pixel, jossa on Android 16 tai uudempi:\n1. Laita puhelimen asetuksista päälle Widgetit lukitusnäytöllä (Näyttö ja kosketus → Lukitusnäyttö).\n2. Pyyhkäise lukitusnäytöllä oikealta vasemmalle.\n3. Paina pitkään jotakin siellä olevaa widgetiä ja avaa puhelimen lukitus.\n4. Napauta vasemmasta yläkulmasta Lisää widget ja valitse Clubfoot Steps. Jos siinä lukee vain Poista, napauta ensin valittua widgetiä.</string>
     <string name="lock_widget_fallback">Jos puhelimesi ei osaa tätä, lähtölaskenta näkyy lukitusnäytöllä silti ilmoituksena, kun tankokengät ovat pois.</string>
     <string name="lock_widget_open_settings">Avaa asetukset</string>
     <string name="palette_sage">Salvia</string>

@@ -206,7 +206,7 @@
     <string name="lock_widget_title">Widget pe ecranul de blocare</string>
     <string name="lock_widget_desc">Vizibil fără deblocarea telefonului</string>
     <string name="lock_widget_samsung">Pe telefoanele Samsung, widgeturile altor aplicații se pun pe ecranul de blocare cu aplicația Good Lock:\n1. Instalați Good Lock din Galaxy Store.\n2. În Good Lock, adăugați modulul LockStar și deschideți-l.\n3. Activați LockStar, editați ecranul de blocare și adăugați widgetul Clubfoot Steps.</string>
-    <string name="lock_widget_android">Unele telefoane pot afișa widgeturi pe ecranul de blocare, de exemplu Google Pixel cu Android 16 sau mai nou:\n1. În setările telefonului, activați Widgeturi pe ecranul de blocare (Afișaj → Ecran de blocare).\n2. Pe ecranul de blocare, glisați de la marginea dreaptă spre stânga.\n3. Atingeți un loc liber, apoi Adăugați un widget, și alegeți Clubfoot Steps.</string>
+    <string name="lock_widget_android">Unele telefoane pot afișa widgeturi pe ecranul de blocare, de exemplu Google Pixel cu Android 16 sau mai nou:\n1. În setările telefonului, activați Widgeturi pe ecranul de blocare (Afișaj și atingere → Ecran de blocare).\n2. Pe ecranul de blocare, glisați de la dreapta la stânga.\n3. Atingeți lung unul dintre widgeturile de acolo și deblocați telefonul.\n4. Atingeți Adăugați un widget din stânga sus și alegeți Clubfoot Steps. Dacă vedeți acolo doar Eliminați, atingeți mai întâi widgetul selectat.</string>
     <string name="lock_widget_fallback">Dacă telefonul nu poate face asta, numărătoarea inversă apare oricum pe ecranul de blocare ca notificare cât timp orteza e scoasă.</string>
     <string name="lock_widget_open_settings">Deschideți setările</string>
     <string name="palette_sage">Salvie</string>

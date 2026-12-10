@@ -203,7 +203,7 @@
     <string name="lock_widget_title">Modul på låseskjermen</string>
     <string name="lock_widget_desc">Se den uten å låse opp telefonen</string>
     <string name="lock_widget_samsung">På Samsung-telefoner legger du moduler fra andre apper på låseskjermen med appen Good Lock:\n1. Installer Good Lock fra Galaxy Store.\n2. Legg til LockStar i Good Lock, og åpne den.\n3. Slå på LockStar, rediger låseskjermen og legg til Clubfoot Steps-modulen.</string>
-    <string name="lock_widget_android">Noen telefoner kan vise moduler på låseskjermen, for eksempel Google Pixel med Android 16 eller nyere:\n1. Slå på Moduler på låseskjermen i telefonens innstillinger (Skjerm → Låseskjerm).\n2. Sveip fra høyre kant mot venstre på låseskjermen.\n3. Trykk på et tomt sted, deretter på Legg til modul, og velg Clubfoot Steps.</string>
+    <string name="lock_widget_android">Noen telefoner kan vise moduler på låseskjermen, for eksempel Google Pixel med Android 16 eller nyere:\n1. Slå på Moduler på låseskjermen i telefonens innstillinger (Skjerm og berøring → Låseskjerm).\n2. Sveip fra høyre mot venstre på låseskjermen.\n3. Hold fingeren på en av modulene der, og lås opp telefonen.\n4. Trykk på Legg til modul øverst til venstre, og velg Clubfoot Steps. Hvis du bare ser Fjern der, trykker du først på den valgte modulen.</string>
     <string name="lock_widget_fallback">Hvis telefonen ikke kan dette, vises nedtellingen likevel på låseskjermen som et varsel mens skinnen er av.</string>
     <string name="lock_widget_open_settings">Åpne innstillinger</string>
     <string name="palette_sage">Salvie</string>

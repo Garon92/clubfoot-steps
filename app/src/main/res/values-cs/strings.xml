@@ -208,7 +208,7 @@
     <string name="lock_widget_title">Widget na zamčené obrazovce</string>
     <string name="lock_widget_desc">Aby byl vidět bez odemykání</string>
     <string name="lock_widget_samsung">Na telefonech Samsung se widgety jiných aplikací dávají na zamčenou obrazovku přes aplikaci Good Lock:\n1. Z Galaxy Store si nainstalujte Good Lock.\n2. V Good Locku si přidejte modul LockStar a otevřete ho.\n3. Zapněte LockStar, upravte zamčenou obrazovku a přidejte widget Clubfoot Steps.</string>
-    <string name="lock_widget_android">Některé telefony umí widgety na zamčené obrazovce, třeba Google Pixel s Androidem 16 a novějším:\n1. V nastavení telefonu zapněte Widgety na obrazovce uzamčení (Displej → Obrazovka uzamčení).\n2. Na zamčené obrazovce přejeďte prstem od pravého okraje doleva.\n3. Klepněte na volné místo, pak na Přidat widget a vyberte Clubfoot Steps.</string>
+    <string name="lock_widget_android">Některé telefony umí widgety na zamčené obrazovce, třeba Google Pixel s Androidem 16 a novějším:\n1. V nastavení telefonu zapněte Widgety na obrazovce uzamčení (Displej a dotyk → Obrazovka uzamčení).\n2. Na zamčené obrazovce přejeďte prstem zprava doleva.\n3. Podržte prst na některém z widgetů a odemkněte telefon.\n4. Vlevo nahoře klepněte na Přidat widget a vyberte Clubfoot Steps. Pokud tam je jen Odstranit, klepněte nejdřív na označený widget.</string>
     <string name="lock_widget_fallback">Pokud to telefon neumí, je na zamčené obrazovce vidět aspoň odpočet v oznámení, dokud jsou dlahy dole.</string>
     <string name="lock_widget_open_settings">Otevřít nastavení</string>
     <string name="palette_sage">Šalvěj</string>

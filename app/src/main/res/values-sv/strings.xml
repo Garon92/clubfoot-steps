@@ -203,7 +203,7 @@
     <string name="lock_widget_title">Widget på låsskärmen</string>
     <string name="lock_widget_desc">Se den utan att låsa upp telefonen</string>
     <string name="lock_widget_samsung">På Samsung-telefoner lägger du andra appars widgetar på låsskärmen med appen Good Lock:\n1. Installera Good Lock från Galaxy Store.\n2. Lägg till modulen LockStar i Good Lock och öppna den.\n3. Slå på LockStar, redigera låsskärmen och lägg till widgeten Clubfoot Steps.</string>
-    <string name="lock_widget_android">Vissa telefoner kan visa widgetar på låsskärmen, till exempel Google Pixel med Android 16 eller senare:\n1. Slå på Widgetar på låsskärmen i telefonens inställningar (Skärm → Låsskärm).\n2. Svep från högra kanten åt vänster på låsskärmen.\n3. Tryck på en tom plats, sedan på Lägg till widget, och välj Clubfoot Steps.</string>
+    <string name="lock_widget_android">Vissa telefoner kan visa widgetar på låsskärmen, till exempel Google Pixel med Android 16 eller senare:\n1. Slå på Widgetar på låsskärmen i telefonens inställningar (Skärm och tryck → Låsskärm).\n2. Svep från höger till vänster på låsskärmen.\n3. Håll fingret på en av widgetarna där och lås upp telefonen.\n4. Tryck på Lägg till widget uppe till vänster och välj Clubfoot Steps. Om du bara ser Ta bort där trycker du först på den markerade widgeten.</string>
     <string name="lock_widget_fallback">Om telefonen inte klarar det visas nedräkningen ändå på låsskärmen som en avisering medan skenan är av.</string>
     <string name="lock_widget_open_settings">Öppna inställningar</string>
     <string name="palette_sage">Salvia</string>
