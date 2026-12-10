@@ -1,7 +1,11 @@
 package app.clubfootsteps.ui.theme
 
 import android.app.Activity
+import androidx.compose.foundation.background
 import androidx.compose.foundation.isSystemInDarkTheme
+import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.layout.BoxScope
+import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Shapes
@@ -12,7 +16,10 @@ import androidx.compose.runtime.Immutable
 import androidx.compose.runtime.SideEffect
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.staticCompositionLocalOf
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.draw.drawBehind
 import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.graphicsLayer
 import androidx.compose.ui.platform.LocalView
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
@@ -74,6 +81,36 @@ val LocalStatusColors = staticCompositionLocalOf { statusColorsOf(ColorPalette.F
 /** Whether the app shows its dark colours, from the theme setting or the system. */
 val LocalDarkTheme = staticCompositionLocalOf { false }
 
+/** The palette in use, for the screens' background picture ([ThemedBackground]). */
+val LocalPalette = staticCompositionLocalOf { ColorPalette.FOREST }
+
+/**
+ * The screen's background: the palette's background colour and, in palettes with a picture, the picture,
+ * drawn [scale] times its normal size (previews draw it smaller). Content goes on top.
+ */
+@Composable
+fun ThemedBackground(
+    modifier: Modifier = Modifier,
+    palette: ColorPalette = LocalPalette.current,
+    scale: Float = 1f,
+    content: @Composable BoxScope.() -> Unit = {},
+) {
+    val backdrop = backdropOf(palette, LocalDarkTheme.current)
+    Box(modifier.background(backdrop.color)) {
+        val pattern = backdrop.pattern
+        if (pattern != null) {
+            // In a layer of its own, so a ticking countdown on top doesn't redraw the picture.
+            Spacer(
+                Modifier
+                    .matchParentSize()
+                    .graphicsLayer()
+                    .drawBehind { drawPattern(pattern, backdrop.inks, backdrop.color, scale) },
+            )
+        }
+        content()
+    }
+}
+
 @Composable
 fun ClubfootTheme(
     themeMode: ThemeMode = ThemeMode.SYSTEM,
@@ -97,7 +134,11 @@ fun ClubfootTheme(
     }
     val colorScheme = remember(palette, dark) { colorSchemeOf(palette, dark) }
     val statusColors = remember(palette, dark) { statusColorsOf(palette, dark) }
-    CompositionLocalProvider(LocalStatusColors provides statusColors, LocalDarkTheme provides dark) {
+    CompositionLocalProvider(
+        LocalStatusColors provides statusColors,
+        LocalDarkTheme provides dark,
+        LocalPalette provides palette,
+    ) {
         MaterialTheme(
             colorScheme = colorScheme,
             typography = AppTypography,

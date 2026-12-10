@@ -54,6 +54,51 @@ class PaletteTest {
         }
     }
 
+    @Test
+    fun textStaysReadableOverThePictures() {
+        for (palette in ColorPalette.entries.filter { it.hasPicture }) {
+            for (dark in listOf(false, true)) {
+                val scheme = colorSchemeOf(palette, dark)
+                val backdrop = backdropOf(palette, dark)
+                assertEquals(scheme.background, backdrop.color)
+                assertTrue("$palette has no inks", backdrop.inks.isNotEmpty())
+                for (ink in backdrop.inks) {
+                    val where = "$palette ${if (dark) "dark" else "light"}, ink $ink"
+                    fun check(what: String, text: Color, minimum: Double) {
+                        val ratio = contrast(text, ink)
+                        assertTrue("$where, $what: contrast %.2f is below $minimum".format(ratio), ratio >= minimum)
+                    }
+                    check("text", scheme.onBackground, 7.0)
+                    check("secondary text", scheme.onSurfaceVariant, 4.5)
+                    check("link", scheme.primary, 4.5)
+                    // Still a picture: the ink differs from the background.
+                    assertTrue("$where is the background", contrast(ink, backdrop.color) > 1.04)
+                }
+            }
+        }
+    }
+
+    @Test
+    fun bracesOnNeverLooksLikeABreakOrOverTheLimit() {
+        // The orange of a break is at about 65° and the red of over the limit at about 30°.
+        for (palette in ColorPalette.entries.filter { it != ColorPalette.GRAPHITE }) {
+            for (dark in listOf(false, true)) {
+                val hue = statusColorsOf(palette, dark).on.toOklch().h
+                assertTrue("$palette ${if (dark) "dark" else "light"}: hue %.0f".format(hue), hue !in 5.0..100.0)
+            }
+        }
+    }
+
+    @Test
+    fun fiftyThemesEachWithItsOwnName() {
+        assertEquals(50, ColorPalette.entries.size)
+        assertEquals(50, ColorPalette.entries.map { specOf(it).name }.toSet().size)
+        assertEquals(ColorPalette.LITTLE_FEET, ColorPalette.entries.first { it.hasPicture })
+        // Plain colours first, then the ones with a picture, as the gallery shows them.
+        val firstPicture = ColorPalette.entries.indexOfFirst { it.hasPicture }
+        assertTrue(ColorPalette.entries.drop(firstPicture).all { it.hasPicture })
+    }
+
     /** WCAG 2 contrast ratio. */
     private fun contrast(a: Color, b: Color): Double {
         val la = luminance(a)

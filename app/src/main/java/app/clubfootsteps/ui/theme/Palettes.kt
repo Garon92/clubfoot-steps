@@ -3,17 +3,21 @@ package app.clubfootsteps.ui.theme
 import androidx.compose.material3.ColorScheme
 import androidx.compose.material3.darkColorScheme
 import androidx.compose.material3.lightColorScheme
+import androidx.compose.runtime.Immutable
 import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.luminance
 import app.clubfootsteps.data.ColorPalette
+import java.util.concurrent.ConcurrentHashMap
 
 /**
  * The colours that change with the palette: the palette's own colour (braces on, buttons, links) and the
  * backgrounds, text and outlines tinted with it. Braces off, over the limit and errors look the same in
  * every palette, so they always mean the same thing.
  *
- * Forest is the original design. The other palettes were derived from it in OKLCH: its brand colours took
- * the palette's hue and its neutrals a faint tint of it, keeping Forest's lightness and chroma, so text
- * keeps the same contrast (PaletteTest checks it).
+ * Forest is the original design. Every other palette is derived from it in OKLCH (see [PaletteSpec]): its
+ * brand colours take the palette's hue and its neutrals the palette's tint, keeping Forest's lightness,
+ * so text keeps the same contrast (PaletteTest checks it). Mint, Ocean, Lavender and Raspberry were
+ * derived that way once and are kept as they were.
  */
 internal class Tones(
     /** Braces on, filled buttons, links and switches. */
@@ -58,20 +62,126 @@ internal fun tonesOf(palette: ColorPalette, dark: Boolean): Tones = when (palett
     ColorPalette.OCEAN -> if (dark) OceanDark else OceanLight
     ColorPalette.LAVENDER -> if (dark) LavenderDark else LavenderLight
     ColorPalette.RASPBERRY -> if (dark) RaspberryDark else RaspberryLight
+    else -> derived.getOrPut(palette to dark) { derive(specOf(palette), dark) }
+}
+
+private val derived = ConcurrentHashMap<Pair<ColorPalette, Boolean>, Tones>()
+
+/** Forest's colours in the palette's hues: brand colours in [PaletteSpec.hue], neutrals in its tint. */
+private fun derive(spec: PaletteSpec, dark: Boolean): Tones {
+    val f = if (dark) ForestDark else ForestLight
+    fun brand(color: Color) = recolor(color, spec.hue, spec.chroma)
+    fun neutral(color: Color) = recolor(color, spec.tintHue, spec.tint)
+    // Over a light picture, links and headings need a little more contrast than over a plain background,
+    // so the palette's own colour is a shade darker there; the picture's inks can then be stronger.
+    fun deeper(color: Color) = if (spec.pattern != null && !dark) recolor(color, spec.hue, spec.chroma, lighter = -0.035) else brand(color)
+    return Tones(
+        primary = deeper(f.primary),
+        onPrimary = brand(f.onPrimary),
+        primaryContainer = brand(f.primaryContainer),
+        onPrimaryContainer = brand(f.onPrimaryContainer),
+        inversePrimary = brand(f.inversePrimary),
+        onStateContainer = brand(f.onStateContainer),
+        onStateContent = brand(f.onStateContent),
+        widgetButton = deeper(f.widgetButton),
+        background = neutral(f.background),
+        onBackground = neutral(f.onBackground),
+        surfaceVariant = neutral(f.surfaceVariant),
+        onSurfaceVariant = neutral(f.onSurfaceVariant),
+        surfaceContainerLowest = neutral(f.surfaceContainerLowest),
+        surfaceContainerLow = neutral(f.surfaceContainerLow),
+        surfaceContainer = neutral(f.surfaceContainer),
+        surfaceContainerHigh = neutral(f.surfaceContainerHigh),
+        surfaceContainerHighest = neutral(f.surfaceContainerHighest),
+        outline = neutral(f.outline),
+        outlineVariant = neutral(f.outlineVariant),
+        inverseSurface = neutral(f.inverseSurface),
+        inverseOnSurface = neutral(f.inverseOnSurface),
+        surfaceBright = neutral(f.surfaceBright),
+        surfaceDim = neutral(f.surfaceDim),
+        paused = neutral(f.paused),
+        pausedContainer = neutral(f.pausedContainer),
+        track = neutral(f.track),
+    )
+}
+
+/**
+ * The same lightness (plus [lighter]) in another hue, with [chroma] times the colour's own chroma.
+ * White stays white.
+ */
+private fun recolor(color: Color, hue: Double, chroma: Double, lighter: Double = 0.0): Color {
+    val o = color.toOklch()
+    if (o.c < 0.002) return color
+    return Oklch(o.l + lighter, o.c * chroma, hue).toColor()
+}
+
+/** Secondary colours (the navigation bar's highlight, tonal chips): Forest's warm ones, or in the accent. */
+private class Secondaries(val secondary: Color, val onSecondary: Color, val container: Color, val onContainer: Color)
+
+private val ForestSecondaryLight = Secondaries(Color(0xFF9A5B22), Color.White, Color(0xFFFBE3CC), Color(0xFF3A1E05))
+private val ForestSecondaryDark = Secondaries(Color(0xFFF2B67C), Color(0xFF4A2706), Color(0xFF6B3F14), Color(0xFFFFDCBE))
+
+private fun secondariesOf(palette: ColorPalette, dark: Boolean): Secondaries {
+    val forest = if (dark) ForestSecondaryDark else ForestSecondaryLight
+    val spec = specOf(palette)
+    val hue = spec.accentHue ?: return forest
+    fun accent(color: Color) = recolor(color, hue, spec.accentChroma)
+    return Secondaries(accent(forest.secondary), accent(forest.onSecondary), accent(forest.container), accent(forest.onContainer))
+}
+
+/** The screen background: the palette's colour and, in palettes with a picture, its pattern and inks. */
+@Immutable
+internal class Backdrop(val color: Color, val pattern: Pattern?, val inks: List<Color>)
+
+private val backdrops = ConcurrentHashMap<Pair<ColorPalette, Boolean>, Backdrop>()
+
+internal fun backdropOf(palette: ColorPalette, dark: Boolean): Backdrop = backdrops.getOrPut(palette to dark) {
+    val tones = tonesOf(palette, dark)
+    val pattern = specOf(palette).pattern
+    Backdrop(tones.background, pattern, pattern?.inks?.map { inkColor(it, tones, dark) }.orEmpty())
+}
+
+/**
+ * An ink as far from the background as text over it allows: secondary text and links keep 4.5:1 and
+ * body text 7:1, as on the plain background. Inks are a little darker than the background in light
+ * palettes and lighter in dark ones.
+ */
+private fun inkColor(ink: Ink, tones: Tones, dark: Boolean): Color {
+    val background = tones.background.toOklch().l
+    fun readable(color: Color) = contrast(tones.onSurfaceVariant, color) >= 4.6 &&
+        contrast(tones.primary, color) >= 4.6 &&
+        contrast(tones.onBackground, color) >= 7.2
+    var lightness = if (dark) background + 0.08 else background - 0.065
+    // Dark colours look stronger than light ones of the same chroma: a little less keeps them calm.
+    val chroma = if (dark) ink.chroma * 0.75 else ink.chroma
+    while (true) {
+        val color = Oklch(lightness, chroma, ink.hue).toColor()
+        val closest = if (dark) lightness <= background + 0.01 else lightness >= background - 0.01
+        if (readable(color) || closest) return color
+        lightness += if (dark) -0.005 else 0.005
+    }
+}
+
+/** WCAG 2 contrast ratio. */
+internal fun contrast(a: Color, b: Color): Double {
+    val la = a.luminance().toDouble()
+    val lb = b.luminance().toDouble()
+    return (maxOf(la, lb) + 0.05) / (minOf(la, lb) + 0.05)
 }
 
 internal fun colorSchemeOf(palette: ColorPalette, dark: Boolean): ColorScheme {
     val t = tonesOf(palette, dark)
+    val s = secondariesOf(palette, dark)
     return if (dark) {
         darkColorScheme(
             primary = t.primary,
             onPrimary = t.onPrimary,
             primaryContainer = t.primaryContainer,
             onPrimaryContainer = t.onPrimaryContainer,
-            secondary = Color(0xFFF2B67C),
-            onSecondary = Color(0xFF4A2706),
-            secondaryContainer = Color(0xFF6B3F14),
-            onSecondaryContainer = Color(0xFFFFDCBE),
+            secondary = s.secondary,
+            onSecondary = s.onSecondary,
+            secondaryContainer = s.container,
+            onSecondaryContainer = s.onContainer,
             tertiary = Color(0xFFE2B6CC),
             onTertiary = Color(0xFF432A39),
             tertiaryContainer = Color(0xFF5B3F4F),
@@ -107,10 +217,10 @@ internal fun colorSchemeOf(palette: ColorPalette, dark: Boolean): ColorScheme {
             onPrimary = t.onPrimary,
             primaryContainer = t.primaryContainer,
             onPrimaryContainer = t.onPrimaryContainer,
-            secondary = Color(0xFF9A5B22),
-            onSecondary = Color.White,
-            secondaryContainer = Color(0xFFFBE3CC),
-            onSecondaryContainer = Color(0xFF3A1E05),
+            secondary = s.secondary,
+            onSecondary = s.onSecondary,
+            secondaryContainer = s.container,
+            onSecondaryContainer = s.onContainer,
             tertiary = Color(0xFF8A5A73),
             onTertiary = Color.White,
             tertiaryContainer = Color(0xFFF6DDEA),

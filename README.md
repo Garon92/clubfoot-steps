@@ -33,10 +33,13 @@ už jsou dlahy dole a kdy je potřeba je zase nasadit. Clubfoot Steps tohle poč
 - **Historie** – průměr za 7 dní, graf 14 dní, seznam dní. U každého dne lze opravit nebo smazat změny a doplnit zapomenutý úsek (třeba koupání).
 - **Připomínky** – upozornění pár minut předem a ve chvíli, kdy je čas dlahy nasadit. Během pauzy odpočet v oznamovací liště i na zamčené obrazovce s tlačítkem „Nasadit“ (na Androidu 16 navíc odpočet nahoře ve stavovém řádku).
 - **Widget na plochu** a **dlaždice v rychlém nastavení** – odpočet a přepnutí bez otevírání aplikace. Widget ukazuje, kolik ještě může být dítě bez dlah. Když už na dnešek nic nezbývá, odpočet se schová a vrátí se v 6:00 ráno.
+  Nápis na widgetu si můžete napsat vlastní (třeba jméno dítěte). Widget jde zmenšit až na jeden řádek a dát i na zamčenou
+  obrazovku – na telefonech Pixel s Androidem 16, na Samsungu přes Good Lock → LockStar; návod je v Nastavení.
 - **Přehled pro lékaře** – PDF s denními časy nošení za 7–90 dní, které jde poslat nebo vytisknout. Export do tabulky CSV.
 - **Záloha a obnova** do souboru (třeba při výměně telefonu).
 - Pozastavení sledování (nemoc, sádra, dny bez dlah), nastavitelný začátek dne.
-- **Barvy na výběr**: Les, Máta, Moře, Levandule a Malina, každá ve světlé i tmavé verzi.
+- **50 motivů**: barvy (Les, Máta, Moře, Levandule, Malina, Tyrkys, Grafit…) a motivy s jemným obrázkem v pozadí
+  (ťapičky, srdíčka, hvězdičky, zvířátka, proužky…), každý ve světlé i tmavé verzi.
 - 37 jazyků: čeština, angličtina a 35 dalších. Ty jsou přeložené strojově, opravy od rodilých mluvčích jsou vítané
   (viz [CONTRIBUTING.md](CONTRIBUTING.md)). Od Androidu 13 jde jazyk aplikace přepnout zvlášť v nastavení systému.
 
@@ -86,7 +89,7 @@ app/src/main/java/app/clubfootsteps/
   domain/   výpočty: stav, denní statistiky, cíl, úpravy záznamů (bez Androidu, pokryté testy)
   data/     SQLite databáze, nastavení, záloha JSON/CSV
   system/   připomínky (AlarmManager), oznámení, přijímače událostí
-  ui/       obrazovky v Compose (Dnes, Historie, Detail dne, Nastavení, Úvod)
+  ui/       obrazovky v Compose (Dnes, Historie, Detail dne, Nastavení, Úvod), motivy v ui/theme
   widget/   widget na plochu
   tile/     dlaždice rychlého nastavení
   report/   PDF přehled a sdílení souborů
@@ -179,9 +182,12 @@ Ponseti method. No ads, no account, no internet permission. All data stays on th
 - Reminders before and when it is time to put the braces back on, an ongoing countdown notification
   that shows on the lock screen too (a Live Update on Android 16), a home screen widget and a Quick
   Settings tile. The widget shows how long the braces can stay off; once nothing is left for the day,
-  it hides the countdown until 6:00 in the morning.
+  it hides the countdown until 6:00 in the morning. Its top line can say whatever you like (your child's name, say);
+  it shrinks down to a single row and can go on the lock screen (Pixel phones with Android 16, Samsung with
+  Good Lock → LockStar; the app explains how).
 - A PDF report for the doctor, CSV export, backup and restore to a file.
-- Five color palettes (Forest, Mint, Ocean, Lavender, Raspberry), each in light and dark.
+- 50 themes: plain colors (Forest, Mint, Ocean, Lavender, Raspberry, Turquoise, Graphite…) and ones with a quiet
+  picture in the background (little feet, hearts, stars, animals, stripes…), each in light and dark.
 - 37 languages: Czech, English and 35 machine translations (corrections from native speakers are welcome).
 
 ### Installing the APK

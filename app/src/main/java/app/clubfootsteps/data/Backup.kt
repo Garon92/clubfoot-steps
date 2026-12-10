@@ -31,7 +31,9 @@ object Backup {
                 .put("notifyAtLimit", settings.notifyAtLimit)
                 .put("ongoingNotification", settings.ongoingNotification)
                 .put("theme", settings.theme.name)
-                .put("palette", settings.palette.name),
+                .put("palette", settings.palette.name)
+                .put("widgetTextOn", settings.widgetTextOn)
+                .put("widgetTextOff", settings.widgetTextOff),
         )
         root.put(
             "goals",
@@ -71,6 +73,8 @@ object Backup {
             ongoingNotification = s.optBoolean("ongoingNotification", current.ongoingNotification),
             theme = runCatching { ThemeMode.valueOf(s.optString("theme")) }.getOrDefault(current.theme),
             palette = runCatching { ColorPalette.valueOf(s.optString("palette")) }.getOrDefault(current.palette),
+            widgetTextOn = s.optString("widgetTextOn", current.widgetTextOn).take(WIDGET_TEXT_MAX),
+            widgetTextOff = s.optString("widgetTextOff", current.widgetTextOff).take(WIDGET_TEXT_MAX),
             onboardingDone = true,
         )
         val goalList = (0 until goals.length()).map { i ->

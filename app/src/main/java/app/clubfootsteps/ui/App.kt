@@ -7,9 +7,11 @@ import android.provider.Settings
 import androidx.activity.compose.BackHandler
 import androidx.activity.compose.rememberLauncherForActivityResult
 import androidx.activity.result.contract.ActivityResultContracts
+import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.padding
 import androidx.compose.material3.AlertDialog
 import androidx.compose.material3.Icon
+import androidx.compose.material3.LocalContentColor
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.NavigationBar
 import androidx.compose.material3.NavigationBarItem
@@ -18,10 +20,10 @@ import androidx.compose.material3.SnackbarDuration
 import androidx.compose.material3.SnackbarHost
 import androidx.compose.material3.SnackbarHostState
 import androidx.compose.material3.SnackbarResult
-import androidx.compose.material3.Surface
 import androidx.compose.material3.Text
 import androidx.compose.material3.TextButton
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.CompositionLocalProvider
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableIntStateOf
 import androidx.compose.runtime.mutableStateOf
@@ -30,6 +32,7 @@ import androidx.compose.runtime.rememberCoroutineScope
 import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.hapticfeedback.HapticFeedbackType
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.platform.LocalHapticFeedback
@@ -56,6 +59,7 @@ import app.clubfootsteps.ui.history.HistoryScreen
 import app.clubfootsteps.ui.onboarding.OnboardingScreen
 import app.clubfootsteps.ui.settings.SettingsScreen
 import app.clubfootsteps.ui.theme.ClubfootTheme
+import app.clubfootsteps.ui.theme.ThemedBackground
 import app.clubfootsteps.ui.today.TodayScreen
 import app.clubfootsteps.util.Format
 import java.time.LocalDate
@@ -65,11 +69,13 @@ import kotlinx.coroutines.launch
 fun ClubfootRoot(app: ClubfootApplication) {
     val settings by app.settings.flow.collectAsStateWithLifecycle()
     ClubfootTheme(settings.theme, settings.palette) {
-        Surface(color = MaterialTheme.colorScheme.background) {
-            if (settings.onboardingDone) {
-                MainScreen(app, settings)
-            } else {
-                Onboarding(app)
+        ThemedBackground(Modifier.fillMaxSize()) {
+            CompositionLocalProvider(LocalContentColor provides MaterialTheme.colorScheme.onBackground) {
+                if (settings.onboardingDone) {
+                    MainScreen(app, settings)
+                } else {
+                    Onboarding(app)
+                }
             }
         }
     }
@@ -259,7 +265,9 @@ private fun Tabs(
                 }
             }
         },
-        containerColor = MaterialTheme.colorScheme.background,
+        // The background (and its picture) comes from ThemedBackground behind it.
+        containerColor = Color.Transparent,
+        contentColor = MaterialTheme.colorScheme.onBackground,
     ) { padding ->
         content(Modifier.padding(bottom = padding.calculateBottomPadding()))
     }

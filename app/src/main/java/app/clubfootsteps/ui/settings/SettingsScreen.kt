@@ -6,11 +6,8 @@ import android.os.Build
 import android.provider.Settings
 import androidx.activity.compose.rememberLauncherForActivityResult
 import androidx.activity.result.contract.ActivityResultContracts
-import androidx.compose.foundation.Canvas
-import androidx.compose.foundation.background
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
-import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.PaddingValues
 import androidx.compose.foundation.layout.Row
@@ -27,8 +24,6 @@ import androidx.compose.foundation.layout.windowInsetsPadding
 import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.selection.selectable
-import androidx.compose.foundation.selection.selectableGroup
-import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.material3.AlertDialog
 import androidx.compose.material3.Icon
@@ -50,17 +45,11 @@ import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
-import androidx.compose.ui.draw.clip
-import androidx.compose.ui.geometry.Offset
-import androidx.compose.ui.geometry.Size
-import androidx.compose.ui.graphics.drawscope.Stroke
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.platform.LocalResources
 import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.semantics.Role
-import androidx.compose.ui.semantics.contentDescription
-import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.unit.dp
 import androidx.core.net.toUri
 import androidx.lifecycle.compose.LifecycleResumeEffect
@@ -69,8 +58,8 @@ import app.clubfootsteps.ClubfootApplication
 import app.clubfootsteps.R
 import app.clubfootsteps.data.AppSettings
 import app.clubfootsteps.data.Backup
-import app.clubfootsteps.data.ColorPalette
 import app.clubfootsteps.data.ThemeMode
+import app.clubfootsteps.data.WIDGET_TEXT_MAX
 import app.clubfootsteps.domain.MINUTE_MS
 import app.clubfootsteps.report.AppLinks
 import app.clubfootsteps.report.Exports
@@ -80,13 +69,13 @@ import app.clubfootsteps.tile.BraceTileService
 import app.clubfootsteps.ui.components.GoalPicker
 import app.clubfootsteps.ui.components.SectionTitle
 import app.clubfootsteps.ui.components.durationText
-import app.clubfootsteps.ui.theme.LocalDarkTheme
-import app.clubfootsteps.ui.theme.LocalStatusColors
-import app.clubfootsteps.ui.theme.tonesOf
+import app.clubfootsteps.ui.theme.specOf
 import app.clubfootsteps.widget.BraceWidget
 import java.time.LocalDate
 
-private enum class SettingsDialog { NAME, GOAL, DAY_START, REMINDER, THEME, RESTORE, DELETE_ALL, TILE_HELP }
+private enum class SettingsDialog {
+    NAME, GOAL, DAY_START, REMINDER, THEME, GALLERY, WIDGET_TEXT, LOCK_WIDGET, RESTORE, DELETE_ALL, TILE_HELP
+}
 
 @Composable
 fun SettingsScreen(
@@ -234,6 +223,15 @@ fun SettingsScreen(
                 SettingRow(R.drawable.ic_widgets, stringResource(R.string.settings_add_widget), stringResource(R.string.settings_add_widget_desc)) {
                     BraceWidget.requestPin(context)
                 }
+                SettingRow(
+                    R.drawable.ic_edit,
+                    stringResource(R.string.settings_widget_text),
+                    settings.widgetTextOn.ifBlank { stringResource(R.string.brace_state_on) } + " · " +
+                        settings.widgetTextOff.ifBlank { stringResource(R.string.brace_state_off) },
+                ) { dialog = SettingsDialog.WIDGET_TEXT }
+                SettingRow(R.drawable.ic_lock, stringResource(R.string.lock_widget_title), stringResource(R.string.lock_widget_desc)) {
+                    dialog = SettingsDialog.LOCK_WIDGET
+                }
                 SettingRow(R.drawable.ic_toggle, stringResource(R.string.settings_add_tile), stringResource(R.string.settings_add_tile_desc)) {
                     if (!BraceTileService.requestAdd(context)) dialog = SettingsDialog.TILE_HELP
                 }
@@ -243,7 +241,12 @@ fun SettingsScreen(
         item {
             SectionTitle(stringResource(R.string.settings_appearance))
             Group {
-                PalettePicker(settings.palette) { palette -> app.settings.update { it.copy(palette = palette) } }
+                SettingRow(
+                    R.drawable.ic_palette,
+                    stringResource(R.string.settings_motif),
+                    stringResource(specOf(settings.palette).name),
+                    trailing = { ThemeThumbnail(settings.palette) },
+                ) { dialog = SettingsDialog.GALLERY }
                 SettingRow(
                     R.drawable.ic_contrast,
                     stringResource(R.string.settings_theme),
@@ -346,6 +349,16 @@ fun SettingsScreen(
             app.settings.update { it.copy(theme = mode) }
             dialog = null
         }
+        SettingsDialog.GALLERY -> ThemeGallery(
+            selected = settings.palette,
+            onSelect = { palette -> app.settings.update { it.copy(palette = palette) } },
+            onDismiss = { dialog = null },
+        )
+        SettingsDialog.WIDGET_TEXT -> WidgetTextDialog(settings.widgetTextOn, settings.widgetTextOff, onDismiss = { dialog = null }) { on, off ->
+            app.settings.update { it.copy(widgetTextOn = on.trim(), widgetTextOff = off.trim()) }
+            dialog = null
+        }
+        SettingsDialog.LOCK_WIDGET -> LockScreenWidgetDialog(onDismiss = { dialog = null })
         SettingsDialog.RESTORE -> ConfirmDialog(
             text = stringResource(R.string.settings_restore_q),
             confirm = stringResource(R.string.settings_restore),
@@ -385,80 +398,6 @@ private fun themeLabel(mode: ThemeMode) = when (mode) {
     ThemeMode.SYSTEM -> R.string.theme_system
     ThemeMode.LIGHT -> R.string.theme_light
     ThemeMode.DARK -> R.string.theme_dark
-}
-
-private fun paletteLabel(palette: ColorPalette) = when (palette) {
-    ColorPalette.FOREST -> R.string.palette_forest
-    ColorPalette.MINT -> R.string.palette_mint
-    ColorPalette.OCEAN -> R.string.palette_ocean
-    ColorPalette.LAVENDER -> R.string.palette_lavender
-    ColorPalette.RASPBERRY -> R.string.palette_raspberry
-}
-
-/** The palettes as a row of circles; a tap recolours the app right away. */
-@Composable
-private fun PalettePicker(selected: ColorPalette, onSelect: (ColorPalette) -> Unit) {
-    Column(Modifier.padding(bottom = 12.dp)) {
-        ListItem(
-            supportingContent = { Text(stringResource(paletteLabel(selected))) },
-            leadingContent = { Icon(painterResource(R.drawable.ic_palette), contentDescription = null, modifier = Modifier.size(24.dp)) },
-            colors = ListItemDefaults.colors(containerColor = MaterialTheme.colorScheme.surfaceContainerLow),
-        ) { Text(stringResource(R.string.settings_colors)) }
-        Row(
-            Modifier
-                .fillMaxWidth()
-                .padding(horizontal = 12.dp)
-                .selectableGroup(),
-            horizontalArrangement = Arrangement.SpaceEvenly,
-        ) {
-            ColorPalette.entries.forEach { palette ->
-                PaletteSwatch(palette, selected = palette == selected) { onSelect(palette) }
-            }
-        }
-    }
-}
-
-/** One palette: its own colour on top, below the orange of a break and the palette's light tint. */
-@Composable
-private fun PaletteSwatch(palette: ColorPalette, selected: Boolean, onClick: () -> Unit) {
-    val tones = tonesOf(palette, LocalDarkTheme.current)
-    val off = LocalStatusColors.current.off
-    val edge = MaterialTheme.colorScheme.outlineVariant
-    val ring = MaterialTheme.colorScheme.onSurface
-    val label = stringResource(paletteLabel(palette))
-    Box(
-        contentAlignment = Alignment.Center,
-        modifier = Modifier
-            .size(52.dp)
-            .clip(CircleShape)
-            .selectable(selected = selected, role = Role.RadioButton, onClick = onClick)
-            .semantics { contentDescription = label },
-    ) {
-        Canvas(Modifier.fillMaxSize()) {
-            val radius = size.minDimension / 2 - (if (selected) 6.dp else 3.dp).toPx()
-            val topLeft = Offset(center.x - radius, center.y - radius)
-            val disc = Size(radius * 2, radius * 2)
-            drawArc(tones.primary, startAngle = 180f, sweepAngle = 180f, useCenter = true, topLeft = topLeft, size = disc)
-            drawArc(off, startAngle = 90f, sweepAngle = 90f, useCenter = true, topLeft = topLeft, size = disc)
-            drawArc(tones.onStateContainer, startAngle = 0f, sweepAngle = 90f, useCenter = true, topLeft = topLeft, size = disc)
-            drawCircle(edge, radius = radius, style = Stroke(1.dp.toPx()))
-            if (selected) {
-                val width = 2.dp.toPx()
-                drawCircle(ring, radius = size.minDimension / 2 - width / 2, style = Stroke(width))
-            }
-        }
-        if (selected) {
-            Icon(
-                painterResource(R.drawable.ic_check),
-                contentDescription = null,
-                tint = tones.onPrimary,
-                modifier = Modifier
-                    .size(22.dp)
-                    .background(tones.primary, CircleShape)
-                    .padding(3.dp),
-            )
-        }
-    }
 }
 
 @Composable
@@ -583,6 +522,89 @@ private fun <T> ChoiceDialog(
         confirmButton = { TextButton(onClick = onDismiss) { Text(stringResource(R.string.action_cancel)) } },
     )
 }
+
+/** The widget's own text for its top line, one for braces on and one for off; empty = the usual one. */
+@Composable
+private fun WidgetTextDialog(on: String, off: String, onDismiss: () -> Unit, onSave: (String, String) -> Unit) {
+    var textOn by rememberSaveable { mutableStateOf(on) }
+    var textOff by rememberSaveable { mutableStateOf(off) }
+    AlertDialog(
+        onDismissRequest = onDismiss,
+        title = { Text(stringResource(R.string.settings_widget_text)) },
+        text = {
+            Column(Modifier.verticalScroll(rememberScrollState())) {
+                Text(stringResource(R.string.settings_widget_text_desc), style = MaterialTheme.typography.bodyMedium)
+                Spacer(Modifier.height(16.dp))
+                OutlinedTextField(
+                    value = textOn,
+                    onValueChange = { textOn = it.take(WIDGET_TEXT_MAX) },
+                    singleLine = true,
+                    label = { Text(stringResource(R.string.settings_widget_text_on)) },
+                    placeholder = { Text(stringResource(R.string.brace_state_on)) },
+                    modifier = Modifier.fillMaxWidth(),
+                )
+                Spacer(Modifier.height(8.dp))
+                OutlinedTextField(
+                    value = textOff,
+                    onValueChange = { textOff = it.take(WIDGET_TEXT_MAX) },
+                    singleLine = true,
+                    label = { Text(stringResource(R.string.settings_widget_text_off)) },
+                    placeholder = { Text(stringResource(R.string.brace_state_off)) },
+                    modifier = Modifier.fillMaxWidth(),
+                )
+            }
+        },
+        confirmButton = { TextButton(onClick = { onSave(textOn, textOff) }) { Text(stringResource(R.string.action_save)) } },
+        dismissButton = { TextButton(onClick = onDismiss) { Text(stringResource(R.string.action_cancel)) } },
+    )
+}
+
+/**
+ * How to get the widget onto the lock screen. Android itself has no way for an app to put it there:
+ * Samsung phones need Good Lock's LockStar, phones with lock screen widgets (Pixel on Android 16 QPR2
+ * and later) a setting. The widget allows the lock screen in brace_widget_info.xml.
+ */
+@Composable
+private fun LockScreenWidgetDialog(onDismiss: () -> Unit) {
+    val context = LocalContext.current
+    val samsung = Build.MANUFACTURER.equals("samsung", ignoreCase = true)
+    AlertDialog(
+        onDismissRequest = onDismiss,
+        icon = { Icon(painterResource(R.drawable.ic_lock), contentDescription = null) },
+        title = { Text(stringResource(R.string.lock_widget_title)) },
+        text = {
+            Column(Modifier.verticalScroll(rememberScrollState())) {
+                Text(
+                    stringResource(if (samsung) R.string.lock_widget_samsung else R.string.lock_widget_android),
+                    style = MaterialTheme.typography.bodyMedium,
+                )
+                Spacer(Modifier.height(12.dp))
+                Text(
+                    stringResource(R.string.lock_widget_fallback),
+                    style = MaterialTheme.typography.bodySmall,
+                    color = MaterialTheme.colorScheme.onSurfaceVariant,
+                )
+            }
+        },
+        confirmButton = {
+            TextButton(
+                onClick = {
+                    if (samsung) {
+                        val store = runCatching {
+                            context.startActivity(Intent(Intent.ACTION_VIEW, "samsungapps://ProductDetail/$GOOD_LOCK".toUri()))
+                        }
+                        if (store.isFailure) AppLinks.open(context, "https://galaxystore.samsung.com/detail/$GOOD_LOCK")
+                    } else {
+                        runCatching { context.startActivity(Intent(Settings.ACTION_DISPLAY_SETTINGS)) }
+                    }
+                },
+            ) { Text(stringResource(if (samsung) R.string.lock_widget_open_store else R.string.lock_widget_open_settings)) }
+        },
+        dismissButton = { TextButton(onClick = onDismiss) { Text(stringResource(R.string.action_ok)) } },
+    )
+}
+
+private const val GOOD_LOCK = "com.samsung.android.goodlock"
 
 @Composable
 private fun ConfirmDialog(text: String, confirm: String, onDismiss: () -> Unit, onConfirm: () -> Unit) {

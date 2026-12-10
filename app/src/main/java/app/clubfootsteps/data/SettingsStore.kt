@@ -8,8 +8,21 @@ import kotlinx.coroutines.flow.asStateFlow
 
 enum class ThemeMode { SYSTEM, LIGHT, DARK }
 
-/** Colour palette of the app, in the order the picker shows them. Forest is the original. */
-enum class ColorPalette { FOREST, MINT, OCEAN, LAVENDER, RASPBERRY }
+/** The longest own text for the widget's top line; it has room for about this much. */
+const val WIDGET_TEXT_MAX = 30
+
+/**
+ * The app's theme ("palette"): its colours and, from [LITTLE_FEET] on, a picture on the background. In the
+ * order the theme gallery shows them. Forest is the original. The names are stored in settings and
+ * backups, so they never change.
+ */
+enum class ColorPalette {
+    FOREST, MINT, OCEAN, LAVENDER, RASPBERRY, SAGE, TURQUOISE, BLUEBERRY, PLUM, FUCHSIA, GRAPHITE, EMERALD,
+    LITTLE_FEET, HEARTS, STARS, NIGHT_SKY, CLOUDS, BALLOONS, RAINBOW, BUTTERFLIES, FLOWERS, TEDDY_BEARS,
+    BUNNIES, KITTENS, DUCKS, FISH, BIRDS, PAWS, SUNSHINE, RAINDROPS, SNOWFLAKES, SPARKLES, CONFETTI,
+    BUBBLES, POLKA_DOTS, LEAVES, TREES, MUSHROOMS, CHERRIES, APPLES, CROWNS, SAILBOATS, SAILOR, WAVES,
+    ZIGZAG, STRIPES, GINGHAM, TRIANGLES, DIAMONDS, HONEYCOMB,
+}
 
 data class AppSettings(
     val childName: String = "",
@@ -24,6 +37,10 @@ data class AppSettings(
     val palette: ColorPalette = ColorPalette.FOREST,
     /** The one-time explanation of the "Alarms & reminders" permission has been shown. */
     val exactAlarmAsked: Boolean = false,
+    /** The widget's own text for its top line while the braces are on; blank = the usual one. */
+    val widgetTextOn: String = "",
+    /** The same while the braces are off. */
+    val widgetTextOff: String = "",
 )
 
 class SettingsStore(context: Context) {
@@ -50,6 +67,8 @@ class SettingsStore(context: Context) {
             putString(KEY_THEME, new.theme.name)
             putString(KEY_PALETTE, new.palette.name)
             putBoolean(KEY_EXACT_ASKED, new.exactAlarmAsked)
+            putString(KEY_WIDGET_ON, new.widgetTextOn)
+            putString(KEY_WIDGET_OFF, new.widgetTextOff)
         }
         state.value = new
         onChanged?.invoke()
@@ -75,6 +94,8 @@ class SettingsStore(context: Context) {
             palette = runCatching { ColorPalette.valueOf(prefs.getString(KEY_PALETTE, null) ?: "") }
                 .getOrDefault(defaults.palette),
             exactAlarmAsked = prefs.getBoolean(KEY_EXACT_ASKED, defaults.exactAlarmAsked),
+            widgetTextOn = prefs.getString(KEY_WIDGET_ON, null) ?: defaults.widgetTextOn,
+            widgetTextOff = prefs.getString(KEY_WIDGET_OFF, null) ?: defaults.widgetTextOff,
         )
     }
 
@@ -88,5 +109,7 @@ class SettingsStore(context: Context) {
         const val KEY_THEME = "theme"
         const val KEY_PALETTE = "palette"
         const val KEY_EXACT_ASKED = "exact_alarm_asked"
+        const val KEY_WIDGET_ON = "widget_text_on"
+        const val KEY_WIDGET_OFF = "widget_text_off"
     }
 }
