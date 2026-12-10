@@ -13,8 +13,6 @@ import androidx.compose.material3.AlertDialog
 import androidx.compose.material3.Icon
 import androidx.compose.material3.LocalContentColor
 import androidx.compose.material3.MaterialTheme
-import androidx.compose.material3.NavigationBar
-import androidx.compose.material3.NavigationBarItem
 import androidx.compose.material3.Scaffold
 import androidx.compose.material3.SnackbarDuration
 import androidx.compose.material3.SnackbarHost
@@ -53,6 +51,8 @@ import app.clubfootsteps.domain.eventOrder
 import app.clubfootsteps.report.Exports
 import app.clubfootsteps.system.Alarms
 import app.clubfootsteps.system.Notifications
+import app.clubfootsteps.ui.components.NavPlace
+import app.clubfootsteps.ui.components.ThemedNavBar
 import app.clubfootsteps.ui.components.rememberNow
 import app.clubfootsteps.ui.history.DayDetailScreen
 import app.clubfootsteps.ui.history.HistoryScreen
@@ -62,8 +62,8 @@ import app.clubfootsteps.ui.theme.ClubfootTheme
 import app.clubfootsteps.ui.theme.ThemedBackground
 import app.clubfootsteps.ui.today.TodayScreen
 import app.clubfootsteps.util.Format
-import java.time.LocalDate
 import kotlinx.coroutines.launch
+import java.time.LocalDate
 
 @Composable
 fun ClubfootRoot(app: ClubfootApplication) {
@@ -254,16 +254,11 @@ private fun Tabs(
     Scaffold(
         snackbarHost = { SnackbarHost(snackbar) },
         bottomBar = {
-            NavigationBar {
-                Tab.entries.forEach { item ->
-                    NavigationBarItem(
-                        selected = tab == item,
-                        onClick = { onTab(item) },
-                        icon = { Icon(painterResource(item.icon), contentDescription = null) },
-                        label = { Text(stringResource(item.label)) },
-                    )
-                }
-            }
+            ThemedNavBar(
+                places = Tab.entries.map { NavPlace(stringResource(it.label), it.icon) },
+                selected = tab.ordinal,
+                onSelect = { onTab(Tab.entries[it]) },
+            )
         },
         // The background (and its picture) comes from ThemedBackground behind it.
         containerColor = Color.Transparent,

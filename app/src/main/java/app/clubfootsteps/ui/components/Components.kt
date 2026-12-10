@@ -21,7 +21,6 @@ import androidx.compose.foundation.text.TextAutoSize
 import androidx.compose.material3.AlertDialog
 import androidx.compose.material3.ExperimentalMaterial3Api
 import androidx.compose.material3.MaterialTheme
-import androidx.compose.material3.Surface
 import androidx.compose.material3.Text
 import androidx.compose.material3.TextButton
 import androidx.compose.material3.TimePicker
@@ -56,6 +55,7 @@ import androidx.compose.ui.unit.sp
 import app.clubfootsteps.R
 import app.clubfootsteps.domain.BraceState
 import app.clubfootsteps.domain.DayStats
+import app.clubfootsteps.ui.theme.LocalLook
 import app.clubfootsteps.ui.theme.LocalStatusColors
 import app.clubfootsteps.util.Format
 import kotlinx.coroutines.delay
@@ -235,11 +235,7 @@ private fun rememberTileValueStyle(values: List<String>, width: Int): TileValueS
 
 @Composable
 private fun StatTile(stat: Stat, valueStyle: TileValueStyle, modifier: Modifier = Modifier) {
-    Surface(
-        modifier = modifier,
-        shape = MaterialTheme.shapes.medium,
-        color = MaterialTheme.colorScheme.surfaceContainerLow,
-    ) {
+    ThemedCard(modifier, small = true) {
         Column(Modifier.padding(TilePadding)) {
             Row(verticalAlignment = Alignment.CenterVertically) {
                 Box(
@@ -272,14 +268,21 @@ private fun StatTile(stat: Stat, valueStyle: TileValueStyle, modifier: Modifier 
 private fun shrinkToFit(max: TextUnit, min: TextUnit) =
     TextAutoSize.StepBased(minFontSize = min, maxFontSize = max, stepSize = 0.5.sp)
 
+/** A section's title on a tag in the theme's colour and font. */
 @Composable
 fun SectionTitle(text: String, modifier: Modifier = Modifier) {
-    Text(
-        text = text,
-        style = MaterialTheme.typography.titleSmall,
-        color = MaterialTheme.colorScheme.primary,
-        modifier = modifier.padding(start = 4.dp, top = 20.dp, bottom = 8.dp),
-    )
+    val type = MaterialTheme.typography
+    Tag(modifier.padding(top = 20.dp, bottom = 8.dp), color = MaterialTheme.colorScheme.primaryContainer) {
+        Text(
+            text = text,
+            style = type.titleSmall.copy(
+                fontFamily = type.headlineSmall.fontFamily,
+                fontWeight = type.headlineSmall.fontWeight,
+                fontSize = 15.sp * LocalLook.current.font.scale,
+            ),
+            color = MaterialTheme.colorScheme.onPrimaryContainer,
+        )
+    }
 }
 
 @Composable

@@ -2,6 +2,7 @@ package app.clubfootsteps.ui.history
 
 import androidx.compose.foundation.Canvas
 import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.PaddingValues
 import androidx.compose.foundation.layout.Row
@@ -20,9 +21,9 @@ import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material3.AlertDialog
 import androidx.compose.material3.Icon
 import androidx.compose.material3.IconButton
+import androidx.compose.material3.IconButtonDefaults
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.OutlinedButton
-import androidx.compose.material3.Surface
 import androidx.compose.material3.Text
 import androidx.compose.material3.TextButton
 import androidx.compose.runtime.Composable
@@ -47,7 +48,10 @@ import app.clubfootsteps.domain.DayStats
 import app.clubfootsteps.domain.HOUR_MS
 import app.clubfootsteps.domain.Tracker
 import app.clubfootsteps.ui.components.DayTimelineBar
+import app.clubfootsteps.ui.components.ScreenTitle
 import app.clubfootsteps.ui.components.SectionTitle
+import app.clubfootsteps.ui.components.ThemedCard
+import app.clubfootsteps.ui.components.cardColor
 import app.clubfootsteps.ui.components.durationText
 import app.clubfootsteps.ui.theme.LocalStatusColors
 import app.clubfootsteps.util.Format
@@ -79,24 +83,26 @@ fun HistoryScreen(
                     .padding(top = 12.dp),
                 verticalAlignment = Alignment.CenterVertically,
             ) {
-                Text(
-                    stringResource(R.string.history_title),
-                    style = MaterialTheme.typography.headlineSmall,
-                    modifier = Modifier.weight(1f),
-                )
-                IconButton(onClick = { reportDialog = true }, enabled = days.isNotEmpty()) {
+                Box(Modifier.weight(1f)) { ScreenTitle(stringResource(R.string.history_title)) }
+                IconButton(
+                    onClick = { reportDialog = true },
+                    enabled = days.isNotEmpty(),
+                    colors = IconButtonDefaults.iconButtonColors(containerColor = cardColor()),
+                ) {
                     Icon(painterResource(R.drawable.ic_document), contentDescription = stringResource(R.string.history_report))
                 }
             }
         }
         if (days.isEmpty()) {
             item {
-                Text(
-                    stringResource(R.string.history_empty),
-                    style = MaterialTheme.typography.bodyLarge,
-                    color = MaterialTheme.colorScheme.onSurfaceVariant,
-                    modifier = Modifier.padding(top = 24.dp),
-                )
+                ThemedCard(Modifier.padding(top = 24.dp).fillMaxWidth()) {
+                    Text(
+                        stringResource(R.string.history_empty),
+                        style = MaterialTheme.typography.bodyLarge,
+                        color = MaterialTheme.colorScheme.onSurfaceVariant,
+                        modifier = Modifier.padding(20.dp),
+                    )
+                }
             }
             return@LazyColumn
         }
@@ -128,11 +134,7 @@ fun HistoryScreen(
 
 @Composable
 private fun SummaryCard(summary: app.clubfootsteps.domain.Summary?) {
-    Surface(
-        modifier = Modifier.fillMaxWidth(),
-        shape = MaterialTheme.shapes.large,
-        color = MaterialTheme.colorScheme.surfaceContainerLow,
-    ) {
+    ThemedCard(Modifier.fillMaxWidth()) {
         Column(Modifier.padding(16.dp)) {
             if (summary == null) {
                 Text(
@@ -162,11 +164,7 @@ private fun WeekChart(days: List<DayStats>) {
     val colors = LocalStatusColors.current
     val context = LocalContext.current
     val goalColor = MaterialTheme.colorScheme.onSurface
-    Surface(
-        modifier = Modifier.fillMaxWidth(),
-        shape = MaterialTheme.shapes.large,
-        color = MaterialTheme.colorScheme.surfaceContainerLow,
-    ) {
+    ThemedCard(Modifier.fillMaxWidth()) {
         Column(Modifier.padding(16.dp)) {
             Canvas(
                 Modifier
@@ -231,12 +229,7 @@ private fun WeekChart(days: List<DayStats>) {
 private fun DayRow(day: DayStats, today: LocalDate, startHour: Int, onClick: () -> Unit) {
     val context = LocalContext.current
     val colors = LocalStatusColors.current
-    Surface(
-        onClick = onClick,
-        modifier = Modifier.fillMaxWidth(),
-        shape = MaterialTheme.shapes.medium,
-        color = MaterialTheme.colorScheme.surfaceContainerLow,
-    ) {
+    ThemedCard(Modifier.fillMaxWidth(), small = true, onClick = onClick) {
         Column(Modifier.padding(horizontal = 16.dp, vertical = 12.dp)) {
             Row(verticalAlignment = Alignment.CenterVertically) {
                 Text(

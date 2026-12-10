@@ -38,8 +38,9 @@ už jsou dlahy dole a kdy je potřeba je zase nasadit. Clubfoot Steps tohle poč
 - **Přehled pro lékaře** – PDF s denními časy nošení za 7–90 dní, které jde poslat nebo vytisknout. Export do tabulky CSV.
 - **Záloha a obnova** do souboru (třeba při výměně telefonu).
 - Pozastavení sledování (nemoc, sádra, dny bez dlah), nastavitelný začátek dne.
-- **50 motivů**: barvy (Les, Máta, Moře, Levandule, Malina, Tyrkys, Grafit…) a motivy s jemným obrázkem v pozadí
-  (ťapičky, srdíčka, hvězdičky, zvířátka, proužky…), každý ve světlé i tmavé verzi.
+- **50 motivů**, každý s vlastní tapetou podle názvu (les, moře s vlnami, bubliny, medvídci, srdíčka, hvězdná
+  obloha, kostičky…), s kartami, tlačítky a ikonkami ve tvaru podle motivu (lístky, vlnky, srdíčka, hlavičky
+  medvídků, plástve…) a s vlastním písmem; každý ve světlé i tmavé verzi.
 - 37 jazyků: čeština, angličtina a 35 dalších. Ty jsou přeložené strojově, opravy od rodilých mluvčích jsou vítané
   (viz [CONTRIBUTING.md](CONTRIBUTING.md)). Od Androidu 13 jde jazyk aplikace přepnout zvlášť v nastavení systému.
 
@@ -72,7 +73,8 @@ odinstalujte, nainstalujte ji z Google Play a v Nastavení zvolte **Obnovit ze z
 Aplikace **nemá oprávnění k internetu**, takže nemůže nic odeslat. Nemá reklamy, analytiku, sledovací
 nástroje ani účty. Zadané údaje (nepovinné jméno dítěte, časy nasazení a sundání, nastavení) jsou uložené
 jen v telefonu. Automatické zálohování Androidu do účtu Google má aplikace vypnuté, při výměně telefonu
-data přenesete zálohou do souboru. Podrobnosti: [zásady ochrany soukromí](https://garon92.github.io/clubfoot-steps/privacy.html).
+data přenesete zálohou do souboru. Písma motivů dodávají Služby Google Play; písmo, které v telefonu ještě
+není, si stáhnou samy (dozví se jen jeho název). Podrobnosti: [zásady ochrany soukromí](https://garon92.github.io/clubfoot-steps/privacy.html).
 
 ## Upozornění
 
@@ -110,6 +112,15 @@ Ladicí verze se instaluje vedle vydané (má příponu `.debug`) a obsahuje gen
 ```bash
 adb shell am broadcast -a app.clubfootsteps.debug.SEED_DEMO -p app.clubfootsteps.debug \
   --es name Ema --ei days 21 --ei goalHours 18 --ei offAgoMinutes 35
+adb shell am broadcast -a app.clubfootsteps.debug.SET_LOOK -p app.clubfootsteps.debug \
+  --es palette HEARTS --es theme DARK      # přepne motiv
+```
+
+Motivy jde prohlédnout i bez telefonu: test `ThemeShots` (Robolectric) je nakreslí do PNG v `app/build/themeShots`,
+jen s písmem počítače místo písem motivů:
+
+```bash
+./gradlew :app:testDebugUnitTest --tests '*ThemeShots*' -PthemeShots='HEARTS,OCEAN|today,history,settings|light,dark'
 ```
 
 Bez telefonu i bez emulátoru v počítači jde ladicí verzi vyzkoušet na GitHubu. Ručně spouštěný workflow
@@ -120,6 +131,9 @@ Bez telefonu i bez emulátoru v počítači jde ladicí verzi vyzkoušet na GitH
 gh workflow run screenshots.yml --ref main -f locale=cs
 gh run download <id běhu> -n screenshots
 ```
+
+Skript [`.github/scripts/themes.sh`](.github/scripts/themes.sh) (`-f script=.github/scripts/themes.sh`) takhle
+projde motivy se všemi jejich písmy, historii, nastavení a galerii motivů.
 
 ### Vydání APK
 
@@ -186,8 +200,9 @@ Ponseti method. No ads, no account, no internet permission. All data stays on th
   it shrinks down to a single row and can go on the lock screen (Pixel phones with Android 16, Samsung with
   Good Lock → LockStar; the app explains how).
 - A PDF report for the doctor, CSV export, backup and restore to a file.
-- 50 themes: plain colors (Forest, Mint, Ocean, Lavender, Raspberry, Turquoise, Graphite…) and ones with a quiet
-  picture in the background (little feet, hearts, stars, animals, stripes…), each in light and dark.
+- 50 themes, each with its own illustrated wallpaper (a forest, the sea with waves, bubbles, teddy bears, hearts,
+  a starry sky, gingham…), cards, buttons and icons shaped to match (leaves, waves, hearts, little bear heads,
+  honeycomb…) and its own font; each in light and dark.
 - 37 languages: Czech, English and 35 machine translations (corrections from native speakers are welcome).
 
 ### Installing the APK
@@ -204,7 +219,8 @@ APK (or the other way round). Before switching, choose Settings → **Back up da
 install it from Google Play and choose **Restore from backup** in Settings.
 
 **Privacy:** the app has no internet permission, no analytics, ads, trackers or accounts, and Android's
-cloud backup is turned off for it (move your data to a new phone with a backup file). See the
+cloud backup is turned off for it (move your data to a new phone with a backup file). The themes' fonts come
+from Google Play services, which download a font the phone doesn't have yet; all they learn is its name. See the
 [privacy policy](https://garon92.github.io/clubfoot-steps/privacy.html).
 
 **Not a medical device.** Always follow your orthopedist's instructions.

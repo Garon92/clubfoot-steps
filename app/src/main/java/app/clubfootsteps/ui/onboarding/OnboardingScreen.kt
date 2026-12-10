@@ -18,12 +18,14 @@ import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.statusBarsPadding
 import androidx.compose.foundation.layout.width
+import androidx.compose.foundation.layout.wrapContentHeight
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.foundation.text.KeyboardOptions
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.material3.Button
+import androidx.compose.material3.ButtonDefaults
 import androidx.compose.material3.Icon
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.OutlinedButton
@@ -51,7 +53,10 @@ import app.clubfootsteps.domain.BraceState
 import app.clubfootsteps.domain.DEFAULT_GOAL_MINUTES
 import app.clubfootsteps.domain.DayClock
 import app.clubfootsteps.ui.components.GoalPicker
+import app.clubfootsteps.ui.components.Tag
+import app.clubfootsteps.ui.components.ThemedCard
 import app.clubfootsteps.ui.components.TimePickerDialog
+import app.clubfootsteps.ui.theme.LocalLook
 import app.clubfootsteps.util.Format
 import java.time.Instant
 import java.time.LocalTime
@@ -73,26 +78,41 @@ fun OnboardingScreen(clock: DayClock, onFinish: (OnboardingResult) -> Unit) {
             .statusBarsPadding()
             .navigationBarsPadding()
             .imePadding()
-            .padding(horizontal = 24.dp),
+            .padding(horizontal = 16.dp),
     ) {
         if (step > 0) {
-            Text(
-                stringResource(R.string.onb_step, step, 2),
-                style = MaterialTheme.typography.labelLarge,
-                color = MaterialTheme.colorScheme.onSurfaceVariant,
-                modifier = Modifier.padding(top = 20.dp),
-            )
+            Tag(Modifier.padding(top = 16.dp)) {
+                Text(
+                    stringResource(R.string.onb_step, step, 2),
+                    style = MaterialTheme.typography.labelLarge,
+                    color = MaterialTheme.colorScheme.onSurfaceVariant,
+                )
+            }
         }
-        AnimatedContent(targetState = step, modifier = Modifier.weight(1f), label = "onboarding") { current ->
-            Column(
+        AnimatedContent(
+            targetState = step,
+            modifier = Modifier
+                .weight(1f)
+                .padding(top = 12.dp),
+            label = "onboarding",
+        ) { current ->
+            // On a card over the wallpaper, as tall as what is on it.
+            ThemedCard(
                 Modifier
-                    .fillMaxSize()
-                    .verticalScroll(rememberScrollState()),
+                    .fillMaxWidth()
+                    .wrapContentHeight(Alignment.Top),
             ) {
-                when (current) {
-                    0 -> Welcome()
-                    1 -> NameAndGoal(name, { name = it }, goal, { goal = it })
-                    else -> CurrentState(clock, state, { state = it }, since, { since = it })
+                Column(
+                    Modifier
+                        .fillMaxWidth()
+                        .verticalScroll(rememberScrollState())
+                        .padding(horizontal = 20.dp, vertical = 8.dp),
+                ) {
+                    when (current) {
+                        0 -> Welcome()
+                        1 -> NameAndGoal(name, { name = it }, goal, { goal = it })
+                        else -> CurrentState(clock, state, { state = it }, since, { since = it })
+                    }
                 }
             }
         }
@@ -103,7 +123,14 @@ fun OnboardingScreen(clock: DayClock, onFinish: (OnboardingResult) -> Unit) {
             verticalAlignment = Alignment.CenterVertically,
         ) {
             if (step > 0) {
-                TextButton(onClick = { step-- }) { Text(stringResource(R.string.action_back)) }
+                TextButton(
+                    onClick = { step-- },
+                    shape = LocalLook.current.corners.tag,
+                    colors = ButtonDefaults.textButtonColors(
+                        containerColor = MaterialTheme.colorScheme.secondaryContainer,
+                        contentColor = MaterialTheme.colorScheme.onSecondaryContainer,
+                    ),
+                ) { Text(stringResource(R.string.action_back)) }
             }
             Spacer(Modifier.weight(1f))
             val last = step == 2
@@ -117,7 +144,7 @@ fun OnboardingScreen(clock: DayClock, onFinish: (OnboardingResult) -> Unit) {
                     }
                 },
                 enabled = !last || state != null,
-                shape = RoundedCornerShape(28.dp),
+                shape = LocalLook.current.corners.tag,
                 modifier = Modifier.height(56.dp),
             ) {
                 Text(
@@ -141,7 +168,7 @@ private fun Welcome() {
     Column(
         Modifier
             .fillMaxWidth()
-            .padding(top = 48.dp),
+            .padding(top = 32.dp, bottom = 16.dp),
         horizontalAlignment = Alignment.CenterHorizontally,
     ) {
         Box(

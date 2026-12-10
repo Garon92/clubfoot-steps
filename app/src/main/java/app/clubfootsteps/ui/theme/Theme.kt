@@ -1,14 +1,11 @@
 package app.clubfootsteps.ui.theme
 
 import android.app.Activity
-import androidx.compose.foundation.background
 import androidx.compose.foundation.isSystemInDarkTheme
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.BoxScope
 import androidx.compose.foundation.layout.Spacer
-import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material3.MaterialTheme
-import androidx.compose.material3.Shapes
 import androidx.compose.material3.Typography
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.CompositionLocalProvider
@@ -22,7 +19,6 @@ import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.graphicsLayer
 import androidx.compose.ui.platform.LocalView
 import androidx.compose.ui.text.font.FontWeight
-import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import androidx.core.view.WindowCompat
 import app.clubfootsteps.data.ColorPalette
@@ -70,12 +66,6 @@ val AppTypography = BaseTypography.copy(
     labelLarge = BaseTypography.labelLarge.copy(fontWeight = FontWeight.SemiBold, fontSize = 16.sp),
 )
 
-private val AppShapes = Shapes(
-    small = RoundedCornerShape(12.dp),
-    medium = RoundedCornerShape(20.dp),
-    large = RoundedCornerShape(28.dp),
-)
-
 val LocalStatusColors = staticCompositionLocalOf { statusColorsOf(ColorPalette.FOREST, dark = false) }
 
 /** Whether the app shows its dark colours, from the theme setting or the system. */
@@ -85,8 +75,8 @@ val LocalDarkTheme = staticCompositionLocalOf { false }
 val LocalPalette = staticCompositionLocalOf { ColorPalette.FOREST }
 
 /**
- * The screen's background: the palette's background colour and, in palettes with a picture, the picture,
- * drawn [scale] times its normal size (previews draw it smaller). Content goes on top.
+ * The screen's background: the theme's wallpaper, drawn [scale] times its normal size (previews draw it
+ * smaller). Content goes on top.
  */
 @Composable
 fun ThemedBackground(
@@ -95,18 +85,15 @@ fun ThemedBackground(
     scale: Float = 1f,
     content: @Composable BoxScope.() -> Unit = {},
 ) {
-    val backdrop = backdropOf(palette, LocalDarkTheme.current)
-    Box(modifier.background(backdrop.color)) {
-        val pattern = backdrop.pattern
-        if (pattern != null) {
-            // In a layer of its own, so a ticking countdown on top doesn't redraw the picture.
-            Spacer(
-                Modifier
-                    .matchParentSize()
-                    .graphicsLayer()
-                    .drawBehind { drawPattern(pattern, backdrop.inks, backdrop.color, scale) },
-            )
-        }
+    val dark = LocalDarkTheme.current
+    Box(modifier) {
+        // In a layer of its own, so a ticking countdown on top doesn't redraw the picture.
+        Spacer(
+            Modifier
+                .matchParentSize()
+                .graphicsLayer()
+                .drawBehind { drawWallpaper(palette, dark, scale) },
+        )
         content()
     }
 }
@@ -127,22 +114,26 @@ fun ClubfootTheme(
         SideEffect {
             val window = (view.context as? Activity)?.window ?: return@SideEffect
             WindowCompat.getInsetsController(window, view).apply {
-                isAppearanceLightStatusBars = !dark
+                isAppearanceLightStatusBars = !dark && !palette.darkWallpaper
                 isAppearanceLightNavigationBars = !dark
             }
         }
     }
     val colorScheme = remember(palette, dark) { colorSchemeOf(palette, dark) }
     val statusColors = remember(palette, dark) { statusColorsOf(palette, dark) }
+    val look = lookOf(palette)
+    val typography = remember(look) { typographyOf(look, AppTypography) }
+    val shapes = remember(look) { materialShapesOf(look.corners) }
     CompositionLocalProvider(
         LocalStatusColors provides statusColors,
         LocalDarkTheme provides dark,
         LocalPalette provides palette,
+        LocalLook provides look,
     ) {
         MaterialTheme(
             colorScheme = colorScheme,
-            typography = AppTypography,
-            shapes = AppShapes,
+            typography = typography,
+            shapes = shapes,
             content = content,
         )
     }

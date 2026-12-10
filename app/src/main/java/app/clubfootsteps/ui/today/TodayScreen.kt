@@ -3,6 +3,7 @@ package app.clubfootsteps.ui.today
 import android.text.format.DateFormat
 import androidx.annotation.StringRes
 import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.BoxWithConstraints
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.PaddingValues
@@ -17,7 +18,6 @@ import androidx.compose.foundation.layout.statusBarsPadding
 import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.layout.widthIn
 import androidx.compose.foundation.rememberScrollState
-import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.material3.AlertDialog
 import androidx.compose.material3.Button
@@ -27,12 +27,14 @@ import androidx.compose.material3.DropdownMenuItem
 import androidx.compose.material3.HorizontalDivider
 import androidx.compose.material3.Icon
 import androidx.compose.material3.IconButton
+import androidx.compose.material3.IconButtonDefaults
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.OutlinedButton
 import androidx.compose.material3.Surface
 import androidx.compose.material3.Text
 import androidx.compose.material3.TextButton
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.CompositionLocalProvider
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
@@ -42,11 +44,18 @@ import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.platform.LocalDensity
+import androidx.compose.ui.platform.LocalLayoutDirection
 import androidx.compose.ui.platform.LocalResources
 import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.res.stringResource
+import androidx.compose.ui.semantics.clearAndSetSemantics
+import androidx.compose.ui.semantics.text
+import androidx.compose.ui.text.AnnotatedString
 import androidx.compose.ui.text.rememberTextMeasurer
 import androidx.compose.ui.text.style.TextAlign
+import androidx.compose.ui.text.style.TextOverflow
+import androidx.compose.ui.unit.LayoutDirection
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import app.clubfootsteps.R
@@ -61,9 +70,16 @@ import app.clubfootsteps.ui.components.ProgressRing
 import app.clubfootsteps.ui.components.Stat
 import app.clubfootsteps.ui.components.StatTileRow
 import app.clubfootsteps.ui.components.StatusDot
+import app.clubfootsteps.ui.components.Tag
+import app.clubfootsteps.ui.components.ThemedCard
 import app.clubfootsteps.ui.components.TimePickerDialog
+import app.clubfootsteps.ui.components.cardColor
 import app.clubfootsteps.ui.components.durationText
+import app.clubfootsteps.ui.components.edgeColor
+import app.clubfootsteps.ui.components.plate
+import app.clubfootsteps.ui.theme.LocalLook
 import app.clubfootsteps.ui.theme.LocalStatusColors
+import app.clubfootsteps.ui.theme.plateFactor
 import app.clubfootsteps.util.Format
 import java.time.Instant
 import java.time.LocalTime
@@ -96,15 +112,35 @@ fun TodayScreen(
         StatusPill(status)
         Spacer(Modifier.height(20.dp))
         BoxWithConstraints(Modifier.fillMaxWidth(), contentAlignment = Alignment.Center) {
-            val ringSize = (maxWidth * 0.8f).coerceAtMost(300.dp)
-            RingWithCountdown(status, Modifier.size(ringSize))
+            // The ring sits on the theme's plate (a flower, the sun, a cookie), drawn bigger than the ring
+            // so the ring fits inside it; the plate may reach a little past the screen's margins.
+            val look = LocalLook.current
+            val factor = look.plateFactor
+            val ringSize = minOf(maxWidth * 0.8f, 300.dp, (maxWidth + 24.dp) / factor)
+            val overhang = ringSize * (factor - 1f) / 2
+            RingWithCountdown(
+                status,
+                Modifier
+                    .padding(vertical = (overhang - 8.dp).coerceAtLeast(0.dp))
+                    .size(ringSize)
+                    .plate(look.plate, factor, cardColor(), edgeColor()),
+            )
         }
         Spacer(Modifier.height(20.dp))
         TodayTiles(status)
         Spacer(Modifier.height(20.dp))
         MainButtons(status, onSwitch)
         if (status.state != BraceState.PAUSED && status.since != null) {
-            TextButton(onClick = { showForgot = true }) {
+            Spacer(Modifier.height(10.dp))
+            TextButton(
+                onClick = { showForgot = true },
+                shape = LocalLook.current.corners.tag,
+                colors = ButtonDefaults.textButtonColors(
+                    containerColor = MaterialTheme.colorScheme.secondaryContainer,
+                    contentColor = MaterialTheme.colorScheme.onSecondaryContainer,
+                ),
+                contentPadding = PaddingValues(horizontal = 18.dp, vertical = 8.dp),
+            ) {
                 Text(stringResource(R.string.action_forgot))
             }
         }
@@ -142,19 +178,28 @@ private fun Header(
             .padding(top = 12.dp),
         verticalAlignment = Alignment.CenterVertically,
     ) {
-        Column(Modifier.weight(1f)) {
-            Text(
-                text = childName.ifBlank { stringResource(R.string.app_name) },
-                style = MaterialTheme.typography.headlineSmall,
-                maxLines = 1,
-            )
-            Text(
-                text = stringResource(R.string.today_goal_chip, durationText(goalMinutes * MINUTE_MS)),
-                style = MaterialTheme.typography.bodyMedium,
-                color = MaterialTheme.colorScheme.onSurfaceVariant,
-            )
+        Box(Modifier.weight(1f)) {
+            Tag(padding = 18.dp) {
+                Column {
+                    Text(
+                        text = childName.ifBlank { stringResource(R.string.app_name) },
+                        style = MaterialTheme.typography.headlineSmall,
+                        maxLines = 1,
+                        overflow = TextOverflow.Ellipsis,
+                    )
+                    Text(
+                        text = stringResource(R.string.today_goal_chip, durationText(goalMinutes * MINUTE_MS)),
+                        style = MaterialTheme.typography.bodyMedium,
+                        color = MaterialTheme.colorScheme.onSurfaceVariant,
+                    )
+                }
+            }
         }
-        IconButton(onClick = { menu = true }) {
+        Spacer(Modifier.width(8.dp))
+        IconButton(
+            onClick = { menu = true },
+            colors = IconButtonDefaults.iconButtonColors(containerColor = cardColor()),
+        ) {
             Icon(painterResource(R.drawable.ic_more), contentDescription = stringResource(R.string.action_more))
             DropdownMenu(expanded = menu, onDismissRequest = { menu = false }) {
                 DropdownMenuItem(
@@ -191,7 +236,7 @@ private fun StatusPill(status: LiveStatus) {
             (since?.let { stringResource(R.string.state_off_since, it) } ?: stringResource(R.string.brace_state_off))
         BraceState.PAUSED -> colors.pausedContainer to stringResource(R.string.state_paused)
     }
-    Surface(shape = RoundedCornerShape(50), color = container) {
+    Surface(shape = LocalLook.current.corners.tag, color = container) {
         Row(
             Modifier.padding(horizontal = 16.dp, vertical = 8.dp),
             verticalAlignment = Alignment.CenterVertically,
@@ -281,7 +326,8 @@ private fun RingWithCountdown(status: LiveStatus, modifier: Modifier) {
 /**
  * The big countdown. Its size comes from the value's shape ("0:00:00") written with the widest digit of
  * the app's language, so Persian or Bengali digits fit the ring as well, and the size does not change
- * with every second.
+ * with every second. Each digit gets a cell as wide as the widest one: the theme's font may not have digits
+ * of one width, and the countdown would jiggle every second.
  */
 @Composable
 private fun CountdownText(value: String, color: Color) {
@@ -292,17 +338,32 @@ private fun CountdownText(value: String, color: Color) {
     }
     val locale = Format.locale(LocalContext.current)
     val measurer = rememberTextMeasurer()
+    val density = LocalDensity.current
     val shape = value.map { if (it.isDigit()) '0' else it }.joinToString("")
     BoxWithConstraints {
         val width = constraints.maxWidth
         val bounded = constraints.hasBoundedWidth
-        val fontSize = remember(shape, style, locale, width) {
-            val widest = (0..9).maxOf { digit ->
-                measurer.measure(shape.replace("0", String.format(locale, "%d", digit)), style).size.width
-            }
-            if (bounded && widest > width) style.fontSize * (width / widest.toFloat()) else style.fontSize
+        val (sized, cell) = remember(shape, style, locale, width) {
+            val digits = (0..9).map { String.format(locale, "%d", it) }
+            val widest = digits.maxOf { digit -> measurer.measure(shape.replace("0", digit), style).size.width }
+            val fontSize = if (bounded && widest > width) style.fontSize * (width / widest.toFloat()) else style.fontSize
+            val sized = style.copy(fontSize = fontSize)
+            sized to with(density) { digits.maxOf { measurer.measure(it, sized).size.width }.toDp() }
         }
-        Text(value, style = style.copy(fontSize = fontSize), color = color, maxLines = 1, softWrap = false)
+        // Digits run left to right in every language.
+        CompositionLocalProvider(LocalLayoutDirection provides LayoutDirection.Ltr) {
+            Row(Modifier.clearAndSetSemantics { text = AnnotatedString(value) }) {
+                for (char in value) {
+                    if (char.isDigit()) {
+                        Box(Modifier.width(cell), contentAlignment = Alignment.Center) {
+                            Text(char.toString(), style = sized, color = color, maxLines = 1, softWrap = false)
+                        }
+                    } else {
+                        Text(char.toString(), style = sized, color = color, maxLines = 1, softWrap = false)
+                    }
+                }
+            }
+        }
     }
 }
 
@@ -333,7 +394,7 @@ private fun TodayTiles(status: LiveStatus) {
 @Composable
 private fun MainButtons(status: LiveStatus, onSwitch: (BraceState) -> Unit) {
     val colors = LocalStatusColors.current
-    val shape = RoundedCornerShape(32.dp)
+    val shape = LocalLook.current.corners.tag
     val modifier = Modifier
         .fillMaxWidth()
         .height(64.dp)
@@ -370,13 +431,8 @@ private fun MainButtons(status: LiveStatus, onSwitch: (BraceState) -> Unit) {
 
 @Composable
 private fun TodayCard(status: LiveStatus, startHour: Int, onOpen: () -> Unit) {
-    Surface(
-        onClick = onOpen,
-        modifier = Modifier.fillMaxWidth(),
-        shape = MaterialTheme.shapes.large,
-        color = MaterialTheme.colorScheme.surfaceContainerLow,
-    ) {
-        Column(Modifier.padding(16.dp)) {
+    ThemedCard(Modifier.fillMaxWidth(), onClick = onOpen) {
+        Column(Modifier.padding(horizontal = 18.dp, vertical = 16.dp)) {
             Row(verticalAlignment = Alignment.CenterVertically) {
                 Text(
                     stringResource(R.string.today_card_title),

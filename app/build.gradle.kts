@@ -43,7 +43,7 @@ android {
         minSdk = 26
         targetSdk = 36
         versionCode = commitCount
-        versionName = "1.3.1"
+        versionName = "1.4.0"
     }
 
     signingConfigs {
@@ -88,6 +88,24 @@ android {
     androidResources {
         generateLocaleConfig = true
     }
+
+    testOptions {
+        unitTests {
+            isIncludeAndroidResources = true
+            // ThemeShots draws every theme into PNG files under app/build/themeShots (Robolectric, slow):
+            //   ./gradlew :app:testDebugUnitTest --tests '*ThemeShots*' -PthemeShots='[themes]|[screens]|[modes]'
+            // e.g. -PthemeShots='HEARTS,OCEAN|today,history,settings,day,gallery|light,dark'; empty means all themes,
+            // the Today screen, light and dark. Fonts are the phone's own here: Google's are only on a device.
+            val themeShots = providers.gradleProperty("themeShots")
+            all { test ->
+                if (themeShots.isPresent) {
+                    test.systemProperty("themeShots", themeShots.get())
+                } else {
+                    test.exclude("**/ThemeShots*")
+                }
+            }
+        }
+    }
 }
 
 dependencies {
@@ -99,7 +117,13 @@ dependencies {
     implementation(libs.androidx.compose.ui.graphics)
     implementation(libs.androidx.compose.ui.tooling.preview)
     implementation(libs.androidx.compose.material3)
+    implementation(libs.androidx.compose.ui.text.google.fonts)
     debugImplementation(libs.androidx.compose.ui.tooling)
+    debugImplementation(libs.androidx.compose.ui.test.manifest)
 
     testImplementation(libs.junit)
+    testImplementation(platform(libs.androidx.compose.bom))
+    testImplementation(libs.androidx.compose.ui.test.junit4)
+    testImplementation(libs.androidx.test.core)
+    testImplementation(libs.robolectric)
 }

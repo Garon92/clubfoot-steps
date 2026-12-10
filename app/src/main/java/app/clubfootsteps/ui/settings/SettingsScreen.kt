@@ -32,7 +32,6 @@ import androidx.compose.material3.ListItemDefaults
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.OutlinedTextField
 import androidx.compose.material3.RadioButton
-import androidx.compose.material3.Surface
 import androidx.compose.material3.Switch
 import androidx.compose.material3.Text
 import androidx.compose.material3.TextButton
@@ -45,6 +44,7 @@ import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.platform.LocalResources
 import androidx.compose.ui.res.painterResource
@@ -66,8 +66,13 @@ import app.clubfootsteps.report.Exports
 import app.clubfootsteps.system.Alarms
 import app.clubfootsteps.system.Notifications
 import app.clubfootsteps.tile.BraceTileService
+import app.clubfootsteps.ui.components.ActionTag
 import app.clubfootsteps.ui.components.GoalPicker
+import app.clubfootsteps.ui.components.IconBadge
+import app.clubfootsteps.ui.components.Note
+import app.clubfootsteps.ui.components.ScreenTitle
 import app.clubfootsteps.ui.components.SectionTitle
+import app.clubfootsteps.ui.components.ThemedCard
 import app.clubfootsteps.ui.components.durationText
 import app.clubfootsteps.ui.theme.specOf
 import app.clubfootsteps.widget.BraceWidget
@@ -132,13 +137,7 @@ fun SettingsScreen(
             .windowInsetsPadding(WindowInsets.statusBars),
         contentPadding = PaddingValues(start = 16.dp, end = 16.dp, bottom = 24.dp),
     ) {
-        item {
-            Text(
-                stringResource(R.string.settings_title),
-                style = MaterialTheme.typography.headlineSmall,
-                modifier = Modifier.padding(start = 4.dp, top = 20.dp, bottom = 4.dp),
-            )
-        }
+        item { ScreenTitle(stringResource(R.string.settings_title), Modifier.padding(top = 12.dp, bottom = 4.dp)) }
 
         item {
             SectionTitle(stringResource(R.string.settings_child))
@@ -169,7 +168,7 @@ fun SettingsScreen(
                         R.drawable.ic_warning,
                         stringResource(R.string.settings_notifications_off),
                         stringResource(R.string.settings_notifications_off_desc),
-                        trailing = { Text(stringResource(R.string.settings_allow), color = MaterialTheme.colorScheme.primary) },
+                        trailing = { ActionTag(stringResource(R.string.settings_allow)) },
                     ) {
                         if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.TIRAMISU) {
                             notificationPermission.launch(Manifest.permission.POST_NOTIFICATIONS)
@@ -187,7 +186,7 @@ fun SettingsScreen(
                         R.drawable.ic_alarm,
                         stringResource(R.string.settings_exact),
                         stringResource(R.string.settings_exact_desc),
-                        trailing = { Text(stringResource(R.string.settings_allow), color = MaterialTheme.colorScheme.primary) },
+                        trailing = { ActionTag(stringResource(R.string.settings_allow)) },
                     ) {
                         runCatching {
                             context.startActivity(
@@ -265,12 +264,7 @@ fun SettingsScreen(
 
         item {
             SectionTitle(stringResource(R.string.settings_data))
-            Text(
-                stringResource(R.string.settings_data_desc),
-                style = MaterialTheme.typography.bodySmall,
-                color = MaterialTheme.colorScheme.onSurfaceVariant,
-                modifier = Modifier.padding(start = 4.dp, bottom = 8.dp),
-            )
+            Note(stringResource(R.string.settings_data_desc), Modifier.padding(bottom = 8.dp))
             Group {
                 SettingRow(R.drawable.ic_download, stringResource(R.string.settings_backup), stringResource(R.string.settings_backup_desc)) {
                     backupLauncher.launch("clubfoot-steps-backup-${LocalDate.now()}.json")
@@ -299,12 +293,7 @@ fun SettingsScreen(
                     AppLinks.open(context, AppLinks.PRIVACY)
                 }
             }
-            Text(
-                stringResource(R.string.settings_disclaimer),
-                style = MaterialTheme.typography.bodySmall,
-                color = MaterialTheme.colorScheme.onSurfaceVariant,
-                modifier = Modifier.padding(start = 4.dp, top = 16.dp, end = 4.dp),
-            )
+            Note(stringResource(R.string.settings_disclaimer), Modifier.padding(top = 16.dp))
         }
     }
 
@@ -402,12 +391,9 @@ private fun themeLabel(mode: ThemeMode) = when (mode) {
 
 @Composable
 private fun Group(content: @Composable () -> Unit) {
-    Surface(
-        shape = MaterialTheme.shapes.large,
-        color = MaterialTheme.colorScheme.surfaceContainerLow,
-        modifier = Modifier.fillMaxWidth(),
-    ) {
-        Column { content() }
+    ThemedCard(Modifier.fillMaxWidth()) {
+        // Wavy, bumpy and stitched edges need a little room around the rows.
+        Column(Modifier.padding(vertical = 6.dp)) { content() }
     }
 }
 
@@ -421,9 +407,9 @@ private fun SettingRow(
 ) {
     ListItem(
         supportingContent = subtitle?.let { { Text(it) } },
-        leadingContent = { Icon(painterResource(icon), contentDescription = null, modifier = Modifier.size(24.dp)) },
+        leadingContent = { IconBadge(icon) },
         trailingContent = trailing,
-        colors = ListItemDefaults.colors(containerColor = MaterialTheme.colorScheme.surfaceContainerLow),
+        colors = ListItemDefaults.colors(containerColor = Color.Transparent),
         modifier = Modifier
             .clickable(onClick = onClick)
             .heightIn(min = 56.dp),
@@ -434,9 +420,9 @@ private fun SettingRow(
 private fun SwitchRow(icon: Int, title: String, subtitle: String?, checked: Boolean, onChange: (Boolean) -> Unit) {
     ListItem(
         supportingContent = subtitle?.let { { Text(it) } },
-        leadingContent = { Icon(painterResource(icon), contentDescription = null, modifier = Modifier.size(24.dp)) },
+        leadingContent = { IconBadge(icon) },
         trailingContent = { Switch(checked = checked, onCheckedChange = null) },
-        colors = ListItemDefaults.colors(containerColor = MaterialTheme.colorScheme.surfaceContainerLow),
+        colors = ListItemDefaults.colors(containerColor = Color.Transparent),
         modifier = Modifier.selectable(selected = checked, role = Role.Switch, onClick = { onChange(!checked) }),
     ) { Text(title) }
 }

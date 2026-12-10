@@ -31,7 +31,6 @@ import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.OutlinedButton
 import androidx.compose.material3.RadioButton
 import androidx.compose.material3.Scaffold
-import androidx.compose.material3.Surface
 import androidx.compose.material3.Switch
 import androidx.compose.material3.Text
 import androidx.compose.material3.TextButton
@@ -46,8 +45,8 @@ import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
-import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.draw.clip
+import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.platform.LocalResources
 import androidx.compose.ui.res.painterResource
@@ -64,10 +63,14 @@ import app.clubfootsteps.domain.MINUTE_MS
 import app.clubfootsteps.domain.Timeline
 import app.clubfootsteps.ui.components.DayTimelineBar
 import app.clubfootsteps.ui.components.Legend
+import app.clubfootsteps.ui.components.Note
 import app.clubfootsteps.ui.components.SectionTitle
 import app.clubfootsteps.ui.components.StatusDot
+import app.clubfootsteps.ui.components.ThemedCard
 import app.clubfootsteps.ui.components.TimePickerDialog
+import app.clubfootsteps.ui.components.cardAlpha
 import app.clubfootsteps.ui.components.durationText
+import app.clubfootsteps.ui.theme.LocalDarkTheme
 import app.clubfootsteps.ui.theme.LocalStatusColors
 import app.clubfootsteps.util.Format
 import java.time.Instant
@@ -101,7 +104,7 @@ fun DayDetailScreen(
                         Icon(painterResource(R.drawable.ic_back), contentDescription = stringResource(R.string.action_back))
                     }
                 },
-                colors = TopAppBarDefaults.topAppBarColors(containerColor = Color.Transparent),
+                colors = TopAppBarDefaults.topAppBarColors(containerColor = MaterialTheme.colorScheme.surfaceContainer.copy(alpha = 0.94f)),
             )
         },
         floatingActionButton = {
@@ -125,12 +128,7 @@ fun DayDetailScreen(
             item { DaySummary(day, clock.startHour) }
             item {
                 SectionTitle(stringResource(R.string.day_changes))
-                Text(
-                    stringResource(R.string.day_edit_hint),
-                    style = MaterialTheme.typography.bodySmall,
-                    color = MaterialTheme.colorScheme.onSurfaceVariant,
-                    modifier = Modifier.padding(start = 4.dp, bottom = 8.dp),
-                )
+                Note(stringResource(R.string.day_edit_hint), Modifier.padding(bottom = 8.dp))
             }
             if (stateAtStart != BraceState.PAUSED) {
                 item {
@@ -197,12 +195,8 @@ fun DayDetailScreen(
 @Composable
 private fun DaySummary(day: DayStats, startHour: Int) {
     val colors = LocalStatusColors.current
-    Surface(
-        modifier = Modifier.fillMaxWidth(),
-        shape = MaterialTheme.shapes.large,
-        color = MaterialTheme.colorScheme.surfaceContainerLow,
-    ) {
-        Column(Modifier.padding(16.dp)) {
+    ThemedCard(Modifier.padding(top = 8.dp).fillMaxWidth()) {
+        Column(Modifier.padding(horizontal = 18.dp, vertical = 16.dp)) {
             Text(
                 stringResource(R.string.day_worn_of_goal, durationText(day.wornMs), durationText(day.adjustedGoalMs)),
                 style = MaterialTheme.typography.titleLarge,
@@ -255,9 +249,9 @@ private fun ChangeRow(time: String, title: String, state: BraceState, onClick: (
         .fillMaxWidth()
         .padding(bottom = 8.dp)
     if (onClick != null) {
-        Surface(onClick = onClick, modifier = modifier, shape = MaterialTheme.shapes.medium, color = MaterialTheme.colorScheme.surfaceContainerLow) { content() }
+        ThemedCard(modifier, small = true, onClick = onClick) { content() }
     } else {
-        Surface(modifier = modifier, shape = MaterialTheme.shapes.medium, color = MaterialTheme.colorScheme.surfaceContainer) { content() }
+        ThemedCard(modifier, small = true, color = MaterialTheme.colorScheme.surfaceContainer.copy(alpha = cardAlpha(LocalDarkTheme.current))) { content() }
     }
 }
 

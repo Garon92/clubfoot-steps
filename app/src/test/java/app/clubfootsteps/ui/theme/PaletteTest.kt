@@ -1,12 +1,15 @@
 package app.clubfootsteps.ui.theme
 
 import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.compositeOver
 import androidx.compose.ui.graphics.toArgb
 import app.clubfootsteps.data.ColorPalette
+import app.clubfootsteps.ui.components.cardAlpha
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertTrue
 import org.junit.Test
 import kotlin.math.pow
+
 
 class PaletteTest {
 
@@ -26,12 +29,44 @@ class PaletteTest {
                 check("secondary text on cards", scheme.onSurfaceVariant, scheme.surfaceContainerHigh, 4.5)
                 check("button label", scheme.onPrimary, scheme.primary, 4.5)
                 check("link", scheme.primary, scheme.background, 4.5)
-                check("tonal button label", scheme.onPrimaryContainer, scheme.primaryContainer, 4.5)
+                check("tonal button label, section title", scheme.onPrimaryContainer, scheme.primaryContainer, 4.5)
+                check("secondary tonal button label, icon on a badge", scheme.onSecondaryContainer, scheme.secondaryContainer, 4.5)
+                check("unselected icon in the bar", scheme.onSurfaceVariant, scheme.surfaceContainer, 4.5)
                 check("braces on chip", status.onContent, status.onContainer, 4.5)
                 check("braces off chip", status.offContent, status.offContainer, 4.5)
                 check("widget button label", Color.White, tonesOf(palette, dark).widgetButton, 3.0)
             }
         }
+    }
+
+    @Test
+    fun textStaysReadableOnCardsOverTheWallpaper() {
+        // Cards, tags and plates let a little of the wallpaper through. By day the wallpapers are no darker
+        // than this grey (the eyes of the animals, the darkest fruit), but the night sky is dark all day; at
+        // night, they may be anything from black to white.
+        val darkestByDay = oklch(0.3, 0.0, 0.0)
+        val failures = mutableListOf<String>()
+        for (palette in ColorPalette.entries) {
+            for (dark in listOf(false, true)) {
+                val scheme = colorSchemeOf(palette, dark)
+                val darkest = if (dark || palette.darkWallpaper) "black" to Color.Black else "the darkest grey" to darkestByDay
+                for ((name, under) in listOf(darkest, "white" to Color.White)) {
+                    val card = scheme.surfaceContainerLow.copy(alpha = cardAlpha(dark)).compositeOver(under)
+                    for ((what, text) in listOf("text" to scheme.onSurface, "secondary text" to scheme.onSurfaceVariant)) {
+                        val ratio = contrast(text, card)
+                        if (ratio < 4.5) failures += "$palette ${if (dark) "dark" else "light"} over $name, $what: %.2f".format(ratio)
+                    }
+                }
+            }
+        }
+        assertTrue("Contrast below 4.5:\n" + failures.joinToString("\n"), failures.isEmpty())
+    }
+
+    @Test
+    fun everyThemeHasItsLookAndEveryGroupItsThemes() {
+        val groups = ColorPalette.entries.groupBy { lookOf(it).group }
+        for (group in ThemeGroup.entries) assertTrue("$group has no theme", groups[group].orEmpty().isNotEmpty())
+        for (palette in ColorPalette.entries) assertTrue("$palette: plate", lookOf(palette).plateFactor in 1.0f..1.6f)
     }
 
     @Test
@@ -55,30 +90,6 @@ class PaletteTest {
     }
 
     @Test
-    fun textStaysReadableOverThePictures() {
-        for (palette in ColorPalette.entries.filter { it.hasPicture }) {
-            for (dark in listOf(false, true)) {
-                val scheme = colorSchemeOf(palette, dark)
-                val backdrop = backdropOf(palette, dark)
-                assertEquals(scheme.background, backdrop.color)
-                assertTrue("$palette has no inks", backdrop.inks.isNotEmpty())
-                for (ink in backdrop.inks) {
-                    val where = "$palette ${if (dark) "dark" else "light"}, ink $ink"
-                    fun check(what: String, text: Color, minimum: Double) {
-                        val ratio = contrast(text, ink)
-                        assertTrue("$where, $what: contrast %.2f is below $minimum".format(ratio), ratio >= minimum)
-                    }
-                    check("text", scheme.onBackground, 7.0)
-                    check("secondary text", scheme.onSurfaceVariant, 4.5)
-                    check("link", scheme.primary, 4.5)
-                    // Still a picture: the ink differs from the background.
-                    assertTrue("$where is the background", contrast(ink, backdrop.color) > 1.04)
-                }
-            }
-        }
-    }
-
-    @Test
     fun bracesOnNeverLooksLikeABreakOrOverTheLimit() {
         // The orange of a break is at about 65° and the red of over the limit at about 30°.
         for (palette in ColorPalette.entries.filter { it != ColorPalette.GRAPHITE }) {
@@ -93,10 +104,6 @@ class PaletteTest {
     fun fiftyThemesEachWithItsOwnName() {
         assertEquals(50, ColorPalette.entries.size)
         assertEquals(50, ColorPalette.entries.map { specOf(it).name }.toSet().size)
-        assertEquals(ColorPalette.LITTLE_FEET, ColorPalette.entries.first { it.hasPicture })
-        // Plain colours first, then the ones with a picture, as the gallery shows them.
-        val firstPicture = ColorPalette.entries.indexOfFirst { it.hasPicture }
-        assertTrue(ColorPalette.entries.drop(firstPicture).all { it.hasPicture })
     }
 
     /** WCAG 2 contrast ratio. */

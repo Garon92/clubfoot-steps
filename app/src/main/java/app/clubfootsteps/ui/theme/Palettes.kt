@@ -3,7 +3,6 @@ package app.clubfootsteps.ui.theme
 import androidx.compose.material3.ColorScheme
 import androidx.compose.material3.darkColorScheme
 import androidx.compose.material3.lightColorScheme
-import androidx.compose.runtime.Immutable
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.luminance
 import app.clubfootsteps.data.ColorPalette
@@ -72,9 +71,9 @@ private fun derive(spec: PaletteSpec, dark: Boolean): Tones {
     val f = if (dark) ForestDark else ForestLight
     fun brand(color: Color) = recolor(color, spec.hue, spec.chroma)
     fun neutral(color: Color) = recolor(color, spec.tintHue, spec.tint)
-    // Over a light picture, links and headings need a little more contrast than over a plain background,
-    // so the palette's own colour is a shade darker there; the picture's inks can then be stronger.
-    fun deeper(color: Color) = if (spec.pattern != null && !dark) recolor(color, spec.hue, spec.chroma, lighter = -0.035) else brand(color)
+    // Links and headings sit on see-through cards over the wallpaper, so by day the palette's own colour is
+    // a shade darker than Forest's to keep their contrast.
+    fun deeper(color: Color) = if (!dark) recolor(color, spec.hue, spec.chroma, lighter = -0.035) else brand(color)
     return Tones(
         primary = deeper(f.primary),
         onPrimary = brand(f.onPrimary),
@@ -127,39 +126,6 @@ private fun secondariesOf(palette: ColorPalette, dark: Boolean): Secondaries {
     val hue = spec.accentHue ?: return forest
     fun accent(color: Color) = recolor(color, hue, spec.accentChroma)
     return Secondaries(accent(forest.secondary), accent(forest.onSecondary), accent(forest.container), accent(forest.onContainer))
-}
-
-/** The screen background: the palette's colour and, in palettes with a picture, its pattern and inks. */
-@Immutable
-internal class Backdrop(val color: Color, val pattern: Pattern?, val inks: List<Color>)
-
-private val backdrops = ConcurrentHashMap<Pair<ColorPalette, Boolean>, Backdrop>()
-
-internal fun backdropOf(palette: ColorPalette, dark: Boolean): Backdrop = backdrops.getOrPut(palette to dark) {
-    val tones = tonesOf(palette, dark)
-    val pattern = specOf(palette).pattern
-    Backdrop(tones.background, pattern, pattern?.inks?.map { inkColor(it, tones, dark) }.orEmpty())
-}
-
-/**
- * An ink as far from the background as text over it allows: secondary text and links keep 4.5:1 and
- * body text 7:1, as on the plain background. Inks are a little darker than the background in light
- * palettes and lighter in dark ones.
- */
-private fun inkColor(ink: Ink, tones: Tones, dark: Boolean): Color {
-    val background = tones.background.toOklch().l
-    fun readable(color: Color) = contrast(tones.onSurfaceVariant, color) >= 4.6 &&
-        contrast(tones.primary, color) >= 4.6 &&
-        contrast(tones.onBackground, color) >= 7.2
-    var lightness = if (dark) background + 0.08 else background - 0.065
-    // Dark colours look stronger than light ones of the same chroma: a little less keeps them calm.
-    val chroma = if (dark) ink.chroma * 0.75 else ink.chroma
-    while (true) {
-        val color = Oklch(lightness, chroma, ink.hue).toColor()
-        val closest = if (dark) lightness <= background + 0.01 else lightness >= background - 0.01
-        if (readable(color) || closest) return color
-        lightness += if (dark) -0.005 else 0.005
-    }
 }
 
 /** WCAG 2 contrast ratio. */

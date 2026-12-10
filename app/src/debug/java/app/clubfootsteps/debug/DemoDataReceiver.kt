@@ -4,6 +4,8 @@ import android.content.BroadcastReceiver
 import android.content.Context
 import android.content.Intent
 import app.clubfootsteps.ClubfootApplication
+import app.clubfootsteps.data.ColorPalette
+import app.clubfootsteps.data.ThemeMode
 import app.clubfootsteps.domain.BraceEvent
 import app.clubfootsteps.domain.BraceState
 import app.clubfootsteps.domain.GoalChange
@@ -21,10 +23,21 @@ import kotlin.random.Random
  *       [--es name Ema] [--ei days 21] [--ei goalHours 18] [--ei offAgoMinutes 35]
  *
  * offAgoMinutes: today's braces came off that many minutes ago; a negative value keeps them on.
+ *
+ * It also switches the theme, for looking at the themes on an emulator:
+ *
+ *   adb shell am broadcast -a app.clubfootsteps.debug.SET_LOOK -p app.clubfootsteps.debug \
+ *       [--es palette HEARTS] [--es theme DARK]
  */
 class DemoDataReceiver : BroadcastReceiver() {
     override fun onReceive(context: Context, intent: Intent) {
         val app = context.applicationContext as ClubfootApplication
+        if (intent.action == "app.clubfootsteps.debug.SET_LOOK") {
+            val palette = intent.getStringExtra("palette")?.let { ColorPalette.valueOf(it) }
+            val theme = intent.getStringExtra("theme")?.let { ThemeMode.valueOf(it) }
+            app.settings.update { it.copy(palette = palette ?: it.palette, theme = theme ?: it.theme) }
+            return
+        }
         val name = intent.getStringExtra("name") ?: "Ema"
         val days = intent.getIntExtra("days", 21).coerceIn(1, 400)
         val goalHours = intent.getIntExtra("goalHours", 18).coerceIn(1, 23)
