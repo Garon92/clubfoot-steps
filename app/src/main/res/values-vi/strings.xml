@@ -176,7 +176,7 @@
     <string name="action_not_now">Để sau</string>
     <string name="settings_quick">Truy cập nhanh</string>
     <string name="settings_add_widget">Thêm tiện ích vào màn hình chính</string>
-    <string name="settings_add_widget_desc">Đếm ngược và nút bấm ngay trên màn hình chính.</string>
+    <string name="settings_add_widget_desc">Thời gian tháo nẹp và nút bấm ngay trên màn hình chính.</string>
     <string name="settings_add_tile">Thêm ô Cài đặt nhanh</string>
     <string name="settings_add_tile_desc">Chuyển trạng thái nẹp ngay từ ngăn thông báo.</string>
     <string name="settings_add_tile_manual">Vuốt xuống từ đầu màn hình hai lần, nhấn vào biểu tượng bút chì rồi kéo ô “Nẹp” vào.</string>
@@ -331,7 +331,7 @@
     <string name="notif_action_put_on">Đeo nẹp</string>
 
     <!-- Widget and tile -->
-    <string name="widget_description">Trạng thái nẹp với đồng hồ đếm ngược và nút bấm nhanh</string>
+    <string name="widget_description">Trạng thái nẹp, thời gian tháo nẹp và nút bấm nhanh</string>
     <string name="widget_put_on">Đeo nẹp</string>
     <string name="widget_take_off">Tháo nẹp</string>
     <string name="widget_by">đeo lại trước %1$s</string>

@@ -182,7 +182,7 @@
     <string name="action_not_now">Nu acum</string>
     <string name="settings_quick">Acces rapid</string>
     <string name="settings_add_widget">Adăugați widgetul pe ecranul de pornire</string>
-    <string name="settings_add_widget_desc">Numărătoarea inversă și un buton direct pe ecranul de pornire.</string>
+    <string name="settings_add_widget_desc">Timpul fără orteză și un buton direct pe ecranul de pornire.</string>
     <string name="settings_add_tile">Adăugați cardul în Setări rapide</string>
     <string name="settings_add_tile_desc">Schimbați starea ortezei din panoul de notificări.</string>
     <string name="settings_add_tile_manual">Glisați în jos de două ori, atingeți creionul și trageți cardul „Orteză”.</string>
@@ -337,7 +337,7 @@
     <string name="notif_action_put_on">Puneți-o</string>
 
     <!-- Widget and tile -->
-    <string name="widget_description">Starea ortezei cu numărătoare inversă și un buton rapid</string>
+    <string name="widget_description">Starea ortezei, timpul fără orteză și un buton rapid</string>
     <string name="widget_put_on">Puneți-o</string>
     <string name="widget_take_off">Scoateți-o</string>
     <string name="widget_by">puneți-o până la %1$s</string>

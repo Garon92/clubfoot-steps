@@ -32,7 +32,7 @@ už jsou dlahy dole a kdy je potřeba je zase nasadit. Clubfoot Steps tohle poč
 - **„Zapomněli jste přepnout?“** – zpětné zadání času (před 5–60 min nebo libovolný čas) a oprava času posledního přepnutí.
 - **Historie** – průměr za 7 dní, graf 14 dní, seznam dní. U každého dne lze opravit nebo smazat změny a doplnit zapomenutý úsek (třeba koupání).
 - **Připomínky** – upozornění pár minut předem a ve chvíli, kdy je čas dlahy nasadit. Během pauzy odpočet v oznamovací liště i na zamčené obrazovce s tlačítkem „Nasadit“ (na Androidu 16 navíc odpočet nahoře ve stavovém řádku).
-- **Widget na plochu** a **dlaždice v rychlém nastavení** – odpočet a přepnutí bez otevírání aplikace. Widget ukazuje, kolik ještě může být dítě bez dlah. Když už na dnešek nic nezbývá, odpočet se schová a vrátí se v 6:00 ráno.
+- **Widget na plochu** a **dlaždice v rychlém nastavení** – čas a přepnutí bez otevírání aplikace. Když jsou dlahy dole, widget počítá, jak dlouho už dole jsou, a ukazuje, do kdy je nasadit; s nasazenými dlahami ukazuje, kolik ještě může být dítě bez dlah. Když už na dnešek nic nezbývá, čas se schová a vrátí se v 6:00 ráno.
   Nápis na widgetu si můžete napsat vlastní (třeba jméno dítěte). Widget se obléká podle zvoleného motivu (tapeta,
   rámeček, tlačítko i písmo, ve dne i v noci), jde zmenšit až na jeden řádek a dát i na zamčenou obrazovku – na
   telefonech Pixel s Androidem 16 (Nastavení → Displej a dotyk → Obrazovka uzamčení → Widgety na obrazovce uzamčení),
@@ -205,8 +205,9 @@ Ponseti method. No ads, no account, no internet permission. All data stays on th
 - History: 7-day average, 14-day chart, every day editable (fix or delete changes, add a forgotten period).
 - Reminders before and when it is time to put the braces back on, an ongoing countdown notification
   that shows on the lock screen too (a Live Update on Android 16), a home screen widget and a Quick
-  Settings tile. The widget shows how long the braces can stay off; once nothing is left for the day,
-  it hides the countdown until 6:00 in the morning. Its top line can say whatever you like (your child's name, say);
+  Settings tile. While the braces are off, the widget counts how long they have been off and says when to
+  put them back on; while they are on, it shows how long they could still stay off today. Once nothing is
+  left for the day, it hides that time until 6:00 in the morning. Its top line can say whatever you like (your child's name, say);
   it wears the chosen theme (wallpaper, frame, button and font, by day and at night), shrinks down to a single
   row and can go on the lock screen (Pixel phones with Android 16, Samsung with Good Lock → LockStar; the app
   explains how).

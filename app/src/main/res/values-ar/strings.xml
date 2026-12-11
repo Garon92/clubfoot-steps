@@ -191,7 +191,7 @@
     <string name="action_not_now">ليس الآن</string>
     <string name="settings_quick">الوصول السريع</string>
     <string name="settings_add_widget">إضافة أداة إلى الشاشة الرئيسية</string>
-    <string name="settings_add_widget_desc">العد التنازلي وزر التسجيل مباشرةً على شاشتك الرئيسية.</string>
+    <string name="settings_add_widget_desc">الوقت بدون الحذاء وزر مباشرةً على شاشتك الرئيسية.</string>
     <string name="settings_add_tile">إضافة مربع إلى الإعدادات السريعة</string>
     <string name="settings_add_tile_desc">سجّل ارتداء الحذاء وخلعه من لوحة الإشعارات.</string>
     <string name="settings_add_tile_manual">اسحب للأسفل مرتين، واضغط على رمز القلم، ثم اسحب مربع «الحذاء الطبي» إلى الداخل.</string>
@@ -346,7 +346,7 @@
     <string name="notif_action_put_on">ارتداء الحذاء</string>
 
     <!-- Widget and tile -->
-    <string name="widget_description">حالة الحذاء الطبي مع عد تنازلي وزر سريع</string>
+    <string name="widget_description">حالة الحذاء الطبي، والوقت بدونه، وزر سريع</string>
     <string name="widget_put_on">ارتداء</string>
     <string name="widget_take_off">خلع</string>
     <string name="widget_by">أعِده قبل %1$s</string>

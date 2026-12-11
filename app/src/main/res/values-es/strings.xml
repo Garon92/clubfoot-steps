@@ -182,7 +182,7 @@
     <string name="action_not_now">Ahora no</string>
     <string name="settings_quick">Acceso rápido</string>
     <string name="settings_add_widget">Añadir widget a la pantalla de inicio</string>
-    <string name="settings_add_widget_desc">Cuenta atrás y un botón directamente en la pantalla de inicio.</string>
+    <string name="settings_add_widget_desc">Tiempo sin férula y un botón directamente en la pantalla de inicio.</string>
     <string name="settings_add_tile">Añadir botón a Ajustes rápidos</string>
     <string name="settings_add_tile_desc">Registra cuándo le pones y le quitas la férula desde el panel de notificaciones.</string>
     <string name="settings_add_tile_manual">Desliza dos veces hacia abajo, toca el lápiz y arrastra el botón «Férula».</string>
@@ -337,7 +337,7 @@
     <string name="notif_action_put_on">Poner la férula</string>
 
     <!-- Widget and tile -->
-    <string name="widget_description">Estado de la férula con cuenta atrás y botón rápido</string>
+    <string name="widget_description">Estado de la férula, tiempo sin férula y botón rápido</string>
     <string name="widget_put_on">Poner</string>
     <string name="widget_take_off">Quitar</string>
     <string name="widget_by">ponla a las %1$s</string>

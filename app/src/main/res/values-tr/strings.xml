@@ -179,7 +179,7 @@
     <string name="action_not_now">Şimdi değil</string>
     <string name="settings_quick">Hızlı erişim</string>
     <string name="settings_add_widget">Ana ekrana widget ekle</string>
-    <string name="settings_add_widget_desc">Geri sayım ve düğme doğrudan ana ekranınızda.</string>
+    <string name="settings_add_widget_desc">Ortezsiz geçen süre ve düğme doğrudan ana ekranınızda.</string>
     <string name="settings_add_tile">Hızlı Ayarlar kutusu ekle</string>
     <string name="settings_add_tile_desc">Ortez durumunu bildirim panelinden değiştirin.</string>
     <string name="settings_add_tile_manual">İki kez aşağı kaydırın, kaleme dokunun ve “Ortez” kutusunu sürükleyip ekleyin.</string>
@@ -334,7 +334,7 @@
     <string name="notif_action_put_on">Takın</string>
 
     <!-- Widget and tile -->
-    <string name="widget_description">Geri sayımlı ve hızlı düğmeli ortez durumu</string>
+    <string name="widget_description">Ortez durumu, ortezsiz geçen süre ve hızlı düğme</string>
     <string name="widget_put_on">Takın</string>
     <string name="widget_take_off">Çıkarın</string>
     <string name="widget_by">en geç %1$s</string>

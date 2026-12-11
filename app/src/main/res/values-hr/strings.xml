@@ -182,7 +182,7 @@
     <string name="action_not_now">Ne sada</string>
     <string name="settings_quick">Brzi pristup</string>
     <string name="settings_add_widget">Dodaj widget na početni zaslon</string>
-    <string name="settings_add_widget_desc">Odbrojavanje i gumb izravno na početnom zaslonu.</string>
+    <string name="settings_add_widget_desc">Vrijeme bez ortoze i gumb izravno na početnom zaslonu.</string>
     <string name="settings_add_tile">Dodaj pločicu u Brze postavke</string>
     <string name="settings_add_tile_desc">Mijenjajte stanje ortoze s ploče obavijesti.</string>
     <string name="settings_add_tile_manual">Dvaput prijeđite prstom prema dolje, dodirnite olovku i povucite pločicu „Ortoza”.</string>
@@ -337,7 +337,7 @@
     <string name="notif_action_put_on">Stavi</string>
 
     <!-- Widget and tile -->
-    <string name="widget_description">Stanje ortoze s odbrojavanjem i brzim gumbom</string>
+    <string name="widget_description">Stanje ortoze, vrijeme bez ortoze i brzi gumb</string>
     <string name="widget_put_on">Stavi</string>
     <string name="widget_take_off">Skini</string>
     <string name="widget_by">stavite je do %1$s</string>

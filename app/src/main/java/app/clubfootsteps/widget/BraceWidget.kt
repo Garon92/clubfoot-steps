@@ -41,10 +41,10 @@ import java.util.concurrent.atomic.AtomicBoolean
 import java.util.concurrent.atomic.AtomicReference
 
 /**
- * Home-screen and lock-screen widget: the state (or the user's own text for it), the time without braces
- * left today (a live countdown, a system Chronometer, while they are off) and one button. Once the braces
- * are on with nothing left to count until the morning, it shows only the state and when the countdown is
- * back. On Android 12+ it is dressed in the theme (see WidgetArt), drawn for each widget's own size.
+ * Home-screen and lock-screen widget: the state (or the user's own text for it), a time and one button.
+ * While the braces are off, how long they have been off (a live clock, a system Chronometer) and when to put
+ * them back on; while they are on, the time without braces left today. Once the braces are on with nothing
+ * left until the morning, it shows only the state and when the time is back. On Android 12+ it is dressed in the theme (see WidgetArt), drawn for each widget's own size.
  */
 class BraceWidget : AppWidgetProvider() {
 
@@ -167,11 +167,12 @@ class BraceWidget : AppWidgetProvider() {
             val views = RemoteViews(context.packageName, layout)
             val elapsed = SystemClock.elapsedRealtime()
 
-            fun showChrono(remainingMs: Long) {
+            // How long the braces have been off, counting up by itself.
+            fun showClock(since: Long) {
                 views.setViewVisibility(R.id.widget_chrono, View.VISIBLE)
                 views.setViewVisibility(R.id.widget_big, View.GONE)
-                views.setChronometer(R.id.widget_chrono, elapsed + remainingMs, null, true)
-                views.setChronometerCountDown(R.id.widget_chrono, true)
+                views.setChronometer(R.id.widget_chrono, elapsed - (System.currentTimeMillis() - since), null, true)
+                views.setChronometerCountDown(R.id.widget_chrono, false)
             }
 
             fun showText(text: String) {
@@ -206,7 +207,7 @@ class BraceWidget : AppWidgetProvider() {
                     views.setTextViewText(R.id.widget_state, settings.widgetTextOn.ifBlank { context.getString(R.string.brace_state_on) })
                     val rest = status.restUntil
                     if (rest != null) {
-                        // Nothing to count down until the morning: the countdown and the button step aside.
+                        // Nothing left until the morning: the time and the button step aside.
                         views.setInt(R.id.widget_root, "setBackgroundResource", R.drawable.widget_bg_paused)
                         showNoNumber()
                         views.setTextViewText(
@@ -231,7 +232,8 @@ class BraceWidget : AppWidgetProvider() {
                         if (status.isOverLimit) R.drawable.widget_bg_over else R.drawable.widget_bg_off,
                     )
                     views.setTextViewText(R.id.widget_state, settings.widgetTextOff.ifBlank { context.getString(R.string.brace_state_off) })
-                    showChrono(status.offRemainingMs)
+                    val since = status.since
+                    if (since != null) showClock(since) else showNoNumber()
                     views.setTextViewText(
                         R.id.widget_caption,
                         if (status.isOverLimit) {
@@ -261,7 +263,7 @@ class BraceWidget : AppWidgetProvider() {
                 val state = settings.widgetTextOn.ifBlank { context.getString(R.string.brace_state_on) }
                 val rest = status.restUntil
                 if (rest != null) {
-                    // Nothing to count down until the morning: the countdown and the button step aside.
+                    // Nothing left until the morning: the time and the button step aside.
                     WidgetText(state, Mood.ON, null, null, context.getString(R.string.widget_rest, Format.clock(context, rest)), null)
                 } else {
                     WidgetText(
@@ -276,7 +278,7 @@ class BraceWidget : AppWidgetProvider() {
                     settings.widgetTextOff.ifBlank { context.getString(R.string.brace_state_off) },
                     if (status.isOverLimit) Mood.OVER else Mood.OFF,
                     null,
-                    deadline,
+                    status.since,
                     if (status.isOverLimit) context.getString(R.string.widget_over) else context.getString(R.string.widget_by, Format.clock(context, deadline)),
                     context.getString(R.string.widget_put_on) to true,
                 )
@@ -321,18 +323,18 @@ class BraceWidget : AppWidgetProvider() {
             views.setContentDescription(R.id.widget_art, text.description)
             views.setContentDescription(R.id.widget_art_night, text.description)
 
-            // The live countdown, where the picture left it room. The launcher applies an update on top of the
-            // views it shows, so every update sets both countdowns and the button.
+            // How long the braces have been off, live, where the picture left it room. The launcher applies an
+            // update on top of the views it shows, so every update sets both clocks and the button.
             val elapsed = SystemClock.elapsedRealtime()
             val shown = if (plan.numberAtEnd) R.id.widget_chrono_end else R.id.widget_chrono
             val unused = if (plan.numberAtEnd) R.id.widget_chrono else R.id.widget_chrono_end
             views.setViewVisibility(unused, View.GONE)
             views.setChronometer(unused, elapsed, null, false)
-            val countTo = text.countTo
-            if (countTo != null) {
+            val countFrom = text.countFrom
+            if (countFrom != null) {
                 views.setViewVisibility(shown, View.VISIBLE)
-                views.setChronometer(shown, elapsed + (countTo - System.currentTimeMillis()), null, true)
-                views.setChronometerCountDown(shown, true)
+                views.setChronometer(shown, elapsed - (System.currentTimeMillis() - countFrom), null, true)
+                views.setChronometerCountDown(shown, false)
                 views.setTextViewTextSize(shown, TypedValue.COMPLEX_UNIT_DIP, plan.numberSize)
                 val top = plan.numberBaseline - art.chronometerAscent(plan.numberSize)
                 views.setViewLayoutMargin(shown, RemoteViews.MARGIN_TOP, top, TypedValue.COMPLEX_UNIT_DIP)

@@ -179,7 +179,7 @@
     <string name="action_not_now">ابھی نہیں</string>
     <string name="settings_quick">فوری رسائی</string>
     <string name="settings_add_widget">ہوم اسکرین ویجیٹ شامل کریں</string>
-    <string name="settings_add_widget_desc">الٹی گنتی اور بٹن سیدھا آپ کی ہوم اسکرین پر۔</string>
+    <string name="settings_add_widget_desc">بریس کے بغیر وقت اور بٹن سیدھا آپ کی ہوم اسکرین پر۔</string>
     <string name="settings_add_tile">فوری ترتیبات میں ٹائل شامل کریں</string>
     <string name="settings_add_tile_desc">اطلاعات کے پینل سے ہی بریس کی حالت بدلیں۔</string>
     <string name="settings_add_tile_manual">دو بار نیچے سوائپ کریں، پنسل پر ٹیپ کریں اور «بریس» ٹائل کو اندر گھسیٹیں۔</string>
@@ -334,7 +334,7 @@
     <string name="notif_action_put_on">بریس پہنائیں</string>
 
     <!-- Widget and tile -->
-    <string name="widget_description">الٹی گنتی اور فوری بٹن کے ساتھ بریس کی حالت</string>
+    <string name="widget_description">بریس کی حالت، بریس کے بغیر وقت اور فوری بٹن</string>
     <string name="widget_put_on">پہنائیں</string>
     <string name="widget_take_off">اتاریں</string>
     <string name="widget_by">%1$s تک پہنائیں</string>

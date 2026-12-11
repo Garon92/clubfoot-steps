@@ -182,7 +182,7 @@
     <string name="action_not_now">Agora não</string>
     <string name="settings_quick">Acesso rápido</string>
     <string name="settings_add_widget">Adicionar widget à tela inicial</string>
-    <string name="settings_add_widget_desc">Contagem regressiva e um botão direto na tela inicial.</string>
+    <string name="settings_add_widget_desc">Tempo sem órtese e um botão direto na tela inicial.</string>
     <string name="settings_add_tile">Adicionar bloco às Configurações rápidas</string>
     <string name="settings_add_tile_desc">Registre quando colocar e tirar a órtese direto da barra de notificações.</string>
     <string name="settings_add_tile_manual">Deslize para baixo duas vezes, toque no lápis e arraste o bloco “Órtese”.</string>
@@ -337,7 +337,7 @@
     <string name="notif_action_put_on">Colocar a órtese</string>
 
     <!-- Widget and tile -->
-    <string name="widget_description">Estado da órtese com contagem regressiva e botão rápido</string>
+    <string name="widget_description">Estado da órtese, tempo sem órtese e botão rápido</string>
     <string name="widget_put_on">Colocar</string>
     <string name="widget_take_off">Tirar</string>
     <string name="widget_by">colocar às %1$s</string>

@@ -184,7 +184,7 @@
     <string name="action_not_now">Teď ne</string>
     <string name="settings_quick">Rychlý přístup</string>
     <string name="settings_add_widget">Přidat widget na plochu</string>
-    <string name="settings_add_widget_desc">Odpočet a tlačítko přímo na ploše.</string>
+    <string name="settings_add_widget_desc">Čas bez dlah a tlačítko přímo na ploše.</string>
     <string name="settings_add_tile">Přidat dlaždici do rychlého nastavení</string>
     <string name="settings_add_tile_desc">Přepínejte dlahy z lišty oznámení.</string>
     <string name="settings_add_tile_manual">Stáhněte lištu dvakrát dolů, klepněte na tužku a přetáhněte dlaždici „Dlahy“.</string>
@@ -339,7 +339,7 @@
     <string name="notif_action_put_on">Nasadit</string>
 
     <!-- Widget and tile -->
-    <string name="widget_description">Stav dlah s odpočtem a rychlým tlačítkem</string>
+    <string name="widget_description">Stav dlah, čas bez dlah a rychlé tlačítko</string>
     <string name="widget_put_on">Nasadit</string>
     <string name="widget_take_off">Sundat</string>
     <string name="widget_by">nasadit do %1$s</string>

@@ -185,7 +185,7 @@
     <string name="action_not_now">Teraz nie</string>
     <string name="settings_quick">Rýchly prístup</string>
     <string name="settings_add_widget">Pridať miniaplikáciu na plochu</string>
-    <string name="settings_add_widget_desc">Odpočítavanie a tlačidlo priamo na ploche.</string>
+    <string name="settings_add_widget_desc">Čas bez ortézy a tlačidlo priamo na ploche.</string>
     <string name="settings_add_tile">Pridať dlaždicu do rýchlych nastavení</string>
     <string name="settings_add_tile_desc">Prepínajte ortézu priamo z panela upozornení.</string>
     <string name="settings_add_tile_manual">Dvakrát potiahnite prstom nadol, klepnite na ceruzku a presuňte dlaždicu „Ortéza“.</string>
@@ -340,7 +340,7 @@
     <string name="notif_action_put_on">Nasadiť</string>
 
     <!-- Widget and tile -->
-    <string name="widget_description">Stav ortézy s odpočítavaním a rýchlym tlačidlom</string>
+    <string name="widget_description">Stav ortézy, čas bez ortézy a rýchle tlačidlo</string>
     <string name="widget_put_on">Nasadiť</string>
     <string name="widget_take_off">Zložiť</string>
     <string name="widget_by">nasadiť do %1$s</string>

@@ -182,7 +182,7 @@
     <string name="action_not_now">לא עכשיו</string>
     <string name="settings_quick">גישה מהירה</string>
     <string name="settings_add_widget">הוספת ווידג׳ט למסך הבית</string>
-    <string name="settings_add_widget_desc">ספירה לאחור וכפתור ישירות במסך הבית.</string>
+    <string name="settings_add_widget_desc">זמן בלי סד וכפתור ישירות במסך הבית.</string>
     <string name="settings_add_tile">הוספת אריח להגדרות המהירות</string>
     <string name="settings_add_tile_desc">מעבר בין ״עם סד״ ל״בלי סד״ ישירות מלוח ההתראות.</string>
     <string name="settings_add_tile_manual">החליקו למטה פעמיים, הקישו על העיפרון וגררו פנימה את האריח ״סד״.</string>
@@ -337,7 +337,7 @@
     <string name="notif_action_put_on">לשים סד</string>
 
     <!-- Widget and tile -->
-    <string name="widget_description">מצב הסד עם ספירה לאחור וכפתור מהיר</string>
+    <string name="widget_description">מצב הסד, זמן בלי סד וכפתור מהיר</string>
     <string name="widget_put_on">לשים סד</string>
     <string name="widget_take_off">להוריד סד</string>
     <string name="widget_by">לשים עד %1$s</string>

@@ -105,8 +105,8 @@ data class LiveStatus(
     /** While braces are on: when today's goal will be reached. */
     val goalEta: Long?,
     /**
-     * While the braces are on and there is nothing left to count down until the morning: when the
-     * widget shows its countdown again. Null while it shows it.
+     * While the braces are on and there is nothing left until the morning: when the widget shows the
+     * time without braces left again. Null while it shows it.
      */
     val restUntil: Long?,
 ) {

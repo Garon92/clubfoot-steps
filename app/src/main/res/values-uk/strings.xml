@@ -185,7 +185,7 @@
     <string name="action_not_now">Не зараз</string>
     <string name="settings_quick">Швидкий доступ</string>
     <string name="settings_add_widget">Додати віджет на головний екран</string>
-    <string name="settings_add_widget_desc">Відлік і кнопка просто на головному екрані.</string>
+    <string name="settings_add_widget_desc">Час без брейсів і кнопка просто на головному екрані.</string>
     <string name="settings_add_tile">Додати плитку у швидкі налаштування</string>
     <string name="settings_add_tile_desc">Перемикайте стан брейсів просто з панелі сповіщень.</string>
     <string name="settings_add_tile_manual">Двічі проведіть пальцем униз, торкніться олівця й перетягніть плитку «Брейси».</string>
@@ -340,7 +340,7 @@
     <string name="notif_action_put_on">Надіти</string>
 
     <!-- Widget and tile -->
-    <string name="widget_description">Стан брейсів із відліком і швидкою кнопкою</string>
+    <string name="widget_description">Стан брейсів, час без брейсів і швидка кнопка</string>
     <string name="widget_put_on">Надіти</string>
     <string name="widget_take_off">Зняти</string>
     <string name="widget_by">надіти до %1$s</string>

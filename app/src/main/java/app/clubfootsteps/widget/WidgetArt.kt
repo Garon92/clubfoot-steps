@@ -53,7 +53,6 @@ import app.clubfootsteps.ui.theme.googleFamily
 import app.clubfootsteps.ui.theme.lookOf
 import app.clubfootsteps.ui.theme.skinOf
 import app.clubfootsteps.ui.theme.statusColorsOf
-import kotlin.math.abs
 import kotlinx.coroutines.runBlocking
 import kotlinx.coroutines.withTimeoutOrNull
 import kotlin.math.roundToInt
@@ -61,8 +60,8 @@ import kotlin.math.roundToInt
 /*
  * The widget dressed like the app (Android 12 and later): the theme's wallpaper, a see-through card of the
  * theme's shape and edge with the text on it, and the theme's button, drawn into a picture of the widget's
- * exact size. Only the live countdown is a real Chronometer over it (it ticks by itself), and the button's
- * touch area; BraceWidget puts both where WidgetPlan says.
+ * exact size. Only the live clock (how long the braces have been off) is a real Chronometer over it (it
+ * ticks by itself), and the button's touch area; BraceWidget puts both where WidgetPlan says.
  */
 
 /** What the widget's dot and numbers say about the braces. */
@@ -72,10 +71,10 @@ internal enum class Mood { ON, OFF, OVER, PAUSED }
 internal class WidgetText(
     val state: String,
     val mood: Mood,
-    /** A number that stands still (the time left while the braces are on); null for none or the countdown. */
+    /** A number that stands still (the time left while the braces are on); null for none or the live clock. */
     val number: String?,
-    /** When the live countdown, which a Chronometer shows, reaches zero; null when nothing counts. */
-    val countTo: Long?,
+    /** When the braces came off: a Chronometer counts up from it, live; null when nothing counts. */
+    val countFrom: Long?,
     val caption: String,
     /** The button's label and whether it puts the braces on; null for no button. */
     val button: Pair<String, Boolean>?,
@@ -138,7 +137,7 @@ internal class WidgetPlan(
     val textStart = space.left + inner
     val textWidth = space.width - inner * 2
     val numberAtEnd = tier == Tier.ROW
-    val showNumber = text.number != null || text.countTo != null
+    val showNumber = text.number != null || text.countFrom != null
     val showCaption = text.caption.isNotBlank() && (tier != Tier.ROW || space.height >= 46f)
 
     val stateSize: Float
@@ -251,12 +250,12 @@ internal class WidgetArt(context: Context) {
     fun plan(width: Float, height: Float, text: WidgetText, palette: ColorPalette): WidgetPlan {
         val look = lookOf(palette)
         val number = text.number
-        val countTo = text.countTo
+        val countFrom = text.countFrom
         val numberWidth: (Float) -> Float = when {
-            countTo != null -> {
-                // The widest the countdown gets until the next update: hours, and a minus once over the limit.
-                val left = countTo - System.currentTimeMillis()
-                val sample = (if (left < 0) "\u2212" else "") + (if (abs(left) >= 9 * 3_600_000L) "00:00:00" else "0:00:00")
+            countFrom != null -> {
+                // The widest the clock gets until the next update: hours, two digits of them once past nine.
+                val off = System.currentTimeMillis() - countFrom
+                val sample = if (off >= 9 * 3_600_000L) "00:00:00" else "0:00:00"
                 val paint = chronometerPaint(1f)
                 ({ size -> paint.apply { textSize = size }.measureText(sample) })
             }
@@ -353,9 +352,9 @@ internal class WidgetArt(context: Context) {
             }
             val stateStart = plan.textStart + dot + 6f
             write(text.state, title, look.font.weight, plan.stateSize, scheme.onSurface, stateStart, plan.stateBaseline, plan.stateWidth - dot - 6f, least = 0.85f)
-            // A number that stands still is written in the theme's font; a countdown ticks in the Chronometer.
+            // A number that stands still is written in the theme's font; the clock ticks in the Chronometer.
             val number = text.number
-            if (number != null && text.countTo == null) {
+            if (number != null && text.countFrom == null) {
                 val color = if (text.mood == Mood.PAUSED) scheme.onSurfaceVariant else scheme.primary
                 if (plan.numberAtEnd) {
                     write(number, numbers, look.font.numbersWeight, plan.numberSize, color, plan.width - plan.numberEndInset, plan.numberBaseline, plan.numberRoom, end = true)

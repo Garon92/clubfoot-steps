@@ -179,7 +179,7 @@
     <string name="action_not_now">Niet nu</string>
     <string name="settings_quick">Snelle toegang</string>
     <string name="settings_add_widget">Widget aan startscherm toevoegen</string>
-    <string name="settings_add_widget_desc">Aftellen en een knop direct op je startscherm.</string>
+    <string name="settings_add_widget_desc">Tijd zonder spalk en een knop direct op je startscherm.</string>
     <string name="settings_add_tile">Tegel toevoegen aan Snelle instellingen</string>
     <string name="settings_add_tile_desc">Leg aan- en afdoen van de spalk vast vanuit het meldingenpaneel.</string>
     <string name="settings_add_tile_manual">Swipe twee keer omlaag, tik op het potlood en sleep de tegel ‘Spalk’ erbij.</string>
@@ -334,7 +334,7 @@
     <string name="notif_action_put_on">Aandoen</string>
 
     <!-- Widget and tile -->
-    <string name="widget_description">Spalkstatus met aftellen en een snelknop</string>
+    <string name="widget_description">Spalkstatus, tijd zonder spalk en een snelknop</string>
     <string name="widget_put_on">Aandoen</string>
     <string name="widget_take_off">Afdoen</string>
     <string name="widget_by">weer aan om %1$s</string>

@@ -176,7 +176,7 @@
     <string name="action_not_now">Lain kali</string>
     <string name="settings_quick">Akses cepat</string>
     <string name="settings_add_widget">Tambahkan widget layar utama</string>
-    <string name="settings_add_widget_desc">Hitung mundur dan tombol langsung di layar utama.</string>
+    <string name="settings_add_widget_desc">Waktu tanpa brace dan tombol langsung di layar utama.</string>
     <string name="settings_add_tile">Tambahkan kartu Setelan Cepat</string>
     <string name="settings_add_tile_desc">Ganti status brace dari panel notifikasi.</string>
     <string name="settings_add_tile_manual">Geser ke bawah dua kali dari atas layar, ketuk ikon pensil, lalu tarik kartu “Brace” ke dalam.</string>
@@ -331,7 +331,7 @@
     <string name="notif_action_put_on">Pasang</string>
 
     <!-- Widget and tile -->
-    <string name="widget_description">Status brace dengan hitung mundur dan tombol cepat</string>
+    <string name="widget_description">Status brace, waktu tanpa brace, dan tombol cepat</string>
     <string name="widget_put_on">Pasang</string>
     <string name="widget_take_off">Lepas</string>
     <string name="widget_by">pasang sebelum %1$s</string>

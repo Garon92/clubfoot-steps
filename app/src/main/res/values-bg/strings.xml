@@ -179,7 +179,7 @@
     <string name="action_not_now">Не сега</string>
     <string name="settings_quick">Бърз достъп</string>
     <string name="settings_add_widget">Добавяне на приспособление на началния екран</string>
-    <string name="settings_add_widget_desc">Обратно броене и бутон направо на началния ви екран.</string>
+    <string name="settings_add_widget_desc">Време без шина и бутон направо на началния ви екран.</string>
     <string name="settings_add_tile">Добавяне на плочка в бързите настройки</string>
     <string name="settings_add_tile_desc">Сменяйте състоянието на шината от панела с известия.</string>
     <string name="settings_add_tile_manual">Плъзнете два пъти надолу, докоснете молива и преместете плочката „Шина“ при останалите.</string>
@@ -334,7 +334,7 @@
     <string name="notif_action_put_on">Слагане</string>
 
     <!-- Widget and tile -->
-    <string name="widget_description">Състояние на шината с обратно броене и бърз бутон</string>
+    <string name="widget_description">Състояние на шината, време без шина и бърз бутон</string>
     <string name="widget_put_on">Слагане</string>
     <string name="widget_take_off">Сваляне</string>
     <string name="widget_by">сложете до %1$s</string>

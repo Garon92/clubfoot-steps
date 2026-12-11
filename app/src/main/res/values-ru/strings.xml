@@ -185,7 +185,7 @@
     <string name="action_not_now">Не сейчас</string>
     <string name="settings_quick">Быстрый доступ</string>
     <string name="settings_add_widget">Добавить виджет на главный экран</string>
-    <string name="settings_add_widget_desc">Обратный отсчёт и кнопка прямо на главном экране.</string>
+    <string name="settings_add_widget_desc">Время без брейсов и кнопка прямо на главном экране.</string>
     <string name="settings_add_tile">Добавить плитку в быстрые настройки</string>
     <string name="settings_add_tile_desc">Отмечайте брейсы прямо из шторки уведомлений.</string>
     <string name="settings_add_tile_manual">Дважды проведите вниз, нажмите на карандаш и перетащите плитку «Брейсы».</string>
@@ -340,7 +340,7 @@
     <string name="notif_action_put_on">Надеть</string>
 
     <!-- Widget and tile -->
-    <string name="widget_description">Состояние брейсов с обратным отсчётом и быстрой кнопкой</string>
+    <string name="widget_description">Состояние брейсов, время без брейсов и быстрая кнопка</string>
     <string name="widget_put_on">Надеть</string>
     <string name="widget_take_off">Снять</string>
     <string name="widget_by">надеть до %1$s</string>

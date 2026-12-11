@@ -179,7 +179,7 @@
     <string name="action_not_now">الان نه</string>
     <string name="settings_quick">دسترسی سریع</string>
     <string name="settings_add_widget">افزودن ابزارک به صفحهٔ اصلی</string>
-    <string name="settings_add_widget_desc">شمارش معکوس و یک دکمه، مستقیم روی صفحهٔ اصلی.</string>
+    <string name="settings_add_widget_desc">زمان بدون بریس و یک دکمه، مستقیم روی صفحهٔ اصلی.</string>
     <string name="settings_add_tile">افزودن کاشی به تنظیمات سریع</string>
     <string name="settings_add_tile_desc">بستن و باز کردن بریس را از کشوی اعلان‌ها ثبت کنید.</string>
     <string name="settings_add_tile_manual">دو بار به پایین بکشید، روی مداد ضربه بزنید و کاشی «بریس» را به داخل بکشید.</string>
@@ -334,7 +334,7 @@
     <string name="notif_action_put_on">بستن بریس</string>
 
     <!-- Widget and tile -->
-    <string name="widget_description">وضعیت بریس با شمارش معکوس و دکمهٔ سریع</string>
+    <string name="widget_description">وضعیت بریس، زمان بدون بریس و دکمهٔ سریع</string>
     <string name="widget_put_on">بستن</string>
     <string name="widget_take_off">باز کردن</string>
     <string name="widget_by">بستن تا %1$s</string>

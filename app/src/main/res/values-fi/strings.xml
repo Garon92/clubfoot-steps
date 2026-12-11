@@ -179,7 +179,7 @@
     <string name="action_not_now">Ei nyt</string>
     <string name="settings_quick">Pikakäyttö</string>
     <string name="settings_add_widget">Lisää widget aloitusnäytölle</string>
-    <string name="settings_add_widget_desc">Lähtölaskenta ja painike suoraan aloitusnäytöllä.</string>
+    <string name="settings_add_widget_desc">Aika ilman tankokenkiä ja painike suoraan aloitusnäytöllä.</string>
     <string name="settings_add_tile">Lisää pika-asetusruutu</string>
     <string name="settings_add_tile_desc">Merkitse tankokengät ilmoituspaneelista.</string>
     <string name="settings_add_tile_manual">Pyyhkäise alas kahdesti, napauta kynää ja vedä ”Tankokengät”-ruutu paikalleen.</string>
@@ -334,7 +334,7 @@
     <string name="notif_action_put_on">Laita jalkaan</string>
 
     <!-- Widget and tile -->
-    <string name="widget_description">Tankokenkien tila, lähtölaskenta ja pikapainike</string>
+    <string name="widget_description">Tankokenkien tila, aika ilman niitä ja pikapainike</string>
     <string name="widget_put_on">Laita jalkaan</string>
     <string name="widget_take_off">Ota pois</string>
     <string name="widget_by">viimeistään klo %1$s</string>

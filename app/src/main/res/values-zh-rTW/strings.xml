@@ -176,7 +176,7 @@
     <string name="action_not_now">稍後再說</string>
     <string name="settings_quick">快速存取</string>
     <string name="settings_add_widget">新增主畫面小工具</string>
-    <string name="settings_add_widget_desc">直接在主畫面上顯示倒數計時和按鈕。</string>
+    <string name="settings_add_widget_desc">直接在主畫面上顯示未穿時間和按鈕。</string>
     <string name="settings_add_tile">新增快速設定圖塊</string>
     <string name="settings_add_tile_desc">在通知欄就能切換矯正鞋狀態。</string>
     <string name="settings_add_tile_manual">從螢幕頂端向下滑動兩次，輕觸鉛筆圖示，然後將「矯正鞋」圖塊拖曳進去。</string>
@@ -331,7 +331,7 @@
     <string name="notif_action_put_on">穿上</string>
 
     <!-- Widget and tile -->
-    <string name="widget_description">顯示矯正鞋狀態、倒數計時和快速按鈕</string>
+    <string name="widget_description">顯示矯正鞋狀態、未穿時間和快速按鈕</string>
     <string name="widget_put_on">穿上</string>
     <string name="widget_take_off">脫下</string>
     <string name="widget_by">最晚 %1$s 穿上</string>

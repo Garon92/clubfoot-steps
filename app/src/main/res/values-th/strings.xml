@@ -176,7 +176,7 @@
     <string name="action_not_now">ไว้ทีหลัง</string>
     <string name="settings_quick">เข้าถึงด่วน</string>
     <string name="settings_add_widget">เพิ่มวิดเจ็ตบนหน้าจอหลัก</string>
-    <string name="settings_add_widget_desc">แสดงการนับถอยหลังและปุ่มบนหน้าจอหลัก</string>
+    <string name="settings_add_widget_desc">แสดงเวลาที่ถอดรองเท้าดัดไว้และปุ่มบนหน้าจอหลัก</string>
     <string name="settings_add_tile">เพิ่มไทล์ในการตั้งค่าด่วน</string>
     <string name="settings_add_tile_desc">สลับสถานะรองเท้าดัดได้จากแผงการแจ้งเตือน</string>
     <string name="settings_add_tile_manual">ปัดลงจากด้านบนของหน้าจอสองครั้ง แตะไอคอนดินสอ แล้วลากไทล์ “รองเท้าดัด” เข้ามา</string>
@@ -331,7 +331,7 @@
     <string name="notif_action_put_on">ใส่</string>
 
     <!-- Widget and tile -->
-    <string name="widget_description">สถานะรองเท้าดัด พร้อมนับถอยหลังและปุ่มกดด่วน</string>
+    <string name="widget_description">สถานะรองเท้าดัด เวลาที่ถอดไว้ และปุ่มกดด่วน</string>
     <string name="widget_put_on">ใส่</string>
     <string name="widget_take_off">ถอด</string>
     <string name="widget_by">ใส่กลับภายใน %1$s</string>

@@ -176,7 +176,7 @@
     <string name="action_not_now">後で</string>
     <string name="settings_quick">クイックアクセス</string>
     <string name="settings_add_widget">ホーム画面にウィジェットを追加</string>
-    <string name="settings_add_widget_desc">カウントダウンとボタンをホーム画面に表示します。</string>
+    <string name="settings_add_widget_desc">外している時間とボタンをホーム画面に表示します。</string>
     <string name="settings_add_tile">クイック設定にタイルを追加</string>
     <string name="settings_add_tile_desc">通知パネルから装具の状態を切り替えられます。</string>
     <string name="settings_add_tile_manual">画面の上から2回下にスワイプし、鉛筆アイコンをタップして「装具」タイルをドラッグで追加してください。</string>
@@ -331,7 +331,7 @@
     <string name="notif_action_put_on">つける</string>
 
     <!-- Widget and tile -->
-    <string name="widget_description">装具の状態をカウントダウンとボタンで表示</string>
+    <string name="widget_description">装具の状態、外している時間、すぐ押せるボタン</string>
     <string name="widget_put_on">つける</string>
     <string name="widget_take_off">外す</string>
     <string name="widget_by">%1$sまでにつける</string>

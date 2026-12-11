@@ -182,7 +182,7 @@
     <string name="action_not_now">Non ora</string>
     <string name="settings_quick">Accesso rapido</string>
     <string name="settings_add_widget">Aggiungi widget alla schermata Home</string>
-    <string name="settings_add_widget_desc">Conto alla rovescia e pulsante direttamente nella schermata Home.</string>
+    <string name="settings_add_widget_desc">Tempo senza tutore e pulsante direttamente nella schermata Home.</string>
     <string name="settings_add_tile">Aggiungi riquadro alle Impostazioni rapide</string>
     <string name="settings_add_tile_desc">Segna quando metti e togli il tutore, direttamente dall’area notifiche.</string>
     <string name="settings_add_tile_manual">Scorri due volte verso il basso, tocca la matita e trascina il riquadro “Tutore”.</string>
@@ -337,7 +337,7 @@
     <string name="notif_action_put_on">Metti il tutore</string>
 
     <!-- Widget and tile -->
-    <string name="widget_description">Stato del tutore con conto alla rovescia e pulsante rapido</string>
+    <string name="widget_description">Stato del tutore, tempo senza tutore e pulsante rapido</string>
     <string name="widget_put_on">Metti</string>
     <string name="widget_take_off">Togli</string>
     <string name="widget_by">rimettilo alle %1$s</string>

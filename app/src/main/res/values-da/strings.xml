@@ -179,7 +179,7 @@
     <string name="action_not_now">Ikke nu</string>
     <string name="settings_quick">Hurtig adgang</string>
     <string name="settings_add_widget">Tilføj widget på startskærmen</string>
-    <string name="settings_add_widget_desc">Nedtælling og en knap direkte på din startskærm.</string>
+    <string name="settings_add_widget_desc">Tid uden skinne og en knap direkte på din startskærm.</string>
     <string name="settings_add_tile">Tilføj felt til Hurtige indstillinger</string>
     <string name="settings_add_tile_desc">Skift skinnestatus fra notifikationspanelet.</string>
     <string name="settings_add_tile_manual">Stryg ned to gange, tryk på blyanten, og træk feltet »Skinne« ind.</string>
@@ -334,7 +334,7 @@
     <string name="notif_action_put_on">Tag på</string>
 
     <!-- Widget and tile -->
-    <string name="widget_description">Skinnestatus med nedtælling og en hurtig knap</string>
+    <string name="widget_description">Skinnestatus, tid uden skinne og en hurtig knap</string>
     <string name="widget_put_on">Tag på</string>
     <string name="widget_take_off">Tag af</string>
     <string name="widget_by">tag på senest %1$s</string>

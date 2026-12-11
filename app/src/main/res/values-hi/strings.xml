@@ -179,7 +179,7 @@
     <string name="action_not_now">अभी नहीं</string>
     <string name="settings_quick">क्विक ऐक्सेस</string>
     <string name="settings_add_widget">होम स्क्रीन पर विजेट जोड़ें</string>
-    <string name="settings_add_widget_desc">उलटी गिनती और एक बटन, सीधे आपकी होम स्क्रीन पर।</string>
+    <string name="settings_add_widget_desc">ब्रेस के बिना समय और एक बटन, सीधे आपकी होम स्क्रीन पर।</string>
     <string name="settings_add_tile">क्विक सेटिंग में टाइल जोड़ें</string>
     <string name="settings_add_tile_desc">सूचना पैनल से ही ब्रेस की स्थिति बदलें।</string>
     <string name="settings_add_tile_manual">दो बार नीचे स्वाइप करें, पेंसिल पर टैप करें और “ब्रेस” टाइल को अंदर खींचें।</string>
@@ -334,7 +334,7 @@
     <string name="notif_action_put_on">ब्रेस पहनाएँ</string>
 
     <!-- Widget and tile -->
-    <string name="widget_description">उलटी गिनती और तुरंत बटन के साथ ब्रेस की स्थिति</string>
+    <string name="widget_description">ब्रेस की स्थिति, ब्रेस के बिना समय और तुरंत बटन</string>
     <string name="widget_put_on">पहनाएँ</string>
     <string name="widget_take_off">उतारें</string>
     <string name="widget_by">%1$s तक पहनाएँ</string>

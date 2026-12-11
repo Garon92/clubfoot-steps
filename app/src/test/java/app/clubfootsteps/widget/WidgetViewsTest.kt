@@ -41,7 +41,7 @@ class WidgetViewsTest {
     @Test
     fun themedWidgetAppliesAtEverySize() {
         val art = WidgetArt(context)
-        val off = WidgetText("Bez dlah", Mood.OFF, null, System.currentTimeMillis() + 3_600_000L, "nasadit do 11:35", "Nasadit" to true)
+        val off = WidgetText("Bez dlah", Mood.OFF, null, System.currentTimeMillis() - 3_600_000L, "nasadit do 11:35", "Nasadit" to true)
         val on = WidgetText("S dlahami", Mood.ON, "5 h 21 min", null, "ještě může být bez dlah", "Sundat" to false)
         val rest = WidgetText("S dlahami", Mood.ON, null, null, "odpočet zase od 7:00", null)
         val sizes = arrayListOf(SizeF(180f, 200f), SizeF(350f, 260f), SizeF(180f, 110f), SizeF(300f, 70f))
@@ -51,9 +51,9 @@ class WidgetViewsTest {
                 val views = BraceWidget.themed(context, art, options, text, AppSettings(palette = palette))
                 for (size in sizes) {
                     val root = views.apply(context, FrameLayout(context))
-                    // The countdown shows only while one runs, the button only where there is room.
+                    // The clock shows only while the braces are off, the button only where there is room.
                     val counting = listOf(R.id.widget_chrono, R.id.widget_chrono_end).count { root.findViewById<View>(it).visibility == View.VISIBLE }
-                    assertEquals("$palette $size", if (text.countTo != null) 1 else 0, counting)
+                    assertEquals("$palette $size", if (text.countFrom != null) 1 else 0, counting)
                     assertEquals(View.VISIBLE, root.findViewById<View>(R.id.widget_art).visibility)
                 }
             }

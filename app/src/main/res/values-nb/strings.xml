@@ -179,7 +179,7 @@
     <string name="action_not_now">Ikke nå</string>
     <string name="settings_quick">Rask tilgang</string>
     <string name="settings_add_widget">Legg til modul på startskjermen</string>
-    <string name="settings_add_widget_desc">Nedtelling og en knapp rett på startskjermen.</string>
+    <string name="settings_add_widget_desc">Tid uten skinne og en knapp rett på startskjermen.</string>
     <string name="settings_add_tile">Legg til rute i hurtiginnstillingene</string>
     <string name="settings_add_tile_desc">Bytt skinnestatus fra varselskuffen.</string>
     <string name="settings_add_tile_manual">Sveip ned to ganger, trykk på blyanten og dra ruten «Skinne» inn.</string>
@@ -334,7 +334,7 @@
     <string name="notif_action_put_on">Ta på</string>
 
     <!-- Widget and tile -->
-    <string name="widget_description">Skinnestatus med nedtelling og en hurtigknapp</string>
+    <string name="widget_description">Skinnestatus, tid uten skinne og en hurtigknapp</string>
     <string name="widget_put_on">Ta på</string>
     <string name="widget_take_off">Ta av</string>
     <string name="widget_by">ta på senest %1$s</string>

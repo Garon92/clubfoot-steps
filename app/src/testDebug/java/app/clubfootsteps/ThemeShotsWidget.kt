@@ -39,7 +39,7 @@ class ThemeShotsWidget {
         val out = File("build/themeShots").apply { mkdirs() }
         val context = ApplicationProvider.getApplicationContext<ClubfootApplication>()
         val art = WidgetArt(context)
-        val off = WidgetText("Bez dlah", Mood.OFF, null, System.currentTimeMillis() + 5_099_000L, "nasadit do 11:35", "Nasadit" to true)
+        val off = WidgetText("Bez dlah", Mood.OFF, null, System.currentTimeMillis() - 5_099_000L, "nasadit do 11:35", "Nasadit" to true)
         val on = WidgetText("Ema má dlahy", Mood.ON, "5 h 21 min", null, "ještě může být bez dlah", "Sundat" to false)
         val d = 2f
         for (dark in modes) for (theme in themes) {
@@ -47,7 +47,7 @@ class ThemeShotsWidget {
             for ((w, h) in sizes) for (text in listOf(off, on)) {
                 val plan = art.plan(w, h, text, theme)
                 val bitmap = art.draw(plan, text, theme, dark, d, rtl).copy(Bitmap.Config.ARGB_8888, true)
-                if (text.countTo != null) {
+                if (text.countFrom != null) {
                     // Where the Chronometer goes, as BraceWidget puts it.
                     val paint = Paint(Paint.ANTI_ALIAS_FLAG).apply {
                         typeface = Typeface.create("sans-serif-medium", Typeface.NORMAL)

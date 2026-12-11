@@ -185,7 +185,7 @@
     <string name="action_not_now">Nie teraz</string>
     <string name="settings_quick">Szybki dostęp</string>
     <string name="settings_add_widget">Dodaj widżet na ekran główny</string>
-    <string name="settings_add_widget_desc">Odliczanie i przycisk prosto na ekranie głównym.</string>
+    <string name="settings_add_widget_desc">Czas bez szyny i przycisk prosto na ekranie głównym.</string>
     <string name="settings_add_tile">Dodaj kafelek do Szybkich ustawień</string>
     <string name="settings_add_tile_desc">Zmieniaj stan szyny z panelu powiadomień.</string>
     <string name="settings_add_tile_manual">Przesuń dwa razy w dół od góry ekranu, dotknij ołówka i przeciągnij kafelek „Szyna”.</string>
@@ -340,7 +340,7 @@
     <string name="notif_action_put_on">Załóż</string>
 
     <!-- Widget and tile -->
-    <string name="widget_description">Stan szyny z odliczaniem i szybkim przyciskiem</string>
+    <string name="widget_description">Stan szyny, czas bez szyny i szybki przycisk</string>
     <string name="widget_put_on">Załóż</string>
     <string name="widget_take_off">Zdejmij</string>
     <string name="widget_by">załóż do %1$s</string>

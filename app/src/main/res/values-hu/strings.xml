@@ -179,7 +179,7 @@
     <string name="action_not_now">Most nem</string>
     <string name="settings_quick">Gyors elérés</string>
     <string name="settings_add_widget">Modul hozzáadása a kezdőképernyőhöz</string>
-    <string name="settings_add_widget_desc">Visszaszámlálás és gomb közvetlenül a kezdőképernyőn.</string>
+    <string name="settings_add_widget_desc">Sín nélküli idő és gomb közvetlenül a kezdőképernyőn.</string>
     <string name="settings_add_tile">Gyorsbeállítás-csempe hozzáadása</string>
     <string name="settings_add_tile_desc">A sín állapotának váltása az értesítési panelről.</string>
     <string name="settings_add_tile_manual">Húzza le kétszer az értesítési sávot, koppintson a ceruzára, és húzza be a „Sín” csempét.</string>
@@ -334,7 +334,7 @@
     <string name="notif_action_put_on">Felhelyezés</string>
 
     <!-- Widget and tile -->
-    <string name="widget_description">Sínállapot visszaszámlálással és gyorsgombbal</string>
+    <string name="widget_description">Sínállapot, sín nélküli idő és gyorsgomb</string>
     <string name="widget_put_on">Felhelyezés</string>
     <string name="widget_take_off">Levétel</string>
     <string name="widget_by">tegye fel %1$s-ig</string>

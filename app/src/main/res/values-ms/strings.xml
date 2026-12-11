@@ -176,7 +176,7 @@
     <string name="action_not_now">Bukan sekarang</string>
     <string name="settings_quick">Akses pantas</string>
     <string name="settings_add_widget">Tambah widget skrin utama</string>
-    <string name="settings_add_widget_desc">Kira detik dan butang terus pada skrin utama anda.</string>
+    <string name="settings_add_widget_desc">Masa tanpa pendakap dan butang terus pada skrin utama anda.</string>
     <string name="settings_add_tile">Tambah jubin Tetapan Pantas</string>
     <string name="settings_add_tile_desc">Tukar status pendakap dari bidai pemberitahuan.</string>
     <string name="settings_add_tile_manual">Leret ke bawah dua kali dari bahagian atas skrin, ketik ikon pensel dan seret jubin “Pendakap” ke dalam.</string>
@@ -331,7 +331,7 @@
     <string name="notif_action_put_on">Pakai</string>
 
     <!-- Widget and tile -->
-    <string name="widget_description">Status pendakap dengan kira detik dan butang pantas</string>
+    <string name="widget_description">Status pendakap, masa tanpa pendakap dan butang pantas</string>
     <string name="widget_put_on">Pakai</string>
     <string name="widget_take_off">Buka</string>
     <string name="widget_by">pakai sebelum %1$s</string>

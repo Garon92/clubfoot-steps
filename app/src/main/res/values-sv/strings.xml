@@ -179,7 +179,7 @@
     <string name="action_not_now">Inte nu</string>
     <string name="settings_quick">Snabbåtkomst</string>
     <string name="settings_add_widget">Lägg till widget på startskärmen</string>
-    <string name="settings_add_widget_desc">Nedräkning och en knapp direkt på startskärmen.</string>
+    <string name="settings_add_widget_desc">Tid utan skena och en knapp direkt på startskärmen.</string>
     <string name="settings_add_tile">Lägg till ruta i Snabbinställningar</string>
     <string name="settings_add_tile_desc">Registrera när skenan sätts på och tas av, direkt från aviseringspanelen.</string>
     <string name="settings_add_tile_manual">Svep nedåt två gånger, tryck på pennan och dra in rutan ”Skena”.</string>
@@ -334,7 +334,7 @@
     <string name="notif_action_put_on">Sätt på</string>
 
     <!-- Widget and tile -->
-    <string name="widget_description">Skenans status med nedräkning och snabbknapp</string>
+    <string name="widget_description">Skenans status, tid utan skena och snabbknapp</string>
     <string name="widget_put_on">Sätt på</string>
     <string name="widget_take_off">Ta av</string>
     <string name="widget_by">på senast kl. %1$s</string>

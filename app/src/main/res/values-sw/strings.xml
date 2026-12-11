@@ -179,7 +179,7 @@
     <string name="action_not_now">Si sasa</string>
     <string name="settings_quick">Ufikiaji wa haraka</string>
     <string name="settings_add_widget">Ongeza wijeti kwenye skrini ya kwanza</string>
-    <string name="settings_add_widget_desc">Muda uliobaki na kitufe moja kwa moja kwenye skrini yako ya kwanza.</string>
+    <string name="settings_add_widget_desc">Muda bila viatu na kitufe moja kwa moja kwenye skrini yako ya kwanza.</string>
     <string name="settings_add_tile">Ongeza kigae kwenye Mipangilio ya Haraka</string>
     <string name="settings_add_tile_desc">Badilisha hali ya viatu kutoka kwenye kidirisha cha arifa.</string>
     <string name="settings_add_tile_manual">Telezesha chini mara mbili, gusa penseli kisha buruta kigae cha “Viatu maalumu” ndani.</string>
@@ -334,7 +334,7 @@
     <string name="notif_action_put_on">Mvalishe</string>
 
     <!-- Widget and tile -->
-    <string name="widget_description">Hali ya viatu maalumu, muda uliobaki na kitufe cha haraka</string>
+    <string name="widget_description">Hali ya viatu maalumu, muda bila viatu na kitufe cha haraka</string>
     <string name="widget_put_on">Mvalishe</string>
     <string name="widget_take_off">Mvue</string>
     <string name="widget_by">kufikia saa %1$s</string>

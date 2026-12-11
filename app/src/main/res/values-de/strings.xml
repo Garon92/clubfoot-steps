@@ -179,7 +179,7 @@
     <string name="action_not_now">Nicht jetzt</string>
     <string name="settings_quick">Schnellzugriff</string>
     <string name="settings_add_widget">Widget zum Startbildschirm hinzufügen</string>
-    <string name="settings_add_widget_desc">Countdown und Schaltfläche direkt auf dem Startbildschirm.</string>
+    <string name="settings_add_widget_desc">Zeit ohne Schiene und Schaltfläche direkt auf dem Startbildschirm.</string>
     <string name="settings_add_tile">Kachel zu den Schnelleinstellungen hinzufügen</string>
     <string name="settings_add_tile_desc">An- und Ausziehen direkt in der Benachrichtigungsleiste erfassen.</string>
     <string name="settings_add_tile_manual">Wischen Sie zweimal nach unten, tippen Sie auf den Stift und ziehen Sie die Kachel „Schiene“ hinein.</string>
@@ -334,7 +334,7 @@
     <string name="notif_action_put_on">Anziehen</string>
 
     <!-- Widget and tile -->
-    <string name="widget_description">Schienenstatus mit Countdown und Schnelltaste</string>
+    <string name="widget_description">Schienenstatus, Zeit ohne Schiene und Schnelltaste</string>
     <string name="widget_put_on">Anziehen</string>
     <string name="widget_take_off">Ausziehen</string>
     <string name="widget_by">bis %1$s anziehen</string>

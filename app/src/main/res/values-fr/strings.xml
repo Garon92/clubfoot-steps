@@ -182,7 +182,7 @@
     <string name="action_not_now">Pas maintenant</string>
     <string name="settings_quick">Accès rapide</string>
     <string name="settings_add_widget">Ajouter un widget à l’écran d’accueil</string>
-    <string name="settings_add_widget_desc">Compte à rebours et bouton directement sur l’écran d’accueil.</string>
+    <string name="settings_add_widget_desc">Temps sans attelles et bouton directement sur l’écran d’accueil.</string>
     <string name="settings_add_tile">Ajouter une vignette aux Réglages rapides</string>
     <string name="settings_add_tile_desc">Noter la pose et le retrait depuis le volet des notifications.</string>
     <string name="settings_add_tile_manual">Balayez deux fois vers le bas, appuyez sur le crayon et faites glisser la vignette « Attelles ».</string>
@@ -337,7 +337,7 @@
     <string name="notif_action_put_on">Mettre les attelles</string>
 
     <!-- Widget and tile -->
-    <string name="widget_description">État des attelles avec compte à rebours et bouton rapide</string>
+    <string name="widget_description">État des attelles, temps sans attelles et bouton rapide</string>
     <string name="widget_put_on">Mettre</string>
     <string name="widget_take_off">Enlever</string>
     <string name="widget_by">remettre à %1$s</string>

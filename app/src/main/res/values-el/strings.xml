@@ -179,7 +179,7 @@
     <string name="action_not_now">Όχι τώρα</string>
     <string name="settings_quick">Γρήγορη πρόσβαση</string>
     <string name="settings_add_widget">Προσθήκη γραφικού στοιχείου στην αρχική οθόνη</string>
-    <string name="settings_add_widget_desc">Αντίστροφη μέτρηση και κουμπί κατευθείαν στην αρχική οθόνη σας.</string>
+    <string name="settings_add_widget_desc">Χρόνος χωρίς κηδεμόνα και κουμπί κατευθείαν στην αρχική οθόνη σας.</string>
     <string name="settings_add_tile">Προσθήκη πλακιδίου στις Γρήγορες ρυθμίσεις</string>
     <string name="settings_add_tile_desc">Αλλαγή κατάστασης κηδεμόνα από το πλαίσιο ειδοποιήσεων.</string>
     <string name="settings_add_tile_manual">Σύρετε προς τα κάτω δύο φορές, πατήστε το μολύβι και σύρετε μέσα το πλακίδιο «Κηδεμόνας».</string>
@@ -334,7 +334,7 @@
     <string name="notif_action_put_on">Βάλτε τον</string>
 
     <!-- Widget and tile -->
-    <string name="widget_description">Κατάσταση κηδεμόνα με αντίστροφη μέτρηση και γρήγορο κουμπί</string>
+    <string name="widget_description">Κατάσταση κηδεμόνα, χρόνος χωρίς κηδεμόνα και γρήγορο κουμπί</string>
     <string name="widget_put_on">Βάλτε τον</string>
     <string name="widget_take_off">Βγάλτε τον</string>
     <string name="widget_by">έως τις %1$s</string>

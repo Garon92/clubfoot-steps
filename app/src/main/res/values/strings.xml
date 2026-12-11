@@ -180,7 +180,7 @@
     <string name="action_not_now">Not now</string>
     <string name="settings_quick">Quick access</string>
     <string name="settings_add_widget">Add home screen widget</string>
-    <string name="settings_add_widget_desc">Countdown and a button right on your home screen.</string>
+    <string name="settings_add_widget_desc">Time without braces and a button right on your home screen.</string>
     <string name="settings_add_tile">Add Quick Settings tile</string>
     <string name="settings_add_tile_desc">Switch braces from the notification shade.</string>
     <string name="settings_add_tile_manual">Swipe down twice, tap the pencil and drag the “Braces” tile in.</string>
@@ -336,7 +336,7 @@
     <string name="notif_action_put_on">Put on</string>
 
     <!-- Widget and tile -->
-    <string name="widget_description">Brace status with a countdown and a quick button</string>
+    <string name="widget_description">Brace status, time without braces and a quick button</string>
     <string name="widget_put_on">Put on</string>
     <string name="widget_take_off">Take off</string>
     <string name="widget_by">put on by %1$s</string>

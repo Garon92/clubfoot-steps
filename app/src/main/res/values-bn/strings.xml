@@ -179,7 +179,7 @@
     <string name="action_not_now">এখন নয়</string>
     <string name="settings_quick">দ্রুত অ্যাক্সেস</string>
     <string name="settings_add_widget">হোম স্ক্রিনে উইজেট যোগ করুন</string>
-    <string name="settings_add_widget_desc">কাউন্টডাউন আর একটি বোতাম, সরাসরি আপনার হোম স্ক্রিনে।</string>
+    <string name="settings_add_widget_desc">ব্রেস ছাড়া সময় আর একটি বোতাম, সরাসরি আপনার হোম স্ক্রিনে।</string>
     <string name="settings_add_tile">দ্রুত সেটিংসে টাইল যোগ করুন</string>
     <string name="settings_add_tile_desc">বিজ্ঞপ্তি প্যানেল থেকেই ব্রেস পরা বা খোলা রেকর্ড করুন।</string>
     <string name="settings_add_tile_manual">দুবার নিচে সোয়াইপ করুন, পেনসিলে ট্যাপ করুন এবং “ব্রেস” টাইলটি ভেতরে টেনে আনুন।</string>
@@ -334,7 +334,7 @@
     <string name="notif_action_put_on">ব্রেস পরান</string>
 
     <!-- Widget and tile -->
-    <string name="widget_description">কাউন্টডাউন আর দ্রুত বোতামসহ ব্রেসের অবস্থা</string>
+    <string name="widget_description">ব্রেসের অবস্থা, ব্রেস ছাড়া সময় আর দ্রুত বোতাম</string>
     <string name="widget_put_on">পরান</string>
     <string name="widget_take_off">খুলুন</string>
     <string name="widget_by">%1$s-এর মধ্যে পরান</string>
