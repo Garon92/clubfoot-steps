@@ -75,6 +75,10 @@ internal class ButtonSkin(
     val floaters: Motif? = null,
     /** A darker edge below it, so it stands out like a sweet or a sticker. */
     val depth: Boolean = true,
+    /** A soft light along its top. */
+    val gleam: Boolean = true,
+    /** A fine line round it, a shade off its colour, so a pale button still shows on a pale wallpaper. */
+    val rim: Boolean = false,
 )
 
 @Immutable
@@ -105,6 +109,12 @@ internal class Skin(
     /** Snow lying on top of the cards. */
     val snow: Boolean = false,
 )
+
+/** Ordinary controls in the theme's colours: flat round-ended buttons, a plain ring, cards with a fine edge, no pictures. */
+private val PlainSkin = Skin(ButtonSkin(pattern = Pattern.NONE, depth = false, gleam = false, rim = true), RingSkin())
+
+/** The theme's skin, or with [plain] the ordinary one. */
+internal fun skinOf(palette: ColorPalette, plain: Boolean): Skin = if (plain) PlainSkin else skinOf(palette)
 
 /** The skin of the theme in use. */
 internal val LocalSkin = staticCompositionLocalOf { skinOf(ColorPalette.FOREST) }

@@ -191,6 +191,8 @@
     <string name="palette_lavender">ลาเวนเดอร์</string>
     <string name="palette_raspberry">ราสเบอร์รี่</string>
     <string name="settings_motif">ธีม</string>
+    <string name="settings_plain_controls">ปุ่มและกรอบแบบธรรมดา</string>
+    <string name="settings_plain_controls_desc">ไม่มีของตกแต่งหรือขอบหยัก ใช้แค่สีของธีม ภาพพื้นหลังยังอยู่</string>
     <string name="theme_group_nature">ธรรมชาติ</string>
     <string name="theme_group_fruit">ผลไม้</string>
     <string name="theme_group_water">น้ำและทะเล</string>

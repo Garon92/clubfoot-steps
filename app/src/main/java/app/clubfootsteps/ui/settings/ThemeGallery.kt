@@ -19,18 +19,21 @@ import androidx.compose.foundation.layout.navigationBars
 import androidx.compose.foundation.layout.only
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
+import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.layout.windowInsetsPadding
 import androidx.compose.foundation.lazy.grid.GridCells
 import androidx.compose.foundation.lazy.grid.GridItemSpan
 import androidx.compose.foundation.lazy.grid.LazyVerticalGrid
 import androidx.compose.foundation.lazy.grid.items
 import androidx.compose.foundation.selection.selectable
+import androidx.compose.foundation.selection.toggleable
 import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material3.ExperimentalMaterial3Api
 import androidx.compose.material3.Icon
 import androidx.compose.material3.IconButton
 import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.Switch
 import androidx.compose.material3.Text
 import androidx.compose.material3.TopAppBar
 import androidx.compose.material3.TopAppBarDefaults
@@ -76,12 +79,18 @@ import app.clubfootsteps.ui.theme.specOf
 import app.clubfootsteps.ui.theme.tonesOf
 
 /**
- * All themes as small previews, in groups (nature, fruit, the sea, …). A tap applies the theme at once (the
- * gallery takes it on too); the back arrow closes it.
+ * All themes as small previews, in groups (nature, fruit, the sea, …), under the switch for ordinary
+ * buttons and frames. A tap applies the theme at once (the gallery takes it on too); the back arrow closes it.
  */
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
-fun ThemeGallery(selected: ColorPalette, onSelect: (ColorPalette) -> Unit, onDismiss: () -> Unit) {
+fun ThemeGallery(
+    selected: ColorPalette,
+    onSelect: (ColorPalette) -> Unit,
+    plain: Boolean,
+    onPlainChange: (Boolean) -> Unit,
+    onDismiss: () -> Unit,
+) {
     Dialog(
         onDismissRequest = onDismiss,
         properties = DialogProperties(usePlatformDefaultWidth = false, decorFitsSystemWindows = false),
@@ -126,11 +135,12 @@ fun ThemeGallery(selected: ColorPalette, onSelect: (ColorPalette) -> Unit, onDis
                     horizontalArrangement = Arrangement.spacedBy(12.dp),
                     verticalArrangement = Arrangement.spacedBy(12.dp),
                 ) {
+                    item(key = "plain", span = { GridItemSpan(maxLineSpan) }) { PlainSwitch(plain, onPlainChange) }
                     for ((group, palettes) in groups) {
                         item(key = group.name, span = { GridItemSpan(maxLineSpan) }) {
                             Box { SectionTitle(stringResource(group.title)) }
                         }
-                        items(palettes, key = { it.name }) { ThemeCard(it, it == selected) { onSelect(it) } }
+                        items(palettes, key = { it.name }) { ThemeCard(it, it == selected, plain) { onSelect(it) } }
                     }
                 }
             }
@@ -138,17 +148,41 @@ fun ThemeGallery(selected: ColorPalette, onSelect: (ColorPalette) -> Unit, onDis
     }
 }
 
+/** Ordinary buttons and frames in the themes' colours, or the themes' own shapes and pictures. */
+@Composable
+private fun PlainSwitch(plain: Boolean, onChange: (Boolean) -> Unit) {
+    ThemedCard(Modifier.padding(top = 12.dp)) {
+        Row(
+            Modifier
+                .toggleable(value = plain, role = Role.Switch, onValueChange = onChange)
+                .padding(horizontal = 16.dp, vertical = 12.dp),
+            verticalAlignment = Alignment.CenterVertically,
+        ) {
+            Column(Modifier.weight(1f)) {
+                Text(stringResource(R.string.settings_plain_controls), style = MaterialTheme.typography.titleSmall)
+                Text(
+                    stringResource(R.string.settings_plain_controls_desc),
+                    style = MaterialTheme.typography.bodySmall,
+                    color = MaterialTheme.colorScheme.onSurfaceVariant,
+                )
+            }
+            Spacer(Modifier.width(12.dp))
+            Switch(checked = plain, onCheckedChange = null)
+        }
+    }
+}
+
 /**
- * A theme in miniature: its wallpaper, the ring on its plate, a button and the navigation bar in its shapes,
- * and its name in its own font.
+ * A theme in miniature: its wallpaper, the ring on its plate, a button and the navigation bar in its shapes
+ * (or ordinary ones, [plain]), and its name in its own font.
  */
 @Composable
-private fun ThemeCard(palette: ColorPalette, selected: Boolean, onClick: () -> Unit) {
+private fun ThemeCard(palette: ColorPalette, selected: Boolean, plain: Boolean, onClick: () -> Unit) {
     val dark = LocalDarkTheme.current
     val scheme = remember(palette, dark) { colorSchemeOf(palette, dark) }
     val tones = remember(palette, dark) { tonesOf(palette, dark) }
-    val look = lookOf(palette)
-    val skin = skinOf(palette)
+    val look = lookOf(palette, plain)
+    val skin = skinOf(palette, plain)
     val preview = look.corners.tile
     ThemedCard(
         Modifier.selectable(selected = selected, role = Role.RadioButton, onClick = onClick),

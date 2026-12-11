@@ -197,6 +197,8 @@
     <string name="palette_lavender">Lavanda</string>
     <string name="palette_raspberry">Frambuesa</string>
     <string name="settings_motif">Tema</string>
+    <string name="settings_plain_controls">Botones y marcos sencillos</string>
+    <string name="settings_plain_controls_desc">Sin adornos ni bordes ondulados, solo con los colores del tema. La imagen de fondo se queda.</string>
     <string name="theme_group_nature">Naturaleza</string>
     <string name="theme_group_fruit">Fruta</string>
     <string name="theme_group_water">Agua y mar</string>

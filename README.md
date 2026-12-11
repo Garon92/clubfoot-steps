@@ -46,6 +46,8 @@ už jsou dlahy dole a kdy je potřeba je zase nasadit. Clubfoot Steps tohle poč
   kaktusy, citróny, lišky). Motiv obleče celou aplikaci: tlačítka jako mýdlová bublina, zabalený
   bonbon, rybka nebo plyšák s oušky, kroužek odpočtu z bublinek, lístků, stopiček nebo duhy s včelkou či lodičkou
   na špičce, karty a nadpisy se stehy, srdíčky, provázkem, korunkou nebo sněhem navrch; každý ve světlé i tmavé verzi.
+  Komu je toho moc, zapne v galerii motivů „Obyčejná tlačítka a rámečky“: tapeta, barvy a písmo motivu zůstanou,
+  tlačítka, kroužek, karty i widget jsou pak obyčejné, bez ozdob a vlnek.
 - 37 jazyků: čeština, angličtina a 35 dalších. Ty jsou přeložené strojově, opravy od rodilých mluvčích jsou vítané
   (viz [CONTRIBUTING.md](CONTRIBUTING.md)). Od Androidu 13 jde jazyk aplikace přepnout zvlášť v nastavení systému.
 
@@ -119,6 +121,8 @@ adb shell am broadcast -a app.clubfootsteps.debug.SEED_DEMO -p app.clubfootsteps
   --es name Ema --ei days 21 --ei goalHours 18 --ei offAgoMinutes 35
 adb shell am broadcast -a app.clubfootsteps.debug.SET_LOOK -p app.clubfootsteps.debug \
   --es palette HEARTS --es theme DARK      # přepne motiv
+adb shell am broadcast -a app.clubfootsteps.debug.SET_LOOK -p app.clubfootsteps.debug \
+  --ez plain true                          # obyčejná tlačítka a rámečky
 ```
 
 Motivy jde prohlédnout i bez telefonu: test `ThemeShots` (Robolectric) je nakreslí do PNG v `app/build/themeShots`,
@@ -127,6 +131,8 @@ jen s písmem počítače místo písem motivů:
 ```bash
 ./gradlew :app:testDebugUnitTest --tests '*ThemeShots*' -PthemeShots='HEARTS,OCEAN|today,history,settings|light,dark'
 ```
+
+Se čtvrtou částí `plain` (`'HEARTS|today|light|plain'`) je nakreslí s obyčejnými tlačítky a rámečky.
 
 Další obrazovky jsou `day` (detail dne) a jako poslední v seznamu nejvýš jedna z `forgot` (dialog „Zapomněli jste
 přepnout?“), `onboarding` a `gallery`.
@@ -144,6 +150,8 @@ Skript [`.github/scripts/themes.sh`](.github/scripts/themes.sh) (`-f script=.git
 projde všech 65 motivů (s jejich písmy), historii, nastavení, galerii motivů a nakonec tlačítka s dialogem.
 Skript [`.github/scripts/widget.sh`](.github/scripts/widget.sh) dá widget na plochu a vyfotí ho v několika motivech,
 s dlahami nasazenými i sundanými, ve dne i v noci, a vyzkouší jeho tlačítka.
+Skript [`.github/scripts/plain.sh`](.github/scripts/plain.sh) zapne obyčejná tlačítka a rámečky v nastavení,
+projde s nimi všech 65 motivů, galerii motivů a nakonec i widget.
 
 ### Vydání APK
 
@@ -218,7 +226,8 @@ Ponseti method. No ads, no account, no internet permission. All data stays on th
   dandelions, cacti, lemons, foxes). A theme dresses the whole app: buttons like a soap bubble, a wrapped
   sweet, a fish or a teddy with ears, the countdown ring as a chain of bubbles, a vine, footprints or a rainbow
   with a bee or a boat at its tip, cards and titles edged with stitches, hearts or rope, with a crown or snow on
-  top; each in light and dark.
+  top; each in light and dark. If that is too much, "Plain buttons and frames" in the theme gallery keeps the
+  theme's wallpaper, colours and font and makes the buttons, ring, cards and widget ordinary.
 - 37 languages: Czech, English and 35 machine translations (corrections from native speakers are welcome).
 
 ### Installing the APK

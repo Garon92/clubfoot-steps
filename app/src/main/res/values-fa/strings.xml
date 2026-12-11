@@ -194,6 +194,8 @@
     <string name="palette_lavender">اسطوخودوس</string>
     <string name="palette_raspberry">تمشک</string>
     <string name="settings_motif">طرح زمینه</string>
+    <string name="settings_plain_controls">دکمه‌ها و قاب‌های ساده</string>
+    <string name="settings_plain_controls_desc">بدون تزئین و لبه‌های موج‌دار، فقط با رنگ‌های طرح زمینه. تصویر پس‌زمینه می‌ماند.</string>
     <string name="theme_group_nature">طبیعت</string>
     <string name="theme_group_fruit">میوه‌ها</string>
     <string name="theme_group_water">آب و دریا</string>

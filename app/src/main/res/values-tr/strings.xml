@@ -194,6 +194,8 @@
     <string name="palette_lavender">Lavanta</string>
     <string name="palette_raspberry">Ahududu</string>
     <string name="settings_motif">Tema</string>
+    <string name="settings_plain_controls">Sade düğmeler ve çerçeveler</string>
+    <string name="settings_plain_controls_desc">Süsler ve dalgalı kenarlar olmadan, yalnızca temanın renkleriyle. Arka plan resmi kalır.</string>
     <string name="theme_group_nature">Doğa</string>
     <string name="theme_group_fruit">Meyveler</string>
     <string name="theme_group_water">Su ve deniz</string>

@@ -27,7 +27,7 @@ import kotlin.random.Random
  * It also switches the theme, for looking at the themes on an emulator:
  *
  *   adb shell am broadcast -a app.clubfootsteps.debug.SET_LOOK -p app.clubfootsteps.debug \
- *       [--es palette HEARTS] [--es theme DARK]
+ *       [--es palette HEARTS] [--es theme DARK] [--ez plain true]
  */
 class DemoDataReceiver : BroadcastReceiver() {
     override fun onReceive(context: Context, intent: Intent) {
@@ -35,7 +35,8 @@ class DemoDataReceiver : BroadcastReceiver() {
         if (intent.action == "app.clubfootsteps.debug.SET_LOOK") {
             val palette = intent.getStringExtra("palette")?.let { ColorPalette.valueOf(it) }
             val theme = intent.getStringExtra("theme")?.let { ThemeMode.valueOf(it) }
-            app.settings.update { it.copy(palette = palette ?: it.palette, theme = theme ?: it.theme) }
+            val plain = if (intent.hasExtra("plain")) intent.getBooleanExtra("plain", false) else null
+            app.settings.update { it.copy(palette = palette ?: it.palette, theme = theme ?: it.theme, plainControls = plain ?: it.plainControls) }
             return
         }
         val name = intent.getStringExtra("name") ?: "Ema"

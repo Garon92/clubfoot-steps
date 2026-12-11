@@ -57,6 +57,9 @@ internal class ButtonInk(val base: Color, val label: Color, val dark: Boolean, g
     /** The darker edge under it. */
     val ledge: Color = shiftL(base, if (dark) -0.22 else -0.14)
 
+    /** The fine line round it: darker by day, lighter at night, away from the wallpaper behind. */
+    val rim: Color = shiftL(base, if (dark) 0.16 else -0.16)
+
     /** Its body: a soap bubble's a little see-through, and so further from the text to make up for it. */
     val body: Color = if (glassy) glass(base, label, target, GlassAlpha) else base
 
@@ -395,7 +398,7 @@ internal fun DrawScope.drawButton(g: ButtonGeometry, ink: ButtonInk, clear: Rect
                 }
             }
             // A gleam along the top, above the text.
-            if (skin.pattern != Pattern.HATCH) {
+            if (skin.gleam && skin.pattern != Pattern.HATCH) {
                 val bottom = minOf(b.top + h * 0.34f, if (keep.isEmpty) b.bottom else keep.top)
                 if (bottom - b.top > 4f * k) {
                     drawRoundRect(
@@ -406,6 +409,8 @@ internal fun DrawScope.drawButton(g: ButtonGeometry, ink: ButtonInk, clear: Rect
                     )
                 }
             }
+            // Half of it is clipped away: the line lies just inside the edge.
+            if (skin.rim) drawPath(g.outline, ink.rim, style = Stroke(width = 2.4f * k))
             if (skin.outline == ButtonOutline.BUBBLES) {
                 // Each bubble with its gleam.
                 for ((c, r) in buttonBubbles(b)) {

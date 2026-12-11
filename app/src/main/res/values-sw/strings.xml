@@ -194,6 +194,8 @@
     <string name="palette_lavender">Lavenda</string>
     <string name="palette_raspberry">Rasiberi</string>
     <string name="settings_motif">Mandhari</string>
+    <string name="settings_plain_controls">Vitufe na fremu za kawaida</string>
+    <string name="settings_plain_controls_desc">Bila mapambo wala kingo za mawimbi, rangi za mandhari tu. Picha ya nyuma inabaki.</string>
     <string name="theme_group_nature">Mazingira</string>
     <string name="theme_group_fruit">Matunda</string>
     <string name="theme_group_water">Maji na bahari</string>

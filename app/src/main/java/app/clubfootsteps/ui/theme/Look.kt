@@ -162,6 +162,21 @@ private fun makeLook(palette: ColorPalette): Look = when (palette) {
     ColorPalette.FOXES -> Look(ThemeGroup.CALM, Corners.LEAF, KittenShape, Baloo)
 }
 
+/**
+ * The theme's look, or with [plain] its ordinary shapes: rounded corners, round badges and plates. Its
+ * group and fonts stay either way.
+ */
+internal fun lookOf(palette: ColorPalette, plain: Boolean): Look {
+    if (!plain) return lookOf(palette)
+    // Kept, as the look is a key: the same one each time spares the screens redrawing.
+    return plainLooks.getOrPut(palette) {
+        val look = lookOf(palette)
+        Look(look.group, Corners.ROUND, CircleShape, look.font)
+    }
+}
+
+private val plainLooks = ConcurrentHashMap<ColorPalette, Look>()
+
 /** The look of the theme in use. */
 internal val LocalLook = staticCompositionLocalOf { lookOf(ColorPalette.FOREST) }
 

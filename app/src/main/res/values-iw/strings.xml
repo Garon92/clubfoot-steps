@@ -197,6 +197,8 @@
     <string name="palette_lavender">לבנדר</string>
     <string name="palette_raspberry">פטל</string>
     <string name="settings_motif">ערכת נושא</string>
+    <string name="settings_plain_controls">כפתורים ומסגרות רגילים</string>
+    <string name="settings_plain_controls_desc">בלי קישוטים ושוליים גליים, רק בצבעי ערכת הנושא. התמונה ברקע נשארת.</string>
     <string name="theme_group_nature">טבע</string>
     <string name="theme_group_fruit">פירות</string>
     <string name="theme_group_water">מים וים</string>

@@ -191,6 +191,8 @@
     <string name="palette_lavender">Oải hương</string>
     <string name="palette_raspberry">Mâm xôi</string>
     <string name="settings_motif">Chủ đề</string>
+    <string name="settings_plain_controls">Nút và khung đơn giản</string>
+    <string name="settings_plain_controls_desc">Không trang trí, không viền gợn sóng, chỉ dùng màu của chủ đề. Hình nền vẫn giữ nguyên.</string>
     <string name="theme_group_nature">Thiên nhiên</string>
     <string name="theme_group_fruit">Trái cây</string>
     <string name="theme_group_water">Nước và biển</string>

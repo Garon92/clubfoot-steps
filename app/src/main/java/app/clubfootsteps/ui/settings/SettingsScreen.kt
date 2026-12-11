@@ -247,6 +247,12 @@ fun SettingsScreen(
                     stringResource(specOf(settings.palette).name),
                     trailing = { ThemeThumbnail(settings.palette) },
                 ) { dialog = SettingsDialog.GALLERY }
+                SwitchRow(
+                    R.drawable.ic_shapes,
+                    stringResource(R.string.settings_plain_controls),
+                    stringResource(R.string.settings_plain_controls_desc),
+                    settings.plainControls,
+                ) { on -> app.settings.update { it.copy(plainControls = on) } }
                 SettingRow(
                     R.drawable.ic_contrast,
                     stringResource(R.string.settings_theme),
@@ -342,6 +348,8 @@ fun SettingsScreen(
         SettingsDialog.GALLERY -> ThemeGallery(
             selected = settings.palette,
             onSelect = { palette -> app.settings.update { it.copy(palette = palette) } },
+            plain = settings.plainControls,
+            onPlainChange = { on -> app.settings.update { it.copy(plainControls = on) } },
             onDismiss = { dialog = null },
         )
         SettingsDialog.WIDGET_TEXT -> WidgetTextDialog(settings.widgetTextOn, settings.widgetTextOff, onDismiss = { dialog = null }) { on, off ->

@@ -194,6 +194,8 @@
     <string name="palette_lavender">Lavendel</string>
     <string name="palette_raspberry">Bringebær</string>
     <string name="settings_motif">Tema</string>
+    <string name="settings_plain_controls">Vanlige knapper og rammer</string>
+    <string name="settings_plain_controls_desc">Uten pynt og bølgete kanter, bare i temaets farger. Bakgrunnsbildet blir værende.</string>
     <string name="theme_group_nature">Natur</string>
     <string name="theme_group_fruit">Frukt</string>
     <string name="theme_group_water">Vann og hav</string>

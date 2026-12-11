@@ -194,6 +194,8 @@
     <string name="palette_lavender">Lavendel</string>
     <string name="palette_raspberry">Himbeere</string>
     <string name="settings_motif">Design</string>
+    <string name="settings_plain_controls">Schlichte Schaltflächen und Rahmen</string>
+    <string name="settings_plain_controls_desc">Ohne Verzierungen und Wellenränder, nur in den Farben des Designs. Das Hintergrundbild bleibt.</string>
     <string name="theme_group_nature">Natur</string>
     <string name="theme_group_fruit">Obst</string>
     <string name="theme_group_water">Wasser und Meer</string>

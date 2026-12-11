@@ -194,6 +194,8 @@
     <string name="palette_lavender">Lavendel</string>
     <string name="palette_raspberry">Hallon</string>
     <string name="settings_motif">Tema</string>
+    <string name="settings_plain_controls">Vanliga knappar och ramar</string>
+    <string name="settings_plain_controls_desc">Utan dekorationer och vågiga kanter, bara i temats färger. Bakgrundsbilden finns kvar.</string>
     <string name="theme_group_nature">Natur</string>
     <string name="theme_group_fruit">Frukt</string>
     <string name="theme_group_water">Vatten och hav</string>

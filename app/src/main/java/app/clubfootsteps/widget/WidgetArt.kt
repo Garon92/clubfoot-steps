@@ -92,8 +92,9 @@ internal class WidgetPlan(
     val width: Float,
     val height: Float,
     text: WidgetText,
-    look: Look,
-    skin: Skin,
+    /** The theme's shapes and fonts the widget is drawn in (ordinary ones with plain controls). */
+    val look: Look,
+    val skin: Skin,
     numberWidth: (Float) -> Float,
 ) {
     enum class Tier { ROW, COMPACT, FULL }
@@ -246,9 +247,12 @@ internal class WidgetArt(context: Context) {
         return image.asAndroidBitmap()
     }
 
-    /** Where [text]'s parts go at [width] × [height] dp, its number measured in the font it is shown in. */
-    fun plan(width: Float, height: Float, text: WidgetText, palette: ColorPalette): WidgetPlan {
-        val look = lookOf(palette)
+    /**
+     * Where [text]'s parts go at [width] × [height] dp, its number measured in the font it is shown in; in
+     * the theme's own shapes, or ordinary ones if [plain].
+     */
+    fun plan(width: Float, height: Float, text: WidgetText, palette: ColorPalette, plain: Boolean = false): WidgetPlan {
+        val look = lookOf(palette, plain)
         val number = text.number
         val countFrom = text.countFrom
         val numberWidth: (Float) -> Float = when {
@@ -266,7 +270,7 @@ internal class WidgetArt(context: Context) {
             }
             else -> ({ 0f })
         }
-        return WidgetPlan(width, height, text, look, skinOf(palette), numberWidth)
+        return WidgetPlan(width, height, text, look, skinOf(palette, plain), numberWidth)
     }
 
     /** Where the Chronometer's text starts above its baseline, in dp: the phone's medium sans-serif. */
@@ -298,8 +302,8 @@ internal class WidgetArt(context: Context) {
         val d: Float,
         val rtl: Boolean,
     ) {
-        val look = lookOf(palette)
-        val skin = skinOf(palette)
+        val look = plan.look
+        val skin = plan.skin
         val scheme: ColorScheme = colorSchemeOf(palette, dark)
         val status: StatusColors = statusColorsOf(palette, dark)
         val measurer = TextMeasurer(fonts, Density(d, 1f), LayoutDirection.Ltr)

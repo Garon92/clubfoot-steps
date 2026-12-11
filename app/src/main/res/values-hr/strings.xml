@@ -197,6 +197,8 @@
     <string name="palette_lavender">Lavanda</string>
     <string name="palette_raspberry">Malina</string>
     <string name="settings_motif">Tema</string>
+    <string name="settings_plain_controls">Obični gumbi i okviri</string>
+    <string name="settings_plain_controls_desc">Bez ukrasa i valovitih rubova, samo u bojama teme. Slika u pozadini ostaje.</string>
     <string name="theme_group_nature">Priroda</string>
     <string name="theme_group_fruit">Voće</string>
     <string name="theme_group_water">Voda i more</string>

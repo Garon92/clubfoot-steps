@@ -194,6 +194,8 @@
     <string name="palette_lavender">لیونڈر</string>
     <string name="palette_raspberry">رس بھری</string>
     <string name="settings_motif">تھیم</string>
+    <string name="settings_plain_controls">سادہ بٹن اور فریم</string>
+    <string name="settings_plain_controls_desc">سجاوٹ اور لہردار کناروں کے بغیر، صرف تھیم کے رنگوں میں۔ پس منظر کی تصویر رہے گی۔</string>
     <string name="theme_group_nature">فطرت</string>
     <string name="theme_group_fruit">پھل</string>
     <string name="theme_group_water">پانی اور سمندر</string>

@@ -194,6 +194,8 @@
     <string name="palette_lavender">Lavendel</string>
     <string name="palette_raspberry">Framboos</string>
     <string name="settings_motif">Thema</string>
+    <string name="settings_plain_controls">Gewone knoppen en kaders</string>
+    <string name="settings_plain_controls_desc">Zonder versiering en golvende randen, alleen in de kleuren van het thema. De achtergrondafbeelding blijft.</string>
     <string name="theme_group_nature">Natuur</string>
     <string name="theme_group_fruit">Fruit</string>
     <string name="theme_group_water">Water en zee</string>

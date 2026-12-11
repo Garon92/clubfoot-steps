@@ -30,8 +30,9 @@ import java.io.File
 /**
  * Not a test: draws the app in every theme into app/build/themeShots, to look at the themes without a phone.
  * Runs only with -PthemeShots (see app/build.gradle.kts), whose value picks what to draw:
- * "themes|screens|modes", each a comma-separated list, e.g. "OCEAN,BUBBLES|today,settings|light".
- * Empty parts mean all themes, the Today screen and both light and dark.
+ * "themes|screens|modes|plain", each a comma-separated list, e.g. "OCEAN,BUBBLES|today,settings|light".
+ * Empty parts mean all themes, the Today screen and both light and dark; "plain" at the end draws the
+ * ordinary buttons and frames.
  */
 @RunWith(RobolectricTestRunner::class)
 @GraphicsMode(GraphicsMode.Mode.NATIVE)
@@ -47,6 +48,7 @@ class ThemeShots {
         val themes = part(0).map { ColorPalette.valueOf(it) }.ifEmpty { ColorPalette.entries }
         val screens = part(1).ifEmpty { listOf("today") }
         val modes = part(2).map { ThemeMode.valueOf(it.uppercase()) }.ifEmpty { listOf(ThemeMode.LIGHT, ThemeMode.DARK) }
+        val plain = part(3).contains("plain")
         val out = File("build/themeShots").apply { mkdirs() }
 
         val app = ApplicationProvider.getApplicationContext<ClubfootApplication>()
@@ -82,13 +84,13 @@ class ThemeShots {
                 }
                 for (mode in modes) {
                     for (theme in themes) {
-                        app.settings.update { it.copy(palette = theme, theme = mode) }
+                        app.settings.update { it.copy(palette = theme, theme = mode, plainControls = plain) }
                         compose.waitForIdle()
                         // A dialog (the gallery) if one is open, else the screen.
                         val dialog = compose.onAllNodes(isDialog())
                         val node = if (dialog.fetchSemanticsNodes().isNotEmpty()) dialog.onFirst() else compose.onAllNodes(isRoot()).onFirst()
                         val bitmap = node.captureToImage().asAndroidBitmap()
-                        File(out, "${theme.name.lowercase()}-$screen-${mode.name.lowercase()}.png").outputStream().use {
+                        File(out, "${theme.name.lowercase()}-$screen-${mode.name.lowercase()}${if (plain) "-plain" else ""}.png").outputStream().use {
                             bitmap.compress(Bitmap.CompressFormat.PNG, 100, it)
                         }
                     }

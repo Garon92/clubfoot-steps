@@ -199,6 +199,8 @@
     <string name="palette_lavender">Levandule</string>
     <string name="palette_raspberry">Malina</string>
     <string name="settings_motif">Motiv</string>
+    <string name="settings_plain_controls">Obyčejná tlačítka a rámečky</string>
+    <string name="settings_plain_controls_desc">Bez ozdob a vlnek, jen v barvách motivu. Obrázek na pozadí zůstane.</string>
     <string name="theme_group_nature">Příroda</string>
     <string name="theme_group_fruit">Ovoce</string>
     <string name="theme_group_water">Voda a moře</string>

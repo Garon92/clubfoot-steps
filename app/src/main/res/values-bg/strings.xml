@@ -194,6 +194,8 @@
     <string name="palette_lavender">Лавандула</string>
     <string name="palette_raspberry">Малина</string>
     <string name="settings_motif">Тема</string>
+    <string name="settings_plain_controls">Обикновени бутони и рамки</string>
+    <string name="settings_plain_controls_desc">Без украси и вълнички, само в цветовете на темата. Картината на фона остава.</string>
     <string name="theme_group_nature">Природа</string>
     <string name="theme_group_fruit">Плодове</string>
     <string name="theme_group_water">Вода и море</string>

@@ -36,6 +36,7 @@ class ThemeShotsWidget {
             .ifEmpty { listOf(180f to 200f, 350f to 260f, 180f to 110f, 300f to 70f) }
         val modes = part(2).map { it == "dark" }.ifEmpty { listOf(false) }
         val rtl = part(3).contains("rtl")
+        val plain = part(3).contains("plain")
         val out = File("build/themeShots").apply { mkdirs() }
         val context = ApplicationProvider.getApplicationContext<ClubfootApplication>()
         val art = WidgetArt(context)
@@ -45,7 +46,7 @@ class ThemeShotsWidget {
         for (dark in modes) for (theme in themes) {
             val tiles = mutableListOf<Bitmap>()
             for ((w, h) in sizes) for (text in listOf(off, on)) {
-                val plan = art.plan(w, h, text, theme)
+                val plan = art.plan(w, h, text, theme, plain)
                 val bitmap = art.draw(plan, text, theme, dark, d, rtl).copy(Bitmap.Config.ARGB_8888, true)
                 if (text.countFrom != null) {
                     // Where the Chronometer goes, as BraceWidget puts it.
@@ -74,7 +75,7 @@ class ThemeShotsWidget {
                 canvas.drawBitmap(tile, x.toFloat(), gap.toFloat(), null)
                 x += tile.width + gap
             }
-            File(out, "${theme.name.lowercase()}-widget-${if (dark) "dark" else "light"}${if (rtl) "-rtl" else ""}.png").outputStream().use {
+            File(out, "${theme.name.lowercase()}-widget-${if (dark) "dark" else "light"}${if (rtl) "-rtl" else ""}${if (plain) "-plain" else ""}.png").outputStream().use {
                 sheet.compress(Bitmap.CompressFormat.PNG, 100, it)
             }
         }

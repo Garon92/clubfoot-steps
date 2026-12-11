@@ -194,6 +194,8 @@
     <string name="palette_lavender">Laventeli</string>
     <string name="palette_raspberry">Vadelma</string>
     <string name="settings_motif">Teema</string>
+    <string name="settings_plain_controls">Tavalliset painikkeet ja kehykset</string>
+    <string name="settings_plain_controls_desc">Ei koristeita eikä aaltoreunoja, vain teeman värit. Taustakuva säilyy.</string>
     <string name="theme_group_nature">Luonto</string>
     <string name="theme_group_fruit">Hedelmät</string>
     <string name="theme_group_water">Vesi ja meri</string>

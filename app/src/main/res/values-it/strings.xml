@@ -197,6 +197,8 @@
     <string name="palette_lavender">Lavanda</string>
     <string name="palette_raspberry">Lampone</string>
     <string name="settings_motif">Tema</string>
+    <string name="settings_plain_controls">Pulsanti e cornici semplici</string>
+    <string name="settings_plain_controls_desc">Senza decorazioni né bordi ondulati, solo nei colori del tema. L’immagine di sfondo resta.</string>
     <string name="theme_group_nature">Natura</string>
     <string name="theme_group_fruit">Frutta</string>
     <string name="theme_group_water">Acqua e mare</string>

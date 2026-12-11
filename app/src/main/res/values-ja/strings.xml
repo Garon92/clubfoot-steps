@@ -191,6 +191,8 @@
     <string name="palette_lavender">ラベンダー</string>
     <string name="palette_raspberry">ラズベリー</string>
     <string name="settings_motif">テーマ</string>
+    <string name="settings_plain_controls">シンプルなボタンと枠</string>
+    <string name="settings_plain_controls_desc">飾りや波形のふちをなくし、テーマの色だけにします。背景の絵はそのままです。</string>
     <string name="theme_group_nature">自然</string>
     <string name="theme_group_fruit">フルーツ</string>
     <string name="theme_group_water">水と海</string>

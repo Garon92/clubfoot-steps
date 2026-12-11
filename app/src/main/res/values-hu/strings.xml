@@ -194,6 +194,8 @@
     <string name="palette_lavender">Levendula</string>
     <string name="palette_raspberry">Málna</string>
     <string name="settings_motif">Téma</string>
+    <string name="settings_plain_controls">Egyszerű gombok és keretek</string>
+    <string name="settings_plain_controls_desc">Díszek és hullámos szélek nélkül, csak a téma színeiben. A háttérkép megmarad.</string>
     <string name="theme_group_nature">Természet</string>
     <string name="theme_group_fruit">Gyümölcs</string>
     <string name="theme_group_water">Víz és tenger</string>

@@ -68,7 +68,7 @@ import java.time.LocalDate
 @Composable
 fun ClubfootRoot(app: ClubfootApplication) {
     val settings by app.settings.flow.collectAsStateWithLifecycle()
-    ClubfootTheme(settings.theme, settings.palette) {
+    ClubfootTheme(settings.theme, settings.palette, settings.plainControls) {
         ThemedBackground(Modifier.fillMaxSize()) {
             CompositionLocalProvider(LocalContentColor provides MaterialTheme.colorScheme.onBackground) {
                 if (settings.onboardingDone) {

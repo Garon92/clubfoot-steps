@@ -130,6 +130,35 @@ class PaletteTest {
     }
 
     @Test
+    fun plainControlsKeepTheFontsButNotTheShapesAndPictures() {
+        for (palette in ColorPalette.entries) {
+            val own = lookOf(palette)
+            val look = lookOf(palette, plain = true)
+            assertEquals("$palette: corners", Corners.ROUND, look.corners)
+            assertEquals("$palette: font", own.font, look.font)
+            assertEquals("$palette: group", own.group, look.group)
+            assertEquals("$palette: own look", own, lookOf(palette, plain = false))
+
+            val skin = skinOf(palette, plain = true)
+            val button = skin.button
+            assertTrue(
+                "$palette: button",
+                button.outline == ButtonOutline.PILL && button.pattern == Pattern.NONE && button.trim == Trim.NONE &&
+                    button.ends == null && button.extra == Extra.NONE && button.floaters == null && !button.depth && !button.gleam,
+            )
+            assertTrue(
+                "$palette: ring",
+                skin.ring.path == RingPath.CIRCLE && skin.ring.stroke == RingStroke.SOLID && skin.ring.bead == null && skin.ring.head == null,
+            )
+            assertTrue(
+                "$palette: cards",
+                skin.card == Pattern.NONE && skin.edge == Edge.LINE && skin.ornament == null && skin.tag == Extra.NONE && !skin.snow,
+            )
+            assertTrue("$palette: own skin", skinOf(palette) === skinOf(palette, plain = false))
+        }
+    }
+
+    @Test
     fun everyThemeHasItsLookAndEveryGroupItsThemes() {
         val groups = ColorPalette.entries.groupBy { lookOf(it).group }
         for (group in ThemeGroup.entries) assertTrue("$group has no theme", groups[group].orEmpty().isNotEmpty())

@@ -102,7 +102,8 @@ class BraceWidget : AppWidgetProvider() {
         @RequiresApi(Build.VERSION_CODES.VANILLA_ICE_CREAM)
         internal fun publishPreview(context: Context, settings: AppSettings): Boolean {
             val locale = context.resources.configuration.locales[0].toLanguageTag()
-            val key = listOf(settings.palette.name, settings.theme.name, settings.widgetTextOn, locale, PREVIEW_VERSION).joinToString("|")
+            val key = listOf(settings.palette.name, settings.plainControls, settings.theme.name, settings.widgetTextOn, locale, PREVIEW_VERSION)
+                .joinToString("|")
             val prefs = context.getSharedPreferences(PREFS, Context.MODE_PRIVATE)
             if (prefs.getString(KEY_PREVIEW, null) == key) return true
             val manager = AppWidgetManager.getInstance(context) ?: return true
@@ -116,7 +117,7 @@ class BraceWidget : AppWidgetProvider() {
             )
             val art = WidgetWork.art(context)
             art.loadFonts(lookOf(settings.palette))
-            val plan = art.plan(180f, 190f, text, settings.palette)
+            val plan = art.plan(180f, 190f, text, settings.palette, settings.plainControls)
             val (day, night) = modesOf(settings.theme)
             val density = minOf(context.resources.displayMetrics.density, 2f)
             val rtl = context.resources.configuration.layoutDirection == View.LAYOUT_DIRECTION_RTL
@@ -298,7 +299,9 @@ class BraceWidget : AppWidgetProvider() {
             val density = minOf(context.resources.displayMetrics.density, if (sizes.size > 2) 1.5f else 2f)
             val rtl = context.resources.configuration.layoutDirection == View.LAYOUT_DIRECTION_RTL
             val (day, night) = modesOf(settings.theme)
-            val all = sizes.associateWith { size -> themedAt(context, art, size, text, settings.palette, day, night, density, rtl) }
+            val all = sizes.associateWith { size ->
+                themedAt(context, art, size, text, settings.palette, settings.plainControls, day, night, density, rtl)
+            }
             return if (all.size == 1) all.values.first() else RemoteViews(all)
         }
 
@@ -309,12 +312,13 @@ class BraceWidget : AppWidgetProvider() {
             size: SizeF,
             text: WidgetText,
             palette: ColorPalette,
+            plain: Boolean,
             day: Boolean,
             night: Boolean,
             density: Float,
             rtl: Boolean,
         ): RemoteViews {
-            val plan = art.plan(size.width, size.height, text, palette)
+            val plan = art.plan(size.width, size.height, text, palette, plain)
             val dayArt = art.draw(plan, text, palette, day, density, rtl).asShared()
             val nightArt = if (night == day) dayArt else art.draw(plan, text, palette, night, density, rtl).asShared()
             val views = RemoteViews(context.packageName, R.layout.widget_themed)

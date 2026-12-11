@@ -194,6 +194,8 @@
     <string name="palette_lavender">ল্যাভেন্ডার</string>
     <string name="palette_raspberry">রাস্পবেরি</string>
     <string name="settings_motif">থিম</string>
+    <string name="settings_plain_controls">সাধারণ বোতাম ও ফ্রেম</string>
+    <string name="settings_plain_controls_desc">কোনো সাজসজ্জা বা ঢেউখেলানো কিনারা নেই, শুধু থিমের রং। পেছনের ছবিটি থাকবে।</string>
     <string name="theme_group_nature">প্রকৃতি</string>
     <string name="theme_group_fruit">ফল</string>
     <string name="theme_group_water">জল ও সমুদ্র</string>

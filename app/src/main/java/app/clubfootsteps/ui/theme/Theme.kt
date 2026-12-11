@@ -102,6 +102,8 @@ fun ThemedBackground(
 fun ClubfootTheme(
     themeMode: ThemeMode = ThemeMode.SYSTEM,
     palette: ColorPalette = ColorPalette.FOREST,
+    /** Ordinary controls in the theme's colours over its wallpaper (see AppSettings.plainControls). */
+    plain: Boolean = false,
     content: @Composable () -> Unit,
 ) {
     val dark = when (themeMode) {
@@ -121,7 +123,7 @@ fun ClubfootTheme(
     }
     val colorScheme = remember(palette, dark) { colorSchemeOf(palette, dark) }
     val statusColors = remember(palette, dark) { statusColorsOf(palette, dark) }
-    val look = lookOf(palette)
+    val look = lookOf(palette, plain)
     val typography = remember(look) { typographyOf(look, AppTypography) }
     val shapes = remember(look) { materialShapesOf(look.corners) }
     CompositionLocalProvider(
@@ -129,7 +131,7 @@ fun ClubfootTheme(
         LocalDarkTheme provides dark,
         LocalPalette provides palette,
         LocalLook provides look,
-        LocalSkin provides skinOf(palette),
+        LocalSkin provides skinOf(palette, plain),
     ) {
         MaterialTheme(
             colorScheme = colorScheme,

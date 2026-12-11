@@ -200,6 +200,8 @@
     <string name="palette_lavender">Lawenda</string>
     <string name="palette_raspberry">Malina</string>
     <string name="settings_motif">Motyw</string>
+    <string name="settings_plain_controls">Zwykłe przyciski i ramki</string>
+    <string name="settings_plain_controls_desc">Bez ozdób i falistych krawędzi, tylko w kolorach motywu. Obrazek w tle zostaje.</string>
     <string name="theme_group_nature">Natura</string>
     <string name="theme_group_fruit">Owoce</string>
     <string name="theme_group_water">Woda i morze</string>

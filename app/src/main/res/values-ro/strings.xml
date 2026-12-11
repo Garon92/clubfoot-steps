@@ -197,6 +197,8 @@
     <string name="palette_lavender">Lavandă</string>
     <string name="palette_raspberry">Zmeură</string>
     <string name="settings_motif">Temă</string>
+    <string name="settings_plain_controls">Butoane și chenare simple</string>
+    <string name="settings_plain_controls_desc">Fără ornamente și margini ondulate, doar în culorile temei. Imaginea de fundal rămâne.</string>
     <string name="theme_group_nature">Natură</string>
     <string name="theme_group_fruit">Fructe</string>
     <string name="theme_group_water">Apă și mare</string>

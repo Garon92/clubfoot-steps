@@ -194,6 +194,8 @@
     <string name="palette_lavender">Λεβάντα</string>
     <string name="palette_raspberry">Σμέουρο</string>
     <string name="settings_motif">Θέμα</string>
+    <string name="settings_plain_controls">Απλά κουμπιά και πλαίσια</string>
+    <string name="settings_plain_controls_desc">Χωρίς στολίδια και κυματιστές άκρες, μόνο στα χρώματα του θέματος. Η εικόνα στο φόντο μένει.</string>
     <string name="theme_group_nature">Φύση</string>
     <string name="theme_group_fruit">Φρούτα</string>
     <string name="theme_group_water">Νερό και θάλασσα</string>

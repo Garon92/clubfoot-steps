@@ -195,6 +195,8 @@
     <string name="palette_lavender">Lavender</string>
     <string name="palette_raspberry">Raspberry</string>
     <string name="settings_motif">Theme</string>
+    <string name="settings_plain_controls">Plain buttons and frames</string>
+    <string name="settings_plain_controls_desc">No decorations or wavy edges, just the theme’s colours. The background picture stays.</string>
     <string name="theme_group_nature">Nature</string>
     <string name="theme_group_fruit">Fruit</string>
     <string name="theme_group_water">Water and sea</string>

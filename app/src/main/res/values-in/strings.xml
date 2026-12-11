@@ -191,6 +191,8 @@
     <string name="palette_lavender">Lavender</string>
     <string name="palette_raspberry">Raspberi</string>
     <string name="settings_motif">Tema</string>
+    <string name="settings_plain_controls">Tombol dan bingkai biasa</string>
+    <string name="settings_plain_controls_desc">Tanpa hiasan atau tepi bergelombang, hanya warna tema. Gambar latar tetap ada.</string>
     <string name="theme_group_nature">Alam</string>
     <string name="theme_group_fruit">Buah</string>
     <string name="theme_group_water">Air dan laut</string>

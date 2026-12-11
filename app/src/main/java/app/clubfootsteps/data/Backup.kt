@@ -33,7 +33,8 @@ object Backup {
                 .put("theme", settings.theme.name)
                 .put("palette", settings.palette.name)
                 .put("widgetTextOn", settings.widgetTextOn)
-                .put("widgetTextOff", settings.widgetTextOff),
+                .put("widgetTextOff", settings.widgetTextOff)
+                .put("plainControls", settings.plainControls),
         )
         root.put(
             "goals",
@@ -75,6 +76,7 @@ object Backup {
             palette = runCatching { ColorPalette.valueOf(s.optString("palette")) }.getOrDefault(current.palette),
             widgetTextOn = s.optString("widgetTextOn", current.widgetTextOn).take(WIDGET_TEXT_MAX),
             widgetTextOff = s.optString("widgetTextOff", current.widgetTextOff).take(WIDGET_TEXT_MAX),
+            plainControls = s.optBoolean("plainControls", current.plainControls),
             onboardingDone = true,
         )
         val goalList = (0 until goals.length()).map { i ->

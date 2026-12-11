@@ -43,6 +43,11 @@ data class AppSettings(
     val widgetTextOn: String = "",
     /** The same while the braces are off. */
     val widgetTextOff: String = "",
+    /**
+     * Ordinary buttons, cards, ring and badges in the theme's colours, without its shapes and the little
+     * pictures on them; the wallpaper and the fonts stay.
+     */
+    val plainControls: Boolean = false,
 )
 
 class SettingsStore(context: Context) {
@@ -71,6 +76,7 @@ class SettingsStore(context: Context) {
             putBoolean(KEY_EXACT_ASKED, new.exactAlarmAsked)
             putString(KEY_WIDGET_ON, new.widgetTextOn)
             putString(KEY_WIDGET_OFF, new.widgetTextOff)
+            putBoolean(KEY_PLAIN, new.plainControls)
         }
         state.value = new
         onChanged?.invoke()
@@ -98,6 +104,7 @@ class SettingsStore(context: Context) {
             exactAlarmAsked = prefs.getBoolean(KEY_EXACT_ASKED, defaults.exactAlarmAsked),
             widgetTextOn = prefs.getString(KEY_WIDGET_ON, null) ?: defaults.widgetTextOn,
             widgetTextOff = prefs.getString(KEY_WIDGET_OFF, null) ?: defaults.widgetTextOff,
+            plainControls = prefs.getBoolean(KEY_PLAIN, defaults.plainControls),
         )
     }
 
@@ -113,5 +120,6 @@ class SettingsStore(context: Context) {
         const val KEY_EXACT_ASKED = "exact_alarm_asked"
         const val KEY_WIDGET_ON = "widget_text_on"
         const val KEY_WIDGET_OFF = "widget_text_off"
+        const val KEY_PLAIN = "plain_controls"
     }
 }

@@ -200,6 +200,8 @@
     <string name="palette_lavender">Лаванда</string>
     <string name="palette_raspberry">Малина</string>
     <string name="settings_motif">Тема</string>
+    <string name="settings_plain_controls">Звичайні кнопки й рамки</string>
+    <string name="settings_plain_controls_desc">Без прикрас і хвилястих країв, лише в кольорах теми. Малюнок на тлі залишиться.</string>
     <string name="theme_group_nature">Природа</string>
     <string name="theme_group_fruit">Фрукти</string>
     <string name="theme_group_water">Вода і море</string>

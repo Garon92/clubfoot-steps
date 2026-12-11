@@ -191,6 +191,8 @@
     <string name="palette_lavender">薰衣草</string>
     <string name="palette_raspberry">覆盆子</string>
     <string name="settings_motif">主题</string>
+    <string name="settings_plain_controls">普通按钮和边框</string>
+    <string name="settings_plain_controls_desc">不要装饰和波浪边，只用主题的颜色。背景图片保留。</string>
     <string name="theme_group_nature">自然</string>
     <string name="theme_group_fruit">水果</string>
     <string name="theme_group_water">水与大海</string>

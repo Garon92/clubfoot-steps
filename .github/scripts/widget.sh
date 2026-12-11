@@ -1,12 +1,13 @@
 #!/usr/bin/env bash
 # Puts the widget on the home screen (as "Add widget to home screen" in the settings does) and photographs
-# it in a few themes, with the braces off (a live countdown) and on, by day and at night.
+# it in a few themes, with the braces off (a live clock) and on, by day and at night. THEMES picks the
+# themes, and PLAIN=1 draws it with plain buttons and frames (plain.sh runs it so).
 #
 #   gh workflow run screenshots.yml --ref <branch> -f script=.github/scripts/widget.sh
 set -u
 . .github/scripts/ui.sh "$2"
 loc=cs-CZ; [[ $1 == en ]] && loc=en-US
-look() { $A shell am broadcast -a app.clubfootsteps.debug.SET_LOOK -p $P --es palette "$1" --es theme "${2:-SYSTEM}" > /dev/null; }
+look() { $A shell am broadcast -a app.clubfootsteps.debug.SET_LOOK -p $P --es palette "$1" --es theme "${2:-SYSTEM}" ${PLAIN:+--ez plain true} > /dev/null; }
 home() { $A shell input keyevent 3; sleep "${1:-2}"; }
 
 # Taps the launcher's "Add to home screen" in its dialog for a widget an app offers.

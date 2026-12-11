@@ -206,6 +206,8 @@
     <string name="palette_lavender">الخزامى</string>
     <string name="palette_raspberry">توت العليق</string>
     <string name="settings_motif">السمة</string>
+    <string name="settings_plain_controls">أزرار وإطارات عادية</string>
+    <string name="settings_plain_controls_desc">بلا زخارف أو حواف متموجة، بألوان السمة فقط. تبقى الصورة في الخلفية.</string>
     <string name="theme_group_nature">الطبيعة</string>
     <string name="theme_group_fruit">الفواكه</string>
     <string name="theme_group_water">الماء والبحر</string>
