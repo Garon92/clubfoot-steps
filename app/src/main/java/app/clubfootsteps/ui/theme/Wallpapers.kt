@@ -6,7 +6,7 @@ import app.clubfootsteps.data.ColorPalette
 /**
  * The theme's wallpaper over the whole drawing area, by day or at night ([dark]), [scale] times its
  * normal size (the gallery draws it smaller). The scenes are in NatureWallpapers.kt, SkyWaterWallpapers.kt,
- * AnimalWallpapers.kt and PatternWallpapers.kt.
+ * AnimalWallpapers.kt, PatternWallpapers.kt and SimpleWallpapers.kt.
  */
 internal fun DrawScope.drawWallpaper(palette: ColorPalette, dark: Boolean, scale: Float = 1f) {
     val s = Scene(dark, density * scale, size.width, size.height, seed = 7919 * palette.ordinal + 17)
@@ -61,6 +61,21 @@ internal fun DrawScope.drawWallpaper(palette: ColorPalette, dark: Boolean, scale
         ColorPalette.TRIANGLES -> trianglesScene(s)
         ColorPalette.DIAMONDS -> diamondsScene(s)
         ColorPalette.HONEYCOMB -> honeycombScene(s)
+        ColorPalette.CHRISTMAS -> christmasScene(s)
+        ColorPalette.GINGERBREAD -> gingerbreadScene(s)
+        ColorPalette.SNOWMEN -> snowmenScene(s)
+        ColorPalette.EASTER -> easterScene(s)
+        ColorPalette.PUSSY_WILLOW -> pussyWillowScene(s)
+        ColorPalette.TULIPS -> tulipsScene(s)
+        ColorPalette.PUMPKINS -> pumpkinsScene(s)
+        ColorPalette.BOHO -> bohoScene(s)
+        ColorPalette.MOUNTAINS -> mountainsScene(s)
+        ColorPalette.SPACE -> spaceScene(s)
+        ColorPalette.WHALES -> whalesScene(s)
+        ColorPalette.DANDELIONS -> dandelionsScene(s)
+        ColorPalette.CACTI -> cactiScene(s)
+        ColorPalette.LEMONS -> lemonsScene(s)
+        ColorPalette.FOXES -> foxesScene(s)
     }
 }
 

@@ -48,6 +48,10 @@ private val ConfettiHues = doubleArrayOf(25.0, 90.0, 210.0, 320.0, 150.0)
 private val MapleHues = doubleArrayOf(48.0, 30.0, 75.0, 60.0)
 private val FlowerHues = doubleArrayOf(350.0, 300.0, 25.0, 250.0)
 private val ButterflyHues = doubleArrayOf(60.0, 240.0, 330.0)
+private val BaubleHues = doubleArrayOf(25.0, 88.0, 158.0, 250.0)
+private val EggHues = doubleArrayOf(350.0, 240.0, 95.0, 150.0, 300.0)
+private val TulipHues = doubleArrayOf(350.0, 25.0, 95.0, 320.0)
+private val PlanetHues = doubleArrayOf(300.0, 60.0, 195.0)
 
 /** Draws [m] in the box from -0.5 to 0.5 (see [at]); [index] varies it: a balloon's colour, a snowflake's kind. */
 internal fun DrawScope.motif(m: Motif, ink: MotifInk, index: Int = 0) {
@@ -133,6 +137,35 @@ internal fun DrawScope.motif(m: Motif, ink: MotifInk, index: Int = 0) {
         Motif.BUTTON -> sewingButton(ink.c(0.8, 0.12, 25.0), ink.c(0.62, 0.14, 25.0))
         Motif.PENCIL -> pencil(ink.c(0.85, 0.15, 90.0), ink.c(0.85, 0.06, 70.0), ink.c(0.3, 0.02, 260.0), ink.c(0.75, 0.1, 10.0))
         Motif.DOODLE -> doodle(ink.c(0.38, 0.02, 255.0), index, 0.06f)
+        Motif.BAUBLE -> BaubleHues[index % BaubleHues.size].let { hue ->
+            bauble(ink.c(0.6, 0.16, hue), ink.c(0.8, 0.12, 85.0), ink.shine, ink.c(0.93, 0.05, 90.0))
+        }
+        Motif.GINGERBREAD -> gingerbreadMan(ink.c(0.6, 0.1, 55.0), ink.white)
+        Motif.SNOWMAN -> snowman(
+            ink.c(0.98, 0.005, 240.0), ink.c(0.8, 0.03, 240.0), ink.eye, ink.c(0.72, 0.16, 50.0), ink.c(0.6, 0.17, 20.0),
+            ink.c(0.45, 0.05, 60.0),
+        )
+        Motif.EGG -> EggHues[index % EggHues.size].let { hue -> egg(ink.c(0.82, 0.09, hue), ink.c(0.58, 0.13, hue), index, ink.shine) }
+        Motif.CATKIN -> catkin(ink.c(0.84, 0.015, 280.0), ink.c(0.95, 0.01, 280.0), ink.c(0.45, 0.07, 40.0))
+        Motif.WILLOW -> willowTwig(ink.c(0.42, 0.06, 30.0), ink.c(0.84, 0.015, 280.0), ink.c(0.95, 0.01, 280.0), ink.c(0.45, 0.07, 40.0))
+        Motif.TULIP -> TulipHues[index % TulipHues.size].let { hue ->
+            tulipOnStem(ink.c(0.64, 0.17, hue), ink.c(0.74, 0.14, hue), ink.c(0.6, 0.12, 145.0))
+        }
+        Motif.PUMPKIN -> pumpkin(ink.c(0.72, 0.16, 55.0), ink.c(0.6, 0.15, 50.0), ink.c(0.5, 0.08, 120.0))
+        Motif.ARCH -> bohoRainbow(listOf(ink.c(0.62, 0.1, 40.0), ink.c(0.78, 0.08, 75.0), ink.c(0.7, 0.06, 140.0), ink.c(0.74, 0.07, 15.0)))
+        Motif.MOUNTAIN -> mountains(ink.c(0.6, 0.05, 240.0), ink.c(0.52, 0.05, 245.0), ink.white, ink.c(0.76, 0.03, 230.0))
+        Motif.PLANET -> PlanetHues[index % PlanetHues.size].let { hue ->
+            planet(ink.c(0.7, 0.12, hue), ink.c(0.84, 0.09, 90.0), ink.c(0.62, 0.12, hue))
+        }
+        Motif.ROCKET -> rocket(ink.white, ink.c(0.7, 0.1, 220.0), ink.c(0.6, 0.18, 25.0), ink.c(0.85, 0.15, 80.0))
+        Motif.WHALE -> whale(ink.c(0.58, 0.1, 240.0), ink.c(0.88, 0.03, 220.0), ink.eye, ink.c(0.8, 0.07, 220.0))
+        Motif.DANDELION -> dandelion(ink.c(0.6, 0.1, 140.0), ink.c(0.78, 0.015, 100.0), ink.c(0.62, 0.1, 90.0))
+        Motif.CACTUS -> cactus(
+            ink.c(0.58, 0.11, 150.0), ink.c(0.9, 0.04, 120.0), ink.c(0.72, 0.15, 350.0), index, ink.c(0.62, 0.12, 45.0),
+            ink.c(0.68, 0.12, 45.0),
+        )
+        Motif.LEMON -> lemon(ink.c(0.88, 0.16, 100.0), ink.c(0.6, 0.13, 145.0), ink.shine)
+        Motif.FOX -> foxHead(ink.c(0.68, 0.16, 50.0), ink.white, ink.c(0.3, 0.03, 40.0))
     }
 }
 

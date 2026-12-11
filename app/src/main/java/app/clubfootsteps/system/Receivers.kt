@@ -9,6 +9,7 @@ import app.clubfootsteps.domain.BraceState
 import app.clubfootsteps.domain.MINUTE_MS
 import app.clubfootsteps.domain.SAME_DEADLINE_MS
 import app.clubfootsteps.domain.SECOND_MS
+import app.clubfootsteps.widget.BraceWidget
 import kotlin.math.abs
 
 /** Buttons in notifications and the widget. */
@@ -38,6 +39,7 @@ class ActionReceiver : BroadcastReceiver() {
             Actions.TAKE_OFF -> repository.switchTo(BraceState.OFF)
         }
         SystemSync.refresh(context)
+        BraceWidget.finishAfterUpdate(goAsync())
     }
 }
 
@@ -69,6 +71,7 @@ class AlarmReceiver : BroadcastReceiver() {
             }
         }
         SystemSync.refresh(context)
+        BraceWidget.finishAfterUpdate(goAsync())
     }
 }
 
@@ -83,7 +86,10 @@ class SystemEventReceiver : BroadcastReceiver() {
             ACTION_EXACT_ALARM_PERMISSION_CHANGED,
             ACTION_APP_BLOCK_STATE_CHANGED,
             ACTION_CHANNEL_BLOCK_STATE_CHANGED,
-            -> SystemSync.refresh(context)
+            -> {
+                SystemSync.refresh(context)
+                BraceWidget.finishAfterUpdate(goAsync())
+            }
         }
     }
 

@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Android 12+: the widget drawn in the theme (WidgetArt), by day and at night, the picture fitting the widget
+    exactly. Over it only the live countdown (at the start of the card, or at its end in one row) and the
+    button's touch area, where BraceWidget puts them. The pictures get what they show as their description
+    when they are drawn.
+-->
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/widget_root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <ImageView
+        android:id="@+id/widget_art"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:scaleType="fitXY"
+        android:visibility="@integer/widget_day_visibility"
+        tools:ignore="ContentDescription" />
+
+    <ImageView
+        android:id="@+id/widget_art_night"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:scaleType="fitXY"
+        android:visibility="@integer/widget_night_visibility"
+        tools:ignore="ContentDescription" />
+
+    <Chronometer
+        android:id="@+id/widget_chrono"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="top|start"
+        android:fontFamily="sans-serif-medium"
+        android:fontFeatureSettings="tnum"
+        android:includeFontPadding="false"
+        android:maxLines="1"
+        android:textSize="30sp"
+        android:visibility="gone" />
+
+    <Chronometer
+        android:id="@+id/widget_chrono_end"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="top|end"
+        android:fontFamily="sans-serif-medium"
+        android:fontFeatureSettings="tnum"
+        android:includeFontPadding="false"
+        android:maxLines="1"
+        android:textSize="24sp"
+        android:visibility="gone" />
+
+    <FrameLayout
+        android:id="@+id/widget_button"
+        android:layout_width="match_parent"
+        android:layout_height="44dp"
+        android:layout_gravity="bottom"
+        android:background="@drawable/widget_touch"
+        android:visibility="gone" />
+</FrameLayout>

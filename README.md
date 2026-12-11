@@ -33,13 +33,17 @@ už jsou dlahy dole a kdy je potřeba je zase nasadit. Clubfoot Steps tohle poč
 - **Historie** – průměr za 7 dní, graf 14 dní, seznam dní. U každého dne lze opravit nebo smazat změny a doplnit zapomenutý úsek (třeba koupání).
 - **Připomínky** – upozornění pár minut předem a ve chvíli, kdy je čas dlahy nasadit. Během pauzy odpočet v oznamovací liště i na zamčené obrazovce s tlačítkem „Nasadit“ (na Androidu 16 navíc odpočet nahoře ve stavovém řádku).
 - **Widget na plochu** a **dlaždice v rychlém nastavení** – odpočet a přepnutí bez otevírání aplikace. Widget ukazuje, kolik ještě může být dítě bez dlah. Když už na dnešek nic nezbývá, odpočet se schová a vrátí se v 6:00 ráno.
-  Nápis na widgetu si můžete napsat vlastní (třeba jméno dítěte). Widget jde zmenšit až na jeden řádek a dát i na zamčenou
-  obrazovku – na telefonech Pixel s Androidem 16, na Samsungu přes Good Lock → LockStar; návod je v Nastavení.
+  Nápis na widgetu si můžete napsat vlastní (třeba jméno dítěte). Widget se obléká podle zvoleného motivu (tapeta,
+  rámeček, tlačítko i písmo, ve dne i v noci), jde zmenšit až na jeden řádek a dát i na zamčenou obrazovku – na
+  telefonech Pixel s Androidem 16 (Nastavení → Displej a dotyk → Obrazovka uzamčení → Widgety na obrazovce uzamčení),
+  na Samsungu přes Good Lock → LockStar; návod je v Nastavení.
 - **Přehled pro lékaře** – PDF s denními časy nošení za 7–90 dní, které jde poslat nebo vytisknout. Export do tabulky CSV.
 - **Záloha a obnova** do souboru (třeba při výměně telefonu).
 - Pozastavení sledování (nemoc, sádra, dny bez dlah), nastavitelný začátek dne.
-- **50 motivů**, každý s vlastní tapetou podle názvu (les, moře s vlnami, bubliny, medvídci, srdíčka, hvězdná
-  obloha, kostičky…) a s vlastním písmem. Motiv obleče celou aplikaci: tlačítka jako mýdlová bublina, zabalený
+- **65 motivů**, každý s vlastní tapetou podle názvu (les, moře s vlnami, bubliny, medvídci, srdíčka, hvězdná
+  obloha, kostičky…) a s vlastním písmem. Mezi nimi svátky a roční období (Vánoce, perníčky, sněhuláci, Velikonoce,
+  jívové kočičky, tulipány, dýně) a jednodušší, klidnější motivy (boho duha, hory, vesmír, velryby, pampelišky,
+  kaktusy, citróny, lišky). Motiv obleče celou aplikaci: tlačítka jako mýdlová bublina, zabalený
   bonbon, rybka nebo plyšák s oušky, kroužek odpočtu z bublinek, lístků, stopiček nebo duhy s včelkou či lodičkou
   na špičce, karty a nadpisy se stehy, srdíčky, provázkem, korunkou nebo sněhem navrch; každý ve světlé i tmavé verzi.
 - 37 jazyků: čeština, angličtina a 35 dalších. Ty jsou přeložené strojově, opravy od rodilých mluvčích jsou vítané
@@ -137,7 +141,9 @@ gh run download <id běhu> -n screenshots
 ```
 
 Skript [`.github/scripts/themes.sh`](.github/scripts/themes.sh) (`-f script=.github/scripts/themes.sh`) takhle
-projde všech 50 motivů (s jejich písmy), historii, nastavení, galerii motivů a nakonec tlačítka s dialogem.
+projde všech 65 motivů (s jejich písmy), historii, nastavení, galerii motivů a nakonec tlačítka s dialogem.
+Skript [`.github/scripts/widget.sh`](.github/scripts/widget.sh) dá widget na plochu a vyfotí ho v několika motivech,
+s dlahami nasazenými i sundanými, ve dne i v noci, a vyzkouší jeho tlačítka.
 
 ### Vydání APK
 
@@ -201,11 +207,14 @@ Ponseti method. No ads, no account, no internet permission. All data stays on th
   that shows on the lock screen too (a Live Update on Android 16), a home screen widget and a Quick
   Settings tile. The widget shows how long the braces can stay off; once nothing is left for the day,
   it hides the countdown until 6:00 in the morning. Its top line can say whatever you like (your child's name, say);
-  it shrinks down to a single row and can go on the lock screen (Pixel phones with Android 16, Samsung with
-  Good Lock → LockStar; the app explains how).
+  it wears the chosen theme (wallpaper, frame, button and font, by day and at night), shrinks down to a single
+  row and can go on the lock screen (Pixel phones with Android 16, Samsung with Good Lock → LockStar; the app
+  explains how).
 - A PDF report for the doctor, CSV export, backup and restore to a file.
-- 50 themes, each with its own illustrated wallpaper (a forest, the sea with waves, bubbles, teddy bears, hearts,
-  a starry sky, gingham…) and its own font. A theme dresses the whole app: buttons like a soap bubble, a wrapped
+- 65 themes, each with its own illustrated wallpaper (a forest, the sea with waves, bubbles, teddy bears, hearts,
+  a starry sky, gingham…) and its own font, among them holidays and seasons (Christmas, gingerbread, snowmen,
+  Easter, pussy willow, tulips, pumpkins) and simpler, calmer ones (a boho rainbow, mountains, space, whales,
+  dandelions, cacti, lemons, foxes). A theme dresses the whole app: buttons like a soap bubble, a wrapped
   sweet, a fish or a teddy with ears, the countdown ring as a chain of bubbles, a vine, footprints or a rainbow
   with a bee or a boat at its tip, cards and titles edged with stitches, hearts or rope, with a crown or snow on
   top; each in light and dark.

@@ -582,7 +582,9 @@ private fun LockScreenWidgetDialog(onDismiss: () -> Unit) {
                         }
                         if (store.isFailure) AppLinks.open(context, "https://galaxystore.samsung.com/detail/$GOOD_LOCK")
                     } else {
-                        runCatching { context.startActivity(Intent(Settings.ACTION_DISPLAY_SETTINGS)) }
+                        // The lock screen's own settings page (where Pixels switch its widgets on), else Display.
+                        val lockScreen = runCatching { context.startActivity(Intent(LOCK_SCREEN_SETTINGS)) }
+                        if (lockScreen.isFailure) runCatching { context.startActivity(Intent(Settings.ACTION_DISPLAY_SETTINGS)) }
                     }
                 },
             ) { Text(stringResource(if (samsung) R.string.lock_widget_open_store else R.string.lock_widget_open_settings)) }
@@ -592,6 +594,9 @@ private fun LockScreenWidgetDialog(onDismiss: () -> Unit) {
 }
 
 private const val GOOD_LOCK = "com.samsung.android.goodlock"
+
+/** Android's Lock screen settings page: exported by its Settings app, but not in the SDK. */
+private const val LOCK_SCREEN_SETTINGS = "android.settings.LOCK_SCREEN_SETTINGS"
 
 @Composable
 private fun ConfirmDialog(text: String, confirm: String, onDismiss: () -> Unit, onConfirm: () -> Unit) {

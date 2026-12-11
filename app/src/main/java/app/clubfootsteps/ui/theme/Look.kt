@@ -22,6 +22,8 @@ import java.util.concurrent.ConcurrentHashMap
 
 /** The gallery's groups of themes. */
 internal enum class ThemeGroup(val title: Int) {
+    SEASONS(R.string.theme_group_seasons),
+    CALM(R.string.theme_group_calm),
     NATURE(R.string.theme_group_nature),
     FRUIT(R.string.theme_group_fruit),
     WATER(R.string.theme_group_water),
@@ -86,6 +88,7 @@ private val Josefin = ThemeFont("Josefin Sans", FontWeight.SemiBold)
 private val Grandstander = ThemeFont("Grandstander", FontWeight.Bold)
 private val Righteous = ThemeFont("Righteous", FontWeight.Normal)
 private val Yeseva = ThemeFont("Yeseva One", FontWeight.Normal, "Josefin Sans", FontWeight.SemiBold)
+private val Nunito = ThemeFont("Nunito", FontWeight.Bold)
 
 internal fun lookOf(palette: ColorPalette): Look = looks.getOrPut(palette) { makeLook(palette) }
 
@@ -142,6 +145,21 @@ private fun makeLook(palette: ColorPalette): Look = when (palette) {
     ColorPalette.TRIANGLES -> Look(ThemeGroup.PATTERNS, Corners.CUT, Material.Triangle, Righteous, OctagonShape)
     ColorPalette.DIAMONDS -> Look(ThemeGroup.PATTERNS, Corners.HEX, Material.Diamond, Yeseva, OctagonShape)
     ColorPalette.HONEYCOMB -> Look(ThemeGroup.PATTERNS, Corners.HEX, HexagonShape, Baloo, HexagonShape)
+    ColorPalette.CHRISTMAS -> Look(ThemeGroup.SEASONS, Corners.ROUND, StarShape, Lora, Material.Cookie12)
+    ColorPalette.GINGERBREAD -> Look(ThemeGroup.SEASONS, Corners.STITCHED, Material.Cookie9, Fredoka, Material.Cookie9)
+    ColorPalette.SNOWMEN -> Look(ThemeGroup.SEASONS, Corners.SOFT, CircleShape, Nunito)
+    ColorPalette.EASTER -> Look(ThemeGroup.SEASONS, Corners.PLUMP, Material.Oval, Baloo)
+    ColorPalette.PUSSY_WILLOW -> Look(ThemeGroup.SEASONS, Corners.LEAF, LeafBadgeShape, Playfair)
+    ColorPalette.TULIPS -> Look(ThemeGroup.SEASONS, Corners.SOFT, Material.Flower, Comfortaa)
+    ColorPalette.PUMPKINS -> Look(ThemeGroup.SEASONS, Corners.PLUMP, Material.Cookie9, PatrickHand)
+    ColorPalette.BOHO -> Look(ThemeGroup.CALM, Corners.ARCH, Material.Arch, Josefin)
+    ColorPalette.MOUNTAINS -> Look(ThemeGroup.CALM, Corners.ROUND, Material.Triangle, Quicksand)
+    ColorPalette.SPACE -> Look(ThemeGroup.CALM, Corners.SOFT, CircleShape, Righteous)
+    ColorPalette.WHALES -> Look(ThemeGroup.CALM, Corners.WAVY, Material.Cookie12, Nunito)
+    ColorPalette.DANDELIONS -> Look(ThemeGroup.CALM, Corners.ROUND, Material.SoftBurst, Quicksand)
+    ColorPalette.CACTI -> Look(ThemeGroup.CALM, Corners.SOFT, Material.Pill, Comfortaa)
+    ColorPalette.LEMONS -> Look(ThemeGroup.CALM, Corners.PLUMP, Material.Oval, Fredoka)
+    ColorPalette.FOXES -> Look(ThemeGroup.CALM, Corners.LEAF, KittenShape, Baloo)
 }
 
 /** The look of the theme in use. */

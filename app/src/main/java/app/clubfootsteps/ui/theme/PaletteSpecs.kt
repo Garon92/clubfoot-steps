@@ -151,4 +151,51 @@ internal fun specOf(palette: ColorPalette): PaletteSpec = when (palette) {
     ColorPalette.HONEYCOMB -> PaletteSpec(
         R.string.palette_honeycomb, 110.0, chroma = 1.0, tintHue = 88.0, tint = 2.2,
     )
+
+    // Holidays and seasons, and the simple ones: quieter colours.
+    ColorPalette.CHRISTMAS -> PaletteSpec(
+        R.string.palette_christmas, 158.0, chroma = 1.1, tintHue = 80.0, tint = 1.1, accentHue = 95.0,
+    )
+    ColorPalette.GINGERBREAD -> PaletteSpec(
+        R.string.palette_gingerbread, 350.0, chroma = 0.9, tintHue = 60.0, tint = 1.5, accentHue = 140.0,
+    )
+    ColorPalette.SNOWMEN -> PaletteSpec(
+        R.string.palette_snowmen, 240.0, chroma = 1.0, tintHue = 230.0, tint = 1.2, accentHue = 345.0,
+    )
+    ColorPalette.EASTER -> PaletteSpec(
+        R.string.palette_easter, 315.0, chroma = 0.95, tintHue = 100.0, tint = 1.4, accentHue = 150.0,
+    )
+    ColorPalette.PUSSY_WILLOW -> PaletteSpec(
+        R.string.palette_pussy_willow, 290.0, chroma = 0.5, tintHue = 85.0, tint = 0.9, accentHue = 120.0, accentChroma = 0.8,
+    )
+    ColorPalette.TULIPS -> PaletteSpec(
+        R.string.palette_tulips, 345.0, chroma = 1.0, tintHue = 120.0, tint = 1.0, accentHue = 150.0,
+    )
+    ColorPalette.PUMPKINS -> PaletteSpec(
+        R.string.palette_pumpkins, 305.0, chroma = 0.75, tintHue = 70.0, tint = 1.5, accentHue = 100.0,
+    )
+    ColorPalette.BOHO -> PaletteSpec(
+        R.string.palette_boho, 140.0, chroma = 0.6, tintHue = 60.0, tint = 1.3, accentHue = 355.0, accentChroma = 0.7,
+    )
+    ColorPalette.MOUNTAINS -> PaletteSpec(
+        R.string.palette_mountains, 225.0, chroma = 0.85, tintHue = 215.0, tint = 1.0, accentHue = 150.0,
+    )
+    ColorPalette.SPACE -> PaletteSpec(
+        R.string.palette_space, 280.0, chroma = 1.1, tintHue = 270.0, tint = 1.3, accentHue = 195.0,
+    )
+    ColorPalette.WHALES -> PaletteSpec(
+        R.string.palette_whales, 215.0, chroma = 1.0, tintHue = 205.0, tint = 1.3, accentHue = 175.0,
+    )
+    ColorPalette.DANDELIONS -> PaletteSpec(
+        R.string.palette_dandelions, 235.0, chroma = 0.8, tintHue = 110.0, tint = 0.9, accentHue = 100.0,
+    )
+    ColorPalette.CACTI -> PaletteSpec(
+        R.string.palette_cacti, 165.0, chroma = 0.9, tintHue = 70.0, tint = 1.3, accentHue = 345.0,
+    )
+    ColorPalette.LEMONS -> PaletteSpec(
+        R.string.palette_lemons, 250.0, chroma = 0.9, tintHue = 100.0, tint = 1.8, accentHue = 100.0,
+    )
+    ColorPalette.FOXES -> PaletteSpec(
+        R.string.palette_foxes, 200.0, chroma = 0.85, tintHue = 65.0, tint = 1.3, accentHue = 100.0,
+    )
 }

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!--
+        The themed widget's day picture shows by day, its night picture at night: values of the layout
+        attribute android:visibility (0 visible, 2 gone), not View's constants.
+    -->
+    <integer name="widget_day_visibility">0</integer>
+    <integer name="widget_night_visibility">2</integer>
+</resources>

@@ -42,6 +42,8 @@ internal enum class Motif {
     DROP, CLOUD, SUN, MOON, BALLOON, BUTTERFLY, BEE, BIRD, DUCK, FISH, BOAT, SEAGULL, ANCHOR, LIFEBUOY, CROWN,
     GEM, MUSHROOM, CHERRY, APPLE, RASPBERRY, BLUEBERRY, PLUM, MINT, CONFETTI, NOTE, BONE, CARROT, YARN, BEAR,
     BUNNY, PINE, TREE, SHELL, UMBRELLA, PEBBLE, BERRY, DOT, TRIANGLE, DIAMOND, BUTTON, PENCIL, DOODLE,
+    BAUBLE, GINGERBREAD, SNOWMAN, EGG, CATKIN, WILLOW, TULIP, PUMPKIN, ARCH, MOUNTAIN, PLANET, ROCKET, WHALE,
+    DANDELION, CACTUS, LEMON, FOX,
 }
 
 /** The line the ring runs along. */
@@ -368,5 +370,82 @@ private fun makeSkin(palette: ColorPalette): Skin = when (palette) {
         ButtonSkin(ButtonOutline.HEX, Pattern.HONEYCOMB, extra = Extra.DRIPS),
         RingSkin(RingPath.HEXAGON, head = Motif.BEE),
         card = Pattern.HONEYCOMB, ornament = Motif.BEE, tag = Extra.DRIPS,
+    )
+    // Holidays and seasons: one thing of each, on the buttons' ends, at the ring's tip and on the cards.
+    ColorPalette.CHRISTMAS -> Skin(
+        ButtonSkin(ends = Motif.BAUBLE),
+        RingSkin(stroke = RingStroke.DOTTED, head = Motif.STAR),
+        ornament = Motif.BAUBLE,
+    )
+    ColorPalette.GINGERBREAD -> Skin(
+        ButtonSkin(trim = Trim.STITCH, ends = Motif.GINGERBREAD),
+        RingSkin(stroke = RingStroke.STITCHED, head = Motif.GINGERBREAD),
+        edge = Edge.STITCH, ornament = Motif.GINGERBREAD,
+    )
+    ColorPalette.SNOWMEN -> Skin(
+        ButtonSkin(ends = Motif.SNOWMAN, extra = Extra.SNOW),
+        RingSkin(stroke = RingStroke.DOTTED, head = Motif.SNOWMAN),
+        ornament = Motif.SNOWMAN,
+    )
+    ColorPalette.EASTER -> Skin(
+        ButtonSkin(ends = Motif.EGG),
+        RingSkin(stroke = RingStroke.DOTTED, head = Motif.EGG),
+        ornament = Motif.EGG,
+    )
+    ColorPalette.PUSSY_WILLOW -> Skin(
+        ButtonSkin(ButtonOutline.LEAF, Pattern.NONE, ends = Motif.WILLOW, depth = false),
+        RingSkin(stroke = RingStroke.VINE, bead = Motif.CATKIN, natural = true),
+        ornament = Motif.WILLOW,
+    )
+    ColorPalette.TULIPS -> Skin(
+        ButtonSkin(pattern = Pattern.NONE, ends = Motif.TULIP),
+        RingSkin(head = Motif.TULIP),
+        ornament = Motif.TULIP,
+    )
+    ColorPalette.PUMPKINS -> Skin(
+        ButtonSkin(ends = Motif.PUMPKIN),
+        RingSkin(head = Motif.PUMPKIN),
+        ornament = Motif.PUMPKIN,
+    )
+    // Simple: flat buttons, a plain ring.
+    ColorPalette.BOHO -> Skin(
+        ButtonSkin(pattern = Pattern.NONE, ends = Motif.ARCH, depth = false),
+        RingSkin(stroke = RingStroke.DOUBLE),
+        ornament = Motif.ARCH,
+    )
+    ColorPalette.MOUNTAINS -> Skin(
+        ButtonSkin(pattern = Pattern.NONE, ends = Motif.MOUNTAIN, depth = false),
+        RingSkin(dashedTrack = true),
+        ornament = Motif.MOUNTAIN,
+    )
+    ColorPalette.SPACE -> Skin(
+        ButtonSkin(ends = Motif.PLANET),
+        RingSkin(stroke = RingStroke.DOTTED, head = Motif.ROCKET),
+        ornament = Motif.PLANET,
+    )
+    ColorPalette.WHALES -> Skin(
+        ButtonSkin(ButtonOutline.WAVE, Pattern.NONE, ends = Motif.WHALE, depth = false),
+        RingSkin(head = Motif.WHALE),
+        ornament = Motif.WHALE,
+    )
+    ColorPalette.DANDELIONS -> Skin(
+        ButtonSkin(pattern = Pattern.NONE, ends = Motif.DANDELION, depth = false),
+        RingSkin(stroke = RingStroke.DOTTED, head = Motif.DANDELION),
+        ornament = Motif.DANDELION,
+    )
+    ColorPalette.CACTI -> Skin(
+        ButtonSkin(ends = Motif.CACTUS),
+        RingSkin(head = Motif.CACTUS),
+        ornament = Motif.CACTUS,
+    )
+    ColorPalette.LEMONS -> Skin(
+        ButtonSkin(ends = Motif.LEMON),
+        RingSkin(head = Motif.LEMON),
+        ornament = Motif.LEMON,
+    )
+    ColorPalette.FOXES -> Skin(
+        ButtonSkin(ends = Motif.FOX),
+        RingSkin(stroke = RingStroke.STEPS, bead = Motif.PAW, head = Motif.FOX),
+        ornament = Motif.FOX,
     )
 }

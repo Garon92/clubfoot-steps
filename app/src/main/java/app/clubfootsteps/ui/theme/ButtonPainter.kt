@@ -368,9 +368,9 @@ private val FloaterSpots = listOf(
 
 /**
  * Draws a button of [g]'s skin in [ink]. [clear] is where its text is, kept free of anything bright;
- * [press] (0 to 1) how far it is pressed down onto its ledge.
+ * [press] (0 to 1) how far it is pressed down onto its ledge; [floaters] whether things float around it.
  */
-internal fun DrawScope.drawButton(g: ButtonGeometry, ink: ButtonInk, clear: Rect, press: Float) {
+internal fun DrawScope.drawButton(g: ButtonGeometry, ink: ButtonInk, clear: Rect, press: Float, floaters: Boolean = true) {
     val skin = g.skin
     val b = g.body
     val h = g.h
@@ -423,7 +423,7 @@ internal fun DrawScope.drawButton(g: ButtonGeometry, ink: ButtonInk, clear: Rect
         extraOver(g.extra, b, h, g.outline, ink.label.copy(alpha = 0.35f), dark, small = false)
     }
     val floater = skin.floaters
-    if (g.decor && floater != null && b.width > h * 3.5f) {
+    if (floaters && g.decor && floater != null && b.width > h * 3.5f) {
         FloaterSpots.forEachIndexed { i, (end, dx, dy, size) ->
             val x = (if (end == 0f) b.left else b.right) + dx * h
             at(x, b.top + dy * h, size * h, turn = if (floater == Motif.CONFETTI || floater == Motif.MAPLE) i * 47f else 0f) {

@@ -11,11 +11,17 @@ mkdir -p "$OUT"
 # Prints "x y", the centre of the first node whose text or content description is $1.
 # With a second argument "~", any node whose text contains $1 (ignoring case) matches.
 ui_find() {
+  # A dump that fails (the screen never settles) must not leave the last one behind to be read instead.
+  $A shell rm -f /sdcard/ui.xml
   $A shell uiautomator dump /sdcard/ui.xml > /dev/null 2>&1 || return 1
-  $A exec-out cat /sdcard/ui.xml | python3 -c '
+  $A exec-out cat /sdcard/ui.xml 2> /dev/null | python3 -c '
 import re, sys, xml.etree.ElementTree as ET
 want, loose = sys.argv[1], sys.argv[2] == "~"
-for node in ET.fromstring(sys.stdin.read()).iter("node"):
+try:
+    root = ET.fromstring(sys.stdin.read())
+except ET.ParseError:
+    sys.exit(1)
+for node in root.iter("node"):
     labels = [node.get("text") or "", node.get("content-desc") or ""]
     if any(want.lower() in l.lower() if loose else want == l for l in labels):
         x1, y1, x2, y2 = map(int, re.findall(r"\d+", node.get("bounds")))

@@ -16,6 +16,7 @@ import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.selection.selectable
 import androidx.compose.foundation.selection.selectableGroup
+import androidx.compose.material3.ColorScheme
 import androidx.compose.material3.Icon
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Surface
@@ -80,17 +81,18 @@ fun cardColor(): Color = MaterialTheme.colorScheme.surfaceContainerLow.copy(alph
 internal fun frameInk(): FrameInk {
     val scheme = MaterialTheme.colorScheme
     val dark = LocalDarkTheme.current
-    return remember(scheme, dark) {
-        FrameInk(
-            line = scheme.outlineVariant.copy(alpha = if (dark) 0.5f else 0.7f),
-            accent = scheme.primary.copy(alpha = 0.6f),
-            pencil = scheme.onSurfaceVariant.copy(alpha = 0.75f),
-            surface = scheme.surfaceContainerLow,
-            detail = scheme.primary.copy(alpha = 0.3f),
-            dark = dark,
-        )
-    }
+    return remember(scheme, dark) { frameInkOf(scheme, dark) }
 }
+
+/** [frameInk] outside the app's screens: the widget's card. */
+internal fun frameInkOf(scheme: ColorScheme, dark: Boolean) = FrameInk(
+    line = scheme.outlineVariant.copy(alpha = if (dark) 0.5f else 0.7f),
+    accent = scheme.primary.copy(alpha = 0.6f),
+    pencil = scheme.onSurfaceVariant.copy(alpha = 0.75f),
+    surface = scheme.surfaceContainerLow,
+    detail = scheme.primary.copy(alpha = 0.3f),
+    dark = dark,
+)
 
 /**
  * The colour of a card's faint pattern (ruled paper, gingham, stripes): at night a little darker than the

@@ -202,6 +202,8 @@
     <string name="theme_group_animals">Animals</string>
     <string name="theme_group_sparkle">Sparkle and party</string>
     <string name="theme_group_patterns">Patterns</string>
+    <string name="theme_group_seasons">Holidays and seasons</string>
+    <string name="theme_group_calm">Simple</string>
     <string name="settings_widget_text">Widget text</string>
     <string name="settings_widget_text_desc">Your own text for the top line of the widget, such as your child’s name. Leave a field empty to keep the usual text.</string>
     <string name="settings_widget_text_on">While the braces are on</string>
@@ -257,6 +259,21 @@
     <string name="palette_triangles">Triangles</string>
     <string name="palette_diamonds">Diamonds</string>
     <string name="palette_honeycomb">Honeycomb</string>
+    <string name="palette_christmas">Christmas</string>
+    <string name="palette_gingerbread">Gingerbread</string>
+    <string name="palette_snowmen">Snowmen</string>
+    <string name="palette_easter">Easter</string>
+    <string name="palette_pussy_willow">Pussy willow</string>
+    <string name="palette_tulips">Tulips</string>
+    <string name="palette_pumpkins">Pumpkins</string>
+    <string name="palette_boho">Boho rainbow</string>
+    <string name="palette_mountains">Mountains</string>
+    <string name="palette_space">Space</string>
+    <string name="palette_whales">Whales</string>
+    <string name="palette_dandelions">Dandelions</string>
+    <string name="palette_cacti">Cacti</string>
+    <string name="palette_lemons">Lemons</string>
+    <string name="palette_foxes">Foxes</string>
     <string name="lock_widget_open_store" translatable="false">Galaxy Store</string>
     <string name="settings_language">Language</string>
     <string name="settings_language_desc">Choose the app language in system settings.</string>

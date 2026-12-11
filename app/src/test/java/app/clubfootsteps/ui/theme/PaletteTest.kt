@@ -168,9 +168,9 @@ class PaletteTest {
     }
 
     @Test
-    fun fiftyThemesEachWithItsOwnName() {
-        assertEquals(50, ColorPalette.entries.size)
-        assertEquals(50, ColorPalette.entries.map { specOf(it).name }.toSet().size)
+    fun sixtyFiveThemesEachWithItsOwnName() {
+        assertEquals(65, ColorPalette.entries.size)
+        assertEquals(65, ColorPalette.entries.map { specOf(it).name }.toSet().size)
     }
 
     /** WCAG 2 contrast ratio. */

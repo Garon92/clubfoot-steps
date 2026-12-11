@@ -107,10 +107,12 @@ internal class RingGeometry(val skin: RingSkin, size: Size, val stroke: Float) {
 private fun band(width: Float) = Stroke(width, cap = StrokeCap.Round, join = StrokeJoin.Round)
 
 /** Motifs that look the way they go, turned with the line, rather than standing up. */
-private val Turning = setOf(Motif.PENCIL, Motif.BONE, Motif.LEAF, Motif.FOOT, Motif.PAW, Motif.SPRIG, Motif.TRIANGLE, Motif.DIAMOND)
+private val Turning = setOf(
+    Motif.PENCIL, Motif.BONE, Motif.LEAF, Motif.FOOT, Motif.PAW, Motif.SPRIG, Motif.TRIANGLE, Motif.DIAMOND, Motif.ROCKET,
+)
 
 /** Motifs drawn facing right, turned round when the ring goes left. */
-private val FacingRight = setOf(Motif.DUCK, Motif.BIRD, Motif.BEE, Motif.BOAT)
+private val FacingRight = setOf(Motif.DUCK, Motif.BIRD, Motif.BEE, Motif.BOAT, Motif.WHALE)
 
 /**
  * Draws the ring of [g]: [progress] (0 to 1) of it done in [color] and the rest in [track]; [plate] is the
