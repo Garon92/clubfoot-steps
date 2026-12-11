@@ -66,6 +66,12 @@ class ThemeShots {
                     }
                     // The first screen of a new install (last: the tabs are gone after it).
                     "onboarding" -> app.settings.update { it.copy(onboardingDone = false) }
+                    // "Forgot to switch?", a dialog over the day (last: it stays open).
+                    "forgot" -> {
+                        compose.onNodeWithText("Dnes").performClick()
+                        compose.onNode(hasScrollAction()).performScrollToNode(hasText("Zapomněli jste přepnout?"))
+                        compose.onNodeWithText("Zapomněli jste přepnout?").performClick()
+                    }
                     // The gallery of themes, a dialog over the settings (last: it stays open).
                     "gallery" -> {
                         compose.onNodeWithText("Nastavení").performClick()

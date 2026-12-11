@@ -8,6 +8,7 @@ import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
+import androidx.compose.foundation.layout.offset
 import androidx.compose.foundation.layout.widthIn
 import androidx.compose.material3.FilledTonalIconButton
 import androidx.compose.material3.FilterChip
@@ -23,6 +24,7 @@ import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
 import app.clubfootsteps.R
 import app.clubfootsteps.domain.MINUTE_MS
+import app.clubfootsteps.ui.theme.LocalLook
 
 private val PRESET_HOURS = listOf(23, 22, 20, 18, 16, 14, 12)
 
@@ -30,6 +32,7 @@ private val PRESET_HOURS = listOf(23, 22, 20, 18, 16, 14, 12)
 @OptIn(ExperimentalLayoutApi::class)
 @Composable
 fun GoalPicker(minutes: Int, onChange: (Int) -> Unit, modifier: Modifier = Modifier) {
+    val look = LocalLook.current
     Column(modifier) {
         FlowRow(
             horizontalArrangement = Arrangement.spacedBy(8.dp),
@@ -40,6 +43,7 @@ fun GoalPicker(minutes: Int, onChange: (Int) -> Unit, modifier: Modifier = Modif
                     selected = minutes == hours * 60,
                     onClick = { onChange(hours * 60) },
                     label = { Text(stringResource(R.string.duration_h, hours)) },
+                    shape = look.corners.tag,
                 )
             }
         }
@@ -51,8 +55,8 @@ fun GoalPicker(minutes: Int, onChange: (Int) -> Unit, modifier: Modifier = Modif
         )
         Spacer(Modifier.height(6.dp))
         Row(Modifier.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.Center) {
-            FilledTonalIconButton(onClick = { onChange((minutes - 30).coerceAtLeast(60)) }) {
-                Icon(painterResource(R.drawable.ic_remove), contentDescription = "−30 min")
+            FilledTonalIconButton(onClick = { onChange((minutes - 30).coerceAtLeast(60)) }, shape = look.badge) {
+                Icon(painterResource(R.drawable.ic_remove), contentDescription = "−30 min", Modifier.offset(y = 40.dp * look.badgeDrop))
             }
             Text(
                 durationText(minutes * MINUTE_MS),
@@ -60,8 +64,8 @@ fun GoalPicker(minutes: Int, onChange: (Int) -> Unit, modifier: Modifier = Modif
                 textAlign = TextAlign.Center,
                 modifier = Modifier.widthIn(min = 140.dp),
             )
-            FilledTonalIconButton(onClick = { onChange((minutes + 30).coerceAtMost(24 * 60 - 30)) }) {
-                Icon(painterResource(R.drawable.ic_add), contentDescription = "+30 min")
+            FilledTonalIconButton(onClick = { onChange((minutes + 30).coerceAtMost(24 * 60 - 30)) }, shape = look.badge) {
+                Icon(painterResource(R.drawable.ic_add), contentDescription = "+30 min", Modifier.offset(y = 40.dp * look.badgeDrop))
             }
         }
     }

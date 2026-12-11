@@ -23,14 +23,14 @@ import androidx.compose.material3.Text
 import androidx.compose.material3.ripple
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
+import androidx.compose.runtime.remember
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.drawBehind
-import androidx.compose.ui.draw.drawWithContent
 import androidx.compose.ui.geometry.Size
 import androidx.compose.ui.graphics.Color
-import androidx.compose.ui.graphics.PathEffect
 import androidx.compose.ui.graphics.Shape
+import androidx.compose.ui.graphics.compositeOver
 import androidx.compose.ui.graphics.drawOutline
 import androidx.compose.ui.graphics.drawscope.Stroke
 import androidx.compose.ui.graphics.drawscope.translate
@@ -42,9 +42,22 @@ import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.IntOffset
 import androidx.compose.ui.unit.dp
-import app.clubfootsteps.ui.theme.Corners
+import app.clubfootsteps.data.ColorPalette
 import app.clubfootsteps.ui.theme.LocalDarkTheme
+import app.clubfootsteps.ui.theme.Extra
+import app.clubfootsteps.ui.theme.FrameInk
+import app.clubfootsteps.ui.theme.FramePart
 import app.clubfootsteps.ui.theme.LocalLook
+import app.clubfootsteps.ui.theme.LocalPalette
+import app.clubfootsteps.ui.theme.LocalSkin
+import app.clubfootsteps.ui.theme.WithExtraShape
+import app.clubfootsteps.ui.theme.colorSchemeOf
+import app.clubfootsteps.ui.theme.contrast
+import app.clubfootsteps.ui.theme.darkWallpaper
+import app.clubfootsteps.ui.theme.frameInside
+import app.clubfootsteps.ui.theme.frameOutside
+import app.clubfootsteps.ui.theme.oklch
+import java.util.concurrent.ConcurrentHashMap
 
 /*
  * Cards, tags and the navigation bar in the theme's shapes, over its wallpaper. No text sits on the
@@ -62,33 +75,63 @@ fun cardAlpha(dark: Boolean): Float = if (dark) 0.88f else 0.94f
 @Composable
 fun cardColor(): Color = MaterialTheme.colorScheme.surfaceContainerLow.copy(alpha = cardAlpha(LocalDarkTheme.current))
 
-/** The colour of the edge a theme gives its cards (see [edge]). */
+/** The colours of the decorations of the theme's frames: their edges, seams, stamps and stickers. */
 @Composable
-internal fun edgeColor(corners: Corners = LocalLook.current.corners): Color {
+internal fun frameInk(): FrameInk {
     val scheme = MaterialTheme.colorScheme
-    return when (corners) {
-        Corners.STITCHED -> scheme.primary.copy(alpha = 0.6f)
-        Corners.SKETCH -> scheme.onSurfaceVariant.copy(alpha = 0.75f)
-        else -> scheme.outlineVariant.copy(alpha = if (LocalDarkTheme.current) 0.5f else 0.7f)
+    val dark = LocalDarkTheme.current
+    return remember(scheme, dark) {
+        FrameInk(
+            line = scheme.outlineVariant.copy(alpha = if (dark) 0.5f else 0.7f),
+            accent = scheme.primary.copy(alpha = 0.6f),
+            pencil = scheme.onSurfaceVariant.copy(alpha = 0.75f),
+            surface = scheme.surfaceContainerLow,
+            detail = scheme.primary.copy(alpha = 0.3f),
+            dark = dark,
+        )
     }
 }
 
-/** The edge of a card of [shape]: a stitched seam inside it for fabric themes, a pencil line, or a fine line. */
-internal fun Modifier.edge(corners: Corners, shape: Shape, color: Color): Modifier = drawWithContent {
-    drawContent()
-    val stitched = corners == Corners.STITCHED
-    val inset = (if (stitched) 5.dp else 0.5.dp).toPx()
-    val width = when (corners) {
-        Corners.STITCHED -> 1.6.dp
-        Corners.SKETCH -> 1.5.dp
-        else -> 1.dp
-    }.toPx()
-    val outline = shape.createOutline(Size(size.width - inset * 2, size.height - inset * 2), layoutDirection, this)
-    val dashes = if (stitched) PathEffect.dashPathEffect(floatArrayOf(5.dp.toPx(), 4.dp.toPx())) else null
-    translate(inset, inset) { drawOutline(outline, color, style = Stroke(width, pathEffect = dashes)) }
+/**
+ * The colour of a card's faint pattern (ruled paper, gingham, stripes): at night a little darker than the
+ * card, which only helps its light text; by day a touch of the theme's colour, as much as leaves its text,
+ * where two stripes cross, 4.5:1 on any card (over the darkest wallpaper, over white, a dialog).
+ */
+internal fun cardPatternColor(palette: ColorPalette, dark: Boolean): Color = patternColors.getOrPut(palette to dark) {
+    if (dark) return@getOrPut Color.Black.copy(alpha = CardPatternNight)
+    val scheme = colorSchemeOf(palette, false)
+    val darkest = if (palette.darkWallpaper) Color.Black else oklch(0.3, 0.0, 0.0)
+    val cards = listOf(darkest, Color.White).map { scheme.surfaceContainerLow.copy(alpha = cardAlpha(false)).compositeOver(it) } +
+        scheme.surfaceContainerHigh
+    fun readable(alpha: Float): Boolean {
+        val pattern = scheme.primary.copy(alpha = alpha)
+        return cards.all { card ->
+            val crossed = pattern.compositeOver(pattern.compositeOver(card))
+            contrast(scheme.onSurfaceVariant, crossed) >= 4.52 && contrast(scheme.onSurface, crossed) >= 4.52
+        }
+    }
+    var low = 0f
+    var high = CardPatternDay
+    if (readable(high)) {
+        low = high
+    } else {
+        repeat(14) {
+            val mid = (low + high) / 2
+            if (readable(mid)) low = mid else high = mid
+        }
+    }
+    scheme.primary.copy(alpha = low)
 }
 
-/** A card cut to the theme's shape ([small] for tiles), a little see-through over the wallpaper. */
+private val patternColors = ConcurrentHashMap<Pair<ColorPalette, Boolean>, Color>()
+
+private const val CardPatternDay = 0.07f
+private const val CardPatternNight = 0.2f
+
+/**
+ * A card cut to the theme's shape ([small] for tiles), a little see-through over the wallpaper, edged the
+ * theme's way (a seam, hearts, a rope), with its pattern, snow on top or a sticker on its corner.
+ */
 @Composable
 fun ThemedCard(
     modifier: Modifier = Modifier,
@@ -97,14 +140,37 @@ fun ThemedCard(
     color: Color = cardColor(),
     content: @Composable () -> Unit,
 ) {
-    val corners = LocalLook.current.corners
-    val shape = if (small) corners.tile else corners.card
-    val edged = modifier.edge(corners, shape, edgeColor(corners))
-    if (onClick != null) {
-        Surface(onClick = onClick, modifier = edged, shape = shape, color = color, content = content)
-    } else {
-        Surface(modifier = edged, shape = shape, color = color, content = content)
+    val look = LocalLook.current
+    val skin = LocalSkin.current
+    val shape = if (small) look.corners.tile else look.corners.card
+    val part = if (small) FramePart.TILE else FramePart.CARD
+    val ink = frameInk()
+    val pattern = cardPatternColor(LocalPalette.current, ink.dark)
+    val framed = modifier.frameOutside(skin, part, shape, ink)
+    val inside: @Composable () -> Unit = {
+        Box(Modifier.frameInside(skin, part, shape, ink, skin.card, pattern), propagateMinConstraints = true) { content() }
     }
+    if (onClick != null) {
+        Surface(onClick = onClick, modifier = framed, shape = shape, color = color, content = inside)
+    } else {
+        Surface(modifier = framed, shape = shape, color = color, content = inside)
+    }
+}
+
+/** How far what the theme's titles wear (ears, a crown, a stem) sticks out above them: room to leave above a title at the top of a screen. */
+@Composable
+fun tagReach(): Dp = 44.dp * LocalSkin.current.tag.above
+
+/** How far what the theme's titles wear (dripping honey, grass) sticks out below them. */
+@Composable
+fun tagReachBelow(): Dp = 44.dp * LocalSkin.current.tag.below
+
+/** The shape of the theme's titles: with a bear's ears, a crown's place, a fish's tail, … */
+@Composable
+internal fun tagShape(): Shape {
+    val look = LocalLook.current
+    val skin = LocalSkin.current
+    return remember(look, skin) { if (skin.tag == Extra.NONE) look.corners.tag else WithExtraShape(look.corners.tag, skin.tag) }
 }
 
 /** A small label or a title on a tag of the theme's shape, so it reads over the wallpaper. */
@@ -115,13 +181,15 @@ fun Tag(
     color: Color = cardColor(),
     content: @Composable () -> Unit,
 ) {
-    val corners = LocalLook.current.corners
-    Surface(
-        modifier = modifier.edge(corners, corners.tag, edgeColor(corners)),
-        shape = corners.tag,
-        color = color,
-    ) {
-        Box(Modifier.padding(horizontal = padding, vertical = 6.dp)) { content() }
+    val skin = LocalSkin.current
+    val shape = tagShape()
+    val ink = frameInk()
+    Surface(modifier = modifier.frameOutside(skin, FramePart.TAG, shape, ink), shape = shape, color = color) {
+        Box(
+            Modifier
+                .frameInside(skin, FramePart.TAG, shape, ink)
+                .padding(horizontal = padding, vertical = 6.dp),
+        ) { content() }
     }
 }
 
@@ -154,7 +222,7 @@ fun ScreenTitle(text: String, modifier: Modifier = Modifier) {
     }
 }
 
-/** Draws [shape], [factor] times the size of what it is behind, centred on it: the plate under the day's ring. */
+/** Draws [shape], [factor] times the size of what it is behind, centred on it: a small plate under a ring, edged with a line. */
 fun Modifier.plate(shape: Shape, factor: Float, color: Color, edge: Color): Modifier = drawBehind {
     val box = Size(size.width * factor, size.height * factor)
     val outline = shape.createOutline(box, layoutDirection, this)
@@ -198,18 +266,21 @@ fun ThemedNavBar(places: List<NavPlace>, selected: Int, onSelect: (Int) -> Unit,
     val look = LocalLook.current
     val scheme = MaterialTheme.colorScheme
     val shape = look.corners.bar
+    val skin = LocalSkin.current
+    val ink = frameInk()
     Surface(
         modifier = modifier
             .navigationBarsPadding()
             .padding(start = 12.dp, end = 12.dp, top = 4.dp, bottom = 8.dp)
             .fillMaxWidth()
-            .edge(look.corners, shape, edgeColor(look.corners)),
+            .frameOutside(skin, FramePart.BAR, shape, ink),
         shape = shape,
         color = scheme.surfaceContainer.copy(alpha = 0.95f),
         shadowElevation = 2.dp,
     ) {
         Row(
             Modifier
+                .frameInside(skin, FramePart.BAR, shape, ink)
                 .selectableGroup()
                 .height(68.dp),
         ) {

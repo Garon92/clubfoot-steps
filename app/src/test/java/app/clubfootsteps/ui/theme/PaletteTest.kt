@@ -5,6 +5,7 @@ import androidx.compose.ui.graphics.compositeOver
 import androidx.compose.ui.graphics.toArgb
 import app.clubfootsteps.data.ColorPalette
 import app.clubfootsteps.ui.components.cardAlpha
+import app.clubfootsteps.ui.components.cardPatternColor
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertTrue
 import org.junit.Test
@@ -60,6 +61,72 @@ class PaletteTest {
             }
         }
         assertTrue("Contrast below 4.5:\n" + failures.joinToString("\n"), failures.isEmpty())
+    }
+
+    @Test
+    fun textStaysReadableOnTheThemesButtons() {
+        // Whatever lies under a button's text (its pattern there, a soap bubble's film over any wallpaper)
+        // keeps the text at 4.5:1 at least.
+        val failures = mutableListOf<String>()
+        for (palette in ColorPalette.entries) {
+            val glassy = skinOf(palette).button.outline == ButtonOutline.BUBBLES
+            for (dark in listOf(false, true)) {
+                val scheme = colorSchemeOf(palette, dark)
+                val status = statusColorsOf(palette, dark)
+                val kinds = listOf(
+                    "main" to (scheme.primary to scheme.onPrimary),
+                    "off" to (status.offContainer to status.offContent),
+                    "soft" to (scheme.primaryContainer to scheme.onPrimaryContainer),
+                    "accent" to (scheme.secondaryContainer to scheme.onSecondaryContainer),
+                )
+                for ((kind, colors) in kinds) {
+                    val (base, label) = colors
+                    for (under in ButtonInk(base, label, dark, glassy).underText) {
+                        val ratio = contrast(label, under)
+                        if (ratio < 4.5) failures += "$palette ${if (dark) "dark" else "light"}, $kind button: %.2f".format(ratio)
+                    }
+                }
+            }
+        }
+        assertTrue("Contrast below 4.5:\n" + failures.joinToString("\n"), failures.isEmpty())
+    }
+
+    @Test
+    fun textStaysReadableOnPatternedCards() {
+        // A card's pattern (ruled paper, gingham, stripes) over the card over the wallpaper, where two of its
+        // stripes cross, under its text; and on dialogs.
+        val darkestByDay = oklch(0.3, 0.0, 0.0)
+        val failures = mutableListOf<String>()
+        for (palette in ColorPalette.entries.filter { skinOf(it).card != Pattern.NONE }) {
+            for (dark in listOf(false, true)) {
+                val scheme = colorSchemeOf(palette, dark)
+                val pattern = cardPatternColor(palette, dark)
+                val darkest = if (dark || palette.darkWallpaper) Color.Black else darkestByDay
+                val cards = listOf(darkest, Color.White).map { scheme.surfaceContainerLow.copy(alpha = cardAlpha(dark)).compositeOver(it) } +
+                    scheme.surfaceContainerHigh
+                for (card in cards) {
+                    val patterned = pattern.compositeOver(pattern.compositeOver(card))
+                    for ((what, text) in listOf("text" to scheme.onSurface, "secondary text" to scheme.onSurfaceVariant)) {
+                        val ratio = contrast(text, patterned)
+                        if (ratio < 4.5) failures += "$palette ${if (dark) "dark" else "light"}, $what: %.2f".format(ratio)
+                    }
+                }
+            }
+        }
+        assertTrue("Contrast below 4.5:\n" + failures.joinToString("\n"), failures.isEmpty())
+        // By day there is some pattern to see, in every theme with one.
+        for (palette in ColorPalette.entries.filter { skinOf(it).card != Pattern.NONE }) {
+            assertTrue("$palette: pattern", cardPatternColor(palette, dark = false).alpha >= 0.03f)
+        }
+    }
+
+    @Test
+    fun everyThemeHasItsSkin() {
+        for (palette in ColorPalette.entries) {
+            val skin = skinOf(palette)
+            // What sticks out of a title is reckoned with above and below it.
+            assertTrue("$palette: tag", skin.tag.above in 0f..0.5f && skin.tag.below in 0f..0.5f)
+        }
     }
 
     @Test

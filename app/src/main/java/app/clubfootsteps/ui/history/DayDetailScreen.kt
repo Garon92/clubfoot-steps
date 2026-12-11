@@ -22,13 +22,10 @@ import androidx.compose.foundation.lazy.items
 import androidx.compose.foundation.selection.selectable
 import androidx.compose.foundation.selection.selectableGroup
 import androidx.compose.foundation.shape.CircleShape
-import androidx.compose.material3.AlertDialog
 import androidx.compose.material3.ExperimentalMaterial3Api
-import androidx.compose.material3.ExtendedFloatingActionButton
 import androidx.compose.material3.Icon
 import androidx.compose.material3.IconButton
 import androidx.compose.material3.MaterialTheme
-import androidx.compose.material3.OutlinedButton
 import androidx.compose.material3.RadioButton
 import androidx.compose.material3.Scaffold
 import androidx.compose.material3.Switch
@@ -61,12 +58,15 @@ import app.clubfootsteps.domain.DayStats
 import app.clubfootsteps.domain.EditError
 import app.clubfootsteps.domain.MINUTE_MS
 import app.clubfootsteps.domain.Timeline
+import app.clubfootsteps.ui.components.ButtonKind
 import app.clubfootsteps.ui.components.DayTimelineBar
 import app.clubfootsteps.ui.components.Legend
 import app.clubfootsteps.ui.components.Note
 import app.clubfootsteps.ui.components.SectionTitle
 import app.clubfootsteps.ui.components.StatusDot
+import app.clubfootsteps.ui.components.ThemedButton
 import app.clubfootsteps.ui.components.ThemedCard
+import app.clubfootsteps.ui.components.ThemedDialog
 import app.clubfootsteps.ui.components.TimePickerDialog
 import app.clubfootsteps.ui.components.cardAlpha
 import app.clubfootsteps.ui.components.durationText
@@ -108,12 +108,16 @@ fun DayDetailScreen(
             )
         },
         floatingActionButton = {
-            ExtendedFloatingActionButton(
+            ThemedButton(
                 onClick = { adding = true },
-                icon = { Icon(painterResource(R.drawable.ic_add), null) },
-                text = { Text(stringResource(R.string.day_add_period)) },
                 modifier = Modifier.windowInsetsPadding(WindowInsets.navigationBars),
-            )
+                kind = ButtonKind.SOFT,
+                height = 58.dp,
+            ) {
+                Icon(painterResource(R.drawable.ic_add), null)
+                Spacer(Modifier.width(10.dp))
+                Text(stringResource(R.string.day_add_period))
+            }
         },
         // The background (and its picture) comes from ThemedBackground behind it.
         containerColor = Color.Transparent,
@@ -269,17 +273,29 @@ private fun EditChangeDialog(
     var confirmDelete by rememberSaveable { mutableStateOf(false) }
     var error by remember { mutableStateOf<String?>(null) }
 
-    AlertDialog(
+    ThemedDialog(
         onDismissRequest = onDismiss,
         title = { Text(stringResource(R.string.day_edit_change)) },
         text = {
             Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {
-                OutlinedButton(onClick = { picking = true }, modifier = Modifier.fillMaxWidth()) {
+                ThemedButton(
+                    onClick = { picking = true },
+                    modifier = Modifier.fillMaxWidth(),
+                    kind = ButtonKind.SOFT,
+                    height = 48.dp,
+                    decor = false,
+                ) {
                     Icon(painterResource(R.drawable.ic_clock), null)
                     Spacer(Modifier.width(8.dp))
                     Text(Format.moment(context, event.at))
                 }
-                OutlinedButton(onClick = { confirmDelete = true }, modifier = Modifier.fillMaxWidth()) {
+                ThemedButton(
+                    onClick = { confirmDelete = true },
+                    modifier = Modifier.fillMaxWidth(),
+                    kind = ButtonKind.ACCENT,
+                    height = 48.dp,
+                    decor = false,
+                ) {
                     Icon(painterResource(R.drawable.ic_delete), null)
                     Spacer(Modifier.width(8.dp))
                     Text(stringResource(R.string.action_delete))
@@ -314,7 +330,7 @@ private fun EditChangeDialog(
         )
     }
     if (confirmDelete) {
-        AlertDialog(
+        ThemedDialog(
             onDismissRequest = { confirmDelete = false },
             title = { Text(stringResource(R.string.day_delete_change_q)) },
             confirmButton = {
@@ -348,7 +364,7 @@ private fun AddPeriodDialog(
     var picking by rememberSaveable { mutableStateOf<Int?>(null) }
     var error by remember { mutableStateOf<String?>(null) }
 
-    AlertDialog(
+    ThemedDialog(
         onDismissRequest = onDismiss,
         title = { Text(stringResource(R.string.period_title)) },
         text = {
@@ -431,7 +447,7 @@ private fun AddPeriodDialog(
 private fun TimeRow(label: String, value: String, onClick: () -> Unit) {
     Row(verticalAlignment = Alignment.CenterVertically) {
         Text(label, style = MaterialTheme.typography.bodyLarge, modifier = Modifier.width(56.dp))
-        OutlinedButton(onClick = onClick, modifier = Modifier.weight(1f)) {
+        ThemedButton(onClick = onClick, modifier = Modifier.weight(1f), kind = ButtonKind.SOFT, height = 48.dp, decor = false) {
             Icon(painterResource(R.drawable.ic_clock), null)
             Spacer(Modifier.width(8.dp))
             Text(value)

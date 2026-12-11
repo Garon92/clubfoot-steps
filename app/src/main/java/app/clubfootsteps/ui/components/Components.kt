@@ -1,11 +1,8 @@
 package app.clubfootsteps.ui.components
 
-import androidx.compose.animation.core.animateFloatAsState
 import androidx.compose.foundation.Canvas
-import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
-import androidx.compose.foundation.layout.BoxScope
 import androidx.compose.foundation.layout.BoxWithConstraints
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Row
@@ -15,10 +12,8 @@ import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.width
-import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.foundation.text.TextAutoSize
-import androidx.compose.material3.AlertDialog
 import androidx.compose.material3.ExperimentalMaterial3Api
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Text
@@ -37,12 +32,14 @@ import androidx.compose.ui.draw.clip
 import androidx.compose.ui.geometry.Offset
 import androidx.compose.ui.geometry.Size
 import androidx.compose.ui.graphics.Color
-import androidx.compose.ui.graphics.StrokeCap
-import androidx.compose.ui.graphics.drawscope.Stroke
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.platform.LocalDensity
+import androidx.compose.ui.platform.LocalFontFamilyResolver
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.TextStyle
+import androidx.compose.ui.text.font.FontStyle
+import androidx.compose.ui.text.font.FontSynthesis
+import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.rememberTextMeasurer
 import androidx.compose.ui.text.style.LineBreak
 import androidx.compose.ui.text.style.TextAlign
@@ -78,33 +75,20 @@ fun rememberNow(stepMs: Long = 1_000L): State<Long> {
 @Composable
 fun durationText(ms: Long): String = Format.duration(LocalContext.current, ms)
 
+/**
+ * The font of [style] as far as it has loaded: changes when a theme's font, downloaded, arrives in place of
+ * the phone's own. Text measured in advance is measured again with it, or it would not fit what it was sized for.
+ */
 @Composable
-fun clockText(epochMs: Long): String = Format.clock(LocalContext.current, epochMs)
+fun fontsOf(style: TextStyle): Any = LocalFontFamilyResolver.current.resolve(
+    style.fontFamily,
+    style.fontWeight ?: FontWeight.Normal,
+    style.fontStyle ?: FontStyle.Normal,
+    style.fontSynthesis ?: FontSynthesis.All,
+).value
 
 @Composable
-fun ProgressRing(
-    progress: Float,
-    color: Color,
-    trackColor: Color,
-    modifier: Modifier = Modifier,
-    strokeWidth: Dp = 14.dp,
-    content: @Composable BoxScope.() -> Unit,
-) {
-    val animated by animateFloatAsState(progress.coerceIn(0f, 1f), label = "ring")
-    Box(modifier, contentAlignment = Alignment.Center) {
-        Canvas(Modifier.matchParentSize()) {
-            val stroke = strokeWidth.toPx()
-            val diameter = size.minDimension - stroke
-            val topLeft = Offset((size.width - diameter) / 2, (size.height - diameter) / 2)
-            val arcSize = Size(diameter, diameter)
-            drawArc(trackColor, -90f, 360f, false, topLeft, arcSize, style = Stroke(stroke, cap = StrokeCap.Round))
-            if (animated > 0.001f) {
-                drawArc(color, -90f, 360f * animated, false, topLeft, arcSize, style = Stroke(stroke, cap = StrokeCap.Round))
-            }
-        }
-        content()
-    }
-}
+fun clockText(epochMs: Long): String = Format.clock(LocalContext.current, epochMs)
 
 /** A day as a horizontal bar: green = braces on, amber = off, grey = not tracked, light = not yet. */
 @Composable
@@ -123,7 +107,8 @@ fun DayTimelineBar(
             Modifier
                 .fillMaxWidth()
                 .height(height)
-                .clip(RoundedCornerShape(height / 2)),
+                // Thick enough, in the shape of the theme's titles; thin, a plain bar (wavy edges would break it up).
+                .clip(if (height >= 18.dp) LocalLook.current.corners.tag else RoundedCornerShape(height / 2)),
         ) {
             val total = (stats.end - stats.start).toFloat()
             drawRect(colors.track)
@@ -173,11 +158,7 @@ fun Legend(modifier: Modifier = Modifier) {
 @Composable
 private fun LegendItem(color: Color, label: String) {
     Row(verticalAlignment = Alignment.CenterVertically) {
-        Box(
-            Modifier
-                .size(10.dp)
-                .background(color, CircleShape),
-        )
+        ThemedDot(color, size = 11.dp)
         Spacer(Modifier.width(6.dp))
         Text(label, style = MaterialTheme.typography.labelMedium, color = MaterialTheme.colorScheme.onSurfaceVariant)
     }
@@ -215,7 +196,7 @@ private fun rememberTileValueStyle(values: List<String>, width: Int): TileValueS
     // Balanced breaks split "17 ساعت 56 دقیقه" between the hours and the minutes.
     val base = MaterialTheme.typography.titleMedium.copy(lineBreak = LineBreak.Heading)
     val measurer = rememberTextMeasurer()
-    return remember(values, width, base) {
+    return remember(values, width, base, fontsOf(base)) {
         fun style(size: Float): TextStyle {
             val ratio = size / base.fontSize.value
             return base.copy(fontSize = size.sp, lineHeight = if (base.lineHeight.isSp) base.lineHeight * ratio else base.lineHeight)
@@ -238,11 +219,7 @@ private fun StatTile(stat: Stat, valueStyle: TileValueStyle, modifier: Modifier 
     ThemedCard(modifier, small = true) {
         Column(Modifier.padding(TilePadding)) {
             Row(verticalAlignment = Alignment.CenterVertically) {
-                Box(
-                    Modifier
-                        .size(8.dp)
-                        .background(stat.accent, CircleShape),
-                )
+                ThemedDot(stat.accent, size = 10.dp)
                 Spacer(Modifier.width(6.dp))
                 Text(
                     stat.label,
@@ -289,11 +266,7 @@ fun SectionTitle(text: String, modifier: Modifier = Modifier) {
 fun StatusDot(state: BraceState, overLimit: Boolean = false, size: Dp = 10.dp) {
     val colors = LocalStatusColors.current
     val color = if (overLimit) colors.over else colors.of(state)
-    Box(
-        Modifier
-            .size(size)
-            .background(color, CircleShape),
-    )
+    ThemedDot(color, size = size)
 }
 
 @OptIn(ExperimentalMaterial3Api::class)
@@ -306,7 +279,7 @@ fun TimePickerDialog(
     onConfirm: (LocalTime) -> Unit,
 ) {
     val state = rememberTimePickerState(initial.hour, initial.minute, is24Hour)
-    AlertDialog(
+    ThemedDialog(
         onDismissRequest = onDismiss,
         title = { Text(title, textAlign = TextAlign.Start) },
         text = {

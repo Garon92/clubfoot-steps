@@ -39,8 +39,9 @@ už jsou dlahy dole a kdy je potřeba je zase nasadit. Clubfoot Steps tohle poč
 - **Záloha a obnova** do souboru (třeba při výměně telefonu).
 - Pozastavení sledování (nemoc, sádra, dny bez dlah), nastavitelný začátek dne.
 - **50 motivů**, každý s vlastní tapetou podle názvu (les, moře s vlnami, bubliny, medvídci, srdíčka, hvězdná
-  obloha, kostičky…), s kartami, tlačítky a ikonkami ve tvaru podle motivu (lístky, vlnky, srdíčka, hlavičky
-  medvídků, plástve…) a s vlastním písmem; každý ve světlé i tmavé verzi.
+  obloha, kostičky…) a s vlastním písmem. Motiv obleče celou aplikaci: tlačítka jako mýdlová bublina, zabalený
+  bonbon, rybka nebo plyšák s oušky, kroužek odpočtu z bublinek, lístků, stopiček nebo duhy s včelkou či lodičkou
+  na špičce, karty a nadpisy se stehy, srdíčky, provázkem, korunkou nebo sněhem navrch; každý ve světlé i tmavé verzi.
 - 37 jazyků: čeština, angličtina a 35 dalších. Ty jsou přeložené strojově, opravy od rodilých mluvčích jsou vítané
   (viz [CONTRIBUTING.md](CONTRIBUTING.md)). Od Androidu 13 jde jazyk aplikace přepnout zvlášť v nastavení systému.
 
@@ -123,6 +124,9 @@ jen s písmem počítače místo písem motivů:
 ./gradlew :app:testDebugUnitTest --tests '*ThemeShots*' -PthemeShots='HEARTS,OCEAN|today,history,settings|light,dark'
 ```
 
+Další obrazovky jsou `day` (detail dne) a jako poslední v seznamu nejvýš jedna z `forgot` (dialog „Zapomněli jste
+přepnout?“), `onboarding` a `gallery`.
+
 Bez telefonu i bez emulátoru v počítači jde ladicí verzi vyzkoušet na GitHubu. Ručně spouštěný workflow
 [`screenshots.yml`](.github/workflows/screenshots.yml) ji pustí v emulátoru a projde skriptem (výchozí je
 `store/tools/capture_screens.sh`). Snímky obrazovek, strom UI poslední obrazovky a logcat uloží jako artefakt `screenshots`:
@@ -133,7 +137,7 @@ gh run download <id běhu> -n screenshots
 ```
 
 Skript [`.github/scripts/themes.sh`](.github/scripts/themes.sh) (`-f script=.github/scripts/themes.sh`) takhle
-projde motivy se všemi jejich písmy, historii, nastavení a galerii motivů.
+projde všech 50 motivů (s jejich písmy), historii, nastavení, galerii motivů a nakonec tlačítka s dialogem.
 
 ### Vydání APK
 
@@ -201,8 +205,10 @@ Ponseti method. No ads, no account, no internet permission. All data stays on th
   Good Lock → LockStar; the app explains how).
 - A PDF report for the doctor, CSV export, backup and restore to a file.
 - 50 themes, each with its own illustrated wallpaper (a forest, the sea with waves, bubbles, teddy bears, hearts,
-  a starry sky, gingham…), cards, buttons and icons shaped to match (leaves, waves, hearts, little bear heads,
-  honeycomb…) and its own font; each in light and dark.
+  a starry sky, gingham…) and its own font. A theme dresses the whole app: buttons like a soap bubble, a wrapped
+  sweet, a fish or a teddy with ears, the countdown ring as a chain of bubbles, a vine, footprints or a rainbow
+  with a bee or a boat at its tip, cards and titles edged with stitches, hearts or rope, with a crown or snow on
+  top; each in light and dark.
 - 37 languages: Czech, English and 35 machine translations (corrections from native speakers are welcome).
 
 ### Installing the APK

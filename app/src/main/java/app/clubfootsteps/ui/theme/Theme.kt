@@ -129,6 +129,7 @@ fun ClubfootTheme(
         LocalDarkTheme provides dark,
         LocalPalette provides palette,
         LocalLook provides look,
+        LocalSkin provides skinOf(palette),
     ) {
         MaterialTheme(
             colorScheme = colorScheme,

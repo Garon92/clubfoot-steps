@@ -11,19 +11,17 @@ import androidx.compose.foundation.layout.WindowInsets
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
+import androidx.compose.foundation.layout.offset
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.statusBars
 import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.layout.windowInsetsPadding
 import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.lazy.items
-import androidx.compose.foundation.shape.RoundedCornerShape
-import androidx.compose.material3.AlertDialog
 import androidx.compose.material3.Icon
 import androidx.compose.material3.IconButton
 import androidx.compose.material3.IconButtonDefaults
 import androidx.compose.material3.MaterialTheme
-import androidx.compose.material3.OutlinedButton
 import androidx.compose.material3.Text
 import androidx.compose.material3.TextButton
 import androidx.compose.runtime.Composable
@@ -47,12 +45,17 @@ import app.clubfootsteps.R
 import app.clubfootsteps.domain.DayStats
 import app.clubfootsteps.domain.HOUR_MS
 import app.clubfootsteps.domain.Tracker
+import app.clubfootsteps.ui.components.ButtonKind
 import app.clubfootsteps.ui.components.DayTimelineBar
 import app.clubfootsteps.ui.components.ScreenTitle
 import app.clubfootsteps.ui.components.SectionTitle
+import app.clubfootsteps.ui.components.ThemedButton
 import app.clubfootsteps.ui.components.ThemedCard
+import app.clubfootsteps.ui.components.ThemedDialog
 import app.clubfootsteps.ui.components.cardColor
 import app.clubfootsteps.ui.components.durationText
+import app.clubfootsteps.ui.components.tagReach
+import app.clubfootsteps.ui.theme.LocalLook
 import app.clubfootsteps.ui.theme.LocalStatusColors
 import app.clubfootsteps.util.Format
 import java.time.LocalDate
@@ -80,16 +83,22 @@ fun HistoryScreen(
             Row(
                 Modifier
                     .fillMaxWidth()
-                    .padding(top = 12.dp),
+                    .padding(top = 12.dp + tagReach()),
                 verticalAlignment = Alignment.CenterVertically,
             ) {
                 Box(Modifier.weight(1f)) { ScreenTitle(stringResource(R.string.history_title)) }
+                val look = LocalLook.current
                 IconButton(
                     onClick = { reportDialog = true },
                     enabled = days.isNotEmpty(),
                     colors = IconButtonDefaults.iconButtonColors(containerColor = cardColor()),
+                    shape = look.badge,
                 ) {
-                    Icon(painterResource(R.drawable.ic_document), contentDescription = stringResource(R.string.history_report))
+                    Icon(
+                        painterResource(R.drawable.ic_document),
+                        contentDescription = stringResource(R.string.history_report),
+                        modifier = Modifier.offset(y = 40.dp * look.badgeDrop),
+                    )
                 }
             }
         }
@@ -265,7 +274,7 @@ private fun DayRow(day: DayStats, today: LocalDate, startHour: Int, onClick: () 
 
 @Composable
 private fun ReportDialog(onDismiss: () -> Unit, onCreate: (Int) -> Unit) {
-    AlertDialog(
+    ThemedDialog(
         onDismissRequest = onDismiss,
         icon = { Icon(painterResource(R.drawable.ic_document), null) },
         title = { Text(stringResource(R.string.report_dialog_title)) },
@@ -274,10 +283,12 @@ private fun ReportDialog(onDismiss: () -> Unit, onCreate: (Int) -> Unit) {
                 Text(stringResource(R.string.report_dialog_text))
                 Spacer(Modifier.height(4.dp))
                 for (count in listOf(7, 14, 30, 90)) {
-                    OutlinedButton(
+                    ThemedButton(
                         onClick = { onCreate(count) },
                         modifier = Modifier.fillMaxWidth(),
-                        shape = RoundedCornerShape(16.dp),
+                        kind = ButtonKind.SOFT,
+                        height = 48.dp,
+                        decor = false,
                     ) {
                         Text(pluralStringResource(R.plurals.report_last_days, count, count))
                     }

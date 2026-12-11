@@ -1,6 +1,5 @@
 package app.clubfootsteps.ui.settings
 
-import androidx.compose.foundation.Canvas
 import androidx.compose.foundation.background
 import androidx.compose.foundation.border
 import androidx.compose.foundation.layout.Arrangement
@@ -32,7 +31,6 @@ import androidx.compose.material3.ExperimentalMaterial3Api
 import androidx.compose.material3.Icon
 import androidx.compose.material3.IconButton
 import androidx.compose.material3.MaterialTheme
-import androidx.compose.material3.Surface
 import androidx.compose.material3.Text
 import androidx.compose.material3.TopAppBar
 import androidx.compose.material3.TopAppBarDefaults
@@ -42,10 +40,8 @@ import androidx.compose.runtime.remember
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
-import androidx.compose.ui.geometry.Offset
-import androidx.compose.ui.geometry.Size
-import androidx.compose.ui.graphics.StrokeCap
-import androidx.compose.ui.graphics.drawscope.Stroke
+import androidx.compose.ui.draw.drawWithCache
+import androidx.compose.ui.geometry.Rect
 import androidx.compose.ui.platform.LocalView
 import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.res.stringResource
@@ -59,16 +55,23 @@ import androidx.core.view.WindowCompat
 import app.clubfootsteps.R
 import app.clubfootsteps.data.ColorPalette
 import app.clubfootsteps.ui.components.SectionTitle
+import app.clubfootsteps.ui.components.ThemedCard
 import app.clubfootsteps.ui.components.cardAlpha
-import app.clubfootsteps.ui.components.cardColor
 import app.clubfootsteps.ui.components.plate
+import app.clubfootsteps.ui.theme.ButtonGeometry
+import app.clubfootsteps.ui.theme.ButtonInk
+import app.clubfootsteps.ui.theme.ButtonOutline
 import app.clubfootsteps.ui.theme.LocalDarkTheme
+import app.clubfootsteps.ui.theme.RingGeometry
 import app.clubfootsteps.ui.theme.ThemeGroup
 import app.clubfootsteps.ui.theme.ThemedBackground
 import app.clubfootsteps.ui.theme.colorSchemeOf
+import app.clubfootsteps.ui.theme.drawButton
+import app.clubfootsteps.ui.theme.drawRing
 import app.clubfootsteps.ui.theme.googleFamily
 import app.clubfootsteps.ui.theme.lookOf
 import app.clubfootsteps.ui.theme.plateFactor
+import app.clubfootsteps.ui.theme.skinOf
 import app.clubfootsteps.ui.theme.specOf
 import app.clubfootsteps.ui.theme.tonesOf
 
@@ -145,11 +148,11 @@ private fun ThemeCard(palette: ColorPalette, selected: Boolean, onClick: () -> U
     val scheme = remember(palette, dark) { colorSchemeOf(palette, dark) }
     val tones = remember(palette, dark) { tonesOf(palette, dark) }
     val look = lookOf(palette)
+    val skin = skinOf(palette)
     val preview = look.corners.tile
-    Surface(
-        shape = RoundedCornerShape(22.dp),
-        color = cardColor(),
-        modifier = Modifier.selectable(selected = selected, role = Role.RadioButton, onClick = onClick),
+    ThemedCard(
+        Modifier.selectable(selected = selected, role = Role.RadioButton, onClick = onClick),
+        small = true,
     ) {
         Column(Modifier.padding(6.dp)) {
             Box(
@@ -171,22 +174,25 @@ private fun ThemeCard(palette: ColorPalette, selected: Boolean, onClick: () -> U
                     horizontalAlignment = Alignment.CenterHorizontally,
                 ) {
                     val plate = scheme.surfaceContainerLow.copy(alpha = cardAlpha(dark))
-                    Canvas(
+                    // The theme's ring and button, small.
+                    Spacer(
                         Modifier
                             .size(46.dp)
-                            .plate(look.plate, look.plateFactor, plate, scheme.outlineVariant),
-                    ) {
-                        val width = 6.dp.toPx()
-                        val inset = width / 2
-                        val arc = Size(size.width - width, size.height - width)
-                        drawArc(tones.track, 0f, 360f, false, Offset(inset, inset), arc, style = Stroke(width))
-                        drawArc(tones.primary, -90f, 250f, false, Offset(inset, inset), arc, style = Stroke(width, cap = StrokeCap.Round))
-                    }
-                    Spacer(Modifier.height(12.dp))
-                    Box(
+                            .plate(look.plate, look.plateFactor, plate, scheme.outlineVariant)
+                            .drawWithCache {
+                                val ring = RingGeometry(skin.ring, size, 6.dp.toPx())
+                                onDrawBehind { drawRing(ring, 0.7f, tones.primary, tones.track, scheme.surfaceContainerLow, dark) }
+                            },
+                    )
+                    Spacer(Modifier.height(14.dp))
+                    Spacer(
                         Modifier
-                            .size(width = 72.dp, height = 20.dp)
-                            .background(scheme.primary, look.corners.tag),
+                            .size(width = 90.dp, height = 24.dp)
+                            .drawWithCache {
+                                val button = ButtonGeometry(skin.button, decor = true, size)
+                                val ink = ButtonInk(scheme.primary, scheme.onPrimary, dark, skin.button.outline == ButtonOutline.BUBBLES)
+                                onDrawBehind { drawButton(button, ink, Rect.Zero, 0f) }
+                            },
                     )
                 }
                 Row(

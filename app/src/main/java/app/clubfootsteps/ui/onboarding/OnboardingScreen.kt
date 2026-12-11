@@ -20,19 +20,12 @@ import androidx.compose.foundation.layout.statusBarsPadding
 import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.layout.wrapContentHeight
 import androidx.compose.foundation.rememberScrollState
-import androidx.compose.foundation.shape.CircleShape
-import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.foundation.text.KeyboardOptions
 import androidx.compose.foundation.verticalScroll
-import androidx.compose.material3.Button
-import androidx.compose.material3.ButtonDefaults
 import androidx.compose.material3.Icon
 import androidx.compose.material3.MaterialTheme
-import androidx.compose.material3.OutlinedButton
 import androidx.compose.material3.OutlinedTextField
-import androidx.compose.material3.Surface
 import androidx.compose.material3.Text
-import androidx.compose.material3.TextButton
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableIntStateOf
@@ -44,6 +37,8 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.res.stringResource
+import androidx.compose.ui.semantics.selected
+import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.text.input.ImeAction
 import androidx.compose.ui.text.input.KeyboardCapitalization
 import androidx.compose.ui.text.style.TextAlign
@@ -52,10 +47,14 @@ import app.clubfootsteps.R
 import app.clubfootsteps.domain.BraceState
 import app.clubfootsteps.domain.DEFAULT_GOAL_MINUTES
 import app.clubfootsteps.domain.DayClock
+import app.clubfootsteps.ui.components.ButtonKind
 import app.clubfootsteps.ui.components.GoalPicker
+import app.clubfootsteps.ui.components.IconBadge
 import app.clubfootsteps.ui.components.Tag
+import app.clubfootsteps.ui.components.ThemedButton
 import app.clubfootsteps.ui.components.ThemedCard
 import app.clubfootsteps.ui.components.TimePickerDialog
+import app.clubfootsteps.ui.components.tagReach
 import app.clubfootsteps.ui.theme.LocalLook
 import app.clubfootsteps.util.Format
 import java.time.Instant
@@ -81,7 +80,7 @@ fun OnboardingScreen(clock: DayClock, onFinish: (OnboardingResult) -> Unit) {
             .padding(horizontal = 16.dp),
     ) {
         if (step > 0) {
-            Tag(Modifier.padding(top = 16.dp)) {
+            Tag(Modifier.padding(top = 16.dp + tagReach())) {
                 Text(
                     stringResource(R.string.onb_step, step, 2),
                     style = MaterialTheme.typography.labelLarge,
@@ -123,29 +122,23 @@ fun OnboardingScreen(clock: DayClock, onFinish: (OnboardingResult) -> Unit) {
             verticalAlignment = Alignment.CenterVertically,
         ) {
             if (step > 0) {
-                TextButton(
-                    onClick = { step-- },
-                    shape = LocalLook.current.corners.tag,
-                    colors = ButtonDefaults.textButtonColors(
-                        containerColor = MaterialTheme.colorScheme.secondaryContainer,
-                        contentColor = MaterialTheme.colorScheme.onSecondaryContainer,
-                    ),
-                ) { Text(stringResource(R.string.action_back)) }
+                ThemedButton(onClick = { step-- }, kind = ButtonKind.ACCENT, height = 48.dp, decor = false) {
+                    Text(stringResource(R.string.action_back))
+                }
             }
             Spacer(Modifier.weight(1f))
             val last = step == 2
-            Button(
+            ThemedButton(
                 onClick = {
                     if (!last) {
                         step++
                     } else {
-                        val chosen = state ?: return@Button
+                        val chosen = state ?: return@ThemedButton
                         onFinish(OnboardingResult(name.trim(), goal, chosen, since ?: System.currentTimeMillis()))
                     }
                 },
                 enabled = !last || state != null,
-                shape = LocalLook.current.corners.tag,
-                modifier = Modifier.height(56.dp),
+                height = 58.dp,
             ) {
                 Text(
                     stringResource(
@@ -155,8 +148,7 @@ fun OnboardingScreen(clock: DayClock, onFinish: (OnboardingResult) -> Unit) {
                             else -> R.string.onb_finish
                         },
                     ),
-                    style = MaterialTheme.typography.labelLarge,
-                    modifier = Modifier.padding(horizontal = 12.dp),
+                    modifier = Modifier.padding(horizontal = 4.dp),
                 )
             }
         }
@@ -174,7 +166,7 @@ private fun Welcome() {
         Box(
             Modifier
                 .size(132.dp)
-                .background(MaterialTheme.colorScheme.primary, CircleShape),
+                .background(MaterialTheme.colorScheme.primary, LocalLook.current.plate),
             contentAlignment = Alignment.Center,
         ) {
             Image(painterResource(R.drawable.ic_logo_feet), contentDescription = null, modifier = Modifier.size(132.dp))
@@ -203,16 +195,7 @@ private fun Point(icon: Int, text: String) {
             .padding(vertical = 8.dp),
         verticalAlignment = Alignment.CenterVertically,
     ) {
-        Surface(shape = CircleShape, color = MaterialTheme.colorScheme.primaryContainer) {
-            Icon(
-                painterResource(icon),
-                contentDescription = null,
-                tint = MaterialTheme.colorScheme.onPrimaryContainer,
-                modifier = Modifier
-                    .padding(10.dp)
-                    .size(22.dp),
-            )
-        }
+        IconBadge(icon, size = 42.dp)
         Spacer(Modifier.width(16.dp))
         Text(text, style = MaterialTheme.typography.bodyLarge)
     }
@@ -300,13 +283,17 @@ private fun CurrentState(
 
 @Composable
 private fun ChoiceButton(text: String, selected: Boolean, modifier: Modifier = Modifier, onClick: () -> Unit) {
-    if (selected) {
-        Button(onClick = onClick, modifier = modifier.height(56.dp), shape = RoundedCornerShape(20.dp)) {
-            Text(text, style = MaterialTheme.typography.labelLarge)
+    ThemedButton(
+        onClick = onClick,
+        modifier = modifier.semantics { this.selected = selected },
+        kind = if (selected) ButtonKind.PRIMARY else ButtonKind.SOFT,
+        height = 56.dp,
+        decor = false,
+    ) {
+        if (selected) {
+            Icon(painterResource(R.drawable.ic_check), contentDescription = null, modifier = Modifier.size(20.dp))
+            Spacer(Modifier.width(8.dp))
         }
-    } else {
-        OutlinedButton(onClick = onClick, modifier = modifier.height(56.dp), shape = RoundedCornerShape(20.dp)) {
-            Text(text, style = MaterialTheme.typography.labelLarge)
-        }
+        Text(text, maxLines = 2, textAlign = TextAlign.Center)
     }
 }

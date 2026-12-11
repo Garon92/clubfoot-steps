@@ -25,7 +25,6 @@ import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.selection.selectable
 import androidx.compose.foundation.verticalScroll
-import androidx.compose.material3.AlertDialog
 import androidx.compose.material3.Icon
 import androidx.compose.material3.ListItem
 import androidx.compose.material3.ListItemDefaults
@@ -73,7 +72,9 @@ import app.clubfootsteps.ui.components.Note
 import app.clubfootsteps.ui.components.ScreenTitle
 import app.clubfootsteps.ui.components.SectionTitle
 import app.clubfootsteps.ui.components.ThemedCard
+import app.clubfootsteps.ui.components.ThemedDialog
 import app.clubfootsteps.ui.components.durationText
+import app.clubfootsteps.ui.components.tagReach
 import app.clubfootsteps.ui.theme.specOf
 import app.clubfootsteps.widget.BraceWidget
 import java.time.LocalDate
@@ -137,7 +138,7 @@ fun SettingsScreen(
             .windowInsetsPadding(WindowInsets.statusBars),
         contentPadding = PaddingValues(start = 16.dp, end = 16.dp, bottom = 24.dp),
     ) {
-        item { ScreenTitle(stringResource(R.string.settings_title), Modifier.padding(top = 12.dp, bottom = 4.dp)) }
+        item { ScreenTitle(stringResource(R.string.settings_title), Modifier.padding(top = 12.dp + tagReach(), bottom = 4.dp)) }
 
         item {
             SectionTitle(stringResource(R.string.settings_child))
@@ -373,7 +374,7 @@ fun SettingsScreen(
             app.repository.clearAll()
             app.settings.reset()
         }
-        SettingsDialog.TILE_HELP -> AlertDialog(
+        SettingsDialog.TILE_HELP -> ThemedDialog(
             onDismissRequest = { dialog = null },
             title = { Text(stringResource(R.string.settings_add_tile)) },
             text = { Text(stringResource(R.string.settings_add_tile_manual)) },
@@ -430,7 +431,7 @@ private fun SwitchRow(icon: Int, title: String, subtitle: String?, checked: Bool
 @Composable
 private fun NameDialog(current: String, onDismiss: () -> Unit, onSave: (String) -> Unit) {
     var name by rememberSaveable { mutableStateOf(current) }
-    AlertDialog(
+    ThemedDialog(
         onDismissRequest = onDismiss,
         title = { Text(stringResource(R.string.settings_child_name)) },
         text = {
@@ -450,7 +451,7 @@ private fun NameDialog(current: String, onDismiss: () -> Unit, onSave: (String) 
 @Composable
 private fun GoalDialog(current: Int, onDismiss: () -> Unit, onSave: (Int) -> Unit) {
     var minutes by rememberSaveable { mutableIntStateOf(current) }
-    AlertDialog(
+    ThemedDialog(
         onDismissRequest = onDismiss,
         title = { Text(stringResource(R.string.goal_title)) },
         text = {
@@ -480,7 +481,7 @@ private fun <T> ChoiceDialog(
     onDismiss: () -> Unit,
     onSelect: (T) -> Unit,
 ) {
-    AlertDialog(
+    ThemedDialog(
         onDismissRequest = onDismiss,
         title = { Text(title) },
         text = {
@@ -514,7 +515,7 @@ private fun <T> ChoiceDialog(
 private fun WidgetTextDialog(on: String, off: String, onDismiss: () -> Unit, onSave: (String, String) -> Unit) {
     var textOn by rememberSaveable { mutableStateOf(on) }
     var textOff by rememberSaveable { mutableStateOf(off) }
-    AlertDialog(
+    ThemedDialog(
         onDismissRequest = onDismiss,
         title = { Text(stringResource(R.string.settings_widget_text)) },
         text = {
@@ -554,7 +555,7 @@ private fun WidgetTextDialog(on: String, off: String, onDismiss: () -> Unit, onS
 private fun LockScreenWidgetDialog(onDismiss: () -> Unit) {
     val context = LocalContext.current
     val samsung = Build.MANUFACTURER.equals("samsung", ignoreCase = true)
-    AlertDialog(
+    ThemedDialog(
         onDismissRequest = onDismiss,
         icon = { Icon(painterResource(R.drawable.ic_lock), contentDescription = null) },
         title = { Text(stringResource(R.string.lock_widget_title)) },
@@ -594,7 +595,7 @@ private const val GOOD_LOCK = "com.samsung.android.goodlock"
 
 @Composable
 private fun ConfirmDialog(text: String, confirm: String, onDismiss: () -> Unit, onConfirm: () -> Unit) {
-    AlertDialog(
+    ThemedDialog(
         onDismissRequest = onDismiss,
         text = { Text(text, style = MaterialTheme.typography.bodyLarge) },
         confirmButton = { TextButton(onClick = onConfirm) { Text(confirm) } },

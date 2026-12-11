@@ -12,6 +12,7 @@ import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
+import androidx.compose.foundation.layout.offset
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.statusBarsPadding
@@ -19,9 +20,6 @@ import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.layout.widthIn
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.verticalScroll
-import androidx.compose.material3.AlertDialog
-import androidx.compose.material3.Button
-import androidx.compose.material3.ButtonDefaults
 import androidx.compose.material3.DropdownMenu
 import androidx.compose.material3.DropdownMenuItem
 import androidx.compose.material3.HorizontalDivider
@@ -29,8 +27,6 @@ import androidx.compose.material3.Icon
 import androidx.compose.material3.IconButton
 import androidx.compose.material3.IconButtonDefaults
 import androidx.compose.material3.MaterialTheme
-import androidx.compose.material3.OutlinedButton
-import androidx.compose.material3.Surface
 import androidx.compose.material3.Text
 import androidx.compose.material3.TextButton
 import androidx.compose.runtime.Composable
@@ -64,6 +60,7 @@ import app.clubfootsteps.domain.DayClock
 import app.clubfootsteps.domain.EditError
 import app.clubfootsteps.domain.LiveStatus
 import app.clubfootsteps.domain.MINUTE_MS
+import app.clubfootsteps.ui.components.ButtonKind
 import app.clubfootsteps.ui.components.DayTimelineBar
 import app.clubfootsteps.ui.components.Legend
 import app.clubfootsteps.ui.components.ProgressRing
@@ -71,14 +68,20 @@ import app.clubfootsteps.ui.components.Stat
 import app.clubfootsteps.ui.components.StatTileRow
 import app.clubfootsteps.ui.components.StatusDot
 import app.clubfootsteps.ui.components.Tag
+import app.clubfootsteps.ui.components.ThemedButton
 import app.clubfootsteps.ui.components.ThemedCard
+import app.clubfootsteps.ui.components.ThemedDialog
 import app.clubfootsteps.ui.components.TimePickerDialog
 import app.clubfootsteps.ui.components.cardColor
 import app.clubfootsteps.ui.components.durationText
-import app.clubfootsteps.ui.components.edgeColor
-import app.clubfootsteps.ui.components.plate
+import app.clubfootsteps.ui.components.fontsOf
+import app.clubfootsteps.ui.components.frameInk
+import app.clubfootsteps.ui.components.tagReach
+import app.clubfootsteps.ui.components.tagReachBelow
 import app.clubfootsteps.ui.theme.LocalLook
+import app.clubfootsteps.ui.theme.LocalSkin
 import app.clubfootsteps.ui.theme.LocalStatusColors
+import app.clubfootsteps.ui.theme.plate
 import app.clubfootsteps.ui.theme.plateFactor
 import app.clubfootsteps.util.Format
 import java.time.Instant
@@ -108,9 +111,9 @@ fun TodayScreen(
         horizontalAlignment = Alignment.CenterHorizontally,
     ) {
         Header(childName, goalMinutes, status.state, onOpenToday, onPause)
-        Spacer(Modifier.height(12.dp))
+        Spacer(Modifier.height(12.dp + tagReachBelow() + tagReach()))
         StatusPill(status)
-        Spacer(Modifier.height(20.dp))
+        Spacer(Modifier.height(20.dp + tagReachBelow()))
         BoxWithConstraints(Modifier.fillMaxWidth(), contentAlignment = Alignment.Center) {
             // The ring sits on the theme's plate (a flower, the sun, a cookie), drawn bigger than the ring
             // so the ring fits inside it; the plate may reach a little past the screen's margins.
@@ -123,28 +126,26 @@ fun TodayScreen(
                 Modifier
                     .padding(vertical = (overhang - 8.dp).coerceAtLeast(0.dp))
                     .size(ringSize)
-                    .plate(look.plate, factor, cardColor(), edgeColor()),
+                    .plate(look.plate, factor, cardColor(), LocalSkin.current, frameInk()),
             )
         }
         Spacer(Modifier.height(20.dp))
         TodayTiles(status)
-        Spacer(Modifier.height(20.dp))
+        // Room for what sticks out of the theme's buttons: ears, a crown, bubbles, dripping honey.
+        Spacer(Modifier.height(26.dp))
         MainButtons(status, onSwitch)
         if (status.state != BraceState.PAUSED && status.since != null) {
-            Spacer(Modifier.height(10.dp))
-            TextButton(
+            Spacer(Modifier.height(22.dp))
+            ThemedButton(
                 onClick = { showForgot = true },
-                shape = LocalLook.current.corners.tag,
-                colors = ButtonDefaults.textButtonColors(
-                    containerColor = MaterialTheme.colorScheme.secondaryContainer,
-                    contentColor = MaterialTheme.colorScheme.onSecondaryContainer,
-                ),
-                contentPadding = PaddingValues(horizontal = 18.dp, vertical = 8.dp),
+                kind = ButtonKind.ACCENT,
+                height = 44.dp,
+                decor = false,
             ) {
                 Text(stringResource(R.string.action_forgot))
             }
         }
-        Spacer(Modifier.height(12.dp))
+        Spacer(Modifier.height(16.dp))
         TodayCard(status, clock.startHour, onOpenToday)
         Spacer(Modifier.height(24.dp))
     }
@@ -175,7 +176,7 @@ private fun Header(
     Row(
         Modifier
             .fillMaxWidth()
-            .padding(top = 12.dp),
+            .padding(top = 12.dp + tagReach()),
         verticalAlignment = Alignment.CenterVertically,
     ) {
         Box(Modifier.weight(1f)) {
@@ -196,12 +197,18 @@ private fun Header(
             }
         }
         Spacer(Modifier.width(8.dp))
+        val look = LocalLook.current
         IconButton(
             onClick = { menu = true },
             colors = IconButtonDefaults.iconButtonColors(containerColor = cardColor()),
+            shape = look.badge,
         ) {
-            Icon(painterResource(R.drawable.ic_more), contentDescription = stringResource(R.string.action_more))
-            DropdownMenu(expanded = menu, onDismissRequest = { menu = false }) {
+            Icon(
+                painterResource(R.drawable.ic_more),
+                contentDescription = stringResource(R.string.action_more),
+                modifier = Modifier.offset(y = 40.dp * look.badgeDrop),
+            )
+            DropdownMenu(expanded = menu, onDismissRequest = { menu = false }, shape = look.corners.tile) {
                 DropdownMenuItem(
                     text = { Text(stringResource(R.string.action_edit_today)) },
                     leadingIcon = { Icon(painterResource(R.drawable.ic_edit), null) },
@@ -236,9 +243,9 @@ private fun StatusPill(status: LiveStatus) {
             (since?.let { stringResource(R.string.state_off_since, it) } ?: stringResource(R.string.brace_state_off))
         BraceState.PAUSED -> colors.pausedContainer to stringResource(R.string.state_paused)
     }
-    Surface(shape = LocalLook.current.corners.tag, color = container) {
+    Tag(color = container, padding = 16.dp) {
         Row(
-            Modifier.padding(horizontal = 16.dp, vertical = 8.dp),
+            Modifier.padding(vertical = 2.dp),
             verticalAlignment = Alignment.CenterVertically,
         ) {
             StatusDot(status.state, status.isOverLimit)
@@ -296,6 +303,7 @@ private fun RingWithCountdown(status: LiveStatus, modifier: Modifier) {
         progress = status.today.progress,
         color = colors.on,
         trackColor = colors.track,
+        plateColor = scheme.surfaceContainerLow,
         modifier = modifier,
     ) {
         Column(
@@ -343,7 +351,7 @@ private fun CountdownText(value: String, color: Color) {
     BoxWithConstraints {
         val width = constraints.maxWidth
         val bounded = constraints.hasBoundedWidth
-        val (sized, cell) = remember(shape, style, locale, width) {
+        val (sized, cell) = remember(shape, style, locale, width, fontsOf(style)) {
             val digits = (0..9).map { String.format(locale, "%d", it) }
             val widest = digits.maxOf { digit -> measurer.measure(shape.replace("0", digit), style).size.width }
             val fontSize = if (bounded && widest > width) style.fontSize * (width / widest.toFloat()) else style.fontSize
@@ -393,36 +401,19 @@ private fun TodayTiles(status: LiveStatus) {
 
 @Composable
 private fun MainButtons(status: LiveStatus, onSwitch: (BraceState) -> Unit) {
-    val colors = LocalStatusColors.current
-    val shape = LocalLook.current.corners.tag
-    val modifier = Modifier
-        .fillMaxWidth()
-        .height(64.dp)
+    val modifier = Modifier.fillMaxWidth()
     when (status.state) {
-        BraceState.ON -> Button(
-            onClick = { onSwitch(BraceState.OFF) },
-            modifier = modifier,
-            shape = shape,
-            colors = ButtonDefaults.buttonColors(containerColor = colors.offContainer, contentColor = colors.offContent),
-        ) {
-            Text(stringResource(R.string.action_take_off), style = MaterialTheme.typography.labelLarge)
+        BraceState.ON -> ThemedButton(onClick = { onSwitch(BraceState.OFF) }, modifier = modifier, kind = ButtonKind.OFF) {
+            Text(stringResource(R.string.action_take_off))
         }
         BraceState.OFF, BraceState.PAUSED -> {
-            Button(
-                onClick = { onSwitch(BraceState.ON) },
-                modifier = modifier,
-                shape = shape,
-            ) {
-                Text(stringResource(R.string.action_put_on), style = MaterialTheme.typography.labelLarge)
+            ThemedButton(onClick = { onSwitch(BraceState.ON) }, modifier = modifier) {
+                Text(stringResource(R.string.action_put_on))
             }
             if (status.state == BraceState.PAUSED) {
-                Spacer(Modifier.height(10.dp))
-                OutlinedButton(
-                    onClick = { onSwitch(BraceState.OFF) },
-                    modifier = modifier,
-                    shape = shape,
-                ) {
-                    Text(stringResource(R.string.action_start_off), style = MaterialTheme.typography.labelLarge)
+                Spacer(Modifier.height(24.dp))
+                ThemedButton(onClick = { onSwitch(BraceState.OFF) }, modifier = modifier, kind = ButtonKind.SOFT, decor = false) {
+                    Text(stringResource(R.string.action_start_off))
                 }
             }
         }
@@ -485,7 +476,7 @@ private fun ForgotDialog(
     // Only moments after the current state began make sense for a forgotten switch.
     val options = listOf(5, 15, 30, 60).filter { now - it * MINUTE_MS > since }
 
-    AlertDialog(
+    ThemedDialog(
         onDismissRequest = onDismiss,
         title = { Text(title) },
         text = {
@@ -500,16 +491,25 @@ private fun ForgotDialog(
                     } else {
                         stringResource(R.string.forgot_minutes_ago, minutes)
                     }
-                    OutlinedButton(onClick = { onConfirm(target, at) }, modifier = Modifier.fillMaxWidth()) {
+                    ThemedButton(
+                        onClick = { onConfirm(target, at) },
+                        modifier = Modifier.fillMaxWidth(),
+                        kind = ButtonKind.SOFT,
+                        height = 48.dp,
+                        decor = false,
+                    ) {
                         Text("$label · ${Format.clock(context, at)}")
                     }
                 }
-                OutlinedButton(
+                ThemedButton(
                     onClick = {
                         error = null
                         picking = true
                     },
                     modifier = Modifier.fillMaxWidth(),
+                    kind = ButtonKind.ACCENT,
+                    height = 48.dp,
+                    decor = false,
                 ) {
                     Text(stringResource(R.string.forgot_pick_time))
                 }

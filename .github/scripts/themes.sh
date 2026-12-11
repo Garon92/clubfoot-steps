@@ -1,7 +1,8 @@
 #!/usr/bin/env bash
-# Shows the app's first screen, then the app in the themes, one for each of the themes' fonts (they come
-# from Google Play services, so only a real phone or an emulator shows them), the history, the settings and
-# the gallery of themes, by day and at night.
+# Shows the app's first screen, then the app in every theme, each with its font (the fonts come from Google
+# Play services, so only a real phone or an emulator shows them) and its buttons, ring and cards drawn by the
+# phone's graphics rather than on a computer; then the history, the settings and the gallery of themes, by
+# day and at night, and the themed buttons with a dialog.
 #
 #   gh workflow run screenshots.yml --ref <branch> -f script=.github/scripts/themes.sh
 set -u
@@ -19,7 +20,11 @@ $A shell appops set $P SCHEDULE_EXACT_ALARM allow 2> /dev/null || true
 $A shell am start -S -W -n $P/app.clubfootsteps.MainActivity > /dev/null
 sleep 3
 
-for theme in FOREST MINT OCEAN LAVENDER HEARTS HONEYCOMB GRAPHITE STARS NIGHT_SKY TEDDY_BEARS BUTTERFLIES SUNSHINE LEAVES CHERRIES CROWNS ZIGZAG; do
+for theme in FOREST MINT OCEAN LAVENDER RASPBERRY SAGE TURQUOISE BLUEBERRY PLUM FUCHSIA GRAPHITE EMERALD \
+    LITTLE_FEET HEARTS STARS NIGHT_SKY CLOUDS BALLOONS RAINBOW BUTTERFLIES FLOWERS TEDDY_BEARS \
+    BUNNIES KITTENS DUCKS FISH BIRDS PAWS SUNSHINE RAINDROPS SNOWFLAKES SPARKLES CONFETTI \
+    BUBBLES POLKA_DOTS LEAVES TREES MUSHROOMS CHERRIES APPLES CROWNS SAILBOATS SAILOR WAVES \
+    ZIGZAG STRIPES GINGHAM TRIANGLES DIAMONDS HONEYCOMB; do
   look $theme
   ui_shot "today-${theme,,}" 5
 done
@@ -40,3 +45,17 @@ for i in 2 3 4 5 6 7 8; do
 done
 look HEARTS DARK
 ui_shot gallery-dark 5
+
+# The themed buttons and a dialog: "Forgot to switch?" over the day.
+$A shell input keyevent 4
+sleep 2
+ui_tap "Dnes" 2
+for theme in BUBBLES SAILOR; do
+  look $theme
+  ui_scroll_to "Zapomněli jste přepnout?"
+  ui_shot "buttons-${theme,,}" 3
+  ui_tap "Zapomněli jste přepnout?" 2
+  ui_shot "forgot-${theme,,}" 3
+  $A shell input keyevent 4
+  sleep 1
+done

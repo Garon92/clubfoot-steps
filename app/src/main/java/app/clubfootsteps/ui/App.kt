@@ -9,7 +9,6 @@ import androidx.activity.compose.rememberLauncherForActivityResult
 import androidx.activity.result.contract.ActivityResultContracts
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.padding
-import androidx.compose.material3.AlertDialog
 import androidx.compose.material3.Icon
 import androidx.compose.material3.LocalContentColor
 import androidx.compose.material3.MaterialTheme
@@ -52,6 +51,7 @@ import app.clubfootsteps.report.Exports
 import app.clubfootsteps.system.Alarms
 import app.clubfootsteps.system.Notifications
 import app.clubfootsteps.ui.components.NavPlace
+import app.clubfootsteps.ui.components.ThemedDialog
 import app.clubfootsteps.ui.components.ThemedNavBar
 import app.clubfootsteps.ui.components.rememberNow
 import app.clubfootsteps.ui.history.DayDetailScreen
@@ -270,7 +270,7 @@ private fun Tabs(
 
 @Composable
 private fun ExactAlarmDialog(onAllow: () -> Unit, onDismiss: () -> Unit) {
-    AlertDialog(
+    ThemedDialog(
         onDismissRequest = onDismiss,
         icon = { Icon(painterResource(R.drawable.ic_alarm), contentDescription = null) },
         title = { Text(stringResource(R.string.exact_prompt_title)) },

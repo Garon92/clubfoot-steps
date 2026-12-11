@@ -93,55 +93,55 @@ private val looks = ConcurrentHashMap<ColorPalette, Look>()
 
 private fun makeLook(palette: ColorPalette): Look = when (palette) {
     ColorPalette.FOREST -> Look(ThemeGroup.NATURE, Corners.LEAF, LeafBadgeShape, Lora, Material.Cookie9)
-    ColorPalette.MINT -> Look(ThemeGroup.NATURE, Corners.LEAF, LeafBadgeShape, Comfortaa)
-    ColorPalette.OCEAN -> Look(ThemeGroup.WATER, Corners.WAVY, Material.Cookie12, Quicksand)
+    ColorPalette.MINT -> Look(ThemeGroup.NATURE, Corners.PLUMP, LeafBadgeShape, Comfortaa)
+    ColorPalette.OCEAN -> Look(ThemeGroup.WATER, Corners.WAVY, Material.Cookie12, Quicksand, Material.Cookie12)
     ColorPalette.LAVENDER -> Look(ThemeGroup.NATURE, Corners.LEAF, Material.Flower, Playfair, Material.Flower)
-    ColorPalette.RASPBERRY -> Look(ThemeGroup.FRUIT, Corners.SOFT, Material.Cookie9, Pacifico, Material.Cookie9)
+    ColorPalette.RASPBERRY -> Look(ThemeGroup.FRUIT, Corners.BERRY, Material.Cookie9, Pacifico, Material.Cookie12)
     ColorPalette.SAGE -> Look(ThemeGroup.NATURE, Corners.LEAF, LeafBadgeShape, Lora)
-    ColorPalette.TURQUOISE -> Look(ThemeGroup.WATER, Corners.SOFT, Material.Puffy, Comfortaa)
-    ColorPalette.BLUEBERRY -> Look(ThemeGroup.FRUIT, Corners.SOFT, CircleShape, Baloo)
-    ColorPalette.PLUM -> Look(ThemeGroup.FRUIT, Corners.SOFT, Material.Oval, Playfair)
+    ColorPalette.TURQUOISE -> Look(ThemeGroup.WATER, Corners.PEBBLE, Material.Puffy, Comfortaa)
+    ColorPalette.BLUEBERRY -> Look(ThemeGroup.FRUIT, Corners.PLUMP, CircleShape, Baloo)
+    ColorPalette.PLUM -> Look(ThemeGroup.FRUIT, Corners.PLUMP, Material.Oval, Playfair)
     ColorPalette.FUCHSIA -> Look(ThemeGroup.NATURE, Corners.LEAF, Material.Flower, Pacifico, Material.Flower)
     ColorPalette.GRAPHITE -> Look(ThemeGroup.PATTERNS, Corners.SKETCH, sketchShape(12.dp), Caveat)
     ColorPalette.EMERALD -> Look(ThemeGroup.SPARKLE, Corners.CUT, Material.Gem, Playfair, OctagonShape)
-    ColorPalette.LITTLE_FEET -> Look(ThemeGroup.ANIMALS, Corners.SOFT, Material.Oval, Baloo)
-    ColorPalette.HEARTS -> Look(ThemeGroup.SPARKLE, Corners.SOFT, Material.Heart, Pacifico)
+    ColorPalette.LITTLE_FEET -> Look(ThemeGroup.ANIMALS, Corners.PEBBLE, Material.Oval, Baloo)
+    ColorPalette.HEARTS -> Look(ThemeGroup.SPARKLE, Corners.SOFT, Material.Heart, Pacifico, Material.Cookie9)
     ColorPalette.STARS -> Look(ThemeGroup.SKY, Corners.SOFT, StarShape, Sniglet, Material.SoftBurst)
     ColorPalette.NIGHT_SKY -> Look(ThemeGroup.SKY, Corners.ROUND, StarShape, Josefin)
-    ColorPalette.CLOUDS -> Look(ThemeGroup.SKY, Corners.SCALLOP, Material.Puffy, Comfortaa, Material.Puffy)
-    ColorPalette.BALLOONS -> Look(ThemeGroup.SKY, Corners.SOFT, Material.Oval, Fredoka)
-    ColorPalette.RAINBOW -> Look(ThemeGroup.SKY, Corners.SOFT, Material.Arch, Sniglet)
-    ColorPalette.BUTTERFLIES -> Look(ThemeGroup.ANIMALS, Corners.SOFT, Material.Clover, Courgette, Material.Flower)
+    ColorPalette.CLOUDS -> Look(ThemeGroup.SKY, Corners.PUFFY, Material.Puffy, Comfortaa, Material.Puffy)
+    ColorPalette.BALLOONS -> Look(ThemeGroup.SKY, Corners.PLUMP, Material.Oval, Fredoka)
+    ColorPalette.RAINBOW -> Look(ThemeGroup.SKY, Corners.ARCH, Material.Arch, Sniglet)
+    ColorPalette.BUTTERFLIES -> Look(ThemeGroup.ANIMALS, Corners.LEAF, Material.Clover, Courgette, Material.Flower)
     ColorPalette.FLOWERS -> Look(ThemeGroup.NATURE, Corners.SCALLOP, Material.Flower, Pacifico, Material.Flower)
     ColorPalette.TEDDY_BEARS -> Look(ThemeGroup.ANIMALS, Corners.STITCHED, BearShape, Fredoka)
-    ColorPalette.BUNNIES -> Look(ThemeGroup.ANIMALS, Corners.SOFT, BunnyShape, Fredoka)
+    ColorPalette.BUNNIES -> Look(ThemeGroup.ANIMALS, Corners.PLUMP, BunnyShape, Fredoka)
     ColorPalette.KITTENS -> Look(ThemeGroup.ANIMALS, Corners.SOFT, KittenShape, Baloo)
     ColorPalette.DUCKS -> Look(ThemeGroup.ANIMALS, Corners.WAVY, CircleShape, Fredoka)
     ColorPalette.FISH -> Look(ThemeGroup.ANIMALS, Corners.WAVY, Material.Cookie12, Baloo)
     ColorPalette.BIRDS -> Look(ThemeGroup.ANIMALS, Corners.LEAF, Material.Bun, Baloo)
     ColorPalette.PAWS -> Look(ThemeGroup.ANIMALS, Corners.SOFT, Material.Clover, Baloo)
-    ColorPalette.SUNSHINE -> Look(ThemeGroup.SKY, Corners.SOFT, Material.Sunny, Grandstander, Material.VerySunny)
-    ColorPalette.RAINDROPS -> Look(ThemeGroup.WATER, Corners.ROUND, DropShape, Comfortaa)
+    ColorPalette.SUNSHINE -> Look(ThemeGroup.SKY, Corners.SUNNY, Material.Sunny, Grandstander, Material.VerySunny)
+    ColorPalette.RAINDROPS -> Look(ThemeGroup.WATER, Corners.DRIP, DropShape, Comfortaa)
     ColorPalette.SNOWFLAKES -> Look(ThemeGroup.SKY, Corners.SCALLOP, Material.Clover8, Comfortaa, Material.Cookie12)
     ColorPalette.SPARKLES -> Look(ThemeGroup.SPARKLE, Corners.SOFT, Material.SoftBurst, Grandstander, Material.SoftBurst)
     ColorPalette.CONFETTI -> Look(ThemeGroup.SPARKLE, Corners.TICKET, Material.Boom, Grandstander)
-    ColorPalette.BUBBLES -> Look(ThemeGroup.WATER, Corners.SOFT, CircleShape, Fredoka)
+    ColorPalette.BUBBLES -> Look(ThemeGroup.WATER, Corners.BUBBLY, CircleShape, Fredoka)
     ColorPalette.POLKA_DOTS -> Look(ThemeGroup.PATTERNS, Corners.STITCHED, CircleShape, Fredoka)
     ColorPalette.LEAVES -> Look(ThemeGroup.NATURE, Corners.LEAF, LeafBadgeShape, PatrickHand)
     ColorPalette.TREES -> Look(ThemeGroup.NATURE, Corners.LEAF, Material.Clover, PatrickHand, Material.Cookie9)
-    ColorPalette.MUSHROOMS -> Look(ThemeGroup.NATURE, Corners.SOFT, Material.Arch, PatrickHand)
-    ColorPalette.CHERRIES -> Look(ThemeGroup.FRUIT, Corners.SOFT, Material.Cookie7, Lobster)
-    ColorPalette.APPLES -> Look(ThemeGroup.FRUIT, Corners.SOFT, Material.Cookie4, Baloo)
+    ColorPalette.MUSHROOMS -> Look(ThemeGroup.NATURE, Corners.ARCH, Material.Arch, PatrickHand)
+    ColorPalette.CHERRIES -> Look(ThemeGroup.FRUIT, Corners.PLUMP, Material.Cookie7, Lobster)
+    ColorPalette.APPLES -> Look(ThemeGroup.FRUIT, Corners.PLUMP, Material.Cookie4, Baloo)
     ColorPalette.CROWNS -> Look(ThemeGroup.SPARKLE, Corners.CUT, Material.Gem, Yeseva, OctagonShape)
     ColorPalette.SAILBOATS -> Look(ThemeGroup.WATER, Corners.WAVY, CircleShape, Lobster)
     ColorPalette.SAILOR -> Look(ThemeGroup.WATER, Corners.STITCHED, CircleShape, Lobster)
-    ColorPalette.WAVES -> Look(ThemeGroup.WATER, Corners.WAVY, Material.Cookie12, Quicksand)
-    ColorPalette.ZIGZAG -> Look(ThemeGroup.PATTERNS, Corners.CUT, Material.Boom, Righteous)
-    ColorPalette.STRIPES -> Look(ThemeGroup.PATTERNS, Corners.ROUND, Material.Slanted, Righteous)
+    ColorPalette.WAVES -> Look(ThemeGroup.WATER, Corners.WAVY, Material.Cookie12, Quicksand, Material.Cookie12)
+    ColorPalette.ZIGZAG -> Look(ThemeGroup.PATTERNS, Corners.PINKED, Material.Boom, Righteous, Material.SoftBurst)
+    ColorPalette.STRIPES -> Look(ThemeGroup.PATTERNS, Corners.SLANT, Material.Slanted, Righteous)
     ColorPalette.GINGHAM -> Look(ThemeGroup.PATTERNS, Corners.STITCHED, Material.Square, Fredoka)
-    ColorPalette.TRIANGLES -> Look(ThemeGroup.PATTERNS, Corners.CUT, Material.Triangle, Righteous)
-    ColorPalette.DIAMONDS -> Look(ThemeGroup.PATTERNS, Corners.CUT, Material.Diamond, Yeseva)
-    ColorPalette.HONEYCOMB -> Look(ThemeGroup.PATTERNS, Corners.CUT, HexagonShape, Baloo, HexagonShape)
+    ColorPalette.TRIANGLES -> Look(ThemeGroup.PATTERNS, Corners.CUT, Material.Triangle, Righteous, OctagonShape)
+    ColorPalette.DIAMONDS -> Look(ThemeGroup.PATTERNS, Corners.HEX, Material.Diamond, Yeseva, OctagonShape)
+    ColorPalette.HONEYCOMB -> Look(ThemeGroup.PATTERNS, Corners.HEX, HexagonShape, Baloo, HexagonShape)
 }
 
 /** The look of the theme in use. */
@@ -196,7 +196,7 @@ internal fun typographyOf(look: Look, base: Typography): Typography {
 
 /** Material's shapes (dialogs, menus, the button that adds a change): only round or cut corners fit there. */
 internal fun materialShapesOf(corners: Corners): Shapes = when (corners) {
-    Corners.CUT -> Shapes(
+    Corners.CUT, Corners.HEX, Corners.PINKED, Corners.SLANT -> Shapes(
         extraSmall = CutCornerShape(4.dp),
         small = CutCornerShape(8.dp),
         medium = CutCornerShape(12.dp),
@@ -209,7 +209,7 @@ internal fun materialShapesOf(corners: Corners): Shapes = when (corners) {
         large = RoundedCornerShape(topStart = 28.dp, topEnd = 8.dp, bottomEnd = 28.dp, bottomStart = 8.dp),
         extraLarge = RoundedCornerShape(topStart = 36.dp, topEnd = 10.dp, bottomEnd = 36.dp, bottomStart = 10.dp),
     )
-    Corners.SOFT, Corners.SCALLOP -> Shapes(
+    Corners.SOFT, Corners.SCALLOP, Corners.BUBBLY, Corners.PUFFY, Corners.SUNNY, Corners.BERRY, Corners.PLUMP, Corners.ARCH -> Shapes(
         small = RoundedCornerShape(14.dp),
         medium = RoundedCornerShape(24.dp),
         large = RoundedCornerShape(32.dp),
